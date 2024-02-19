@@ -6,6 +6,9 @@ I'm Ramazan Onur and I'm a CMPE junior. I'm a player in Sultans and Offensive Co
    * Python
    * JS
 
+* ### Programming Skills
+   * TensorFlow
+   * PyTorch
 * ### Tools
    * Firebase
    * RunPod
