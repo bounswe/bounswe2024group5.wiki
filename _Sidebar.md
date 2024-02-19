@@ -1,6 +1,6 @@
 ### 🏠 [Home](https://github.com/bounswe/bounswe2024group5/wiki)
 
-* 💬 Communication Plan (add link later)
+* 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 
 ### 🧑🏻‍💻 About Us
 
