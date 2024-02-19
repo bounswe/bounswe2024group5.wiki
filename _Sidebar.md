@@ -14,13 +14,13 @@
 * [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 * SEMİH YILMAZ
 * SÜLEYMAN EMİR TAŞAN
-* [Group's Top Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
 
 ### 📝 Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
 
 ### 📜 Research & Resources
 * [Research for Learning](https://github.com/bounswe/bounswe2024group5/wiki/Research-on-Everything)
+* [Group's Top Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
 
 ### 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
