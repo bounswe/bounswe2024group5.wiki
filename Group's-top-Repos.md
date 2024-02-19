@@ -55,7 +55,7 @@
 [Ramazan Onur Acar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
 # [PySR](https://github.com/MilesCranmer/PySR)
-*PySR is an open-source tool for Symbolic Regression where the goal is to find an interpretable symbolic expression that optimizes some objective.
+* **PySR** is an open-source tool for Symbolic Regression where the goal is to find an interpretable symbolic expression that optimizes some objective.
 
 ### Why do I like PySR?
 * Symbolic regression enables us to find the underlying mathematical patterns (in analytical form) of any data that has been given, and this has been used to discover the mathematics and "laws" of a system from physical data, which aligns with my vision of mathematical relation-developing AI to make a revolutionary tool for natural sciences.
