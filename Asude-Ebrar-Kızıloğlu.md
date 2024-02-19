@@ -28,10 +28,10 @@ I love traveling, reading and writing about life and everything within. I enjoy 
   | Collecting the team members' github usernames. | Communication   | 15 min      | ----      |     ----      | 
   | Scheduling the initial group meeting. | Meeting   | NA      | ----      |     ----      | 
   | Setting up a home wikipage. | Documentation | 5 min  | ----      |     ----      | 
-  | Setting up a wiki sidebar.  | Documentation | 15 min  | ----      |     ----      | 
-  | Creating a template for personal pages.  | Documentation | 15 min  | ----      |     ----      | 
+  | Setting up a wiki sidebar.  | Documentation | 15 min  | ----      |  [#3](https://github.com/bounswe/bounswe2024group5/issues/3)   | 
+  | Creating a template for personal pages.  | Documentation | 15 min  | ----      |  [#4](https://github.com/bounswe/bounswe2024group5/issues/4)   | 
   | Creating a template for meeting notes.  | Documentation | 5 min  | ----      | [#25](https://github.com/bounswe/bounswe2024group5/issues/25) | 
-  | Setting up a personal page. | Documentation | 15 min  |  ----      |     ----      | 
+  | Setting up a personal page. | Documentation | 15 min  |  ----      | [#2](https://github.com/bounswe/bounswe2024group5/issues/2)  | 
   | Attending the first meeting | Meeting | 30 min  |  ----      |     ----      | 
   | Reporting a github repo I like. | Assignment | 20 min  | ----      |  [#9](https://github.com/bounswe/bounswe2024group5/issues/9)    | 
 </details>
