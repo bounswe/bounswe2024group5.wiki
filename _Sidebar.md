@@ -6,7 +6,7 @@
 
 * ABDULLAH UMUT HAMZAOĞULLARI
 * ARINÇ DEMİR
-* ASUDE EBRAR KIZILOĞLU (Communicator)
+* [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) (Communicator)
 * ERENCEM ÖZBEY
 * GÜNEY YÜKSEL
 * HALİL UTKU ÇELİK
