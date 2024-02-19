@@ -16,7 +16,7 @@
 * SÜLEYMAN EMİR TAŞAN
 
 ### 📝 Meeting Notes
-* Meeting #1 - 19.02.2024 (add link later)
+* [Meeting #1](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes)
 
 ### 📜 Useful Resources
 * [Research for Learning](https://github.com/bounswe/bounswe2024group5/wiki/Research-on-Everything)
