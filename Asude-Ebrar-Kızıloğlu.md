@@ -34,6 +34,7 @@ I love traveling, reading and writing about life and everything within.
   | Setting up a wiki sidebar.  | Documentation | 15 min  |
   | Creating a template for personal pages.  | Documentation | 15 min  |
   | Setting up a personal page. | Documentation | 15 min  | 
+  | Attending the first meeting | Meeting | 30 min  | 
 </details>
 
 <details>
