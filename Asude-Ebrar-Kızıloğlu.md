@@ -5,17 +5,14 @@ I am the communicator of my group in the Cmpe 352/451 Software Engineering cours
 
 # Skills
 * ### Programming Skills
-   * Python
-   * C++
-   * Java
+   * Python / C++ / Java
 * ### Softwares 
-   * TensorFlow
-   * MySQL
+   * TensorFlow / ML libraries of Python / MySQL
 * ### Soft Skills
-   * Communication & Organization & Documentation
+   * Communication / Organization / Documentation
 
 # Hobbies
-I love traveling, reading and writing about life and everything within.
+I love traveling, reading and writing about life and everything within. I enjoy cooking and trying new cuisines. 
 
 # Contact Information
 * [Email](mailto:ebrarkiziloglu@gmail.com)
@@ -33,8 +30,10 @@ I love traveling, reading and writing about life and everything within.
   | Setting up a home wikipage. | Documentation | 5 min  |
   | Setting up a wiki sidebar.  | Documentation | 15 min  |
   | Creating a template for personal pages.  | Documentation | 15 min  |
+  | Creating a template for meeting notes.  | Documentation | 5 min  |
   | Setting up a personal page. | Documentation | 15 min  | 
   | Attending the first meeting | Meeting | 30 min  | 
+  | Reporting a github repo I like. | Assignment | 20 min  |
 </details>
 
 <details>
