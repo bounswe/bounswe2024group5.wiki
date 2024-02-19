@@ -21,19 +21,19 @@ Your hobbies or activities you enjoy outside of school and work.
 <details>
   <summary>Week 1</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Explain the work you did | Meeting   | 5 min      |
-  | Explain the work you did | Documentation | 5 min  |
-  | Explain the work you did | Type      | 5 min      |
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Explain the work you did | Meeting   | 5 min      | ----      |     ----      | 
+  | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
+  | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
 </details>
 
 <details>
   <summary>Week 2</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Explain the work you did | Meeting   | 5 min      |
-  | Explain the work you did | Documentation | 5 min  |
-  | Explain the work you did | Type      | 5 min      |
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Explain the work you did | Meeting   | 5 min      | ----      |     ----      | 
+  | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
+  | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
 </details>
