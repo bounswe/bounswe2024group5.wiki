@@ -19,8 +19,7 @@
 * Meeting #1 - 19.02.2024 (add link later)
 
 ### 📜 Resources for Learning
-* [Learn Git commands visually](https://learngitbranching.js.org/)
-* [Basic Markdown Syntax](https://www.markdownguide.org/basic-syntax/#lists-1)
+* [Research for Everything](https://github.com/bounswe/bounswe2024group5/wiki/Research-on-Everything)
 
 ### 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
