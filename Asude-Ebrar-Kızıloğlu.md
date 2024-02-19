@@ -23,25 +23,25 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 <details>
   <summary>Week 1</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Collecting the team members' github usernames. | Communication   | 15 min      |
-  | Scheduling the initial group meeting. | Meeting   | NA      |
-  | Setting up a home wikipage. | Documentation | 5 min  |
-  | Setting up a wiki sidebar.  | Documentation | 15 min  |
-  | Creating a template for personal pages.  | Documentation | 15 min  |
-  | Creating a template for meeting notes.  | Documentation | 5 min  |
-  | Setting up a personal page. | Documentation | 15 min  | 
-  | Attending the first meeting | Meeting | 30 min  | 
-  | Reporting a github repo I like. | Assignment | 20 min  |
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Collecting the team members' github usernames. | Communication   | 15 min      | ----      |     ----      | 
+  | Scheduling the initial group meeting. | Meeting   | NA      | ----      |     ----      | 
+  | Setting up a home wikipage. | Documentation | 5 min  | ----      |     ----      | 
+  | Setting up a wiki sidebar.  | Documentation | 15 min  | ----      |     ----      | 
+  | Creating a template for personal pages.  | Documentation | 15 min  | ----      |     ----      | 
+  | Creating a template for meeting notes.  | Documentation | 5 min  | ----      | [#25](https://github.com/bounswe/bounswe2024group5/issues/25) | 
+  | Setting up a personal page. | Documentation | 15 min  |  ----      |     ----      | 
+  | Attending the first meeting | Meeting | 30 min  |  ----      |     ----      | 
+  | Reporting a github repo I like. | Assignment | 20 min  | ----      |  [#9](https://github.com/bounswe/bounswe2024group5/issues/9)    | 
 </details>
 
 <details>
   <summary>Week 2</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Explain the work you did | Meeting   | 5 min      |
-  | Explain the work you did | Documentation | 5 min  |
-  | Explain the work you did | Type      | 5 min      |
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Explain the work you did | Meeting   | 5 min      | ----      |     ----      | 
+  | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
+  | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
 </details>
