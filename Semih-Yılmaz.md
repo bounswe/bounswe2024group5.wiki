@@ -1,5 +1,5 @@
 # About Me
-Write a brief introduction about yourself.
+Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial intelligience.
 
 # Skills
 * ### Programming Skills
@@ -12,7 +12,7 @@ Write a brief introduction about yourself.
    * 
 
 # Hobbies
-* 
+* I like reading
 
 # Contact Information
 * [Email](mailto:semihyilmaz37@proton.me)
@@ -23,9 +23,11 @@ Write a brief introduction about yourself.
 <details>
   <summary>Week 1</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Created my personal page | Documentation  | 10 min      |
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Setting up a personal page. | Documentation | 10 min  |  ----      | [#19](https://github.com/bounswe/bounswe2024group5/issues/19)  | 
+  | Attending the first meeting | Meeting | 30 min  |  ----      |     ----      | 
+  | Reporting a github repo I like. | Assignment | 5 min  | ----      |  [#11](https://github.com/bounswe/bounswe2024group5/issues/11)    | 
 </details>
 
 
