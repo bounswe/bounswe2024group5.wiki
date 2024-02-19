@@ -10,7 +10,7 @@ I'm Ramazan Onur and I'm a CMPE junior.
    * list your skills
 
 # Hobbies
-Your hobbies or activities you enjoy outside of school and work.
+American Football and Flag Football.
 
 # Contact Information
 * [Email](mailto:ramazanonuracar@gmail.com)
