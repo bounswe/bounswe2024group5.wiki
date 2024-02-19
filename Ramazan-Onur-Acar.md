@@ -28,9 +28,9 @@ American Football and Flag Football.
 
   | Task                     | Type      | Time taken |
   | ------------------------ | --------- | -------    |
-  | Explain the work you did | Meeting   | 5 min      |
-  | Explain the work you did | Documentation | 5 min  |
-  | Explain the work you did | Type      | 5 min      |
+  | Add personal wiki page | Documentation   | 5 min      |
+  | Add Readme | Documentation | 5 min  |
+  | Add a repository that I like | Documentation      | 10 min      |
 </details>
 
 <details>
