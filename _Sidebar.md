@@ -13,7 +13,7 @@
 * ÖZGÜR DENİZ DEMİR
 * [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 * SEMİH YILMAZ
-* SÜLEYMAN EMİR TAŞAN
+* [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
 ### 📝 Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
