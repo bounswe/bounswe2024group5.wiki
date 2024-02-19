@@ -9,3 +9,9 @@
 ### What do I like about 'minecraft-weekend' by 'jdah'?
 * It is really exciting and inspiring to see a solo developer recreate such a popular and complex video game from scratch in just 48 hours. It showscases a level of programming excellency I truly hope to achieve one day. 
 * What also like about the repo is that it is very approachable unlike mega-repositories released by big corporates or open-source projects managed by thousands of developers. It is simple enough that I can attempt to devour it however challenging enough that it keeps me engaged. And the results are downright beautiful.
+
+
+# [Summer2024-Internships](https://github.com/SimplifyJobs/Summer2024-Internships)
+* **Summer2024-Internships** is a repository that is designed to inform students that study in tech-related fields about international internship opportunities.
+* The repository lists the opportunities and gives crucial information such as the company, the role, the location, whether US citizenship is required and whether the application is closed.
+* It also provides links for easily applying to the internship.
