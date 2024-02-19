@@ -19,6 +19,7 @@
 * Meeting #1 - 19.02.2024 (add link later)
 
 ### 📜 Resources for Learning
+* [Learn Git commands visually](https://learngitbranching.js.org/)
 
 ### 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
