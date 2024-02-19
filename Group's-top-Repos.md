@@ -15,6 +15,7 @@
 * **Summer2024-Internships** is a repository that is designed to inform students that study in tech-related fields about international internship opportunities.
 * The repository lists the opportunities and gives crucial information such as the company, the role, the location, whether US citizenship is required and whether the application is closed.
 * It also provides links for easily applying to the internship.
+* What I like about the repo is that it saves a lot of time and effort for searching internship opportunities. It also makes the application process extremely easy.
 
 # [LLAMA](https://github.com/facebookresearch/llama)
 * LLaMA (Large Language Model Meta AI) is a state-of-the-art foundational large language model designed to help researchers advance their work in this subfield of AI.
