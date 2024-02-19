@@ -32,7 +32,7 @@
 [Ebrar Kızıloğlu](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
 # [Google Guava](https://github.com/google/guava)
-* Google Guava is a Java helper library developed by SWE in Google. This library provides a set of useful libraries in Java. Thanks to this, writing code in Java becomes easier.
+* Google Guava is a Java helper library developed by SWEs in Google. This library provides a set of useful libraries in Java. Thanks to this, writing code in Java becomes easier.
 ### Why I love Guava?
 * The most important reason why I love Guava is that it contains many different data structures, classes and libraries that are not available by default Java but are very useful. Therefore, Guava makes easier almost everything in Java for us.
 ### What do I like about Guava's Repo?
