@@ -25,11 +25,11 @@ I love movies and games. I also enjoy writing short stories, especially for game
 <details>
   <summary>Week 2</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Setting up a personal page. | Assignment | 15 min      |
-  | Creating the labels for the issues. | Documentation| 20 min      |
-  | Creating the template for the issues. | Documentation| 10 min      |
-  | Creating a part about my favorite repo. | Documentation| 20 min      |
-  | Creating the template for the repo documentation. | Documentation| 5 min      |
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Setting up a personal page. | Assignment | 15 min      |----|[#27](https://github.com/bounswe/bounswe2024group5/issues/27)| 
+  | Creating the labels for the issues. | Documentation| 20 min      |----|[#1](https://github.com/bounswe/bounswe2024group5/issues/1)| 
+  | Creating the template for the issues. | Documentation| 10 min      |----|[#20](https://github.com/bounswe/bounswe2024group5/issues/20)| 
+  | Creating a part about my favorite repo. | Documentation| 20 min      |----|[#21](https://github.com/bounswe/bounswe2024group5/issues/21)| 
+  | Creating the template for the repo documentation. | Documentation| 5 min      |----|[#21](https://github.com/bounswe/bounswe2024group5/issues/21)| 
 </details>
