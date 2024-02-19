@@ -1,13 +1,13 @@
-# Description
+## Description
 The issue description.
 
-# Tasks
+## Tasks
 - [x] Task 1
 - [ ] Task 2
 - [ ] Task 3
 
-# Deadline
+## Deadline
 Date(dd/mm/yyyy) - Hour
 
-# Reviewer
+## Reviewer
 @Reviewer - Deadline of the review(dd/mm/yyyy - hour)
