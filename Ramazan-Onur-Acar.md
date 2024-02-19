@@ -1,5 +1,5 @@
 # About Me
-I'm Ramazan Onur and I'm a CMPE junior. I'm a player in Sultans and Offensive Coach in Sultans Flag. I work part time as a software engineer. I also will be a SA for CMPE 260 course this semester.
+I'm Ramazan Onur and I'm a CMPE junior. I'm a player in Sultans and Offensive Coach in Sultans Flag. I work part time as a software engineer. Also, I will be a SA for CMPE 260 course this semester.
 
 # Skills
 * ### Programming Skills
@@ -26,19 +26,19 @@ American Football and Flag Football.
 <details>
   <summary>Week 1</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Add personal wiki page | Documentation   | 5 min      |
-  | Add Readme | Documentation | 5 min  |
-  | Add a repository that I like | Documentation      | 10 min      |
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Open Personal Wiki Page |Documentation   | 5 min      | ----      |     [#14](https://github.com/bounswe/bounswe2024group5/issues/14)       | 
+  | Initialize Readme | Documentation | 5 min  | ----      |     [#23](https://github.com/bounswe/bounswe2024group5/issues/23)       | 
+  | Document a Repository I Like | Type      | 5 min      | ----      |     [#12](https://github.com/bounswe/bounswe2024group5/issues/12)     | 
 </details>
 
 <details>
   <summary>Week 2</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Explain the work you did | Meeting   | 5 min      |
-  | Explain the work you did | Documentation | 5 min  |
-  | Explain the work you did | Type      | 5 min      |
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Explain the work you did | Meeting   | 5 min      | ----      |     ----      | 
+  | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
+  | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
 </details>
