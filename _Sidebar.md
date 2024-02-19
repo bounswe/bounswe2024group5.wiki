@@ -23,5 +23,5 @@
 
 ### 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
-* Meeting notes template
+* [Meeting notes template](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-template)
 * [Issue template](https://github.com/bounswe/bounswe2024group5/wiki/Issue-Template)
