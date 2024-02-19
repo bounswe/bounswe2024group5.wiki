@@ -1,5 +1,5 @@
 # About Me
-I'm Ramazan Onur and I'm CMPE junior. 
+I'm Ramazan Onur and I'm a CMPE junior. 
 
 # Skills
 * ### Programming Skills
