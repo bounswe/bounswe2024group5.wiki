@@ -6,8 +6,8 @@ I'm Ramazan Onur and I'm a CMPE junior. I'm a player in Sultans and Offensive Co
    * list your skills
 * ### Softwares 
    * list your skills
-* ### Soft Skills
-   * list your skills
+* ### Tools
+   * Firebase
 
 # Hobbies
 American Football and Flag Football.
