@@ -30,7 +30,7 @@ Week 1
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
-  | CGet to know the team. | Meeting | 30 min |
+  | Get to know the team. | Meeting | 30 min |
   | Create Personal Wiki Page | Documentation | 45 min |
   | Explore GitHub | Documentation | 30 min |
 
