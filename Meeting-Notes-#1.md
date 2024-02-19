@@ -12,7 +12,7 @@ Location: Discord
 * -[X] Özgür Deniz Demir
 * -[X] Ramazan Onur Acar
 * -[X] Süleyman Emir Taşan
-* -[ ] Utku Çelik
+* -[X] Halil Utku Çelik
 * -[X] Semih Yılmaz
 
 ***
