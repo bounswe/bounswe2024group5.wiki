@@ -1,0 +1,39 @@
+# About Me
+Write a brief introduction about yourself.
+
+# Skills
+* ### Programming Skills
+   * Python
+   * C++
+   * C
+   * Java
+
+* ### Softwares 
+   * Unity
+   * Unreal Engine 5
+   * LMMS (Music production)
+   * GIMP
+
+# Hobbies
+* I like dancing a lot. I have been doing Swing dancing for 2 years. I'm currently learning Salsa. 
+* I enjoy making music. I love playing the guitar and sing with it. I also know how to play the piano.
+* I have always incorporated sports in my life in some way. Currently I enjoy going to the gym.
+* I am very open to new experiences. I have tried stuff such as rafting, wind surfing, scuba and am willing to try many new things.
+
+# Contact Information
+* [Email](mailto:arinc.demir2002@gmail.com)
+* [GitHub](https://github.com/arincdemir)
+* [LinkedIn](https://www.linkedin.com/in/ar%C4%B1n%C3%A7-demir-0647011b4/)
+
+# Contributions
+<details>
+  <summary>Week 1</summary>
+
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Moderated for the meeting | Meeting   | 30 min      |
+  | Took notes for the meeting | Documentation | 20 min  |
+  | Created my personal page | Documentation  | 15 min      |
+</details>
+
+
