@@ -53,3 +53,14 @@
 * I ran into MusicGen for a text to music generation project. It amazed me in that it took many different prompts from very basic to complicated. Even though the complicated inputs, It was giving proper outputs with consistent prompts. Also, this repo has a special place in me with its being the first model I was able to use with no significant help from another person.
 
 [Ramazan Onur Acar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+
+# [PySR](https://github.com/MilesCranmer/PySR)
+*PySR is an open-source tool for Symbolic Regression where the goal is to find an interpretable symbolic expression that optimizes some objective.
+
+### Why do I like PySR?
+* Symbolic regression enables us to find the underlying mathematical patterns (in analytical form) of any data that has been given, and this has been used to discover the mathematics and "laws" of a system from physical data, which aligns with my vision of mathematical relation-developing AI to make a revolutionary tool for natural sciences.
+
+### Why do I like PySR's repo?
+* The project is completely open source and the documentation is well done. The repository gives all the necessary information clearly and is well-maintained.
+
+[Abdullah Umut Hamzaoğulları](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzaoğulları)
