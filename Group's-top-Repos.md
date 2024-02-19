@@ -15,3 +15,12 @@
 * **Summer2024-Internships** is a repository that is designed to inform students that study in tech-related fields about international internship opportunities.
 * The repository lists the opportunities and gives crucial information such as the company, the role, the location, whether US citizenship is required and whether the application is closed.
 * It also provides links for easily applying to the internship.
+
+# [LLAMA](https://github.com/facebookresearch/llama)
+* LLaMA (Large Language Model Meta AI) is a state-of-the-art foundational large language model designed to help researchers advance their work in this subfield of AI.
+### Why I like LLAMA?
+* As the popularity of large language models increases every day, Meta provides a nice family of large language model with a strong community. **Llama** is developed further every moment and its open source nature encourages researchers to utilize these LLMs.
+### What do I like about LLAMA's repo?
+* I love the usage of branches in this repo. It is such a simple but powerful feature of git. In llama's repo, since the version 2 was released, it is still possible to find the version 1 resources, simply by switching to the corresponding branch (named [llama_v1](https://github.com/facebookresearch/llama/tree/llama_v1))
+
+[Ebrar Kızıloğlu](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
