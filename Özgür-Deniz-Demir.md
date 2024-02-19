@@ -1,1 +1,0 @@
-Personal Page of Özgür Deniz Demir.
