@@ -1,6 +1,6 @@
-# 🏠 [Home](https://github.com/bounswe/bounswe2024group5/wiki)
+### 🏠 [Home](https://github.com/bounswe/bounswe2024group5/wiki)
 
-# 🧑🏻‍💻 About Us
+### 🧑🏻‍💻 About Us
 
 * ABDULLAH UMUT HAMZAOĞULLARI
 * ARINÇ DEMİR
@@ -13,14 +13,14 @@
 * SEMİH YILMAZ
 * SÜLEYMAN EMİR TAŞAN
 
-# 💬 Communication Plan
+### 💬 Communication Plan
 
-# 📝 Meeting Notes
+### 📝 Meeting Notes
 * Meeting #1 - 19.02.2024 (add link later)
 
-# 📜 Resources for Learning
+### 📜 Resources for Learning
 
-# 🗂️ Templates
+### 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
 * Issue template
 * Commit template
