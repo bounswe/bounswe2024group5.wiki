@@ -29,4 +29,5 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | ------------------------ | --------- | -------    |
   | Setting up a personal page. | Assignment | 15 min      |
   | Creating the labels for the issues. | Documentation| 20 min      |
+  | Creating the template for the issues. | Documentation| 10 min      |
 </details>
