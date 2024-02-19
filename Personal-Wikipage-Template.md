@@ -23,7 +23,7 @@ Your hobbies or activities you enjoy outside of school and work.
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Explain the work you did | Meeting   | 5 min      | ----      |     ----      | 
+  | Explain the work you did | Meeting   | 5 min      | ----      |     [#2](https://github.com/bounswe/bounswe2024group5/issues/2)     | 
   | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
   | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
 </details>
@@ -33,7 +33,7 @@ Your hobbies or activities you enjoy outside of school and work.
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Explain the work you did | Meeting   | 5 min      | ----      |     ----      | 
+  | Explain the work you did | Meeting   | 5 min      | ----      |     [#2](https://github.com/bounswe/bounswe2024group5/issues/2)       | 
   | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
   | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
 </details>
