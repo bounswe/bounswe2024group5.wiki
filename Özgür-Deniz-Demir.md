@@ -22,3 +22,16 @@ Computer Engineering student at Boğaziçi University.
 * [LinkedIn](https://www.linkedin.com/in/özgür-deniz-demir-4bb64023a/)
 
 # Contributions
+
+Week 1
+
+<details>
+  <summary>Week2</summary>
+
+  | Task | Type | Time Taken |
+  | --------------------- | ----------------------- | ------------------------ |
+  | CGet to know the team. | Meeting | 30 min |
+  | Create Personal Wiki Page | Documentation | 45 min |
+  | Explore GitHub | Documentation | 30 min |
+
+</details>
