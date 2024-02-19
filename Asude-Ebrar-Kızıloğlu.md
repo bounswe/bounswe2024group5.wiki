@@ -1,0 +1,50 @@
+# About Me
+Hello! I am a senior Computer Engineering student at Bogazici. I am interested in Machine Learning and NLP. As I approach towards the end of my undergraduate studies, I explore the realm of AI and seek for projects to apply Machine Learning. 
+
+I am the communicator of my group in the Cmpe 352/451 Software Engineering courses. You can find the details of our group project in this repository. 
+
+# Skills
+* ### Programming Skills
+   * Python
+   * Java
+   * C++
+* ### Softwares 
+   * TensorFlow
+   * MySQL
+* ### Soft Skills
+   * Collaboration & Communication
+   * Organization & Documenting
+
+# Hobbies
+* Traveling
+* Reading & Writing
+* Cooking
+
+# Contact Information
+* [Email](mailto:ebrarkiziloglu@gmail.com)
+* [GitHub](https://github.com/ebrarkiziloglu)
+* [LinkedIn](https://www.linkedin.com/in/ebrarkiziloglu/)
+
+# Contributions
+<details>
+  <summary>Week 1</summary>
+
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Collecting the team members' github usernames. | Communication   | 15 min      |
+  | Scheduling the initial group meeting. | Meeting   | NA      |
+  | Setting up a home wikipage. | Documentation | 5 min  |
+  | Setting up a wiki sidebar.  | Documentation | 15 min  |
+  | Creating a template for personal pages.  | Documentation | 15 min  |
+  | Setting up a personal page. | Documentation | 25 min  | 
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Explain the work you did | Meeting   | 5 min      |
+  | Explain the work you did | Documentation | 5 min  |
+  | Explain the work you did | Type      | 5 min      |
+</details>
