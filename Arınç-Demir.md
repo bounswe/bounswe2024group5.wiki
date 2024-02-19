@@ -34,6 +34,7 @@ Write a brief introduction about yourself.
   | Moderated for the meeting | Meeting   | 30 min      |
   | Took notes for the meeting | Documentation | 20 min  |
   | Created my personal page | Documentation  | 15 min      |
+  | Added the repo that I liked| Documentation  | 20 min      |
 </details>
 
 
