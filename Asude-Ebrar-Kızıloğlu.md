@@ -12,13 +12,10 @@ I am the communicator of my group in the Cmpe 352/451 Software Engineering cours
    * TensorFlow
    * MySQL
 * ### Soft Skills
-   * Collaboration & Communication
-   * Organization & Documenting
+   * Communication & Organization & Documentation
 
 # Hobbies
-* Traveling
-* Reading & Writing
-* Cooking
+I love traveling, reading and writing about life and everything involved. I also enjoy cooking. 
 
 # Contact Information
 * [Email](mailto:ebrarkiziloglu@gmail.com)
