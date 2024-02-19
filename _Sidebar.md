@@ -11,7 +11,7 @@
 * [GÜNEY YÜKSEL](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel)
 * HALİL UTKU ÇELİK
 * ÖZGÜR DENİZ DEMİR
-* [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar
+* [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 * SEMİH YILMAZ
 * SÜLEYMAN EMİR TAŞAN
 
