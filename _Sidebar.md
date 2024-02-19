@@ -19,7 +19,7 @@
 ### 📝 Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
 
-### 📜 Useful Resources
+### 📜 Research & Resources
 * [Research for Learning](https://github.com/bounswe/bounswe2024group5/wiki/Research-on-Everything)
 
 ### 🗂️ Templates
