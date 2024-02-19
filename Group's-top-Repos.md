@@ -16,6 +16,7 @@
 * The repository lists the opportunities and gives crucial information such as the company, the role, the location, whether US citizenship is required and whether the application is closed.
 * It also provides links for easily applying to the internship.
 * What I like about the repo is that it saves a lot of time and effort for searching internship opportunities. It also makes the application process extremely easy.
+
 [Arınç Demir](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
 
 # [LLAMA](https://github.com/facebookresearch/llama)
