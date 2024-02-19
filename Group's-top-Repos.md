@@ -39,3 +39,10 @@
 * Guava, offers reliable long-term support, boasts extensive features that streamline Java development, and benefits from a broad open-source community for issue resolution and assistance. That is why I love Guava's repo.
 
 [Süleyman Emir Taşan](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+
+# [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x)
+* This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch.
+### Why I love Guava?
+* It includes tutorials to create docker, git, shell, web browser and many other software we use everyday. Building them from scratch is the best way to enhance programming skills. It also makes you understand how those softwares work better.
+
+[Semih Yılmaz](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
