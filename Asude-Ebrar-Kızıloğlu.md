@@ -1,5 +1,5 @@
 # About Me
-Hello! I am a senior Computer Engineering student at Bogazici. I am interested in Machine Learning and NLP. As I approach towards the end of my undergraduate studies, I explore the realm of AI and seek for projects to train machines. 
+Hello! I am Ebrar, a senior Computer Engineering student at Bogazici. I am interested in Machine Learning and NLP. I explore the realm of AI and seek for projects to train machines. 
 
 I am the communicator of my group in the Cmpe 352/451 Software Engineering courses. 
 
