@@ -7,7 +7,7 @@ Location: Discord
 ### Participants
 * -[x] Arınç Demir
 * -[X] Abdullah Umut Hamzaoğulları
-* -[X] Ebrar Kızıloğulu
+* -[X] Asude Ebrar Kızıloğulu
 * -[X] Güney Yüksel
 * -[X] Özgür Deniz Demir
 * -[X] Ramazan Onur Acar
