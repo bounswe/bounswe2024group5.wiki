@@ -20,6 +20,7 @@
 
 ### 📜 Resources for Learning
 * [Learn Git commands visually](https://learngitbranching.js.org/)
+* [Basic Markdown Syntax](https://www.markdownguide.org/basic-syntax/#lists-1)
 
 ### 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
