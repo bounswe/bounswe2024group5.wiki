@@ -30,3 +30,12 @@
 * I love the usage of branches in this repo. It is such a simple but powerful feature of git. In llama's repo, since the version 2 was released, it is still possible to find the version 1 resources, simply by switching to the corresponding branch (named [llama_v1](https://github.com/facebookresearch/llama/tree/llama_v1))
 
 [Ebrar Kızıloğlu](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
+
+# [Google Guava](https://github.com/google/guava)
+* Google Guava is a Java helper library developed by Engineers in Google. This library provides a set of useful libraries in Java. Thanks to this, writing code in Java becomes easier.
+### Why I love Guava?
+* The most important reason why I love Guava is that it contains many different data structures, classes and libraries that are not available by default Java but are very useful. Therefore, Guava makes easier almost everything in Java for us.
+### What do I like about Guava's Repo?
+* Guava, offers reliable long-term support, boasts extensive features that streamline Java development, and benefits from a broad open-source community for issue resolution and assistance. That is why I love Guava's repo.
+
+[Süleyman Emir Taşan](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
