@@ -64,3 +64,14 @@
 * The project is completely open source and the documentation is well done. The repository gives all the necessary information clearly and is well-maintained.
 
 [Abdullah Umut Hamzaoğulları](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzaoğulları)
+
+# [cpr](https://github.com/libcpr/cpr)
+* **libcpr** is an open-source C++ library that you can use to make HTTP requests with so many features in it.
+
+### Why do I like cpr?
+* I was trying to make an HTTPS request in my C++ project but I couldn't do it until I found this library. It is easy to use, supports OpenSSL, and is capable of making more than GET and POST requests (e.g POST, DELETE). Just a few lines of code and you got your response. 
+
+### Why do I like cpr's repo?
+* The README of the repository is very powerful. It explains the installation of the library, which is quite easy, and includes usage examples, requirements, supported versions, documentation and, my favorite part, features. Before installing the library, you can see if it meets your needs. Also, the project is still being maintained.
+
+[Halil Utku Çelik](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
