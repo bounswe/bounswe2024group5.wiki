@@ -1,5 +1,5 @@
 # About Me
-Write a brief introduction about yourself.
+I’m Arınç, a computer engineering student at Boğaziçi University.
 
 # Skills
 * ### Programming Skills
