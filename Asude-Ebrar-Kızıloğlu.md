@@ -41,7 +41,7 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Explain the work you did | Meeting   | 5 min      | ----      |     ----      | 
+  | Modifying the meeting notes template according to the feedback. | Documentation   | 10 min      | Meeting template is more organized now.    |  [#32](https://github.com/bounswe/bounswe2024group5/issues/32) | 
   | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
   | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
 </details>
