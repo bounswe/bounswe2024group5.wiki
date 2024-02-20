@@ -30,7 +30,7 @@ American Football and Flag Football.
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Open Personal Wiki Page |Documentation   | 5 min      | ----      |     [#14](https://github.com/bounswe/bounswe2024group5/issues/14)       | 
   | Initialize Readme | Documentation | 5 min  | ----      |     [#23](https://github.com/bounswe/bounswe2024group5/issues/23)       | 
-  | Document a Repository I Like | Type      | 5 min      | ----      |     [#12](https://github.com/bounswe/bounswe2024group5/issues/12)     | 
+  | Document a Repository I Like | Documentation      | 5 min      | ----      |     [#12](https://github.com/bounswe/bounswe2024group5/issues/12)     | 
 </details>
 
 <details>
