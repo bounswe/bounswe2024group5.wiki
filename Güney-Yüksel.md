@@ -32,4 +32,5 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | Creating the template for the issues. | Documentation & Wiki| 10 min      |----|[#20](https://github.com/bounswe/bounswe2024group5/issues/20)| 
   | Creating a part about my favorite repo. | Wiki| 20 min      |----|[#21](https://github.com/bounswe/bounswe2024group5/issues/21)| 
   | Creating the template for the repo documentation. | Documentation & Wiki| 5 min      |----|[#21](https://github.com/bounswe/bounswe2024group5/issues/21)| 
+  | Updated the labels. | Documentation| 5 min      |----|[#33](https://github.com/bounswe/bounswe2024group5/issues/33)| 
 </details>
