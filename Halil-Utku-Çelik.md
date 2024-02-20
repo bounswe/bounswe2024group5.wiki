@@ -31,10 +31,10 @@ Hi! I'm Utku. I'm a junior computer engineering student at Bogazici University. 
 <details>
   <summary>Week 1</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
-  | Create personal wiki page | Documentation | 30 min |
-  | Document favorite GitHub repository | Documentation | 60 min |
+  | Task | Type | Time Taken | Outcome | Related Issue |
+  | ---- | ---- | ---------- | ------- | ------------- |
+  | Get to know the team. | Meeting | 30 min | -- | -- |
+  | Create personal wiki page | Documentation | 30 min | --| [#17](https://github.com/bounswe/bounswe2024group5/issues/17) |
+  | Document favorite GitHub repository | Documentation | 60 min | -- | [#8](https://github.com/bounswe/bounswe2024group5/issues/8) |
 
 </details>
