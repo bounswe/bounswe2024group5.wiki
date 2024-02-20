@@ -18,16 +18,12 @@ Moderator: [Moderator name](https://github.com/bounswe/bounswe2024group5/wiki/li
 * -[ ] Semih Yılmaz
 
 ***
-### Objectives
-* write 
-* the 
-* objectives 
-* here
+### Agenda
+* write the agenda items here
 
 ***
-### Outcomes
-* write 
-* the 
-* outcomes 
-* here
-
+### Action Items
+* write the action items here
+   * who is taking this action?
+   * what is the action?
+   * when is the deadline?
