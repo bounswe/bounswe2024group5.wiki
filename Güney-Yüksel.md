@@ -33,8 +33,8 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | Creating a part about my favorite repo. | Assignment & Wiki| 20 min|I wrote the part about Godot in our top Repos page|[#21](https://github.com/bounswe/bounswe2024group5/issues/21)| 
   | Creating the template for the repo documentation. | Documentation & Wiki| 5 min      |We have a wiki page on repo documentation for the assignment.|[#21](https://github.com/bounswe/bounswe2024group5/issues/21)| 
   | Updated the labels. | Documentation| 5 min      |Added learning and research labels.|[#33](https://github.com/bounswe/bounswe2024group5/issues/33)| 
-  | Created the issue template as a template rather than a wiki page | Documentation| 20 min      |We have a template prompt in the "New Issue" screen|[#34](https://github.com/bounswe/bounswe2024group5/issues/34)| 
+  | Created the issue template as a template rather than a wiki page | Documentation & Research & Learning| 20 min      |We have a template prompt in the "New Issue" screen|[#34](https://github.com/bounswe/bounswe2024group5/issues/34)| 
   | Add an image to the [Group's Top Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos) page. | Wiki| 5 min      |My part of the [Group's Top Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos) page has a related image.|[#35](https://github.com/bounswe/bounswe2024group5/issues/35)| 
   | Updating the older issues with the current template. | Documentation | 10 min      |Older issues have clear descriptions.|[#36](https://github.com/bounswe/bounswe2024group5/issues/36)| 
-  | Create a project. | Planning| 40 min      |I have a better understanding of projects and there is a project about our first assignment.|[#37](https://github.com/bounswe/bounswe2024group5/issues/37)| 
+  | Create a project. | Planning & Research & Learning| 40 min      |I have a better understanding of projects and there is a project about our first assignment.|[#37](https://github.com/bounswe/bounswe2024group5/issues/37)| 
 </details>
