@@ -1,5 +1,5 @@
 # About Me
-Hi, I'm Güney. I study computer engineering at Boğaziçi University. Even though the focus of my education is on engineering, my goal is to become a game developer.
+Hi, I'm Güney. I study computer engineering at Boğaziçi University. Even though the focus of my education is on engineering, my goal is to become a game developer. I'm trying to achieve that goal with my [current studio <img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/8ffbba5b-c909-45cf-aa55-2eb1ee30d92b" width="20" height="20" />](https://underheavenstudios.com). 
 
 # Skills
 * ### Programming Skills
