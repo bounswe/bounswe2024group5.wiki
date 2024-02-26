@@ -11,7 +11,7 @@
 ### 🧑🏼‍💻 Participants
 * -[ ] Arınç Demir
 * -[X] Abdullah Umut Hamzaoğulları
-* -[X] Asude Ebrar Kızıloğlu
+* -[X] A. Ebrar Kızıloğlu
 * -[X] Güney Yüksel
 * -[ ] Özgür Deniz Demir
 * -[X] Ramazan Onur Acar
