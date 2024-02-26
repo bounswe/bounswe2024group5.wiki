@@ -25,6 +25,8 @@
 [Arınç Demir](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
 
 # [LLAMA](https://github.com/facebookresearch/llama)
+
+![image](https://media.licdn.com/dms/image/D5612AQGli3TBX2AbaA/article-cover_image-shrink_720_1280/0/1677536191104?e=1714608000&v=beta&t=Q4D18Al1BTkykpHm_ALk-Y0ORW73d17kYWBhr1xavvA)
 * LLaMA (Large Language Model Meta AI) is a state-of-the-art foundational large language model designed to help researchers advance their work in this subfield of AI.
 ### Why I like LLAMA?
 * As the popularity of large language models increases every day, Meta provides a nice family of large language model with a strong community. **Llama** is developed further every moment and its open source nature encourages researchers to utilize these LLMs.
