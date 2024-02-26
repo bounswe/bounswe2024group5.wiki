@@ -46,13 +46,13 @@
 |   | Action             | Responsible| 
 | - | ------------------ | -------    | 
 | 1 | Update the meeting template as discussed | Ebrar |    
-| 2 | Enrich the 'GitHub exploration' page by adding some useful tutorials and some GitHub terminology | Guney |  
+| 2 | Enrich the 'GitHub exploration' page by adding some useful tutorials and some GitHub terminology | Güney |  
 | 3 | Add images for our favorite GitHub repositories | Everyone |  
 | 4 | Add our names and links to our GitHub profiles to the README. | Umut |   
-| 5 | Add description and topic labels to our project repo. | Suleyman | 
-| 6 | Add banner to the README. | Guney |   
+| 5 | Add description and topic labels to our project repo. | Süleyman | 
+| 6 | Add banner to the README. | Güney |   
 | 7 | Add descriptions to our own old issues if they lack it. | Everyone |  
 | 8 | Add a section for our Project description (soon to be introduced) to the README. | Umut |    
 | 9 | Add the items from the sidebar to the Wiki Home page. | Ebrar |  
-| 10| Add an issue form for more practical creation of issues. | Guney |  
+| 10| Add an issue form for more practical creation of issues. | Güney |  
 
