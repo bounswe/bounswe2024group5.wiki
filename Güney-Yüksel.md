@@ -45,4 +45,5 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Updating the issue template. | Documentation| 5 min      |New issue's will have an estimated time field. Also minor corrections were made about other fields.|[#42](https://github.com/bounswe/bounswe2024group5/issues/42)|
+  | Recreating the research page about GitHub. | Documentation & Wiki & Learning| 90 min      |We have a more detailed research page about Git and GitHub.|[#44](https://github.com/bounswe/bounswe2024group5/issues/44)|
 </details>
