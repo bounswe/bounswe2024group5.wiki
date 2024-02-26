@@ -33,9 +33,9 @@
 ***
 ### 🎯 Action Items
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
-|   | Action             | Responsible| 
-| - | ------------------ | -------    | 
-| 1 | Explain the action | add name   |    
-| 2 | Explain the action | add name   |  
-| 3 | Explain the action | add name   |  
-| 4 | Explain the action | add name   |    
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | Explain the action | add name   | #issue number |   
+| 2 | Explain the action | add name   | #issue number |   
+| 3 | Explain the action | add name   | #issue number | 
+| 4 | Explain the action | add name   | #issue number |    
