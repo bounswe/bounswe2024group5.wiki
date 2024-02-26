@@ -24,7 +24,7 @@ Stay tuned for the details of our project!
 * [Meeting #1 | 19.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
 
 ## 📜 Resources
-* [Resources for Learning about GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Research-on-Everything)
+* [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
 * [Our Favorite Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
 
 ## 🗂️ Templates
