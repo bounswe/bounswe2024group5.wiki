@@ -1,12 +1,16 @@
 # **Meeting Notes #[NUMBER]**
 
-Date: dd/mm/2024 hh:mm
+📆 **Date**: dd/mm/2024 hh:mm
 
-Location: Discord / Lounge etc.
+📍 **Location**: <!--- Discord / Lounge etc. -->
 
-Moderator: [Moderator name](https://github.com/bounswe/bounswe2024group5/wiki/link-to-personal-page)
+⌛ **Duration**: <!--- ?? mins -->
 
-### Participants
+📝 **Moderator**: [Moderator name](https://github.com/bounswe/bounswe2024group5/wiki/link-to-personal-page)
+
+<!--- Do not forget to update the above link to the moderator's wiki page.-->
+
+### 🧑🏼‍💻 Participants
 * -[ ] Arınç Demir
 * -[ ] Abdullah Umut Hamzaoğulları
 * -[ ] Asude Ebrar Kızıloğlu
@@ -18,12 +22,20 @@ Moderator: [Moderator name](https://github.com/bounswe/bounswe2024group5/wiki/li
 * -[ ] Semih Yılmaz
 
 ***
-### Agenda
-* write the agenda items here
+### 💬 Agenda
+* write the agenda items we discuss here.
 
 ***
-### Action Items
-* write the action items here
-   * who is taking this action?
-   * what is the action?
-   * when is the deadline?
+### 📌 Outcomes
+<!--- Outcomes should include our decisions that are not directly related to an issue or an action item. -->
+* write the decision points we made.
+
+***
+### 🎯 Action Items
+<!--- Action items should be assigned to people and there should be corresponding issues created later. -->
+|   | Action             | Responsible| 
+| - | ------------------ | -------    | 
+| 1 | Explain the action | add name   |    
+| 2 | Explain the action | add name   |  
+| 3 | Explain the action | add name   |  
+| 4 | Explain the action | add name   |    
