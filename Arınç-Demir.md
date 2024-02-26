@@ -37,4 +37,14 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Added the repo that I liked| Documentation  | 20 min      |
 </details>
 
+<details>
+  <summary>Week 2</summary>
+
+  | Task                     | Type      | Time taken | Issue |
+  | ------------------------ | --------- | -------    |---|
+  | Updated the meeting notes for the first meeting | Documentation  | 23 min      | [#47](https://github.com/bounswe/bounswe2024group5/issues/47) |
+  | Added a picture for the repo that I liked| Documentation  | 10 min      | [#52](https://github.com/bounswe/bounswe2024group5/issues/52) |
+</details>
+
+
 
