@@ -1,36 +1,48 @@
-# **Meeting Notes #1**
+# **Meeting Notes #[1]**
 
-Date: 19/02/2024 20:00
+📆 **Date**: 19/02/2024 20:00
 
-Location: Discord
+📍 **Location**: Discord
 
-### Participants
-* -[x] Arınç Demir
+⌛ **Duration**: 30 mins
+
+📝 **Moderator**: [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+
+<!--- Do not forget to update the above link to the moderator's wiki page.-->
+
+### 🧑🏼‍💻 Participants
+* -[X] Arınç Demir
 * -[X] Abdullah Umut Hamzaoğulları
-* -[X] Asude Ebrar Kızıloğulu
+* -[X] A. Ebrar Kızıloğlu
 * -[X] Güney Yüksel
 * -[X] Özgür Deniz Demir
 * -[X] Ramazan Onur Acar
 * -[X] Süleyman Emir Taşan
-* -[X] Halil Utku Çelik
+* -[X] Utku Çelik
 * -[X] Semih Yılmaz
 
 ***
-### Objectives
+### 💬 Agenda
 * Complete the assignment
 * Initialize the repo
 * Introduce ourselves
 
 ***
-### Outcomes 
+### 📌 Outcomes
 * Not being able to meet in person, we decided to introduce ourselves tomorrow in the lecture break.
 * Decided that this week Arınç will be the moderator and the note taker. The moderator and note taker might change every week.
 * Decided to change the meeting day to another day that is less close to the lecture in order to finish assignments easier. This will be done through a survey later through Whatsapp.
-* The README file will be initialized by Ramazan.
-* A template for issues will be created by Güney.
-* Some generic labels for issues will be added by Güney.
-* A template for documenting a repository that we found interesting will be created by Deniz.
-* Each team member will document a repository that they find interesting in the wiki using the template.
-* Each team member will create a personal page for themselves using the template.
-* Each team member will document their personal efforts for this week in their personal pages.
 
+***
+### 🎯 Action Items
+<!--- Action items should be assigned to people and there should be corresponding issues created later. -->
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | Initialize the README file| Ramazan   | [#6](https://github.com/bounswe/bounswe2024group5/issues/6) |   
+| 2 | Create a template for issues | Güney   | [#20](https://github.com/bounswe/bounswe2024group5/issues/20) |   
+| 3 | Create some generic labels for issues | Güney   | [#33](https://github.com/bounswe/bounswe2024group5/issues/33) | 
+| 4 | Create a template for documenting a repoository that we like | Deniz   | [#15](https://github.com/bounswe/bounswe2024group5/issues/15) |    
+| 5 | Document a repository that you like | Everyone   |  | 
+| 6 | Create a personal page using the template | Everyone   |  | 
+| 7 | Document your personal efforts for this week | Everyone   |  | 
+   
