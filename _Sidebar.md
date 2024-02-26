@@ -10,13 +10,14 @@
 * ~ERENCEM ÖZBEY~
 * [GÜNEY YÜKSEL](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel)
 * [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
-* ÖZGÜR DENİZ DEMİR
+* [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
 * [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 * [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 * [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
 ### 📝 Meeting Notes
-* [Meeting #1](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
+* [Meeting #1 | 19.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
+* [Meeting #2 | 26.02.2024 ] (https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%232)
 
 ### 📜 Research & Resources
 * [Research for Learning](https://github.com/bounswe/bounswe2024group5/wiki/Research-on-Everything)
