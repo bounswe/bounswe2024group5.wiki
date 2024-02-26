@@ -17,7 +17,7 @@
 
 ### 📝 Meeting Notes
 * [Meeting #1 | 19.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
-* [Meeting #2 | 26.02.2024 ] (https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%232)
+* [Meeting #2 | 26.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%232)
 
 ### 📜 Research & Resources
 * [Research for Learning](https://github.com/bounswe/bounswe2024group5/wiki/Research-on-Everything)
