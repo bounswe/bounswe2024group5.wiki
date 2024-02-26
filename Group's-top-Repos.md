@@ -62,7 +62,7 @@
 * I ran into MusicGen for a text to music generation project. It amazed me in that it took many different prompts from very basic to complicated. Even though the complicated inputs, It was giving proper outputs with consistent prompts. Also, this repo has a special place in me with its being the first model I was able to use with no significant help from another person.
 
 [Ramazan Onur Acar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
-
+![image](https://audiocraft.metademolab.com/thumbnail.jpg)
 # [PySR](https://github.com/MilesCranmer/PySR)
 * **PySR** is an open-source tool for Symbolic Regression where the goal is to find an interpretable symbolic expression that optimizes some objective.
 
