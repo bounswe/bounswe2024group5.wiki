@@ -38,3 +38,11 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | Updating the older issues with the current template. | Documentation | 10 min      |Older issues have clear descriptions.|[#36](https://github.com/bounswe/bounswe2024group5/issues/36)| 
   | Create a project. | Planning & Research & Learning| 40 min      |I have a better understanding of projects and there is a project about our first assignment.|[#37](https://github.com/bounswe/bounswe2024group5/issues/37)| 
 </details>
+
+<details>
+  <summary>Week 3</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Updating the issue template. | Documentation| 5 min      |New issue's will have an estimated time field. Also minor corrections were made about other fields.|[#42](https://github.com/bounswe/bounswe2024group5/issues/42)|
+</details>
