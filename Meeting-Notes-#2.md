@@ -45,7 +45,7 @@
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible|  Issues |
 | - | ------------------ | -------    | ----- |
-| 1 | Update the meeting template as discussed | Ebrar |    | 
+| 1 | Update the meeting template as discussed | Ebrar | [#43](https://github.com/bounswe/bounswe2024group5/issues/43) | 
 | 2 | Enrich the 'GitHub exploration' page by adding some useful tutorials and some GitHub terminology | Güney |      |
 | 3 | Add images for our favorite GitHub repositories | Everyone |      |
 | 4 | Add our names and links to our GitHub profiles to the README. | Umut |       |
