@@ -11,7 +11,7 @@ Hi! I'm Süleyman Emir. I use both my names. I am junior CS student at Bogazici.
    * Communication, Crisis Management 
 
 # Hobbies
-I love traveling, especially to historical cities and buildings. I love reading and writing. I write poetry. I love Chelsea FC and watching its matches.
+I love traveling, especially to historical cities and buildings. I love reading and writing. I write poetry. I love Chelsea FC and watching its matches. I love video games.
 
 
 # Contact Information
