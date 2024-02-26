@@ -29,5 +29,14 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Add a repository that I like | Documentation / Assignment | 50 min      |
   | Create the labels for issues | Documentation | 5 min |
 </details>
+<details>
+  <summary>Week 3</summary>
+
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Review old issues and update them | Documentation   | 20 min      |
+  | Update the repository that I like | Documentation / Assignment | 20 min      |
+  | Add description and labels to our repository | Documentation | 25 min |
+</details>
 
 
