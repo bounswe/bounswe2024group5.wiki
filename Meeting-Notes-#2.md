@@ -49,7 +49,7 @@
 | 2 | Enrich the 'GitHub exploration' page by adding some useful tutorials and some GitHub terminology | Güney |      |
 | 3 | Add images for our favorite GitHub repositories | Everyone |      |
 | 4 | Add our names and links to our GitHub profiles to the README. | Umut |       |
-| 5 | Add description and topic labels to our project repo. | Süleyman |     |
+| 5 | Add description and topic labels to our project repo. | Süleyman | [#48](https://github.com/bounswe/bounswe2024group5/issues/48)    |
 | 6 | Add banner to the README. | Güney |       |
 | 7 | Add descriptions to our own old issues if they lack it. | Everyone |      |
 | 8 | Add a section for our Project description (soon to be introduced) to the README. | Umut |        |
