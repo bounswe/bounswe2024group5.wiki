@@ -39,9 +39,14 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 <details>
   <summary>Week 2</summary>
 
-  | Task                     | Type      | Time taken | Outcome   | Related issue |
-  | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Modifying the meeting notes template according to the feedback. | Documentation   | 10 min      | Meeting template is more organized now.    |  [#32](https://github.com/bounswe/bounswe2024group5/issues/32) | 
-  | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
-  | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Modifying the meeting notes template according to the feedback. | Documentation   | 10 min      | Meeting template is more organized now.    |  [#32](https://github.com/bounswe/bounswe2024group5/issues/32) | 
+| Studying the Git mechanisms and commands. | Learning | 60 min  | Learned some cool Git commands. | [#40](https://github.com/bounswe/bounswe2024group5/issues/40) | 
+| Moderating the team meeting in 26/02/2024. | Meeting | 40 min      | ----      |     ----      | 
+| Taking the meeting notes and documenting it in Wiki in 26/02/2024. | Meeting | 65 min      | ----      |     ----      | 
+| Updating the meeting notes template according to the feedback. | Documentation | 25 min      | The template is a lot more readable now. | [#43](https://github.com/bounswe/bounswe2024group5/issues/43) | 
+| Adding an image for my favorite Github repo. | Wiki | 10 min      | ----      | [#49](https://github.com/bounswe/bounswe2024group5/issues/49) | 
+| Filling up the Wiki Home page | Wiki | 20 min      | Wiki page now has the basic introduction. | [#51](https://github.com/bounswe/bounswe2024group5/issues/51)  | 
+
 </details>
