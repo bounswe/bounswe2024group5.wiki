@@ -53,6 +53,6 @@ I love movies and games. I also enjoy writing short stories, especially for game
 
 * [#37](https://github.com/bounswe/bounswe2024group5/issues/37). This is my first encounter with GitHub Projects. Even though the learning curve for projects is pretty steep, it took some time to get used to it and fill in the necessary fields about the issues accordingly. I've also lost quite some time while researching a bot to automatically fill in some fields like progress, size, start date, and end date when the issue is opened or closed.
 
-* [#44](https://github.com/bounswe/bounswe2024group5/issues/44). Similar to the GitHub Projects, the major time-consuming part was the learning part but this time it was not so steep. I overestimated my knowledge of Git so I needed to study Git all over again. This part took about an hour. Then I started to write the page. After that I decided to add a fun facts part because of some stuff I've read while learning Git.
+* [#44](https://github.com/bounswe/bounswe2024group5/issues/44). Similar to the GitHub Projects, the major time-consuming part was the learning part, but this time it was not so steep. I overestimated my knowledge of Git, so I needed to study it all over again. This part took about an hour. Then I started to write the page. After that, I decided to add a fun facts part because of some stuff I've read while learning Git.
 
 </details>
