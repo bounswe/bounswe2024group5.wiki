@@ -1,5 +1,5 @@
 # About Me
-Hi! I'm Süleyman Emir. I use both my names. I am junior CS student at Bogazici. I try to enjoy life by doing the things I'm interested in, traveling, reading, researching, develoing myself and trying new activities.
+Hi! I'm Süleyman Emir. I use both my names. I am junior CS student at Bogazici. I try to enjoy life by doing the things I'm interested in, traveling, reading, researching, developing myself and trying new activities.
 
 # Skills
 * ### Programming Skills
