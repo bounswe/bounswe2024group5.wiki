@@ -29,6 +29,7 @@
 ### Roles & Responsibilities
 * **Meeting moderator**: Moderates the meetings and takes notes for those meetings.
 * **Reviewer**: Closes the issue with an appropriate comment, edits the labels (removes need review adds completed), and updates the necessary fields (end date) in the related projects.
+* **Communicator**: Ensures communication between our group and the teaching staff.
 * More roles will be added as needed while we progress through our project.
 
 ### Fun Facts
