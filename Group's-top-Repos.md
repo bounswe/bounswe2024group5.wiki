@@ -17,6 +17,8 @@
 [Özgür Deniz Demir](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir)
 
 # [Summer2024-Internships](https://github.com/SimplifyJobs/Summer2024-Internships)
+![image](https://media.licdn.com/dms/image/C4D0BAQHqElNxVqfbgA/company-logo_200_200/0/1632878090651/simplifyjobs_logo?e=2147483647&v=beta&t=k9Nq9DuqXaV00h8LGW_k_y3abKTRyTvPSIL1xLwsjj4)
+
 * **Summer2024-Internships** is a repository that is designed to inform students that study in tech-related fields about international internship opportunities.
 * The repository lists the opportunities and gives crucial information such as the company, the role, the location, whether US citizenship is required and whether the application is closed.
 * It also provides links for easily applying to the internship.
