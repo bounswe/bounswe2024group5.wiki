@@ -20,8 +20,8 @@
 * [Meeting #1 | 19.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
 
 ### 📜 Research & Resources
-* [Research for Learning](https://github.com/bounswe/bounswe2024group5/wiki/Research-on-Everything)
-* [Group's Top Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
+* [Resources for Learning about GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Research-on-Everything)
+* [Our Favorite Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
 
 ### 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
