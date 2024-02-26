@@ -46,7 +46,7 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 | Moderating the team meeting in 26/02/2024. | Meeting | 40 min      | ----      |     ----      | 
 | Taking the meeting notes and documenting it in Wiki in 26/02/2024. | Meeting | 65 min      | ----      |     ----      | 
 | Updating the meeting notes template according to the feedback. | Documentation | 25 min      | The template is a lot more readable now. | [#43](https://github.com/bounswe/bounswe2024group5/issues/43) | 
-| Adding an image for my favorite Github repo. | Wiki | 10 min      | ----      | [#49](https://github.com/bounswe/bounswe2024group5/issues/49) | 
+| Adding an image for my favorite Github repo. | Wiki | 10 min      |  There is a lovely lama image available [here](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos#llama).     | [#49](https://github.com/bounswe/bounswe2024group5/issues/49) | 
 | Filling up the Wiki Home page | Wiki | 20 min      | Wiki page now has the basic introduction. | [#51](https://github.com/bounswe/bounswe2024group5/issues/51)  | 
 
 </details>
