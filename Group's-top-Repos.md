@@ -38,7 +38,7 @@
 ### Why I love Guava?
 * The most important reason why I love Guava is that it contains many different data structures, classes and libraries that are not available by default Java but are very useful. Therefore, Guava makes easier almost everything in Java for us.
 ### What do I like about Guava's Repo?
-* Guava, offers reliable long-term support, boasts extensive features that streamline Java development, and benefits from a broad open-source community for issue resolution and assistance. That is why I love Guava's repo.
+* Guava, offers reliable long-term support, boasts extensive features that streamline Java development, and benefits from a broad open-source community for issue resolution and assistance. Moreover, Guava offers us an extremely active repo. That is why I love Guava's repo.
 
 [Süleyman Emir Taşan](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
