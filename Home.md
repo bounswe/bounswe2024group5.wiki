@@ -1,4 +1,4 @@
-Welcome to our wiki page!
+# 👋 Welcome to our wiki page!
 
 We are the bounswe2024group5! \
 You can discover the details of our project in this wiki, and also get to know us. 
