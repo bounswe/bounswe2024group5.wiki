@@ -53,7 +53,7 @@
 | 6 | Add banner to the README. | Güney |       |
 | 7 | Add descriptions to our own old issues if they lack it. | Everyone |      |
 | 8 | Add a section for our Project description (soon to be introduced) to the README. | Umut |        |
-| 9 | Add the items from the sidebar to the Wiki Home page. | Ebrar |      |
+| 9 | Add the items from the sidebar to the Wiki Home page. | Ebrar |  [#51](https://github.com/bounswe/bounswe2024group5/issues/51)    |
 | 10| Add an issue form for more practical creation of issues. | Güney |      |
 | 11| Update the old meeting note in accordance to the new template | Arınç |   [#47](https://github.com/bounswe/bounswe2024group5/issues/47)   |
 
