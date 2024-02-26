@@ -37,7 +37,7 @@
 * Using [learngitbranching.js.org](https://learngitbranching.js.org) to learn github is highly recommended.
 * Git was created by Linus Torvalds, the same creator who created the Linux OS. He also named the system "**Git**" after himself. While git doesn't have a technical meaning, it's used as a British slang term that means foolish.
 * GitHub has a cat with five octopus-like arms as a mascot.
-* As of January 2023, GitHub has more than 420 million repositories!
+* GitHub has more than 420 million repositories!
 
 ## References 📑 
 * [main instead of master](https://www.techrepublic.com/article/github-to-replace-master-with-main-starting-in-october-what-developers-need-to-know/)
