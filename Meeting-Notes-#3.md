@@ -45,6 +45,6 @@
 | 3 | Do research on Web Application Development and Take Notes | Süleyman and Güney | [#60](https://github.com/bounswe/bounswe2024group5/issues/60) | 
 | 4 | Do research on Mobile Application Development and Take Notes | Arınç and Deniz| [#59](https://github.com/bounswe/bounswe2024group5/issues/59) |  
 | 5 | Do research on Data Analysis and Take Notes | Utku and Ramazan| [#58](https://github.com/bounswe/bounswe2024group5/issues/58) | 
-| 6 | Create [Meeting Notes#3] | Süleyman | [#64](https://github.com/bounswe/bounswe2024group5/issues/64) | 
+| 6 | Create Meeting Notes#3 | Süleyman | [#64](https://github.com/bounswe/bounswe2024group5/issues/64) | 
 | 7 | Create Pool about Communication Plan | Semih |  [#63](https://github.com/bounswe/bounswe2024group5/issues/63) | 
 
