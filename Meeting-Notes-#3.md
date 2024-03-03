@@ -6,7 +6,7 @@
 
 ⌛ **Duration**: 40 mins
 
-📝 **Moderator**: [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+📝 **Moderator**: [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
 
 ### 🧑🏼‍💻 Participants
