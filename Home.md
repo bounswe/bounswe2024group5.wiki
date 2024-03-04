@@ -20,6 +20,7 @@ Stay tuned for the details of our project!
 
 ## 📝 Recent Meeting Notes
 <!--- Keep the most recent five meeting notes here. -->
+* [Meeting #3 | 03.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%233)
 * [Meeting #2 | 26.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%232)
 * [Meeting #1 | 19.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
 
