@@ -46,14 +46,14 @@ Unlike my previous examples, Habitica isn't a well-known popular web app, **but*
 
 
 # Summary
-Above, I briefly explained what a web app is, what characteristics it has, and how it is developed in general.
+Above, We briefly explained what a web app is, what characteristics it has, and how it is developed in general.
 
 # References
 There are some extra sources except for every website you can access by clicking above:  
 [Coreteka](https://coreteka.com/blog/fundamentals-of-web-application-development/)  
 [A Good Article in Linkedin](https://www.linkedin.com/pulse/fundamentals-web-application-development-manakanalyticsdevelopment/)
 
-# Author  
+# Authors  
 [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
 [Güney](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel)
