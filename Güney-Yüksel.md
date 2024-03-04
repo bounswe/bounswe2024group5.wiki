@@ -46,6 +46,8 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Updating the issue template. | Documentation| 5 min      |New issue's will have an estimated time field. Also minor corrections were made about other fields.|[#42](https://github.com/bounswe/bounswe2024group5/issues/42)|
   | Recreating the research page about GitHub. | Documentation & Wiki & Learning| 90 min      |We have a more detailed research page about Git and GitHub.|[#44](https://github.com/bounswe/bounswe2024group5/issues/44)|
+  | Create an issue template as a form. | Documentation & Learning| 40 min      |We have one more Issue template and now I have a basic understanding of YAML.|[#45](https://github.com/bounswe/bounswe2024group5/issues/45)|
+  | Create a banner for the group. | Documentation | 15 min      |We have a banner for our README file.|[#56](https://github.com/bounswe/bounswe2024group5/issues/56)|
 </details>
 
 <details>
