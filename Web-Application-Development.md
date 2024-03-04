@@ -19,6 +19,28 @@ There are some fundamental and general steps of Web Application Development:
 * **Testing**: Testing encompasses a methodical assessment and validation of the application's functionality, performance, security, and usability.
 * **Optimization**: In short, it involves detecting what can be improved according to reliability, security, functionality, and performance and improve them.
 
+# Some examples of Web Applications
+Web applications are one of the core components of our digital age. They have been used for quite some time in various fields, like collaborative tools, streaming services, and many others. Here are some examples.
+
+### [Google Docs](www.google.com/docs/about/)
+Google Docs is a cloud-based collaborative tool. It's seamless connection with Google Drive and instinctive UI make it a popular choice.
+<img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/d3fd8032-894e-447f-bbf2-096508beee94" height="300px">
+
+### [Netflix](www.netflix.com)
+Netflix is a streaming platform for movies, TV series, and similar contents. It's revolutionary algorithm for personal experience made Netflix an industry leader.
+<img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/6ce6ee70-5854-4ce1-80e1-324356c5916a" height="300px">
+
+
+### [GitHub](www.github.com)
+As mentioned on its [own page](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github), GitHub is a web-based hosting service for git repositories. It allows users all around the world to work on shared projects simultaneously.
+<img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/95298e22-006d-4e62-a64c-88cf1c01f39b" height="300px">
+
+
+### [Habitica](www.habitica.com)
+Unlike my previous examples, Habitica isn't a well-known popular web app, **but** it should be. Habitica gamifies every task users can put in written form. Similar to Github's issue tracking system, Habitica can track users' tasks. For every task, users gain points, which they can use to fight against monsters with other users.
+<img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/a08ee2dd-d0ad-4063-aa67-409e7ab89bbf" height="300px">
+
+
 # Summary
 Above, I briefly explained what a web app is, what characteristics it has, and how it is developed in general.
 
@@ -29,3 +51,5 @@ There are some extra sources except for every website you can access by clicking
 
 # Author  
 [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+
+[Güney](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel)
