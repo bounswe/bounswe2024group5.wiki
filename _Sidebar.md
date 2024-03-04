@@ -23,6 +23,7 @@
 ### 📜 Research & Resources
 * [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
 * [Our Favorite Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
+* [Web Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Web-Application-Development)
 
 ### 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
