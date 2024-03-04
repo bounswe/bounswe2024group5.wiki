@@ -50,3 +50,15 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 | Filling up the Wiki Home page | Wiki | 20 min      | Wiki page now has the basic introduction. | [#51](https://github.com/bounswe/bounswe2024group5/issues/51)  | 
 
 </details>
+
+
+<details>
+  <summary>Week 3</summary>
+
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Attending the team meeting in 03/03/2024. | Meeting | 40 min      | ----      |     ----      | 
+| Assigning issues to everyone in the team for doing research on API. | Organization | 15 min      | ----      | issues [#58](https://github.com/bounswe/bounswe2024group5/issues/58)-[#62](https://github.com/bounswe/bounswe2024group5/issues/62)  | 
+| Doing research on developing a semantic browse and search application and taking Notes | Research | ? |  |  | 
+
+</details>
