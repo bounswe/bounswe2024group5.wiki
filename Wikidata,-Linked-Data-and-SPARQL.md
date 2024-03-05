@@ -10,3 +10,11 @@ Linked Data refers to a set of best practices for publishing and connecting stru
 
 ## SPARQL
 SPARQL is a query language and a protocol for accessing data structured according to the Resource Description Framework (RDF). It allows for the retrieval and manipulation of data across various sources.
+
+
+
+# Summary Notes
+* Wikidata acts as a central hub for structured data across Wikimedia and other projects.
+* The Wikidata API allows for both reading from and contributing to Wikidata, offering a wide range of possibilities for developers and researchers.
+* Linked Data principles provide the interconnection of data across the web.
+* SPARQL enables queries over data stored in RDF format, making it a powerful tool for data retrieval across different data sources.
