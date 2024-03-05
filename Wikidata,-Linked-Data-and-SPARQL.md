@@ -18,3 +18,8 @@ SPARQL is a query language and a protocol for accessing data structured accordin
 * The Wikidata API allows for both reading from and contributing to Wikidata, offering a wide range of possibilities for developers and researchers.
 * Linked Data principles provide the interconnection of data across the web.
 * SPARQL enables queries over data stored in RDF format, making it a powerful tool for data retrieval across different data sources.
+
+
+# Some Resources for Further Learning
+
+* [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)
