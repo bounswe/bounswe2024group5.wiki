@@ -1,0 +1,12 @@
+# What are those?
+## Wikidata
+Wikidata is a freely editable knowledge base hosted by the Wikimedia Foundation. It provides a common source of structured data. The data in Wikidata is available under a free license, is machine-readable, and can be accessed via the Wikidata API.
+
+## Wikidata API
+The Wikidata API provides programmatic access to read and edit Wikidata. It supports actions such as querying, browsing, and editing data.
+
+## Linked Data
+Linked Data refers to a set of best practices for publishing and connecting structured data on the web. It enables data from different sources to be connected and queried.
+
+## SPARQL
+SPARQL is a query language and a protocol for accessing data structured according to the Resource Description Framework (RDF). It allows for the retrieval and manipulation of data across various sources.
