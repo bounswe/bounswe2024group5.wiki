@@ -38,5 +38,14 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Update the repository that I like | Documentation / Assignment | 20 min      |
   | Add description and labels to our repository | Documentation | 25 min |
 </details>
+<details>
+  <summary>Week 4</summary>
 
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Take meeting notes | Documentation   | 40 min      |
+  | Convert taken notes to proper format | Documentation   | 10 min      |
+  | Research and take notes about Web Application Development  | Research/Documentation | 60 min      |
+  | Create [Web Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Web-Application-Development) page| Documentation | 35 min |
+</details>
 
