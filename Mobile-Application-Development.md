@@ -1,0 +1,11 @@
+# Mobile Application Development
+
+**Mobile application development** is the process of developing applications for mobile devices which are mostly **tablets** and **smart phones**. As many people now own smart phones, the target demographic for mobile apps are huge. The hardest part of mobile app development is taking consideration of the **hardware constraints**. There is a huge variety in hardware factors such as **CPU speed and architecture**, available **RAM**, **storage capacity** and **screen sizes**. There are two main operating systems for mobile devices, **IOS** for devices that Apple Inc. produce and **Android** for others such as Samsung, Google, Huawei.
+
+Mobile apps are usually **distributed** using an **official online market** place (App Store - IOS, Play Store - Android). However, it is possible to install apps to Android using **APK** packages that can be shared using any possible way. 
+
+There are some important considerations when developing a mobile app:
+* **Performance**: The ability to perform a task without lags is very important for users. Even if there is no possible way to improve the performance of an app, there are ways of creating the appearance of speed. These can be including progress bars, or using skeleton screens that show the layout of the app with the content greyed out.
+* **Clutter Free Screens**: Keeping interactions quick and simple, only offering the user a few options at a time is important. The user should not be overwhelmed by multiple features and tasks at the same time. Breaking long forms into multiple pages, or showing tasks after the previous ones are completed is a good way of ensuring that.
+* **Usability**: Most smart phone users navigate their device using only one hand. This means that placing interactive UI elements to there the thumb can reach is important. In addition to that, the font sizes should be big enough so that the user can read the text without having to zoom in. The recommended font size is 11 points. Also, the text and background should have a high contrast ratio so that the text is discernible.
+* **Notifications**: Many smart phone users don't like when apps use unnecessary and frequent notifications. Which notification to send at which moment should be considered carefully. Otherwise, the users may disable notifications or even uninstall the app completely.
