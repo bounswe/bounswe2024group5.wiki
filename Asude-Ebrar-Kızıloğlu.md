@@ -48,9 +48,7 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 | Updating the meeting notes template according to the feedback. | Documentation | 25 min      | The template is a lot more readable now. | [#43](https://github.com/bounswe/bounswe2024group5/issues/43) | 
 | Adding an image for my favorite Github repo. | Wiki | 10 min      |  There is a lovely lama image available [here](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos#llama).     | [#49](https://github.com/bounswe/bounswe2024group5/issues/49) | 
 | Filling up the Wiki Home page | Wiki | 20 min      | Wiki page now has the basic introduction. | [#51](https://github.com/bounswe/bounswe2024group5/issues/51)  | 
-
 </details>
-
 
 <details>
   <summary>Week 3</summary>
@@ -60,5 +58,14 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 | Attending the team meeting in 03/03/2024. | Meeting | 40 min      | ----      |     ----      | 
 | Assigning issues to everyone in the team for doing research on API. | Organization | 15 min      | ----      | issues [#58](https://github.com/bounswe/bounswe2024group5/issues/58)-[#62](https://github.com/bounswe/bounswe2024group5/issues/62)  | 
 | Doing research on developing a semantic browse and search application and taking Notes | Research | ? |  | [#62](https://github.com/bounswe/bounswe2024group5/issues/62) | 
+</details>
 
+<details>
+  <summary>Week 4</summary>
+
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Attending the team meeting in 07/03/2024. | Meeting | 60 min      | ----      |     ----      | 
+| Assigning issues to everyone in the team for brainstorming on the domain ideas | Organization | 5 min      | ----      | [#70](https://github.com/bounswe/bounswe2024group5/issues/70)  | 
+| Elicit requirements for posting and writing them to the requirements page. | Planning | ? |  | [#73](https://github.com/bounswe/bounswe2024group5/issues/73) | 
 </details>
