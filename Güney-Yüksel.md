@@ -51,6 +51,14 @@ I love movies and games. I also enjoy writing short stories, especially for game
 </details>
 
 <details>
+   <summary>Week 4</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Add a domain idea. | Planning| 30 min      |I've added two different domain ideas to the related part|[#70](https://github.com/bounswe/bounswe2024group5/issues/70)|
+</details>
+
+<details>
    <summary>Additional explanations for time-consuming tasks</summary>
 
 * [#37](https://github.com/bounswe/bounswe2024group5/issues/37). This is my first encounter with GitHub Projects. Even though the learning curve for projects is pretty steep, it took some time to get used to it and fill in the necessary fields about the issues accordingly. I've also lost quite some time while researching a bot to automatically fill in some fields like progress, size, start date, and end date when the issue is opened or closed.
