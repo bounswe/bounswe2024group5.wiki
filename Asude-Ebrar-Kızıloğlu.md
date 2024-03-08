@@ -12,7 +12,7 @@ I am the communicator of my group in the Cmpe 352/451 Software Engineering cours
    * Communication / Organization / Documentation
 
 # Hobbies
-I love traveling, reading and writing about life and everything within. I enjoy cooking and trying new cuisines. 
+I love traveling, reading and writing about life and everything within. I enjoy trying new cuisines and outdoor sports. 
 
 # Contact Information
 * [Email](mailto:ebrarkiziloglu@gmail.com)
