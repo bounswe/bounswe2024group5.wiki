@@ -51,7 +51,10 @@
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
-| 1 | Explain the action | add name   | #issue number |   
-| 2 | Explain the action | add name   | #issue number |   
-| 3 | Explain the action | add name   | #issue number | 
-| 4 | Explain the action | add name   | #issue number |    
+| 1 | Elicit user requirements | Abdullah Umut Hamzaoğulları
+| 2 | Elicit post requirements | Asude Ebrar Kızıloğlu    
+| 3 | Elicit search requirements | Süleyman Emir Taşan   
+| 4 | Elicit user-to-user interaction requirements | Özgür Deniz Demir
+| 5 | Elicit user-to-system interaction requirements | Halil Utku Çelik - Semih Yılmaz
+| 6 | Elicit non-functional requirements | Arınç Demir
+| 7 | Create project and first milestone | Ramazan Onur Acar  
