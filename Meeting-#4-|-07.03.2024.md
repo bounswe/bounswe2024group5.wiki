@@ -1,0 +1,44 @@
+# **Meeting Notes #4**
+
+📆 **Date**: 07/03/2024 21.00
+
+📍 **Location**: Discord
+
+⌛ **Duration**: 60 minutes
+
+📝 **Moderator**: [Özgür Deniz Demir](https://github.com/odenizddd)
+
+### 🧑🏼‍💻 Participants
+* -[ ] Arınç Demir
+* -[X] Abdullah Umut Hamzaoğulları
+* -[X] A. Ebrar Kızıloğlu
+* -[X] Güney Yüksel
+* -[X] Özgür Deniz Demir
+* -[ ] Ramazan Onur Acar
+* -[X] Süleyman Emir Taşan
+* -[X] Utku Çelik
+* -[X] Semih Yılmaz
+
+***
+### 💬 Agenda
+* Discuss how to determine a domain for SIB.
+* Define the subcategories for non-domain-specific requirements.
+* Discuss the questions needed to be asked to understand and define requirements better.
+* Creation of the project and the first milestone.
+
+***
+### 📌 Outcomes
+* Everyone will propose at least one idea for what our domain should be along with the reasons why they think it is a good idea. Ideas will be shared on GitHub>Discussions>Ideas until Saturday night(09.03.2024). We will than vote on the ideas to make a final desicion.
+* We will peruse other groups repositories for insight on what requirements should look like.
+* We will expand upon these subcategories of requirements.
+    
+
+***
+### 🎯 Action Items
+<!--- Action items should be assigned to people and there should be corresponding issues created later. -->
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | Explain the action | add name   | #issue number |   
+| 2 | Explain the action | add name   | #issue number |   
+| 3 | Explain the action | add name   | #issue number | 
+| 4 | Explain the action | add name   | #issue number |    
