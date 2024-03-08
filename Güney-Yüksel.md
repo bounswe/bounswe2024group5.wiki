@@ -66,6 +66,6 @@ I love movies and games. I also enjoy writing short stories, especially for game
 
 * [#44](https://github.com/bounswe/bounswe2024group5/issues/44). Similar to the GitHub Projects, the major time-consuming part was the learning part, but this time it was not so steep. I overestimated my knowledge of Git, so I needed to study it all over again. This part took about an hour. Then I started to write the page. After that, I decided to add a fun facts part because of some stuff I've read while learning Git.
 
-* [#60](https://github.com/bounswe/bounswe2024group5/issues/44). Even though the part I wrote was relatively small, I've researched multiple different APIs to find adequate examples.
+* [#60](https://github.com/bounswe/bounswe2024group5/issues/60). Even though the part I wrote was relatively small, I've researched multiple different APIs to find adequate examples.
 
 </details>
