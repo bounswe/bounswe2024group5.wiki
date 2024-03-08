@@ -31,8 +31,19 @@
 * Everyone will propose at least one idea for what our domain should be along with the reasons why they think it is a good idea. Ideas will be shared on GitHub>Discussions>Ideas until Saturday night(09.03.2024). We will than vote on the ideas to make a final desicion.
 * We will peruse other groups repositories for insight on what requirements should look like.
 * We will expand upon these subcategories of requirements.
-  Functional
-  Non-functional 
+    * Functional
+        * User
+            * Account
+        * System
+            * Post
+            * Search
+            * Feed
+        * Interactions
+            * User-to-user
+            * User-to-system
+                * Registration and login
+                * Like, comment, etc...
+    * Non-functional
 
 ***
 ### 🎯 Action Items
