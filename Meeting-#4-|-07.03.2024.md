@@ -44,7 +44,8 @@
                 * Registration and login
                 * Like, comment, etc...
     * Non-functional
-
+* We will create our project and milestone.
+* We will pitch ideas at GitHub>Discussions>Ideas for what questions should be asked about the requirements
 ***
 ### 🎯 Action Items
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
