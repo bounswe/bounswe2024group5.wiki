@@ -2,6 +2,9 @@
 
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 
+### 🚀 Project
+* [Requirements]()
+
 ### 🧑🏻‍💻 About Us
 
 * [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
