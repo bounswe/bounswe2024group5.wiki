@@ -3,7 +3,7 @@
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 
 ### 🚀 Project
-* [Requirements]()
+* [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 
 ### 🧑🏻‍💻 About Us
 
