@@ -20,6 +20,7 @@ Stay tuned for the details of our project!
 
 ## 📝 Recent Meeting Notes
 <!--- Keep the most recent five meeting notes here. -->
+* [Meeting #4 | 07.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%234)
 * [Meeting #3 | 03.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%233)
 * [Meeting #2 | 26.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%232)
 * [Meeting #1 | 19.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
@@ -28,7 +29,9 @@ Stay tuned for the details of our project!
 * [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
 * [Our Favorite Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
 * [Web Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Web-Application-Development)
+* [Mobile Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Application-Development)
 * [Wikidata, Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group5/wiki/Wikidata,-Linked-Data-and-SPARQL)
+* [Semantic Information Browse and Search Application](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application)
 
 ## 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
