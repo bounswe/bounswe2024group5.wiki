@@ -3,8 +3,8 @@
 We are the bounswe2024group5! \
 You can discover the details of our project in this wiki, and also get to know us. 
 
-## ⚙️ About Our Project
-Stay tuned for the details of our project!
+## 🚀 About Our Project
+[Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 
 ## 🧑🏻‍💻 Team Members
 * [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
