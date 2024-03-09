@@ -27,6 +27,7 @@
 * [Web Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Web-Application-Development)
 * [Mobile Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Application-Development)
 * [Wikidata, Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group5/wiki/Wikidata,-Linked-Data-and-SPARQL)
+* [Semantic Information Browse and Search Application](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application)
 
 
 ### 🗂️ Templates
