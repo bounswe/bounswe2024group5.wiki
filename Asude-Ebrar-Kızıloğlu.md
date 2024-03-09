@@ -57,7 +57,7 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 | ------------------------ | --------- | -------    | --------- | ----------    |
 | Attending the team meeting in 03/03/2024. | Meeting | 40 min      | ----      |     ----      | 
 | Assigning issues to everyone in the team for doing research on API. | Organization | 15 min      | ----      | issues [#58](https://github.com/bounswe/bounswe2024group5/issues/58)-[#62](https://github.com/bounswe/bounswe2024group5/issues/62)  | 
-| Doing research on developing a semantic browse and search application and taking Notes | Research | ? |  | [#62](https://github.com/bounswe/bounswe2024group5/issues/62) | 
+| Doing research on developing a semantic browse and search application and taking Notes | Research | 50 mins | Prepared a [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application). | [#62](https://github.com/bounswe/bounswe2024group5/issues/62) | 
 </details>
 
 <details>
