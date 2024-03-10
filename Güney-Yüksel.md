@@ -57,6 +57,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Co-Write Web Application part. | Wiki| 40 min      |I've added example part to [the page](https://github.com/bounswe/bounswe2024group5/wiki/Web-Application-Development)|[#60](https://github.com/bounswe/bounswe2024group5/issues/60)|
   | Add a domain idea. | Planning| 30 min      |I've added two different domain ideas to the related part|[#70](https://github.com/bounswe/bounswe2024group5/issues/70)|
+  | Determine the requirements for the feed page. | Documentation & Wiki | 30 min      |Requirements page has a part about feed page.|[#76](https://github.com/bounswe/bounswe2024group5/issues/76)|
 </details>
 
 <details>
