@@ -9,6 +9,16 @@
 ## 1.2. System
 
 ### 1.2.1. Post
+<details><summary></summary><blockquote>
+
+- 1.2.2.1 A post can contain an image, a text, or both.
+- 1.2.2.2 Users can add relevant tags to their posts.
+- 1.2.2.3 Users should be able to find relevant posts to current posts by its tag.
+- 1.2.2.4 Users should be able to like (dislike as well?) others' posts.
+- 1.2.2.5 Users should be able to be directed to the owner of a specific post, to follow them.
+
+</blockquote>
+</details>
 
 ### 1.2.2. Search
 
