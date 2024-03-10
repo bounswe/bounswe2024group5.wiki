@@ -48,4 +48,12 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Research and take notes about Web Application Development  | Research/Documentation | 60 min      |
   | Create [Web Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Web-Application-Development) page| Documentation | 35 min |
 </details>
+<details>
+  <summary>Week 5</summary>
 
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Attending Meeting | Meeting   | 40 min      |
+  | Determine the requirements for the search. | Documentation   | ? |
+  | Find a domain idea | Research/Planning | 3 days |
+</details>
