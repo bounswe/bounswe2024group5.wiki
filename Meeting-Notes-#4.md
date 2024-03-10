@@ -52,7 +52,7 @@
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
 | 1 | Elicit user requirements | Abdullah Umut Hamzaoğulları
-| 2 | Elicit post requirements | Asude Ebrar Kızıloğlu    
+| 2 | Elicit post requirements | Asude Ebrar Kızıloğlu | [#73](https://github.com/bounswe/bounswe2024group5/issues/73)   
 | 3 | Elicit search requirements | Süleyman Emir Taşan   
 | 4 | Elicit feed requirements | Güney Yüksel | [#76](https://github.com/bounswe/bounswe2024group5/issues/76)
 | 5 | Elicit user-to-user interaction requirements | Özgür Deniz Demir
