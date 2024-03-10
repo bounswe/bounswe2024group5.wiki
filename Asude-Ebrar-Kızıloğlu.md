@@ -66,6 +66,6 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 | Task                     | Type      | Time taken | Outcome   | Related issue |
 | ------------------------ | --------- | -------    | --------- | ----------    |
 | Attending the team meeting in 07/03/2024. | Meeting | 60 min      | ----      |     ----      | 
-| Assigning issues to everyone in the team for brainstorming on the domain ideas | Organization | 5 min      | ----      | [#70](https://github.com/bounswe/bounswe2024group5/issues/70)  | 
+| Assigning issues to everyone in the team for brainstorming on the domain ideas | Organization | 5 min      | We collected our domain ideas [here](https://github.com/bounswe/bounswe2024group5/discussions/71), then voted to choose the most favorable one. | [#70](https://github.com/bounswe/bounswe2024group5/issues/70)  | 
 | Elicit requirements for posting and writing them to the requirements page. | Planning | 40 mins | The posting requirements are [written](https://github.com/bounswe/bounswe2024group5/wiki/Requirements#121-post). | [#73](https://github.com/bounswe/bounswe2024group5/issues/73) | 
 </details>
