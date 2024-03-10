@@ -1,18 +1,18 @@
 # Glossary
 
-# Functional
+# 1. Functional
  
-## User
+## 1.1. User
 
-### Account
+### 1.1.1. Account
 
-## System
+## 1.2. System
 
-### Post
+### 1.2.1. Post
 
-### Search
+### 1.2.2. Search
 
-<details><summary>1.2.3 Feed</summary><blockquote>
+<details><summary>1.2.3. Feed</summary><blockquote>
 
 - 1.2.3.1 The feed page should refresh automatically to show the latest posts.
 
@@ -28,15 +28,15 @@
 </blockquote>
 </details>
 
-## Interactions
+## 1.3 Interactions
 
-### User-to-user interactions
+### 1.3.1. User-to-user interactions
 
-### User-to-system interactions
+### 1.3.2. User-to-system interactions
 
-#### Registration and login
+#### 1.3.2.1. Registration and login
 
-#### Like, comment, etc... 
+#### 1.3.2.2. Like, comment, etc... 
 
-# Non-Functional
+# 2. Non-Functional
        
