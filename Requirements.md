@@ -20,9 +20,28 @@
 </blockquote>
 </details>
 
-### 1.2.2. Search Requirements
+<details><summary> 1.2.2. Search Requirements </summary><blockquote>
 
-<details><summary>1.2.3. Feed Requirements</summary><blockquote>
+* 1.2.2.1 The system shall implement both semantic search and basic text search.
+
+* 1.2.2.2 The system shall allow users to search for other users.
+     * 1.2.2.2.1 The system shall allow searching users by their username and name.
+
+* 1.2.2.3 The system shall allow users to search for activities.
+
+* 1.2.2.4 The system shall enable users to filter their searches.
+    * 1.2.2.4.1 The system shall allow users to filter results based on location, duration, price of activity, rating, and promotions.
+
+* 1.2.2.5 The system shall retain the previous searches of users who have the necessary permissions.
+    * 1.2.2.5.1 The system shall allow users to delete their previous searches upon request.
+
+* 1.2.2.6 The system shall sort search results based on trends, location, and location-specific trends.
+
+
+</blockquote>
+</details>
+
+<details><summary> 1.2.3. Feed Requirements </summary><blockquote>
 
 - 1.2.3.1 The feed page should refresh automatically to show the latest posts.
 
