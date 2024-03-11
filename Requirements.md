@@ -1,14 +1,14 @@
 # Glossary
 
-# 1. Functional
+# 1. Functional Requirements
  
-## 1.1. User
+## 1.1. User Requirements
 
-### 1.1.1. Account
+### 1.1.1. Account Requirements
 
-## 1.2. System
+## 1.2. System Requirements
 
-### 1.2.1. Post
+### 1.2.1. Post Requirements
 <details><summary></summary><blockquote>
 
 - 1.2.2.1 A post can contain an image, a text, or both.
@@ -20,9 +20,9 @@
 </blockquote>
 </details>
 
-### 1.2.2. Search
+### 1.2.2. Search Requirements
 
-<details><summary>1.2.3. Feed</summary><blockquote>
+<details><summary>1.2.3. Feed Requirements</summary><blockquote>
 
 - 1.2.3.1 The feed page should refresh automatically to show the latest posts.
 
@@ -38,15 +38,15 @@
 </blockquote>
 </details>
 
-## 1.3 Interactions
+## 1.3 Interaction Requirements
 
-### 1.3.1. User-to-user interactions
+### 1.3.1. User-to-user Interaction Requirements
 
-### 1.3.2. User-to-system interactions
+### 1.3.2. User-to-system Interaction Requirements
 
-#### 1.3.2.1. Registration and login
+#### 1.3.2.1. Registration and login Requirements
 
 #### 1.3.2.2. Like, comment, etc... 
 
-# 2. Non-Functional
+# 2. Non-Functional Requirements
        
