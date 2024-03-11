@@ -22,8 +22,7 @@
 
 ### 1.2.2. Search Requirements
 
-### 1.2.3. Feed Requirements
-<details><summary></summary><blockquote>
+<details><summary>1.2.3. Feed Requirements</summary><blockquote>
 
 - 1.2.3.1 The feed page should refresh automatically to show the latest posts.
 
