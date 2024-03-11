@@ -54,6 +54,6 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Task                     | Type      | Time taken |
   | ------------------------ | --------- | -------    |
   | Attending Meeting | Meeting   | 40 min      |
-  | Determine the requirements for the search. | Documentation   | ? |
+  | Determine the requirements for the search. | Documentation   | 70 min |
   | Find a domain idea | Research/Planning | 3 days |
 </details>
