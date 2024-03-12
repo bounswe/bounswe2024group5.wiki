@@ -1,4 +1,4 @@
-# **Meeting Notes #[1]**
+# **Meeting Notes #1**
 
 📆 **Date**: 19/02/2024 20:00
 
@@ -23,12 +23,13 @@
 
 ***
 ### 💬 Agenda
-* Complete the assignment
-* Initialize the repo
-* Introduce ourselves
+* Complete the first assignment.
+* Initialize our repo and wiki pages.
+* Meet with the teammates.
+* Structure some templates for use.
 
 ***
-### 📌 Outcomes
+### 📌 Discussions
 * Not being able to meet in person, we decided to introduce ourselves tomorrow in the lecture break.
 * Decided that this week Arınç will be the moderator and the note taker. The moderator and note taker might change every week.
 * Decided to change the meeting day to another day that is less close to the lecture in order to finish assignments easier. This will be done through a survey later through Whatsapp.
