@@ -23,10 +23,10 @@
 
 ***
 ### 💬 Agenda
-* write the agenda items we discuss here.
+* write the agenda items we gather prior to the meeting.
 
 ***
-### 📌 Outcomes
+### 📌 Discussions
 <!--- Outcomes should include our decisions that are not directly related to an issue or an action item. -->
 * write the decision points we made.
 
