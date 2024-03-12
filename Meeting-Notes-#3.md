@@ -22,12 +22,12 @@
 
 ***
 ### 💬 Agenda
-* We talked about [announcement](https://moodle.bogazici.edu.tr/mod/forum/discuss.php?d=146623) on Moodle.
-* We discussed what we will do.
-* We decided to set a specific day for the communication plan.
+* Talk about [announcement](https://moodle.bogazici.edu.tr/mod/forum/discuss.php?d=146623) on Moodle.
+* Discuss what we will do in terms of changing our mindset from homeworks to milestones and deliverables.
+* Decided to set a specific day for the communication plan.
 
 ***
-### 📌 Outcomes
+### 📌 Discussions
 <!--- Outcomes should include our decisions that are not directly related to an issue or an action item. -->
 * Let's learn about Responsibility Assignment Matrix.
 * We will take a photo and add it to the repo.
@@ -47,4 +47,3 @@
 | 5 | Do research on Data Analysis and Take Notes | Utku and Ramazan| [#58](https://github.com/bounswe/bounswe2024group5/issues/58) | 
 | 6 | Create Meeting Notes#3 | Süleyman | [#64](https://github.com/bounswe/bounswe2024group5/issues/64) | 
 | 7 | Create Pool about Communication Plan | Semih |  [#63](https://github.com/bounswe/bounswe2024group5/issues/63) | 
-
