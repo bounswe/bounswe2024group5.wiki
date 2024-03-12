@@ -24,10 +24,10 @@
 * Discuss how to determine a domain for SIB.
 * Define the subcategories for non-domain-specific requirements.
 * Discuss the questions needed to be asked to understand and define requirements better.
-* Creation of the project and the first milestone.
+* Creation of a new _Project_ and the first milestone.
 
 ***
-### 📌 Outcomes
+### 📌 Discussions
 * Everyone will propose at least one idea for what our domain should be along with the reasons why they think it is a good idea. Ideas will be shared on GitHub>Discussions>Ideas until Saturday night(09.03.2024). We will than vote on the ideas to make a final desicion.
 * We will peruse other groups repositories for insight on what requirements should look like.
 * We will expand upon these subcategories of requirements.
