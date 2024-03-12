@@ -21,19 +21,20 @@
 
 ***
 ### 💬 Agenda
-* We talked about what we learned from the PS this morning.
-* There are some improvements we can make about our wiki pages and templates. 
-* GitHub's **'Projects'** section has a 'Team capacity' and 'Roadmap' sections. We discussed how to use them and showed an example of adding labels to our issues from there. 
-* We will fill the README with a brief intro for our projects and introduce the team. 
-* We will further explore the Github interface. Especially the 'Discussion' section might be useful.
+* Form an issue form [more practical than a template].
+* Discuss what we learned from the PS in the morning.
+* Improve the wiki pages and templates.
+* Utilize GitHub's **'Projects'** section.
+* Fill the README with a brief intro for our projects and introduce the team. 
+* Further explore the Github interface. Especially the _Discussions_ feature might be useful.
 
 ***
-### 📌 Outcomes
+### 📌 Discussions
 * Let's learn about and use GitHub's discussions section in our further decision makings, instead of WhatsApp. 
 * Tomorrow we can take a photo after the class as a group, to add to our repo.
-* Let's discover the features of the 'Projects' section. We can practice it using the current Project.
-* Once we get out project topic, we can create a new 'Project' for the general organization of our work. 
-* Reviewers should add the end date to the issue from the **'Projects'** page, under the **'Team Capacity'** section. 
+* GitHub's _Projects_ section has a 'Team capacity' and 'Roadmap' sections. We discussed how to use them and showed an example of adding labels to our issues from there. We can practice the features of this section using the current Project.
+* Once we get out project topic, we can create a new _Projects_ for the general organization of our work. 
+* Reviewers should add the end date to the issue from the _Projects_ page, under the _Team Capacity_ section. 
 * Reviewers should update the status label of the issues when closing it. 
 * About our future meetings, we will discuss this with all the team members again. 
 * One option is to meet right after the lectures, for approximately 20 mins to quickly split some of the assignment actions (the lunch queue will be too long anyways 😄).
@@ -56,4 +57,3 @@
 | 9 | Add the items from the sidebar to the Wiki Home page. | Ebrar |  [#51](https://github.com/bounswe/bounswe2024group5/issues/51)    |
 | 10| Add an issue form for more practical creation of issues. | Güney | [#45](https://github.com/bounswe/bounswe2024group5/issues/45)      |
 | 11| Update the old meeting note in accordance to the new template | Arınç |   [#47](https://github.com/bounswe/bounswe2024group5/issues/47)   |
-
