@@ -59,7 +59,15 @@
 
 ## 1.3 Interaction Requirements
 
-### 1.3.1. User-to-user Interaction Requirements
+<details><summary> 1.3.1. User-to-user Interaction Requirements</summary><blockquote>
+
+- 1.3.1.1 Users shall be able to see other users' profiles which should
+- 1.3.1.2 Users shall be able to follow other users.
+- 1.3.1.3 Users shall be able to block other users to prevent them from seeing their profile and posts.
+- 1.3.1.4 Users shall be able to specify the visibility of their profile and posts by either making it public or private.
+
+</blockquote>
+</details>
 
 ### 1.3.2. User-to-system Interaction Requirements
 
