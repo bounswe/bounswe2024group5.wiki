@@ -55,7 +55,7 @@
 | 2 | Elicit post requirements | Asude Ebrar Kızıloğlu | [#73](https://github.com/bounswe/bounswe2024group5/issues/73)   
 | 3 | Elicit search requirements | Süleyman Emir Taşan | [#79](https://github.com/bounswe/bounswe2024group5/issues/79)
 | 4 | Elicit feed requirements | Güney Yüksel | [#76](https://github.com/bounswe/bounswe2024group5/issues/76)
-| 5 | Elicit user-to-user interaction requirements | [#81](https://github.com/bounswe/bounswe2024group5/issues/81)Özgür Deniz Demir
+| 5 | Elicit user-to-user interaction requirements | Özgür Deniz Demir | [#81](https://github.com/bounswe/bounswe2024group5/issues/81)
 | 6 | Elicit user-to-system interaction requirements | Halil Utku Çelik - Semih Yılmaz
 | 7 | Elicit non-functional requirements | Arınç Demir
 | 8 | Create project and first milestone | Ramazan Onur Acar  
