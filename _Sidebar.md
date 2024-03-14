@@ -4,6 +4,7 @@
 
 ### 🚀 Project
 * [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+* [Questions About the Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Questions-About-Requirements)
 
 ### 🧑🏻‍💻 About Us
 
