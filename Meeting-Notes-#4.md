@@ -58,4 +58,4 @@
 | 5 | Elicit user-to-user interaction requirements | Özgür Deniz Demir | [#81](https://github.com/bounswe/bounswe2024group5/issues/81)
 | 6 | Elicit user-to-system interaction requirements | Halil Utku Çelik - Semih Yılmaz
 | 7 | Elicit non-functional requirements | Arınç Demir
-| 8 | Create project and first milestone | Ramazan Onur Acar  
+| 8 | Create project and first milestone | Ramazan Onur Acar | [#83](https://github.com/bounswe/bounswe2024group5/issues/83)  
