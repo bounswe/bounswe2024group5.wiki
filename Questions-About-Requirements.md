@@ -13,3 +13,4 @@
 * Also do we need to store personal data or any kind of data about our domain from the user?
 * Can users search other users' profile?
 * Can users use only semantic search or both semantic search and basic text search?
+* If the search result is not good enough to show to the user, will similar search options be suggested to the user?
