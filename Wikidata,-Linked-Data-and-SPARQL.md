@@ -11,7 +11,9 @@ Linked Data refers to a set of best practices for publishing and connecting stru
 ## SPARQL
 SPARQL is a query language and a protocol for accessing data structured according to the Resource Description Framework (RDF). It allows for the retrieval and manipulation of data across various sources.
 
-##Experiments and Query Example
+## Experiments and Query Example
+
+
 <img width="388" alt="Screenshot 2024-03-14 at 18 46 40" src="https://github.com/bounswe/bounswe2024group5/assets/82337436/c0d96b82-1d25-480a-9590-a34be4e8af05">
 <img width="1111" alt="Screenshot 2024-03-14 at 18 46 26" src="https://github.com/bounswe/bounswe2024group5/assets/82337436/69a76cd1-caf2-4601-b9ee-af631d5cd17a">
 <img width="1111" alt="Screenshot 2024-03-14 at 18 45 24" src="https://github.com/bounswe/bounswe2024group5/assets/82337436/8379de2d-6274-4326-b4a0-e645dbf0b72d">
