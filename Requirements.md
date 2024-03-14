@@ -8,8 +8,7 @@
 
 ## 1.2. System Requirements
 
-### 1.2.1. Post Requirements
-<details><summary></summary><blockquote>
+<details><summary>1.2.1. Post Requirements</summary><blockquote>
 
 - 1.2.2.1 A post can contain an image, a text, or both.
 - 1.2.2.2 Users can add relevant tags to their posts.
