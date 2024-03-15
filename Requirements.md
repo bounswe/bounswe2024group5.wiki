@@ -13,6 +13,9 @@
 - 1.1.1.6 The account should have a customizable description.
 - 1.1.1.7 The account should consist of the data that will help the system to identify and recommend relevant content to them.
 
+</blockquote>
+</details>
+
 ## 1.2. System Requirements
 
 <details><summary>1.2.1. Post Requirements</summary><blockquote>
