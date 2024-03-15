@@ -57,11 +57,11 @@ our observations of their features specifically noting what is missing.
 | - | ------------------ | -------    | ------ |
 | 1 | Update requirements' subsections according to the Music domain | Everyone | # | 
 | 2 | Update requirements' subsections according to the customer meeting notes | Everyone | # |   
-| 3 | Write the Glossary section in the Requirements | Guney | # |   
+| 3 | Write the Glossary section in the Requirements | Guney | [#87](https://github.com/bounswe/bounswe2024group5/issues/87) |   
 | 4 | Review the Requirements page for consistent language | Ramazan | # | 
-| 5 | Write at least 5 scenarios. | Guney [Ebrar for review] | # |    
+| 5 | Write at least 5 scenarios. | Guney [Ebrar for review] | [#88](https://github.com/bounswe/bounswe2024group5/issues/88) |    
 | 6 | Preparing mockups on Figma | Umut, Deniz, Utku | # |    
 | 7 | Create a Responsibility Assignment Matrix | Suleyman | # |    
 | 8 | Write the Milestone Report | Ebrar, Ramazan | # |    
 | 9 | Perform an analysis of the domain by examining related APIs and document observations. | Utku | # |    
-| 10 | Add your issues to the new Project and add start and end dates to the issues for the roadmap view. | Everyone | # |
+| 10 | Add your issues to the new Project and add start and end dates to the issues for the roadmap view. | Everyone | [#86](https://github.com/bounswe/bounswe2024group5/issues/86), |
