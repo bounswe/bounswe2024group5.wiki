@@ -61,6 +61,14 @@ I love movies and games. I also enjoy writing short stories, especially for game
 </details>
 
 <details>
+   <summary>Week 5</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Update the project with old issues| Documentation| 17 min      |The project has my old issues and correctly filled fields.|[#86](https://github.com/bounswe/bounswe2024group5/issues/86)|
+</details>
+
+<details>
    <summary>Additional explanations for time-consuming tasks</summary>
 
 * [#37](https://github.com/bounswe/bounswe2024group5/issues/37). This is my first encounter with GitHub Projects. Even though the learning curve for projects is pretty steep, it took some time to get used to it and fill in the necessary fields about the issues accordingly. I've also lost quite some time while researching a bot to automatically fill in some fields like progress, size, start date, and end date when the issue is opened or closed.
