@@ -20,6 +20,7 @@
 * ~ERENCEM ÖZBEY~
 
 ### 📝 Meeting Notes
+* [Customer Meeting #1 | 15.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Meeting-%231)
 * [Meeting #4 | 07.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%234)
 * [Meeting #3 | 03.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%233)
 * [Meeting #2 | 26.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%232)
