@@ -64,6 +64,8 @@
 
 <details><summary> 1.2.3. Feed Requirements </summary><blockquote>
 
+- 1.2.3.0 Users shall have a feed page that consists of the user's followed users and tags.
+
 - 1.2.3.1 The feed page should refresh automatically to show the latest posts.
 
 - 1.2.3.2 Users should be able to manually refresh the feed page for real-time updates.
