@@ -4,7 +4,9 @@
  
 ## 1.1. User Requirements
 
-### 1.1.1. Account Requirements
+<details><summary> 1.1.1. Account Requirements </summary><blockquote>
+- 1.1.1.5 The account shall have these simple general account pieces of information associated with the users: a unique username, name, profile picture, and their linked accounts of social media and music providers which are willingly shared.
+- 1.1.1.5 
 
 ## 1.2. System Requirements
 
@@ -64,13 +66,16 @@
 - 1.3.1.2 Users shall be able to follow other users.
 - 1.3.1.3 Users shall be able to block other users to prevent them from seeing their profile and posts.
 - 1.3.1.4 Users shall be able to specify the visibility of their profile and posts by either making it public or private.
-
 </blockquote>
 </details>
 
 ### 1.3.2. User-to-system Interaction Requirements
 
-#### 1.3.2.1. Registration and login Requirements
+#### 1.3.2.1. Registration and Login Requirements
+- 1.3.2.1.1 The system shall assign usernames that uniquely identify the users, and the users should be able to choose their usernames initially.
+- 1.3.2.1.2 The account shall have passwords whose encrypted versions are securely stored in the system, along with an e-mail associated with the account to prevent easy spam accounts and to also ensure account recovery.
+- 1.3.2.1.3 The system shall allow the user to change their passwords, either through the old password or through account recovery with e-mails.
+- 1.3.2.1.4 The system should allow for convenient measures of logging in without specifically registering to the site, especially through the music provider accounts, like Spotify, but also the general ones like Google or Meta.
 
 #### 1.3.2.2. Like, comment, etc... 
 
