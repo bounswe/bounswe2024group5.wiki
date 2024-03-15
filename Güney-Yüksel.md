@@ -66,6 +66,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Update the project with old issues| Documentation| 17 min      |The project has my old issues and correctly filled fields.|[#86](https://github.com/bounswe/bounswe2024group5/issues/86)|
+  | Review issues | Review | 5 min | Necessary issues are reviewed. |[#82](https://github.com/bounswe/bounswe2024group5/issues/82)|
 </details>
 
 <details>
