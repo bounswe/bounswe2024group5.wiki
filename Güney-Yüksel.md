@@ -65,9 +65,9 @@ I love movies and games. I also enjoy writing short stories, especially for game
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Update the project with old issues| Documentation| 17 min      |The project has my old issues and correctly filled fields.|[#86](https://github.com/bounswe/bounswe2024group5/issues/86)|
+  | Update the project with old issues.| Documentation| 17 min      |The project has my old issues and correctly filled fields.|[#86](https://github.com/bounswe/bounswe2024group5/issues/86)|
   | Add glossary to the requirements page.| Wiki & Documentation| 26 min | The requirements page has a glossary part.|[#87](https://github.com/bounswe/bounswe2024group5/issues/87)|
-  | Review issues | Review | 5 min | Necessary issues are reviewed. |[#61](https://github.com/bounswe/bounswe2024group5/issues/61), [#82](https://github.com/bounswe/bounswe2024group5/issues/82)|
+  | Review issues. | Review | 5 min | Necessary issues are reviewed. |[#61](https://github.com/bounswe/bounswe2024group5/issues/61), [#82](https://github.com/bounswe/bounswe2024group5/issues/82)|
 </details>
 
 <details>
