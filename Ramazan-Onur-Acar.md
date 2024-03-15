@@ -38,7 +38,7 @@ American Football and Flag Football.
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Explain the work you did | Meeting   | 5 min      | ----      |     ----      | 
+  | Do research on Data Analysis and Take Notes | Research   | 60 min      | ----      |     [#58](https://github.com/bounswe/bounswe2024group5/issues/58)      | 
 </details>
 
 <details>
