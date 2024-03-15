@@ -11,7 +11,7 @@
 * Will there be any posts from unfollowed users on the feed page? (Similar to the explore page's post, or "you might like these" posts.)
 * Are users expected to like AND dislike posts or is just liking enough?
 * Will hashtags exist in our app? If yes can a user go over different posts with same hashtags?
-* What will be the options for signing up to our app? Can users use an email or can they sign up with phones, facebook, gmail etc.
+* What will be the options for signing up to our app? Can users use an email or can they sign up with phone numbers, facebook, gmail etc.
 * Do we need to store personal data or any kind of data about our domain from the user?
 * Can users search other users' profile?
 * Can users use only semantic search or both semantic search and basic text search?
