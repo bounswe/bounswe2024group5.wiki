@@ -80,13 +80,22 @@
 
 ### 1.3.2. User-to-system Interaction Requirements
 
-#### 1.3.2.1. Registration and Login Requirements
+<details><summary> 1.3.2.1. Registration and Login Requirements</summary><blockquote>
+
 - 1.3.2.1.1 The system shall assign usernames that uniquely identify the users, and the users should be able to choose their usernames initially.
 - 1.3.2.1.2 The account shall have passwords whose encrypted versions are securely stored in the system, along with an e-mail associated with the account to prevent easy spam accounts and to also ensure account recovery.
 - 1.3.2.1.3 The system shall allow the user to change their passwords, either through the old password or through account recovery with e-mails.
 - 1.3.2.1.4 The system should allow for convenient measures of logging in without specifically registering to the site, especially through the music provider accounts, like Spotify, but also the general ones like Google or Meta.
 
-#### 1.3.2.2. Like, comment, etc... 
+</blockquote>
+</details>
+
+<details><summary> 1.3.2.2. Like, comment, etc... </summary><blockquote>
+
+- 1.3.2.2.1 Like
+
+</blockquote>
+</details>
 
 # 2. Non-Functional Requirements
        
