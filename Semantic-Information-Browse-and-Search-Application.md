@@ -24,3 +24,6 @@ From the users' perspective, a search engine that uses the previous data of the 
 * [What is Semantic Search?](https://www.elastic.co/what-is/semantic-search)
 * [What is Vector Search?](https://www.elastic.co/what-is/vector-search)
 * A [video](https://www.youtube.com/watch?v=fFt4kR4ntAA)  on Semantic Search
+
+# Author
+[Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
