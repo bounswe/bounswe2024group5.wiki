@@ -34,11 +34,17 @@ American Football and Flag Football.
 </details>
 
 <details>
-  <summary>Week 2</summary>
+  <summary>Week 3</summary>
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Explain the work you did | Meeting   | 5 min      | ----      |     ----      | 
-  | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
-  | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Create project and first milestone | Enhancement   | 30 min      | ----      |      [#83](https://github.com/bounswe/bounswe2024group5/issues/83)      | 
 </details>
