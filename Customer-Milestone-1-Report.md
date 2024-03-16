@@ -164,9 +164,9 @@ Team member | Summary of Work done
 
 We talked about starting to use the GitHub Discussions for some topics. It was after the moment that we chose our domain in WhatsApp when we realized GitHub discussions would be more accessible for the sake of the project. In later assignments, when we need to agree on an idea, we decided using the GitHub actions instead of WhatsApp or Discord.
 
-
-
 ## 5.2 Discord
+
+We generally used Discord as our meeting platform. Also, we used it to discuss and share materials about our research, interests etc.
 
 ## 5.3 Whatsapp
 
