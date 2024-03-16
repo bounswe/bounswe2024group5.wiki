@@ -11,7 +11,7 @@
 Glenn is a moody teenager who hates social media. But he loves listening to certain types of music. Even though he finds popular music meaningless, there are some indie bands that he thinks deserve some attention. He sees the link to an indie band's social media in our app. Glenn is unfamiliar with this app and decides to check it out. Even though he doesn't like general social media, he likes this lesser-known platform that is all about music. He sees that a lot of indie bands that he likes already have accounts here. He decides to register and follow his favorite bands.
 
 ## Goals
-- He wants to Download the app
+- He wants to download the app
 - He wants to register with the app
 - He wants to search other accounts
 - He wants to follow other accounts
@@ -24,8 +24,8 @@ Glenn is a moody teenager who hates social media. But he loves listening to cert
 
 ## Actions
 - Glenn opens the app
-- Glenn registers to the app with his mail, username, and password.
-- Glenn opens the serch page
+- Glenn registers to the app with his email, username, and password.
+- Glenn opens the search page
 - Glenn types in his favorite bands' names
 - Glenn opens the profiles of his favorite bands
 - Glenn presses the follow button on the profile page
