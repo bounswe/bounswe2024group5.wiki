@@ -37,7 +37,7 @@ This is the first milestone report for our group project, group bounswe2024group
 - [5. Evaluation of Tools](#5-evaluation-of-tools)
   * [5.1 GitHub](#51-github)
   * [5.2 Discord](#52-discord)
-  * [5.3 Whatsapp](#53-whatsapp)
+  * [5.3 WhatsApp](#53-whatsapp)
   * [5.4 Figma](#54-figma)
   * [5.5 when2meet](#55-when2meet)
 
@@ -164,11 +164,15 @@ Team member | Summary of Work done
 
 We talked about starting to use the GitHub Discussions for some topics. It was after the moment that we chose our domain in WhatsApp when we realized GitHub discussions would be more accessible for the sake of the project. In later assignments, when we need to agree on an idea, we decided using the GitHub actions instead of WhatsApp or Discord.
 
+Several days ago, we encountered with the GitHub Project's Roadmap and its start-end date and iteration part. Now, we started to use start and end date for our issues. However, we thought we may choose using iterations as small parts of projects and milestones. We plan to discuss its use for future issues.
+
 ## 5.2 Discord
 
-We generally used Discord as our meeting platform. Also, we used it to discuss and share materials about our research, interests etc.
+We generally used Discord as our meeting platform. Also, we used it to discuss and share materials about our research, interests etc. For these purposes, we had different parts in Discord for brainstorming and agenda items.
 
-## 5.3 Whatsapp
+## 5.3 WhatApp
+
+WhatsApp was our main platform for informal communications between group members. We usually gave initial thoughts about assignments and issues. We also used it in the purpose of reminding tasks and reviews
 
 ## 5.4 Figma
 
