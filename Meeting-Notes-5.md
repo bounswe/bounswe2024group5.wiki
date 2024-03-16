@@ -62,6 +62,6 @@ our observations of their features specifically noting what is missing.
 | 5 | Write at least 5 scenarios. | Guney [Ebrar for review] | [#88](https://github.com/bounswe/bounswe2024group5/issues/88) |    
 | 6 | Preparing mockups on Figma | Umut, Deniz, Utku | # |    
 | 7 | Create a Responsibility Assignment Matrix | Suleyman | # |    
-| 8 | Write the Milestone Report | Ebrar, Ramazan | # |    
+| 8 | Write the Milestone Report | Ebrar, Ramazan | [#85](https://github.com/bounswe/bounswe2024group5/issues/85) |    
 | 9 | Perform an analysis of the domain by examining related APIs and document observations. | Utku | # |    
 | 10 | Add your issues to the new Project and add start and end dates to the issues for the roadmap view. | Everyone | [#86](https://github.com/bounswe/bounswe2024group5/issues/86), |
