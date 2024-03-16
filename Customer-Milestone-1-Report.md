@@ -115,6 +115,7 @@ Team member | Summary of Work done
 *** 
 
 # 5. Evaluation of Tools
+
 <!--- Evaluation of tools and processes you have used to manage your team project. This is a lessons learned from the project development decisions made so far – how effectively are the tools are being utilized & what changes (if any) are needed as you move forward? -->
 
 ## 5.1 GitHub
@@ -147,6 +148,8 @@ Every team member is responsible of creating corresponding issues for the tasks 
 
 ## 7.1 Project Repository
 
+...
+
 ## 7.2 Requirements
 
 ### 7.2.1 Software Requirement Specification
@@ -159,10 +162,16 @@ All of them can be seen in their pages:
 
 ## 7.3 Project Plan
 
+...
+
 ## 7.4 RAM (Responsibility Assignment Matrix)
 The Responsibility Assignment Matrix can be found in the [RAM Page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) in detail.
 
 ## 7.5 Communication Plan 
 
+...link
+
 ## 7.6 Our Research 
+
+...a small intro and links
 
