@@ -50,7 +50,16 @@ TODO: insert the names as well as the hyperlinks.
 
 ## 1.1 Project Description
 
+
+
 ## 1.2 Project Status
+From the initiation of our project, we have started building our GitHub repository for constant progress and enhancement. We established various wikipages for documentation purposes. Such pages include but not limited to team members' personal pages, meeting notes, and research notes. Moreover, we have utilized the issues, discussions, and projects features of Github, to achieve more productive and organized teamwork by keeping track of our development. 
+
+We established a communication plan and made use of several tools such as Discord, Whatsapp, and Github (jump [here](#5-evaluation-of-tools) for more) to ensure constant communication among the team members. We chose a communicator ([Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)). We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. 
+
+Upon receiving the theme of the project, which is a semantic information browser, we did an exhaustive research on API, Wikidata, and application development (see our [research notes](https://github.com/bounswe/bounswe2024group5/wiki#-resources)). Furthermore, we chose the _**music**_ domain for our application. For this, we determined the software requirements, and held a customer meeting to ask any questions we had on requirements. Then, we prepared user profile scenarios and designed mockups. 
+
+In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. 
 
 *** 
 
