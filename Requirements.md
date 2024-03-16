@@ -51,7 +51,7 @@
 * 1.2.2.3 The system shall allow users to search for music genre.
 
 * 1.2.2.4 The system shall enable users to filter their searches.
-    * 1.2.2.4.1 The system shall allow users to filter results based on vocalist, singing group, name, release date, rating, and .
+    * 1.2.2.4.1 The system shall allow users to filter results based on vocalist, singing group, name, release date, rating, and popularity.
 
 * 1.2.2.5 The system shall retain the previous searches of users who have the necessary permissions.
     * 1.2.2.5.1 The system shall allow users to delete their previous searches upon request.
