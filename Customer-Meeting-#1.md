@@ -1,10 +1,30 @@
-# Customer Meeting #1
-Time: 15/03/2024  16:30
-Place: Discord
+# **Customer Meeting #1**
 
+📆 **Date**: 15/03/2024  16:30
 
-### Things we clarified with the customer:
+📍 **Location**: Discord
 
+⌛ **Duration**: 30 mins
+
+<!--- Do not forget to update the above link to the moderator's wiki page.-->
+
+### 🧑🏼‍💻 Participants
+* -[X] Arınç Demir
+* -[X] Abdullah Umut Hamzaoğulları
+* -[X] A. Ebrar Kızıloğlu
+* -[X] Güney Yüksel
+* -[ ] Özgür Deniz Demir
+* -[ ] Ramazan Onur Acar
+* -[X] Süleyman Emir Taşan
+* -[ ] Utku Çelik
+* -[X] Semih Yılmaz
+
+***
+### 💬 Agenda
+* Clarify some points about the project.
+
+***
+### 📌 Discussions
 * The general explanation for the for the search functionality can be explained with an example:
 Say we type in "Lose Yourself" in the search bar. The first results would be results fetched from wikidata
 such as "genre: rap" and "singer: Eminem". Then the relevant posts and users are shown.
