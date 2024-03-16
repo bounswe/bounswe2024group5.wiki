@@ -30,7 +30,7 @@ This is the first milestone report for our group project, group bounswe2024group
 - [2. List and Status of Deliverables](#2-list-and-status-of-deliverables)
 - [3. Our Decision Making Process](#3-our-decision-making-process)
   * [3.1 Domain](#31-domain)
-  * [3.2 Meetings & Communication Plan & Issue Management](#32-meetings-&-communication-plan-&-issue-management)
+  * [3.2 Meetings & Communication Plan & Issue Management](#32-meetings--communication-plan--issue-management)
   * [3.3 Wiki Documentation](#33-wiki-documentation)
   * [3.4 Challenges We Faced](#31-challenges-we-faced)
 - [4. Individual Contribution Table](#4-individual-contribution-table)
