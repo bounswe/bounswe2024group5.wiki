@@ -65,6 +65,9 @@ It will be continued accordingly to weekly assignments and milestones
 | Write individual contributions | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create RAM | N | N | N | 🟦 R | N | N | N | N | 🟩 C | 
 | Revision communication plan | N | N | 🟦 R | N | N | N | N | N | 🟩 C | 
+| Revision RAM | N | N | 🟦 R | N | N | N | N | N | 🟩 C | 
+| Provide project plan | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
+| Revision for search requirements | N | N | N | N | 🟦 R | N | N | N | 🟩 C | 
 
 
 
