@@ -3,7 +3,7 @@
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 
 ### 🚀 Project
-* [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+* [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Software-Requirements)
 * [Questions About the Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Questions-About-Requirements)
 * [Customer Milestone 1](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report)
 
