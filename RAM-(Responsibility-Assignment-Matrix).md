@@ -13,7 +13,7 @@ It will be continued accordingly to weekly assignments and milestones
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | 1st Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
 | Discuss and suggest issue labels | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
-| Create issue labels | N | N | N | C | N | N | N | N | N | 
+| Create issue labels | N | N | N | 🟩 C | N | N | N | N | N | 
 | Create personal wikipage | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Add sidebar to wiki | N | N | 🟩 C | N | N | N | N | N | N | 
 | Create personal wikipage template | N | N | 🟩 C | N | N | N | N | N | N | 
