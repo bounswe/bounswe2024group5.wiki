@@ -10,7 +10,7 @@
 Kareem has been a teacher for nearly 15 years, and sometimes he plays with his band as a hobby. While discussing this with his band's bassist, Will, he realizes that Will has been using an app for his musical presence alone. Kareem thinks Will's profile is beautiful and reflects his journey and development perfectly. He starts to remember that some of his students also mention this app. He decides to register and start an account for his musical presence, too. He registers with the app and starts posting his favorite photos throughout the years.
 
 ## Goals
-- He wants to Download the app
+- He wants to download the app
 - He wants to register with the app
 - He wants to post photos
 
@@ -22,7 +22,7 @@ Kareem has been a teacher for nearly 15 years, and sometimes he plays with his b
 
 ## Actions
 - Kareem opens the app
-- Kareem registers to the app with his mail, username, and password.
+- Kareem registers to the app with his email, username, and password.
 - Kareem opens the profile page
 - Kareem posts pictures
 
