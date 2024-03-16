@@ -53,13 +53,13 @@ It will be continued accordingly to weekly assignments and milestones
 | Determine feed requirements | N | N | N | C | N | N | N | R | N |
 | Determine user-to-user interaction requirements | N | N | R | N | C | N | N | N | N |  
 | Find appropriate question about requirements | C | C | C | C | C | C | C | C | C | 
-| Gather requirement questions | N | N | N | N | N | N | N | N | N | 
+| Gather requirement questions | N | C | L | C | N | N | C | N | C | 
 | Add weekly contributions | C | C | C | C | C | C | C | C | C | 
-| 1st customer meeting | N | N | N | N | N | N | N | N | N | 
+| 1st customer meeting | N | T | L-M | C | N | N | N | N | N | 
 | 5th meeting | A | N | M-T | A | A | N | A | N | N | 
 | Create project2 and first milestone | N | N | N | N | N | N | C | N | R | 
 | Write first milestone report | N | N | C | N | N | N | L | N | R | 
-| Update project with respect to past issues | N | N | N | C | N | N | R | N | N | 
+| Update project with respect to past issues | N | N | C | C | N | N | R | N | N | 
 | Add glossary to requirements page | N | N | N | C | N | R | N | N | N | 
 | Revision posting requirements | N | R | C | N | N | N | N | N | N | 
 | Write User Scenarios  | N | N | R | C | N | N | N | N | N | 
