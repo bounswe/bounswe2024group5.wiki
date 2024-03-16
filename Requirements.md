@@ -33,15 +33,16 @@
 <details><summary>1.2.1. Post Requirements</summary><blockquote>
 
 - 1.2.2.1 A post can contain one or more from the followings: an image, a text-body or a video.
-- 1.2.2.2 User must use one of the provided post templates.
-- 1.2.2.3 The post templates are designed as follows:
-   * 1.2.2.3.1 musical instrument content
-   * 1.2.2.3.2 song album content
-   * 1.2.2.3.3 a nice view combined with embedded music content
-   * 1.2.2.3.4 video (of a concert or playing instrument or singing) content
-- 1.2.2.4 Users shall be able to add relevant tags to their posts.
-- 1.2.2.5 Users shall be able to find relevant posts to current posts by its tag.
-- 1.2.2.6 Users shall be able to be directed to the profile of the owner of a specific post.
+- 1.2.2.2 Users shall be able to post content of their choice in the context of music domain.
+- 1.2.2.3 In order to post content, user must use one of the provided post templates.
+- 1.2.2.4 The post templates are designed as follows:
+   * 1.2.2.4.1 musical instrument content
+   * 1.2.2.4.2 song album content
+   * 1.2.2.4.3 a nice view combined with embedded music content
+   * 1.2.2.4.4 video (of a concert or playing instrument or singing) content
+- 1.2.2.5 Users shall be able to add relevant tags to their posts.
+- 1.2.2.6 Users shall be able to find relevant posts to current posts by its tag.
+- 1.2.2.7 Users shall be able to be directed to the profile of the owner of a specific post.
 
 </blockquote>
 </details>
