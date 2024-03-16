@@ -57,6 +57,16 @@ TODO: insert the names as well as the hyperlinks.
 
 # 2. List and Status of Deliverables
 <!--- insert a table -->
+Deliverable | Status | Related Link
+-- | -- | --
+Project Repository | Completed & Delivered | [repo](https://github.com/bounswe/bounswe2024group5)
+Software Requirement Specification | Completed & Delivered | [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+User Profile Scenarios | Completed & Delivered | [wikipage] TO BE ADDED
+Mockups | Completed & Delivered | [wikipage] TO BE ADDED
+Project plan | Completed & Delivered | [jump](#4-project-plan)
+RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#84-ram-responsibility-assignment-matrix)
+Communication plan | Completed & Delivered | [jump](#85-communication-plan)
+Milestone Report | Completed & Delivered | this report
 ***
 
 # 3. Our Decision Making Process
