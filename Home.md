@@ -44,8 +44,8 @@ You can discover the details of our project in this wiki, and also get to know u
 * [Our Favorite Repo Documentation Template](https://github.com/bounswe/bounswe2024group5/wiki/Repo-Documentation-Template)
 
 ## 📖 User Scenarios
-* [Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Feed-Page)
-* [Searching](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Searching)
-* [Posting](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Posting)
-* [Following](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Following)
-* [Personal Page](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-‐-Personal-Page)
+* [Scenario 1 - Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-1-‐-Feed-Page)
+* [Scenario 2 - Searching](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-2-‐-Searching)
+* [Scenario 3 - Posting](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-3-‐-Posting)
+* [Scenario 4 - Following](https://github.com/bounswe/bounswe2024group5/wiki/Scenario--4-‐-Following)
+* [Scenario 5 - Personal Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-5-‐-Personal-Page)
