@@ -137,6 +137,7 @@ All of them can be seen in their pages:
 ## 7.3 Project Plan
 
 ## 7.4 RAM (Responsibility Assignment Matrix)
+The Responsibility Assignment Matrix can be found in the [RAM Page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) in detail.
 
 ## 7.5 Communication Plan 
 
