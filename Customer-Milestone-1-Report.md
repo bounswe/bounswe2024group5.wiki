@@ -12,8 +12,16 @@
 
 # Introduction
 This is the first milestone report for our group project, group bounswe2024group5. We are a group of enthusiastic students of CmpE352 Introduction to Software Engineering course, committed to building a semantic information browser on the domain of Music that features posting about music, discovering others' contents, and interacting with other music enthusiasts. Our team members that have contributed to the project:
+* [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
+* [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+* [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
+* [GÜNEY YÜKSEL](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel)
+* [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
+* [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
+* [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+* [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+* [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
-TODO: insert the names as well as the hyperlinks.
 
 # Table of Content
 - [1. Executive Summary](#1-executive-summary)
@@ -96,7 +104,7 @@ Team member | Summary of Work done
 -- | -- 
 [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
-[ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) (Communicator) | As the Communicator of my team, I organize customer meetings with TA and reflect the feedback we received to the team. Moreover, I mostly lead the team discussions on our WhatsApp group chat ([jump](#53-whatsapp) for more info). I moderated the team meetings #2 and #5. I initiated our wiki homepage and prepared the [wiki templates](https://github.com/bounswe/bounswe2024group5/wiki#%EF%B8%8F-templates). I did research on developing a semantic browser application and took [notes](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application). I initiated the usage of the Discussion section of Github in my team, and we have utilized it to discuss our domain and gather our requirements questions. I also collect my PS notes [there](https://github.com/bounswe/bounswe2024group5/discussions/67). I wrote the software requirements for [posting](https://github.com/bounswe/bounswe2024group5/wiki/Requirements#12-system-requirements). Finally, I wrote this milestone report with Ramazan.
+[ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | As the Communicator of my team, I organize customer meetings with TA and reflect the feedback we received to the team. Moreover, I mostly lead the team discussions on our WhatsApp group chat ([jump](#53-whatsapp) for more info). I moderated the team meetings #2 and #5. I initiated our wiki homepage and prepared the [wiki templates](https://github.com/bounswe/bounswe2024group5/wiki#%EF%B8%8F-templates). I did research on developing a semantic browser application and took [notes](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application). I initiated the usage of the Discussion section of Github in my team, and we have utilized it to discuss our domain and gather our requirements questions. I also collect my PS notes [there](https://github.com/bounswe/bounswe2024group5/discussions/67). I wrote the software requirements for [posting](https://github.com/bounswe/bounswe2024group5/wiki/Requirements#12-system-requirements). Finally, I wrote this milestone report with Ramazan.
 [GÜNEY YÜKSEL](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
