@@ -66,6 +66,8 @@
 
 * 1.2.2.7 The system shall provide search results based on users' favorite songs and previous searches.
 
+* 1.2.2.8 The system shall contain all of the above-written items in a separate search page.
+
 </blockquote>
 </details>
 
