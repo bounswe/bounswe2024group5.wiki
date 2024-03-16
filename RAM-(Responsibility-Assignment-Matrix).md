@@ -65,8 +65,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Write User Scenarios  | N | N | R | C | N | N | N | N | N | 
 | Write individual contributions | C | C | L | C | C | C | C | C | C | 
 | Create RAM | N | N | N | R | N | N | N | N | C | 
-
-
+| Revision communication plan | N | N | R | N | N | N | N | N | C | 
 
 
 
