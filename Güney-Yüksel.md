@@ -67,6 +67,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Update the project with old issues.| Documentation| 17 min      |The project has my old issues and correctly filled fields.|[#86](https://github.com/bounswe/bounswe2024group5/issues/86)|
   | Add glossary to the requirements page.| Wiki & Documentation| 26 min | The requirements page has a glossary part.|[#87](https://github.com/bounswe/bounswe2024group5/issues/87)|
+  | Write User Scenarios. | Wiki | 240 min | We have 5 different user scenarios. |[#88](https://github.com/bounswe/bounswe2024group5/issues/88)|
   | Review issues. | Review | 5 min | Necessary issues are reviewed. |[#61](https://github.com/bounswe/bounswe2024group5/issues/61), [#82](https://github.com/bounswe/bounswe2024group5/issues/82)|
 </details>
 
@@ -78,5 +79,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
 * [#44](https://github.com/bounswe/bounswe2024group5/issues/44). Similar to the GitHub Projects, the major time-consuming part was the learning part, but this time it was not so steep. I overestimated my knowledge of Git, so I needed to study it all over again. This part took about an hour. Then I started to write the page. After that, I decided to add a fun facts part because of some stuff I've read while learning Git.
 
 * [#60](https://github.com/bounswe/bounswe2024group5/issues/60). Even though the part I wrote was relatively small, I've researched multiple different APIs to find adequate examples.
+
+* [#88](https://github.com/bounswe/bounswe2024group5/issues/88). I needed to think a lot to come up with five distinct and original scenarios. Also, I've spent quite a lot of time trying to create and edit each image via AI tools.
 
 </details>
