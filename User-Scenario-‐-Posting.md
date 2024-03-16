@@ -1,0 +1,36 @@
+# Kareem Kahil
+<img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/ed984709-057d-4fcf-8c11-4e498effbea7" width="400" />
+
+## Persona
+- Age: 44
+- Job: Drum Teacher / Drummer
+- Interests: Drums, Novels, Charity Work
+
+## Story
+Kareem has been a teacher for nearly 15 years, and sometimes he plays with his band as a hobby. While discussing this with his band's bassist, Will, he realizes that Will has been using an app for his musical presence alone. Kareem thinks Will's profile is beautiful and reflects his journey and development perfectly. He starts to remember that some of his students also mention this app. He decides to register and start an account for his musical presence, too. He registers with the app and starts posting his favorite photos throughout the years.
+
+## Goals
+- He wants to Download the app
+- He wants to register with the app
+- He wants to post photos
+
+## Preconditions
+- Kareem is an unregistered user of the app
+- Kareem has successfully downloaded the app
+- Kareem has sufficient knowledge on how to navigate within the app
+- Kareem has sufficient knowledge on how to register to the app
+
+## Actions
+- Kareem opens the app
+- Kareem registers to the app with his mail, username, and password.
+- Kareem opens the profile page
+- Kareem posts pictures
+
+## Acceptance Criteria
+> Requirement about users being able to register
+
+> Requirement about users being able to log in
+
+> Requirement about the existence of a profile page
+
+> Requirement about users being able to post pictures
