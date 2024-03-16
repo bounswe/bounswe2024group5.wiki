@@ -7,7 +7,7 @@
 - Interests: Classical Music, Astrophysics, Making a DIY version of quite literally anything he likes
 
 ## Story
-Adam has a unique problem focusing on anything. His attention span is very short, but as long as he knows he can focus on his job if any calming melody (mostly classical music) plays in the background. He follows quite a lot of people on the app, and he always wants to try their suggested music. However, he perceives a backlog of recommendations, leading him to procrastinate his actions. One day, while working on the remote Mars rover's reports, he decides to give random music a chance. For this reason, he launches the app and navigates to his feed page, selecting any music that catches his attention.
+Adam has always struggled with concentration because his attention span is disturbingly short. However, he's found that playing a soothing melody—almost always classical music—helps him focus. Despite following many users on the app and being eager to try their music recommendations, he's accumulated a ton of recommendations that he's been putting off. One day, while working on remote Mars rover reports, he decides to try some random music selections. He opens the app, scrolls through his feed, and picks out a piece that attracts his attention.
 
 ## Goals
 - He wants to open his feed page
@@ -27,3 +27,6 @@ Adam has a unique problem focusing on anything. His attention span is very short
 ## Acceptance Criteria
 > Requirement about users being able to log in
 - 1.2.3.0 Users shall have a feed page that consists of the user's followed users and tags.
+
+### Author
+[Güney Yüksel](https://github.com/bounswe/bounswe2024group5/wiki/G%C3%BCney-Y%C3%BCksel)
