@@ -4,7 +4,7 @@ We are the bounswe2024group5! \
 You can discover the details of our project in this wiki, and also get to know us. 
 
 ## 🚀 About Our Project
-* [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+* [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Software-Requirements)
 * [Questions About the Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Questions-About-Requirements)
 * [Customer Milestone 1](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report)
 
