@@ -5,6 +5,7 @@
 <br> M-Moderator </br>
 <br> A-Attendee </br>
 <br> T-Note Taker </br>
+<br> L-Lead </br>
 <br> N-No contribution </br> </b>
 
 It will be continued accordingly to weekly assignments and milestones
@@ -12,7 +13,7 @@ It will be continued accordingly to weekly assignments and milestones
 |  | Abdullah Umut Hamzaoğulları | Arınç Demir | Asude Ebrar Kızıloğlu  | Güney Yüksel | Özgür Deniz Demir | Halil Utku Çelik | Ramazan Onur Acar | Semih Yılmaz | Süleyman Emir Taşan | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | 1st Meeting | A | M-T | A | A | A | A | A | A | A |
-| Discuss and suggest issue labels | C | C | C | C | C | C | C | C | C | 
+| Discuss and suggest issue labels | C | C | C | L | C | C | C | C | C | 
 | Create issue labels | N | N | N | C | N | N | N | N | N | 
 | Create personal wikipage | C | C | C | C | C | C | C | C | C | 
 | Add sidebar to wiki | N | N | C | N | N | N | N | N | N | 
@@ -36,17 +37,17 @@ It will be continued accordingly to weekly assignments and milestones
 | Revision of sidebar | N | N | C | N | N | R | N | N | N | 
 | Add weekly contributions | C | C | C | C | C | C | C | C | C | 
 | 3rd meeting | N | A | A | N | N | N | N | A | M-T | 
-| Revision README | C | N | R | C | N | N | N | N | N | 
-| Research API's | C | N | N | R | N | N | N | C | N | 
-| Research Web Application Development | R | N | N | C | N | N | N | N | C | 
-| Research Data Analysis | N | N | N | N | N | C | C | N | N | 
-| Research Mobile Application Development | N | C | R | N | C | N | N | N | N | 
+| Revision README | C | N | R | L | N | N | N | N | N | 
+| Research API's | C | N | N | R | N | N | N | L | N | 
+| Research Web Application Development | R | N | N | C | N | N | N | N | L | 
+| Research Data Analysis | N | N | N | N | N | L | C | N | N | 
+| Research Mobile Application Development | N | L | R | N | C | N | N | N | N | 
 | Research semantic search and search applications | N | N | C | N | N | N | N | R | N | 
 | Create pages about API, Data Analysis, WAD, MAD | C | C | C | C | C | C | C | C | C | 
 | Determine meeting date using When2meet | N | N | N | N | N | N | N | C | R | 
 | Add weekly contributions | C | C | C | C | C | C | C | C | C | 
 | 4th meeting | A | N | A | A | M-T | A | N | A | A | 
-| Find a domain suggestion | C | C | C | C | C | C | C | C | C |
+| Find a domain suggestion | C | C | C | C | C | L | C | C | C |
 | Determine search requirements | N | R | N | N | N | N | N | N | C | 
 | Determine posting requirements | N | N | C | N | N | N | N | N | R | 
 | Determine feed requirements | N | N | N | C | N | N | N | R | N |
@@ -57,12 +58,12 @@ It will be continued accordingly to weekly assignments and milestones
 | 1st customer meeting | N | N | N | N | N | N | N | N | N | 
 | 5th meeting | A | N | M-T | A | A | N | A | N | N | 
 | Create project2 and first milestone | N | N | N | N | N | N | C | N | R | 
-| Write first milestone report | N | N | C | N | N | N | C | N | R | 
+| Write first milestone report | N | N | C | N | N | N | L | N | R | 
 | Update project with respect to past issues | N | N | N | C | N | N | R | N | N | 
 | Add glossary to requirements page | N | N | N | C | N | R | N | N | N | 
 | Revision posting requirements | N | R | C | N | N | N | N | N | N | 
 | Write User Scenarios  | N | N | R | C | N | N | N | N | N | 
-| Write individual contributions | C | C | C | C | C | C | C | C | C | 
+| Write individual contributions | C | C | L | C | C | C | C | C | C | 
 | Create RAM | N | N | N | R | N | N | N | N | C | 
 
 
