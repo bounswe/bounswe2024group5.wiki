@@ -37,7 +37,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Revision of sidebar | N | N | C | N | N | R | N | N | N | 
 | Add weekly contributions | C | C | C | C | C | C | C | C | C | 
 | 3rd meeting | N | A | A | N | N | N | N | A | M-T | 
-| Revision README | C | N | R | L | N | N | N | N | N | 
+| Revision README | L | N | R | C | N | N | N | N | N | 
 | Research API's | C | N | N | R | N | N | N | L | N | 
 | Research Web Application Development | R | N | N | C | N | N | N | N | L | 
 | Research Data Analysis | N | N | N | N | N | L | C | N | N | 
