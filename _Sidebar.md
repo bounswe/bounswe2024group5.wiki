@@ -8,7 +8,15 @@
 * [Customer Milestone 1](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 
-### 🧑🏻‍💻 About Us
+### 📖 User Scenarios
+* [Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Feed-Page)
+* [Searching](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Searching)
+* [Posting](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Posting)
+* [Following](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Following)
+* [Personal Page](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-‐-Personal-Page)
+
+<details>
+  <summary>🧑🏻‍💻 About Us</summary>
 
 * [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
 * [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
@@ -20,16 +28,22 @@
 * [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 * [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 * ~ERENCEM ÖZBEY~
+</details>
 
-### 📝 Meeting Notes
+<details>
+  <summary>📝 Meeting Notes</summary>
+
 * [Meeting #5 | 15.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-5)
 * [Customer Meeting #1 | 15.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Meeting-%231)
 * [Meeting #4 | 07.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%234)
 * [Meeting #3 | 03.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%233)
 * [Meeting #2 | 26.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%232)
 * [Meeting #1 | 19.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
+</details>
 
-### 📜 Research & Resources
+<details>
+  <summary>📜 Research & Resources</summary>
+
 * [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
 * [Our Favorite Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
 * [Web Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Web-Application-Development)
@@ -37,17 +51,13 @@
 * [API Development](https://github.com/bounswe/bounswe2024group5/wiki/API-Development)
 * [Wikidata, Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group5/wiki/Wikidata,-Linked-Data-and-SPARQL)
 * [Semantic Information Browse and Search Application](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application)
+</details>
 
+<details>
+  <summary>🗂️ Templates</summary>
 
-### 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
 * [Meeting notes template](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-template)
 * [Issue template](https://github.com/bounswe/bounswe2024group5/blob/main/.github/ISSUE_TEMPLATE/general_issue_template.md)
 * [Our Favorite Repo Documentation Template](https://github.com/bounswe/bounswe2024group5/wiki/Repo-Documentation-Template)
-
-### 📖 User Scenarios
-* [Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Feed-Page)
-* [Searching](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Searching)
-* [Posting](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Posting)
-* [Following](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Following)
-* [Personal Page](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-‐-Personal-Page)
+</details>
