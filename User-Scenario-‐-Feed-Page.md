@@ -1,4 +1,4 @@
-# Adam Winters
+# Adam Acker
 <img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/f7b3e970-3f9d-4bc4-95cf-9bd2d4cdba63" width="400" />
 
 ## Persona
