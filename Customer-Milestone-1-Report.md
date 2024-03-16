@@ -45,7 +45,8 @@ This is the first milestone report for our group project, group bounswe2024group
   * [7.1 Project Repository](#71-project-repository)
   * [7.2 Requirements](#72-requirements)
     * [7.2.1 Software Requirement Specification](#721-software-requirement-specification)
-    * [7.2.2 Scenarios and Mockups](#722-scenarios-and-mockups)
+    * [7.2.2 Scenarios](#722-scenarios)
+    * [7.2.3 Mockups](#723-mockups)
   * [7.3 Project Plan](#73-project-plan)
   * [7.4 RAM (Responsibility Assignment Matrix)](#74-ram-responsibility-assignment-matrix)
   * [7.5 Communication Plan](#75-communication-plan)
@@ -80,8 +81,8 @@ Deliverable | Status | Related Link
 -- | -- | --
 Project Repository | Completed & Delivered | [repo](https://github.com/bounswe/bounswe2024group5)
 Software Requirement Specification | Completed & Delivered | [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
-User Profile Scenarios | Completed & Delivered | [wikipage] TO BE ADDED
-Mockups | Completed & Delivered | [wikipage] TO BE ADDED
+User Profile Scenarios | Completed & Delivered | [jump](#722-scenarios)
+Mockups | Completed & Delivered | [jump](#723-mockups)
 Project plan | Completed & Delivered | [jump](#73-project-plan)
 RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#74-ram-responsibility-assignment-matrix)
 Communication plan | Completed & Delivered | [jump](#75-communication-plan)
@@ -155,10 +156,12 @@ Every team member is responsible of creating corresponding issues for the tasks 
 ### 7.2.1 Software Requirement Specification
 The Software Requirement Specifications can be found in the [Requirements Page](...) in detail with its glossary.
 
-### 7.2.2 Scenarios and Mockups
+### 7.2.2 Scenarios
 
 We have seperated them into 5 according to the user types.
 All of them can be seen in their pages:
+
+### 7.2.3 Mockups
 
 ## 7.3 Project Plan
 
