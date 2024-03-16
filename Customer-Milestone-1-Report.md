@@ -75,10 +75,22 @@ Milestone Report | Completed & Delivered | this report
 
 
 # 4. Individual Contribution Table
-<!--- A table that provides a brief and clear summary of work done by each team member. Each member should write their own contributions. HINT:
+
+<!--- HINT:
 • Poor examples: “I attended the lectures and group meetings” or “I designed project plan”.
 • Good example: “Researched the Swagger API Development support tools with <X> (an- other team member) and prepared the infrastructure. The resulting API documentation can be seen at <URI> (URI of your API documentation). ” -->
 
+Team member | Summary of Work done 
+-- | -- 
+[ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
+[ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
+[ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) (Communicator) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
+[GÜNEY YÜKSEL](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
+[HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
+[ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
+[RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
+[SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
+[SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) | Each member should write their own contributions, as a brief and clear summary of the work done. Read the commented HINT above.
 
 *** 
 
