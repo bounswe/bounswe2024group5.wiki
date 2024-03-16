@@ -119,22 +119,25 @@
 
 # 2. Non-Functional Requirements
 
-* 2.1 The web app shall be compatible with the web browsers Chrome, Firefox, Safari, Edge and Opera.
-* 2.2 The mobile app for Apple devices shall be compatible with IOS 15 and up.
-* 2.3 The mobile app for Android devices shall be compatible with Android 9 and up.
-* 2.4 The app shall load within 3 seconds when it is first opened.
-* 2.5 The backend shall return results to the frontend within 1 seconds.
-* 2.6 The server should be up and responsive for the 99.9% of a month.
-* 2.7 The app shall support up to 1000 concurrent users during peak usage periods.
-* 2.8 The backend shall be horizontally scalable so that if the number of users go up, it is easy to add more servers.
-* 2.9 The search API shall return a quantity of at least 10 entries that are most closely related to the search at a time.
-* 2.10 The app shall work under unreliable network conditions.
-* 2.11 The app shall provide user support channels such as FAQ, and contact mails.
-* 2.12 The app shall have an intuitive and user-friendly interface.
-* 2.13 The app shall enforce community guidelines to enforce positive interactions.
-* 2.14 The app shall provide informative error messages to the users.
-* 2.15 The app shall log system error for debugging and troubleshooting.
-* 2.16 The app shall provide users with privacy controls so that they can choose what information can be seen to whom.
-* 2.17 The app shall comply with the data protection laws.
-* 2.18 User data shall be encripted when transferring in order to protect it from unauthorized access.
-* 2.19 The backend shall regularly back up user data to prevent data loss in case of system failures.
+<details><summary>Non-functional Requirements</summary><blockquote>
+- 2.1 The web app shall be compatible with the web browsers Chrome, Firefox, Safari, Edge and Opera.
+- 2.2 The mobile app for Apple devices shall be compatible with IOS 15 and up.
+- 2.3 The mobile app for Android devices shall be compatible with Android 9 and up.
+- 2.4 The app shall load within 3 seconds when it is first opened.
+- 2.5 The backend shall return results to the frontend within 1 seconds.
+- 2.6 The server should be up and responsive for the 99.9% of a month.
+- 2.7 The app shall support up to 1000 concurrent users during peak usage periods.
+- 2.8 The backend shall be horizontally scalable so that if the number of users go up, it is easy to add more servers.
+- 2.9 The search API shall return a quantity of at least 10 entries that are most closely related to the search at a time.
+- 2.10 The app shall work under unreliable network conditions.
+- 2.11 The app shall provide user support channels such as FAQ, and contact mails.
+- 2.12 The app shall have an intuitive and user-friendly interface.
+- 2.13 The app shall enforce community guidelines to enforce positive interactions.
+- 2.14 The app shall provide informative error messages to the users.
+- 2.15 The app shall log system error for debugging and troubleshooting.
+- 2.16 The app shall provide users with privacy controls so that they can choose what information can be seen to whom.
+- 2.17 The app shall comply with the data protection laws.
+- 2.18 User data shall be encripted when transferring in order to protect it from unauthorized access.
+- 2.19 The backend shall regularly back up user data to prevent data loss in case of system failures.
+</blockquote>
+</details>
