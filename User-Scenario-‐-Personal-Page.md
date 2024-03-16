@@ -2,7 +2,7 @@
 <img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/74ea6258-70a5-4d41-87e4-83ac0a30b758" width="400" />
 
 ## Persona
-- Age: 32
+- Age: 34
 - Job: Singer
 - Interests: Karaoke, Theatre, Performing 
 
