@@ -24,27 +24,26 @@ TODO: insert the names as well as the hyperlinks.
 - [2. List and Status of Deliverables](#2-list-and-status-of-deliverables)
 - [3. Our Decision Making Process](#3-our-decision-making-process)
   * [3.1 Challenges We Faced](#31-challenges-we-faced)
-- [4. Project Plan](#4-project-plan)
-- [5. Individual Contribution Table](#5-individual-contribution-table)
-- [6. Evaluation of Tools](#6-evaluation-of-tools)
-  * [6.1 GitHub](#61-github)
-  * [6.2 Discord](#62-discord)
-  * [6.3 Whatsapp](#63-whatsapp)
-  * [6.4 Figma](#64-figma)
-- [7. Organization and Communication](#7-organization-and-communication)
-  * [7.1 Team Meetings](#71-team-meetings)
-  * [7.2 Customer Meetings](#72-customer-meetings)
-  * [7.3 Managing the WorkLoad](#73-managing-the-workload)
-     * [7.3.1 Issue Creation](#731-issue-creation)
-- [8. Deliverables](#8-deliverables)
-  * [8.1 Project Repository](#81-project-repository)
-  * [8.2 Requirements](#82-requirements)
-    * [8.2.1 Software Requirement Specification](#821-software-requirement-specification)
-    * [8.2.2 Scenarios and Mockups](#822-scenarios-and-mockups)
-  * [8.3 Project Plan](#83-project-plan)
-  * [8.4 RAM (Responsibility Assignment Matrix)](#84-ram-responsibility-assignment-matrix)
-  * [8.5 Communication Plan](#85-communication-plan)
-  * [8.6 Our Research](#86-our-research)
+- [4. Individual Contribution Table](#4-individual-contribution-table)
+- [5. Evaluation of Tools](#5-evaluation-of-tools)
+  * [5.1 GitHub](#51-github)
+  * [5.2 Discord](#52-discord)
+  * [5.3 Whatsapp](#53-whatsapp)
+  * [5.4 Figma](#54-figma)
+- [6. Organization and Communication](#6-organization-and-communication)
+  * [6.1 Team Meetings](#61-team-meetings)
+  * [6.2 Customer Meetings](#62-customer-meetings)
+  * [6.3 Managing the Workload](#63-managing-the-workload)
+     * [6.3.1 Issue Creation](#631-issue-creation)
+- [7. Deliverables](#7-deliverables)
+  * [7.1 Project Repository](#71-project-repository)
+  * [7.2 Requirements](#72-requirements)
+    * [7.2.1 Software Requirement Specification](#721-software-requirement-specification)
+    * [7.2.2 Scenarios and Mockups](#722-scenarios-and-mockups)
+  * [7.3 Project Plan](#73-project-plan)
+  * [7.4 RAM (Responsibility Assignment Matrix)](#74-ram-responsibility-assignment-matrix)
+  * [7.5 Communication Plan](#75-communication-plan)
+  * [7.6 Our Research](#76-our-research)
 
 
 # 1. Executive Summary 
@@ -63,9 +62,9 @@ Project Repository | Completed & Delivered | [repo](https://github.com/bounswe/b
 Software Requirement Specification | Completed & Delivered | [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 User Profile Scenarios | Completed & Delivered | [wikipage] TO BE ADDED
 Mockups | Completed & Delivered | [wikipage] TO BE ADDED
-Project plan | Completed & Delivered | [jump](#4-project-plan)
-RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#84-ram-responsibility-assignment-matrix)
-Communication plan | Completed & Delivered | [jump](#85-communication-plan)
+Project plan | Completed & Delivered | [jump](#73-project-plan)
+RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#74-ram-responsibility-assignment-matrix)
+Communication plan | Completed & Delivered | [jump](#75-communication-plan)
 Milestone Report | Completed & Delivered | this report
 ***
 
@@ -74,11 +73,8 @@ Milestone Report | Completed & Delivered | this report
 
 ***
 
-# 4. Project Plan
 
-***
-
-# 5. Individual Contribution Table
+# 4. Individual Contribution Table
 <!--- A table that provides a brief and clear summary of work done by each team member. Each member should write their own contributions. HINT:
 • Poor examples: “I attended the lectures and group meetings” or “I designed project plan”.
 • Good example: “Researched the Swagger API Development support tools with <X> (an- other team member) and prepared the infrastructure. The resulting API documentation can be seen at <URI> (URI of your API documentation). ” -->
@@ -86,52 +82,50 @@ Milestone Report | Completed & Delivered | this report
 
 *** 
 
-# 6. Evaluation of Tools
+# 5. Evaluation of Tools
 <!--- Evaluation of tools and processes you have used to manage your team project. This is a lessons learned from the project development decisions made so far – how effectively are the tools are being utilized & what changes (if any) are needed as you move forward? -->
 
-## 6.1 GitHub
+## 5.1 GitHub
 
-## 6.2 Discord
+## 5.2 Discord
 
-## 6.3 Whatsapp
+## 5.3 Whatsapp
 
-## 6.4 Figma
-
-***
-
-# 7. Organization and Communication
-
-## 7.1 Team Meetings
-
-## 7.2 Customer Meetings
-
-## 7.3 Managing the WorkLoad
-
-### 7.3.1 Issue Creation
+## 5.4 Figma
 
 ***
 
-<!--- # 6. Individual Contributions Reports -->
+# 6. Organization and Communication
 
-# 8. Deliverables
+## 6.1 Team Meetings
+
+## 6.2 Customer Meetings
+
+## 6.3 Managing the Workload
+
+### 6.3.1 Issue Creation
+
+***
+
+# 7. Deliverables
 <!--- requirements, mockups and scenarios, and our research -->
 
-## 8.1 Project Repository
+## 7.1 Project Repository
 
-## 8.2 Requirements
+## 7.2 Requirements
 
-### 8.2.1 Software Requirement Specification
+### 7.2.1 Software Requirement Specification
 The Software Requirement Specifications can be found in the [Requirements Page](...) in detail with its glossary.
 
-### 8.2.2 Scenarios and Mockups
+### 7.2.2 Scenarios and Mockups
 
 We have seperated them into 5 according to the user types.
 All of them can be seen in their pages:
 
-## 8.3 Project Plan
+## 7.3 Project Plan
 
-## 8.4 RAM (Responsibility Assignment Matrix)
+## 7.4 RAM (Responsibility Assignment Matrix)
 
-## 8.5 Communication Plan 
+## 7.5 Communication Plan 
 
-## 8.6 Our Research 
+## 7.6 Our Research 
