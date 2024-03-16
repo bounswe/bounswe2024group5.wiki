@@ -32,11 +32,16 @@
 
 <details><summary>1.2.1. Post Requirements</summary><blockquote>
 
-- 1.2.2.1 A post can contain an image, a text, or both.
-- 1.2.2.2 Users can add relevant tags to their posts.
-- 1.2.2.3 Users should be able to find relevant posts to current posts by its tag.
-- 1.2.2.4 Users should be able to like (dislike as well?) others' posts.
-- 1.2.2.5 Users should be able to be directed to the owner of a specific post, to follow them.
+- 1.2.2.1 A post can contain one or more from the followings: an image, a text-body or a video.
+- 1.2.2.2 User must use one of the provided post templates.
+- 1.2.2.3 The post templates are designed as follows:
+   * 1.2.2.3.1 musical instrument content
+   * 1.2.2.3.2 song album content
+   * 1.2.2.3.3 a nice view combined with embedded music content
+   * 1.2.2.3.4 video (of a concert or playing instrument or singing) content
+- 1.2.2.4 Users can add relevant tags to their posts.
+- 1.2.2.5 Users can find relevant posts to current posts by its tag.
+- 1.2.2.6 Users can be directed to the profile of the owner of a specific post.
 
 </blockquote>
 </details>
@@ -106,7 +111,7 @@
 
 <details><summary> 1.3.2.2. Like, comment, etc... </summary><blockquote>
 
-- 1.3.2.2.1 Like
+- 1.3.2.2.1 Users can like others' posts.
 
 </blockquote>
 </details>
