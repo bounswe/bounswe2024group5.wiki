@@ -39,9 +39,9 @@
    * 1.2.2.3.2 song album content
    * 1.2.2.3.3 a nice view combined with embedded music content
    * 1.2.2.3.4 video (of a concert or playing instrument or singing) content
-- 1.2.2.4 Users can add relevant tags to their posts.
-- 1.2.2.5 Users can find relevant posts to current posts by its tag.
-- 1.2.2.6 Users can be directed to the profile of the owner of a specific post.
+- 1.2.2.4 Users shall be able to add relevant tags to their posts.
+- 1.2.2.5 Users shall be able to find relevant posts to current posts by its tag.
+- 1.2.2.6 Users shall be able to be directed to the profile of the owner of a specific post.
 
 </blockquote>
 </details>
