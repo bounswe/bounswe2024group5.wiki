@@ -32,7 +32,7 @@ This is the first milestone report for our group project, group bounswe2024group
   * [3.1 Domain](#31-domain)
   * [3.2 Meetings & Communication Plan & Issue Management](#32-meetings--communication-plan--issue-management)
   * [3.3 Wiki Documentation](#33-wiki-documentation)
-  * [3.4 Challenges We Faced](#31-challenges-we-faced)
+  * [3.4 Challenges We Faced](#34-challenges-we-faced)
 - [4. Individual Contribution Table](#4-individual-contribution-table)
 - [5. Evaluation of Tools](#5-evaluation-of-tools)
   * [5.1 GitHub](#51-github)
