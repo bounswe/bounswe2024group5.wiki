@@ -1,5 +1,6 @@
 # Jessie Jordan
-<img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/0e1ae603-1a2e-40cf-b308-81c7db369940" width="400" />
+<img src="https://github.com/bounswe/bounswe2024group5/assets/137878803/7735c2c6-4ca3-4b8e-86e5-11e2de1b2378" width="400" />
+
 
 ## Persona
 - Age: 26
