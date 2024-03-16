@@ -8,7 +8,7 @@
 - Interests: Live performance, Watching movies, Writing screenplays
 
 ## Story
-Jessie is doing her housework, but she catches herself humming a certain melody. She obsesses over what that melody is all day. Finally, she remembers a band performing at Seb's club last night. She remembers the band playing that melody. She attempts to contact the club, only to find it closed. She doesn't give up and decides to use the app to look at the club's recent posts, hoping to learn anything about the last night's performers and the melody they played.
+While tidying up her place, Jessie caught herself humming a tune that just wouldn't leave her mind. It bugged her the entire day, this catchy yet elusive melody. Then it clicked! The band had played that song at the club "Seb's" last night! Desperate to name that tune, she reached out to "Seb's," only to hit a wall; the club was closed for the time being. But Jessie was undeterred. She hopped onto the app and scrolled through Seb's latest updates, hopeful for any clue about that band and their mesmerizing melody. 
 
 ## Goals
 - She wants to open the search page
@@ -36,3 +36,6 @@ Jessie is doing her housework, but she catches herself humming a certain melody.
 1.2.2.2 The system shall allow users to search for other users.
 
 > Requirement about profiles including posts
+
+### Author
+[Güney Yüksel](https://github.com/bounswe/bounswe2024group5/wiki/G%C3%BCney-Y%C3%BCksel)
