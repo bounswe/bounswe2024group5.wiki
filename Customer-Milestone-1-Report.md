@@ -122,7 +122,11 @@ Lastly, user scenario part is for our first milestone. It describes different ty
 
 ## 3.4 Challenges We Faced
 
-Throughout the first five week of the semester, our team has faced several challenges. First, we were unable to find a time slot for every member to participate. We go over every potential time slot in a week using the when2meet but there were at most 2 absent in the best scenario. So, we tried giving more detailed meeting notes and explain potential difficulties or the way of an issue to the assignee if they were absent in the meeting. We tried to provide a space for group members to feel free to ask questions about the issue. Moreover, we naturally overcome this challenge by changing the meeting day every week so that a member who couldn’t participate in the last meeting could participate this one. Another challenge was about the issues waiting in the review. However, there was an easy way to diminish the rate of the problem. We added a deadline for the review and assignees generally asked for review from our WhatsApp group if the reviewer wasn’t able to see the issue.
+Throughout the first five week of the semester, our team has faced several challenges. First, we were unable to find a time slot for every member to participate. We go over every potential time slot in a week using the when2meet but there were at most 2 absent in the best scenario. So, we tried giving more detailed meeting notes and explain potential difficulties or the way of an issue to the assignee if they were absent in the meeting. We tried to provide a space for group members to feel free to ask questions about the issue. Moreover, we naturally overcome this challenge by changing the meeting day every week so that a member who couldn’t participate in the last meeting could participate this one.
+
+Another challenge was about the issues waiting in the review. However, there was an easy way to diminish the rate of the problem. We added a deadline for the review and assignees generally asked for review from our WhatsApp group if the reviewer wasn’t able to see the issue.
+
+Lastly, we had a problem in our domain as mentioned above. when every member of the group is asked whether to go with the Music as it was the runner up or find something else, majority chose the Music. We couldn't find that much data about the Nature & Sports (Outdoor Activities) but  there were lots of data about the music and its subcategories available in wikidata.
 
 ***
 
@@ -153,11 +157,17 @@ Team member | Summary of Work done
 
 ## 5.1 GitHub
 
+We talked about starting to use the GitHub Discussions for some topics. It was after the moment that we chose our domain in WhatsApp when we realized GitHub discussions would be more accessible for the sake of the project. In later assignments, when we need to agree on an idea, we decided using the GitHub actions instead of WhatsApp or Discord.
+
 ## 5.2 Discord
 
 ## 5.3 Whatsapp
 
 ## 5.4 Figma
+
+## 5.5 when2meet
+
+At first, we were trying to find the proper time for our meeting via WhatsApp polls or writing in the discord chat but later we started using when2meet. It provided us flexibility in choosing time slots and eased the effort for generating a poll for time slots.
 
 ***
 
