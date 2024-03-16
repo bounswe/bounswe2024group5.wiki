@@ -120,6 +120,7 @@
 # 2. Non-Functional Requirements
 
 <details><summary>Non-functional Requirements</summary><blockquote>
+
 - 2.1 The web app shall be compatible with the web browsers Chrome, Firefox, Safari, Edge and Opera.
 - 2.2 The mobile app for Apple devices shall be compatible with IOS 15 and up.
 - 2.3 The mobile app for Android devices shall be compatible with Android 9 and up.
@@ -139,5 +140,6 @@
 - 2.17 The app shall comply with the data protection laws.
 - 2.18 User data shall be encripted when transferring in order to protect it from unauthorized access.
 - 2.19 The backend shall regularly back up user data to prevent data loss in case of system failures.
+
 </blockquote>
 </details>
