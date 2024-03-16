@@ -36,6 +36,8 @@ This is the first milestone report for our group project, group bounswe2024group
   * [5.2 Discord](#52-discord)
   * [5.3 Whatsapp](#53-whatsapp)
   * [5.4 Figma](#54-figma)
+  * [5.5 when2meet](#55-when2meet)
+
 - [6. Organization and Communication](#6-organization-and-communication)
   * [6.1 Team Meetings](#61-team-meetings)
   * [6.2 Customer Meetings](#62-customer-meetings)
@@ -158,6 +160,8 @@ Team member | Summary of Work done
 ## 5.1 GitHub
 
 We talked about starting to use the GitHub Discussions for some topics. It was after the moment that we chose our domain in WhatsApp when we realized GitHub discussions would be more accessible for the sake of the project. In later assignments, when we need to agree on an idea, we decided using the GitHub actions instead of WhatsApp or Discord.
+
+
 
 ## 5.2 Discord
 
