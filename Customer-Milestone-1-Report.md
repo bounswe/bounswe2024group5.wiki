@@ -90,7 +90,21 @@ Milestone Report | Completed & Delivered | this report
 ***
 
 # 3. Our Decision Making Process
-## 3.1 Challenges We Faced
+## 3.1 Domain
+The most prominent decision we had made is our domain. At first, we gathered ideas from each member for approximately a week. Then, later we used our WhatsApp group for creating a multiple-answer poll. Top-voted choices were as follows:
+
+* Nature & Sports (specified on outdoor activities) -  7 votes
+* Music - 5 votes
+* Fictional Characters - 4 votes
+* Conspiracy Theories - 4 votes
+
+Therefore, we concluded moving on with the Nature & Sports. The creator of this domain Idea, Ebrar, mentioned this domain idea shall focus on sports and physical activities such as swimming in a waterfall, lake etc., jogging in the nature or hiking. However, after bringing up this domain idea to Suzan Hoca, she mentioned the possibility of lack of data on this domain in wikidata or other publicly accessible - free ways. So, as a group, we voted on whether continuing with the runner up idea, Music, or choosing another domain. After voting, we finalized our domain as Music. When looking for data on Music in wikidata, several group members checked whether we can gather enough information on this new domain and we concluded that it would be enough. 
+
+## 3.2 Meetings & Communication Plan & Issue Management
+## 3.3 Wiki Documentation
+## 3.4 Challenges We Faced
+
+Throughout the first five week of the semester, our team has faced several challenges. First, we were unable to find a time slot for every member to participate. We go over every potential time slot in a week using the when2meet but there were at most 2 absent in the best scenario. So, we tried giving more detailed meeting notes and explain potential difficulties or the way of an issue to the assignee if they were absent in the meeting. We tried to provide a space for group members to feel free to ask questions about the issue. Moreover, we naturally overcome this challenge by changing the meeting day every week so that a member who couldn’t participate in the last meeting could participate this one. Another challenge was about the issues waiting in the review. However, there was an easy way to diminish the rate of the problem. We added a deadline for the review and assignees generally asked for review from our WhatsApp group if the reviewer wasn’t able to see the issue.
 
 ***
 
