@@ -52,6 +52,7 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Task                     | Type      | Time taken | Issue |
   | ------------------------ | --------- | -------    |---|
   | Moderated Meeting 3 | Meeting  | 25 min      |  |
+  | Researched and wrote a summary about Mobile App Development | Research | 60 min | https://github.com/bounswe/bounswe2024group5/issues/59 |
 </details>
 
 
