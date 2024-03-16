@@ -130,13 +130,16 @@ Team member | Summary of Work done
 # 6. Organization and Communication
 
 ## 6.1 Team Meetings
+We held weekly meetings to discuss the latest information we learned from the teaching staff, went over the deliverable and milestone instructions, and divided the tasks among us. We assign a moderator to every team meeting. The moderator is responsible for introducing the agenda of the meeting, directing the meeting's flow and taking detailed notes for documentation purposes and to inform absent team members. 
 
 ## 6.2 Customer Meetings
+We held a customer meeting on March 15th (see [notes](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Meeting-%231)) to clarify the elicitation related questions we had during the project planning. After receiving the corresponding response, we were able to finish determining the software specific requirements of our project. 
 
 ## 6.3 Managing the Workload
+During the team meetings, we try to divide the tasks at hand evenly to the team members. We discuss the deadlines of such issues during the meeting. If there is no milestone approaching, the general convention is to finish the task before the upcoming meeting. 
 
 ### 6.3.1 Issue Creation
-
+Every team member is responsible of creating corresponding issues for the tasks they were given in the team meetings. We follow a template for the issues, to keep consistent structure and gain valuable engineering skills. We assign a reviewer to every issue, to make sure that the work is checked by at least two people. With this system, we aim to maximize our productivity and keep high quality for our product and for our repository.
 ***
 
 # 7. Deliverables
