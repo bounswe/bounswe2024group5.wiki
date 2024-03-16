@@ -55,4 +55,13 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Researched and wrote a summary about Mobile App Development | Research | 60 min | https://github.com/bounswe/bounswe2024group5/issues/59 |
 </details>
 
+<details>
+  <summary>Week 4</summary>
+
+  | Task                     | Type      | Time taken | Issue |
+  | ------------------------ | --------- | -------    |---|
+  | Took notes of the customer meeting | Meeting  | 25 min      |  |
+
+</details>
+
 
