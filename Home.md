@@ -42,3 +42,10 @@ You can discover the details of our project in this wiki, and also get to know u
 * [Meeting notes template](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-template)
 * [Issue template](https://github.com/bounswe/bounswe2024group5/blob/main/.github/ISSUE_TEMPLATE/general_issue_template.md)
 * [Our Favorite Repo Documentation Template](https://github.com/bounswe/bounswe2024group5/wiki/Repo-Documentation-Template)
+
+## 📖 User Scenarios
+* [Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Feed-Page)
+* [Searching](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Searching)
+* [Posting](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Posting)
+* [Following](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-%E2%80%90-Following)
+* [Personal Page](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-‐-Personal-Page)
