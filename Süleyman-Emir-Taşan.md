@@ -62,7 +62,7 @@ I love traveling, especially to historical cities and buildings. I love reading 
 
   | Task                     | Type      | Time taken |
   | ------------------------ | --------- | -------    |
-  | Create RAM | Documentation   | 100 min      |
+  | Create [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) | Documentation   | 100 min      |
   | Revision search requirements | Documentation   | 30 min |
   | Update previous issues for project | Documentation | 30 min |
 </details>
