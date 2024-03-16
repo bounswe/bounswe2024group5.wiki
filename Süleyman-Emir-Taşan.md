@@ -57,3 +57,12 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Determine the requirements for the search. | Documentation   | 70 min |
   | Find a domain idea | Research/Planning | 3 days |
 </details>
+<details>
+  <summary>Week 6</summary>
+
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Create RAM | Documentation   | 100 min      |
+  | Revision search requirements | Documentation   | 30 min |
+  | Update previous issues for project | Documentation | 30 min |
+</details>
