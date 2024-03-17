@@ -8,6 +8,7 @@ You can discover the details of our project in this wiki, and also get to know u
 * [Questions About the Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Questions-About-Requirements)
 * [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+* [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/Mockups-for-the-project.)
 
 ## 🧑🏻‍💻 Team Members
 * [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
