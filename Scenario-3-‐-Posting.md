@@ -22,7 +22,7 @@ Kareem has been a teacher for nearly 15 years, and sometimes he plays with his b
 
 ## Actions
 - Kareem opens the app
-- Kareem registers to the app with his email, username, and password.
+- Kareem registers with the app
 - Kareem opens the profile page
 - Kareem posts pictures
 
