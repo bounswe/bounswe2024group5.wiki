@@ -28,7 +28,6 @@ Kareem has been a teacher for nearly 15 years, and sometimes he plays with his b
 
 ## Acceptance Criteria
 - 1.3.2.1.1 The user shall be able to register to the system with the following pieces of information: username, name/surname, e-mail, and password.
-> Requirement about users being able to log in
-
+- 1.3.2.1.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
 > Requirement about the existence of a profile page
 - 1.2.2.2 Users shall be able to post content of their choice in the context of music domain.
