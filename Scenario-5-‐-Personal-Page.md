@@ -36,4 +36,4 @@ Melina is a struggling singer with a small but supportive fan base. She is quite
 
 > Requirement about being able to change username and profile related informations
 
-> Requirement about being able to change profile picture
+- 1.1.1.3 The account shall have a changeable and publicly available profile picture associated with the user.
