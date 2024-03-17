@@ -30,11 +30,8 @@ While tidying up her place, Jessie caught herself humming a tune that just would
 
 ## Acceptance Criteria
 - 1.3.2.1.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
-
-> Requirement about the existance of the search page
-
+- 1.2.2.8 The system shall contain all of the above-written items in a separate search page.
 - 1.2.2.2 The system shall allow users to search for other users.
-
 > Requirement about profiles including posts
 
 ### Author
