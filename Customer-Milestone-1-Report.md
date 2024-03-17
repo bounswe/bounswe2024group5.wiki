@@ -61,7 +61,7 @@ This is the first milestone report for our group project, group bounswe2024group
 # 1. Executive Summary 
 
 ## 1.1 Project Description
-Our project is to build a music-specific semantic information browser (SIB). Our app allows users to semantically search for information. Users will share their posts related to music and search for others' content. We will utilize the Wikidata API to support our semantic browsing. There will be a web and a mobile application provided.
+Our project is to build a music-specific semantic information browser (SIB). Our app allows users to semantically search for information. Users will share their posts related to music and search for others' content. We utilize the Wikidata API to support our semantic browsing. There will be a web and a mobile application provided.
 
 The objective of this project is to make use of semantic search to provide more enhanced searching experience to the users. This approach will not only improve the well-known social media experience but also provide a music-specific platform for the enthusiasts to enjoy without getting exposed to any unrelated / unwanted content.
 
@@ -74,7 +74,7 @@ From the initiation of our project, we have started building our GitHub reposito
 
 We established a communication plan and made use of several tools such as Discord, Whatsapp, and Github (jump [here](#5-evaluation-of-tools) for more) to ensure constant communication among the team members. We chose a communicator ([Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)). We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. 
 
-Upon receiving the theme of the project on semantic search, we did an exhaustive research on API, Wikidata, and application development (see our [research notes](https://github.com/bounswe/bounswe2024group5/wiki#-resources)). Furthermore, we chose the _**music**_ domain for our application. For this, we determined the software requirements, and held a customer meeting to ask any questions we had on requirements. Then, we prepared user profile scenarios and designed mockups. 
+Upon receiving the concept of the project on semantic search, we did an exhaustive research on API, Wikidata, and application development (jump [here](#76-our-research)). Furthermore, we chose the _**music**_ domain for our application. For this, we determined the software requirements, and held a customer meeting to ask any questions we had on requirements. Then, we prepared user profile scenarios and designed mockups. 
 
 In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. 
 
@@ -96,22 +96,22 @@ Milestone Report | Completed & Delivered | this report
 
 # 3. Our Decision Making Process
 ## 3.1 Domain
-The most prominent decision we had made is our domain. At first, we gathered ideas from each member for approximately a week. Then, later we used our WhatsApp group for creating a multiple-answer poll. Top-voted choices were as follows:
+The most prominent decision we made is our domain. At first, we gathered ideas from each member for approximately a week. Then, later we used our WhatsApp group for creating a multiple-answer poll. Top-voted choices were as follows:
 
 * Nature & Sports (specified on outdoor activities) -  7 votes
 * Music - 5 votes
 * Fictional Characters - 4 votes
 * Conspiracy Theories - 4 votes
 
-Therefore, we concluded moving on with the Nature & Sports. The creator of this domain Idea, Ebrar, mentioned this domain idea shall focus on sports and physical activities such as swimming in a waterfall, lake etc., jogging in the nature or hiking. However, after bringing up this domain idea to Suzan Hoca, she mentioned the possibility of lack of data on this domain in wikidata or other publicly accessible - free ways. So, as a group, we voted on whether continuing with the runner up idea, Music, or choosing another domain. After voting, we finalized our domain as Music. When looking for data on Music in wikidata, several group members checked whether we can gather enough information on this new domain and we concluded that it would be enough. 
+Therefore, we concluded moving on with the Nature & Sports. The creator of this domain idea, Ebrar, mentioned this domain idea shall focus on sports and physical activities such as swimming in a waterfall, lake etc., jogging in the nature or hiking. However, after bringing up this domain idea to Suzan Hoca, she mentioned the possibility of lack of data on this domain in wikidata or other open source resources. Thus, as a group, we voted on whether continuing with the runner up idea, Music, or choosing another domain. After voting, we finalized our domain as Music. When looking for data on Music in wikidata, several group members checked if we can gather enough information on this new domain and we concluded that the data would be sufficient. 
 
 ## 3.2 Meetings & Communication Plan & Issue Management
 
-For the meetings, we try to make one every week mostly in Fridays or Mondays. However, when there are deliverables for us to complete, we decided on making additional meetings potentially on weekends. We make our meetings on Discord. We have an additional channel to the lecture channel for our group to communicate easily. We generally decide meeting date & time using [www.when2meet.com](http://www.when2meet.com/) , it is a tool that enables people to give their spare times and paints that time slot with more intense color. 
+For the meetings, we try to make one every week mostly in Fridays or Mondays. However, when there are deliverables for us to complete, we decided on making additional meetings potentially on weekends. We make our meetings on Discord. We have an additional channel to the lecture channel for our group to communicate easily. We generally decide meeting date & time using [www.when2meet.com](http://www.when2meet.com/), which is a tool that enables people to give their spare times and paints that time slot with more intense color. 
 
-For communication outside of the issues, we generally use our WhatsApp group or our Discord channel’s related components. Our communication generally starts with the assignments or some points and notes from the lecture. Then, we decide a meeting date for finalizing the tasks and task sharing. Until the meeting, all group members shall think of the point and make mockups or samples on the point. In the meetings, our main focus is finalizing the issues and sharing the issues in a proper and participative way for all of the members whether they are able to attend that meeting or not. Finally, our communication ends in the comments of the issues. We usually make a point, want an assistance or make a review in the comments.
+For communication outside of the issues, we generally use our WhatsApp group or our Discord channel’s related components. Our communication generally starts with the assignments or some points and notes from the lecture. Then, we decide on a meeting date for finalizing the tasks and task sharing. Until the meeting, all group members shall give some thinking on the point. In the meetings, our main focus is finalizing the issues and sharing the issues in a proper and participative way for all of the members whether they are able to attend that meeting or not. Finally, our communication ends in the comments of the issues. We usually make a point, want an assistance or make a review in the comments.
 
-For Issue Management, at first we create an issue with our templates, in the last weeks, we focused on providing a brief explanation in our issue descriptions, at first our issues were more monotone and compact. Later, we put more effort into dividing issues into worthy little parts of sub-tasks. We generally have one assignee and one reporter for each issue, but we can add additional reviewers or add multiple assignees for issues needing multiple people such as the duplicate tasks where every member is supposed to make something for themselves. In those, we started to generate a major issue and later add clickable subtasks. As mentioned above, in meetings we try to give everyone an issue and continue the semester in a collaborative way. When someone forgets to go over or review a task, we all feel free to remind them in comments,  WhatsApp, or Discord. We later started adding most of the issues to projects and used the roadmap of projects. This will be addressed below.
+For Issue Management, at first we create an issue with our templates. In the previous weeks, we focused on providing a brief explanation in our issue descriptions, at first our issues were more monotone and compact. Later, we put more effort into dividing issues into worthy little parts of sub-tasks. We generally have one assignee and one reporter for each issue, but we can add additional reviewers or add multiple assignees for issues needing multiple people such as the duplicate tasks where every member is supposed to make something for themselves. In those, we started to generate a major issue and later add clickable subtasks. As mentioned above, in meetings we try to give everyone an issue and continue the semester in a collaborative way. When someone forgets to go over or review a task, we all feel free to remind them in comments, or via WhatsApp, or Discord. We later started adding most of the issues to projects and used the roadmap feature of the projects for project planning and progress tracking (jump [here](#73-project-plan) for more).
 
 ## 3.3 Wiki Documentation
 
@@ -131,11 +131,9 @@ Throughout the first five week of the semester, our team has faced several chall
 
 Another challenge was about the issues waiting in the review. However, there was an easy way to diminish the rate of the problem. We added a deadline for the review and assignees generally asked for review from our WhatsApp group if the reviewer wasn’t able to see the issue.
 
-Lastly, we had a problem in our domain as mentioned above. when every member of the group is asked whether to go with the Music as it was the runner up or find something else, majority chose the Music. We couldn't find that much data about the Nature & Sports (Outdoor Activities) but  there were lots of data about the music and its subcategories available in wikidata.
+Lastly, we had a problem in our domain as mentioned above. When every member of the group is asked whether to go with the Music as it was the runner up or find something else, majority chose the Music. We couldn't find that much data about the Nature & Sports (Outdoor Activities) but  there were lots of data about the music and its subcategories available in wikidata.
 
 ***
-
-
 # 4. Individual Contribution Table
 
 <!--- HINT:
@@ -158,27 +156,26 @@ Team member | Summary of Work done
 
 # 5. Evaluation of Tools
 
-<!--- Evaluation of tools and processes you have used to manage your team project. This is a lessons learned from the project development decisions made so far – how effectively are the tools are being utilized & what changes (if any) are needed as you move forward? -->
-
 ## 5.1 GitHub
 
 We talked about starting to use the GitHub Discussions for some topics. It was after the moment that we chose our domain in WhatsApp when we realized GitHub discussions would be more accessible for the sake of the project. In later assignments, when we need to agree on an idea, we decided using the GitHub actions instead of WhatsApp or Discord.
 
-Several days ago, we encountered with the GitHub Project's Roadmap and its start-end date and iteration part. Now, we started to use start and end date for our issues. However, we thought we may choose using iterations as small parts of projects and milestones. We plan to discuss its use for future issues.
+Several days ago, we were introduced to the GitHub Project's Roadmap and its start-end date and iteration part. Now, we started to use start and end date for our issues. However, we thought we may choose using iterations as small parts of projects and milestones. We plan to discuss its use for future issues.
 
 ## 5.2 Discord
 
-We generally used Discord as our meeting platform. Also, we used it to discuss and share materials about our research, interests etc. For these purposes, we had different parts in Discord for brainstorming and agenda items.
+We generally used Discord as our meeting platform. Also, we used it to discuss and share materials about our research, interests etc. For these purposes, we have various text channels in our server for brainstorming and agenda items.
 
 ## 5.3 WhatApp
 
-WhatsApp was our main platform for informal communications between group members. We usually gave initial thoughts about assignments and issues. We also used it in the purpose of reminding tasks and reviews
+WhatsApp is our main platform for informal communications between group members. We usually give initial thoughts about assignments and issues. We also use it in the purpose of reminding tasks and reviews.
 
 ## 5.4 Figma
+[Figma](https://www.figma.com/) is a collaborative web application for interface design. We used it to create the layouts of the designs for the mockups of our project. It is an advanced tool to design and locate geometric shapes, texts, and images to build our visual interface. 
 
 ## 5.5 when2meet
 
-At first, we were trying to find the proper time for our meeting via WhatsApp polls or writing in the discord chat but later we started using when2meet. It provided us flexibility in choosing time slots and eased the effort for generating a poll for time slots.
+At first, we were trying to find the proper time for our meeting via WhatsApp polls or writing in the discord chat, but later we started using [when2meet](https://www.when2meet.com). It provided us flexibility in choosing time slots and eased the effort for generating a poll for time slots.
 
 ***
 
@@ -202,32 +199,46 @@ Every team member is responsible of creating corresponding issues for the tasks 
 
 ## 7.1 Project Repository
 
-...
+The name of [our repository](https://github.com/bounswe/bounswe2024group5) is “bounswe2024group5”. It includes a README file in which we introduced our project and us, team members, briefly. An issue template, both in the markdown and yaml format, is also present in the repository. The wiki subsection of our repository includes documentations about our semantic browser platform, and more (jump [here](#33-wiki-documentation) for more).
 
 ## 7.2 Requirements
 
 ### 7.2.1 Software Requirement Specification
-The Software Requirement Specifications can be found in the [Requirements Page](...) in detail with its glossary.
+The Software Requirement Specifications of our platform can be found in the [Requirements Page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements) in detail, along with the glossary.
 
 ### 7.2.2 Scenarios
 
-We have seperated them into 5 according to the user types.
-All of them can be seen in their pages:
+We created 5 user scenarios, each handling a distinct user type. All of them can be seen in their pages:
+* [Scenario 1 - Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-1-‐-Feed-Page)
+* [Scenario 2 - Searching](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-2-‐-Searching)
+* [Scenario 3 - Posting](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-3-‐-Posting)
+* [Scenario 4 - Following](https://github.com/bounswe/bounswe2024group5/wiki/Scenario--4-‐-Following)
+* [Scenario 5 - Personal Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-5-‐-Personal-Page)
 
 ### 7.2.3 Mockups
 
+We utilized Figma to design our mockups. 
+
 ## 7.3 Project Plan
 
-...
+We utilize Github's Roadmap feature for project planning and progress tracking. You can observe our project plan [here](https://github.com/orgs/bounswe/projects/52/views/4).
 
 ## 7.4 RAM (Responsibility Assignment Matrix)
 The Responsibility Assignment Matrix can be found in the [RAM Page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) in detail.
 
 ## 7.5 Communication Plan 
 
-...link
+Our communication plan is can be found in our [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan).
 
 ## 7.6 Our Research 
 
-...a small intro and links
+We initially conducted exhaustive research on utilizing Github efficiently. Then, every group member did research on a different topic related to building a semantic search platform. Here is the research notes we gathered:
+
+* [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
+* [Our Favorite Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
+* [Web Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Web-Application-Development)
+* [Mobile Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Application-Development)
+* [API Development](https://github.com/bounswe/bounswe2024group5/wiki/API-Development)
+* [Wikidata, Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group5/wiki/Wikidata,-Linked-Data-and-SPARQL)
+* [Semantic Information Browse and Search Application](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application)
 
