@@ -22,9 +22,8 @@
 - 1.1.1.3 The account shall have a changeable and publicly available profile picture associated with the user.
 - 1.1.1.4 The account shall have a field of users' linked accounts of social media and music providers which are willingly shared, either with the public or with their followers.
 - 1.1.1.5 The account shall have their follower lists that are optionally shared with the public.
-- 1.1.1.6 The account should have a customizable description.
+- 1.1.1.6 The account shall have an associated user profile that shows the post history of the user, and in which users may prefer to present the account details.
 - 1.1.1.7 The account should consist of the data that will help the system to identify and recommend relevant content to them.
-
 </blockquote>
 </details>
 
