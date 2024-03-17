@@ -114,9 +114,9 @@
 </blockquote>
 </details>
 
-<details><summary> 1.3.2.2. Like, comment, etc... </summary><blockquote>
+<details><summary> 1.3.2.2. Like and Comment Requirements</summary><blockquote>
 
-- 1.3.2.2.1 Users can like others' posts.
+- 1.3.2.2.1 Users can like and leave comments on others' posts.
 
 </blockquote>
 </details>
@@ -167,3 +167,6 @@
 
 </blockquote>
 </details>
+
+# Authors
+[Umut](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1), [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Güney](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel), [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
