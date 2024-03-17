@@ -217,7 +217,7 @@ We created 5 user scenarios, each handling a distinct user type. All of them can
 
 ### 7.2.3 Mockups
 
-We utilized Figma to design our mockups. 
+We utilized Figma to design our mockups. You can find our mockups in the related [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Mockups-for-the-project.).
 
 ## 7.3 Project Plan
 
