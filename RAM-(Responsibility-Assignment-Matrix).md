@@ -54,7 +54,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Find appropriate question about requirements | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Gather requirement questions | N | 🟩 C | 🟨 L | 🟩 C | N | N | 🟩 C | N | 🟩 C | 
 | Add weekly contributions | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
-| 1st customer meeting | 🟧 A | 🟧 A | 🟧 A | 🟧 A | N | N | N | 🟧 A | 🟧 A | 
+| 1st customer meeting | 🟧 A | 🟧 A | 🟥 M  | 🟧 A | N | N | N | 🟧 A | 🟧 A | 
 | 5th meeting | 🟧 A | N | 🟥 M | 🟧 A | 🟧 A | N | 🟧 A | N | N | 
 | Create project and first milestone | N | N | N | N | N | N | 🟩 C | N | 🟦 R | 
 | Write first milestone report | N | N | 🟩 C | N | N | N | 🟨 L | N | 🟦 R | 
@@ -66,7 +66,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Create RAM | N | N | N | 🟦 R | N | N | N | N | 🟩 C | 
 | Revision communication plan | N | N | 🟦 R | N | N | N | N | N | 🟩 C | 
 | Revision RAM | N | N | 🟦 R | N | N | N | N | N | 🟩 C | 
-| Provide project plan | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
+| Provide project plan | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Revision for search requirements | N | N | N | N | 🟦 R | N | N | N | 🟩 C | 
 
 
