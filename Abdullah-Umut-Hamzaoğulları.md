@@ -27,19 +27,54 @@ I am Abdullah Umut Hamzaoğulları, a third-year computer engineering & physics 
 <details>
   <summary>Week 1</summary>
 
-  | Task                     | Type      | Time taken | Outcome   | Related issue |
-  | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Attending the first meeting | Meeting      | 35 min      | Finished |     ----      | 
-  | Setting up a personal wiki page | Documentation   | 25 min      | To be improved in the future |     [#28](https://github.com/bounswe/bounswe2024group5/issues/28)     | 
-  | Reporting a github repository that I liked | Documentation | 20 min  | Finished |     [#29](https://github.com/bounswe/bounswe2024group5/issues/29)     | 
+  | Task                                 | Type          | Time taken | Outcome                         | Related issue                                                  |
+  | ------------------------------------ | ------------- | -----------| -------------------------------| -------------------------------------------------------------- |
+  | Attending the first meeting          | Meeting       | 35 min     | Finished                        | ----                                                           | 
+  | Setting up a personal wiki page      | Documentation | 25 min     | To be improved in the future   | [#28](https://github.com/bounswe/bounswe2024group5/issues/28) | 
+  | Reporting a github repository        | Documentation | 20 min     | Finished                        | [#29](https://github.com/bounswe/bounswe2024group5/issues/29) | 
+
 </details>
 
 <details>
   <summary>Week 2</summary>
 
-  | Task                     | Type      | Time taken | Outcome   | Related issue |
-  | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Explain the work you did | Meeting   | 5 min      | ----      |     [#2](https://github.com/bounswe/bounswe2024group5/issues/2)       | 
-  | Explain the work you did | Documentation | 5 min  | ----      |     ----      | 
-  | Explain the work you did | Type      | 5 min      | ----      |     ----      | 
+  | Task                                                   | Type          | Time taken | Outcome   | Related issue                                                  |
+  | ------------------------------------------------------ | ------------- | ---------- | --------- | -------------------------------------------------------------- |
+  | Attending the second meeting                           | Meeting       | 35 min     | Finished  | ----                                                           | 
+  | Discuss changing the format of meeting notes           | Discussion    | 25 min     | Finished  | [#41](https://github.com/bounswe/bounswe2024group5/issues/41) | 
+  | Explore Github Discussions                             | Research      | 20 min     | Finished  | [#55](https://github.com/bounswe/bounswe2024group5/issues/55) | 
+
 </details>
+
+<details>
+  <summary>Week 3</summary>
+
+  | Task                                                   | Type          | Time taken | Outcome   | Related issue                                                  |
+  | ------------------------------------------------------ | ------------- | ---------- | --------- | -------------------------------------------------------------- |
+  | Attending the third meeting                            | Meeting       | 35 min     | Finished  | ----                                                           | 
+  | Update the README file of the repo                     | Documentation | 15 min     | Finished  | [#56](https://github.com/bounswe/bounswe2024group5/issues/56) | 
+  | Do research on API and Take Notes                      | Research      | 60 min     | Finished  | [#61](https://github.com/bounswe/bounswe2024group5/issues/61) | 
+
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+  | Task                                                   | Type          | Time taken | Outcome   | Related issue                                                  |
+  | ------------------------------------------------------ | ------------- | ---------- | --------- | -------------------------------------------------------------- |
+  | Attending the fourth meeting                           | Meeting       | 35 min     | Finished  | ----                                                           | 
+  | Think about a Domain name for the browser              | Discussion    | 30 min     | Finished  | [#70](https://github.com/bounswe/bounswe2024group5/issues/70) | 
+
+</details>
+
+<details>
+  <summary>Week 5</summary>
+
+  | Task                                                   | Type          | Time taken | Outcome   | Related issue                                                  |
+  | ------------------------------------------------------ | ------------- | ---------- | --------- | -------------------------------------------------------------- |
+  | Attending the fifth meeting                            | Meeting       | 35 min     | Finished  | ----                                                           | 
+  | Issue: Add your image to the team members section of readme | Documentation | 10 min | Finished | [#75](https://github.com/bounswe/bounswe2024group5/issues/75) | 
+  | Create the mockups for the website                     | Design        | 90 min     | Finished  | [#98](https://github.com/bounswe/bounswe2024group5/issues/98) | 
+
+</details>
+
