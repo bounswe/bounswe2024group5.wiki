@@ -25,7 +25,7 @@ Adam has always struggled with concentration because his attention span is distu
 - Adam opens a post of his choice
 
 ## Acceptance Criteria
-> Requirement about users being able to log in
+- 1.3.2.1.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
 - 1.2.3.0 Users shall have a feed page that consists of the user's followed users and tags.
 
 ### Author
