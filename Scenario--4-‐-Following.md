@@ -24,19 +24,16 @@ Glenn is a moody teenager who hates social media. But he loves listening to cert
 
 ## Actions
 - Glenn opens the app
-- Glenn registers to the app with his email, username, and password.
+- Glenn registers with the app.
 - Glenn opens the search page
 - Glenn types in his favorite bands' names
 - Glenn opens the profiles of his favorite bands
 - Glenn presses the follow button on the profile page
 
 ## Acceptance Criteria
-> Requirement about users being able to register
-
+- 1.3.2.1.1 The user shall be able to register to the system with the following pieces of information: username, name/surname, e-mail, and password.
 > Requirement about users being able to log in
 
 > Requirement about the existence of a search page
-
 - 1.2.2.2 The system shall allow users to search for other users.
-
 > Requirement about users being able to follow other users
