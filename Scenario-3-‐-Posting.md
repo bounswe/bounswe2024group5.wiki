@@ -33,4 +33,4 @@ Kareem has been a teacher for nearly 15 years, and sometimes he plays with his b
 
 > Requirement about the existence of a profile page
 
-1.2.2.2 Users shall be able to post content of their choice in the context of music domain.
+- 1.2.2.2 Users shall be able to post content of their choice in the context of music domain.
