@@ -31,3 +31,6 @@ Kareem has been a teacher for nearly 15 years, and sometimes he plays with his b
 - 1.3.2.1.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
 > Requirement about the existence of a profile page
 - 1.2.2.2 Users shall be able to post content of their choice in the context of music domain.
+
+### Author
+[Güney Yüksel](https://github.com/bounswe/bounswe2024group5/wiki/G%C3%BCney-Y%C3%BCksel)
