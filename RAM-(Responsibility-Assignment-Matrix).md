@@ -57,7 +57,7 @@ It will be continued accordingly to weekly assignments and milestones
 | 1st customer meeting | 🟧 A | 🟧 A | 🟥 M  | 🟧 A | N | N | N | 🟧 A | 🟧 A | 
 | 5th meeting | 🟧 A | N | 🟥 M | 🟧 A | 🟧 A | N | 🟧 A | N | N | 
 | Create project and first milestone | N | N | N | N | N | N | 🟩 C | N | 🟦 R | 
-| Write first milestone report | N | N | 🟩 C | N | N | N | 🟨 L | N | 🟦 R | 
+| Write first milestone report | N | N | 🟨 L  | N | N | N | 🟩 C | N | 🟦 R | 
 | Update project with respect to past issues | N | N | 🟩 C | 🟩 C | N | N | 🟦 R | N | N | 
 | Add glossary to requirements page | N | N | N | 🟩 C | N | 🟦 R | N | N | N | 
 | Revision posting requirements | N | 🟦 R | 🟩 C | N | N | N | N | N | N | 
