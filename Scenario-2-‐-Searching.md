@@ -32,7 +32,7 @@ While tidying up her place, Jessie caught herself humming a tune that just would
 - 1.3.2.1.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
 - 1.2.2.8 The system shall contain all of the above-written items in a separate search page.
 - 1.2.2.2 The system shall allow users to search for other users.
-> Requirement about profiles including posts
+- 1.1.1.6 The account shall have an associated user profile that shows the post history of the user, and in which users may prefer to present the account details.
 
 ### Author
 [Güney Yüksel](https://github.com/bounswe/bounswe2024group5/wiki/G%C3%BCney-Y%C3%BCksel)
