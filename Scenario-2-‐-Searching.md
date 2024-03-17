@@ -33,7 +33,7 @@ While tidying up her place, Jessie caught herself humming a tune that just would
 
 > Requirement about the existance of the search page
 
-1.2.2.2 The system shall allow users to search for other users.
+- 1.2.2.2 The system shall allow users to search for other users.
 
 > Requirement about profiles including posts
 
