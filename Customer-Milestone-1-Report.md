@@ -1,14 +1,4 @@
-<!--- Your first customer milestone concerns your project infrastructure on GitHub, planning, tracking, project artifacts related to research and requirements. Recall that milestones enable the examination of the work done, the processes & tools chosen, and your judgement regarding the status. Provide links whenever applicable to the actual artifacts. Do not insert the content into your report. Your report should address at least the following: 
-
-1. Executive Summary:
-(a) Summary of project and overall status
-(b) List the status of deliverables
-(c) Decisions and choices you have made and your assessment regarding them. These include, but are not limited to, conventions and choices related to issue management, meetings, and wiki documentation)
-(d) Challenges you have met as a group (if any), and how you have or plan to overcome them
-2. Project plan (Project Libre or GitHub Roadmap. Milestones and known tasks must be defined. Plans will be revised as needed.)
-3. A table that provides a brief and clear summary of work done by each team member. Each member should write their own contributions.
-4. Evaluation of tools and processes you have used to manage your team project. This is a lessons learned from the project development decisions made so far – how effectively are the tools are being utilized & what changes (if any) are needed as you move forward?
--->
+<!--- Comment from the teaching staff: Your first customer milestone concerns your project infrastructure on GitHub, planning, tracking, project artifacts related to research and requirements. Recall that milestones enable the examination of the work done, the processes & tools chosen, and your judgement regarding the status. -->
 
 # Introduction
 This is the first milestone report for our group project, group bounswe2024group5. We are a group of enthusiastic students of CmpE352 Introduction to Software Engineering course, committed to building a semantic information browser on the domain of Music that features posting about music, discovering others' contents, and interacting with other music enthusiasts. Our team members that have contributed to the project:
@@ -40,7 +30,6 @@ This is the first milestone report for our group project, group bounswe2024group
   * [5.3 WhatsApp](#53-whatsapp)
   * [5.4 Figma](#54-figma)
   * [5.5 when2meet](#55-when2meet)
-
 - [6. Organization and Communication](#6-organization-and-communication)
   * [6.1 Team Meetings](#61-team-meetings)
   * [6.2 Customer Meetings](#62-customer-meetings)
@@ -166,7 +155,7 @@ Several days ago, we were introduced to the GitHub Project's Roadmap and its sta
 
 We generally used Discord as our meeting platform. Also, we used it to discuss and share materials about our research, interests etc. For these purposes, we have various text channels in our server for brainstorming and agenda items.
 
-## 5.3 WhatApp
+## 5.3 WhatsApp
 
 WhatsApp is our main platform for informal communications between group members. We usually give initial thoughts about assignments and issues. We also use it in the purpose of reminding tasks and reviews.
 
