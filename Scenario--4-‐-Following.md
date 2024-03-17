@@ -32,8 +32,7 @@ Glenn is a moody teenager who hates social media. But he loves listening to cert
 
 ## Acceptance Criteria
 - 1.3.2.1.1 The user shall be able to register to the system with the following pieces of information: username, name/surname, e-mail, and password.
-> Requirement about users being able to log in
-
+- 1.3.2.1.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
 > Requirement about the existence of a search page
 - 1.2.2.2 The system shall allow users to search for other users.
 - 1.3.1.2 Users shall be able to follow other users.
