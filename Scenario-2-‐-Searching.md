@@ -29,7 +29,7 @@ While tidying up her place, Jessie caught herself humming a tune that just would
 - Jessie opens and scrolls through the posts
 
 ## Acceptance Criteria
-> Requirement about users being able to log in
+- 1.3.2.1.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
 
 > Requirement about the existance of the search page
 
