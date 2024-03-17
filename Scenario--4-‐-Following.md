@@ -37,6 +37,6 @@ Glenn is a moody teenager who hates social media. But he loves listening to cert
 
 > Requirement about the existence of a search page
 
-1.2.2.2 The system shall allow users to search for other users.
+- 1.2.2.2 The system shall allow users to search for other users.
 
 > Requirement about users being able to follow other users
