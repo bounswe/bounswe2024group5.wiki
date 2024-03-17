@@ -103,6 +103,7 @@
 ### 1.3.2. User-to-system Interaction Requirements
 
 <details><summary> 1.3.2.1. Registration and Login Requirements</summary><blockquote>
+
 - 1.3.2.1.1 The user shall be able to register to the system with the following pieces of information: username, name/surname, e-mail, and password.
 - 1.3.2.1.2 The system shall assign usernames that uniquely identify the users, and the users should be able to choose their usernames initially.
 - 1.3.2.1.3 The account shall have passwords whose encrypted versions are securely stored in the system, along with an e-mail associated with the account to prevent easy spam accounts and to also ensure account recovery.
