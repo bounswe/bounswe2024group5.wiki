@@ -17,3 +17,6 @@
 * Can users use only semantic search or both semantic search and basic text search?
 * If the search result is not good enough to show to the user, will similar search options be suggested to the user?
 * Will there be another page where only the posts from followed users are shown?
+
+# Authors
+[Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
