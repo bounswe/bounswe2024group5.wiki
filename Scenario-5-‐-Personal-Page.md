@@ -29,9 +29,8 @@ Melina is a struggling singer with a small but supportive fan base. She is quite
 
 ## Acceptance Criteria
 - 1.3.2.1.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
-> Requirement about the existence of a profile page
-
-> Requirement about the existence of a profile settings page
+- 1.1.1.6 The account shall have an associated user profile that shows the post history of the user, and in which users may prefer to present the account details.
+- 1.1.1.7 The account's profile details will be able to be changed with a profile details page, in which the user can also edit their general account information.
 - 1.1.1.1 The account shall have a unique username associated with the user. The username will be able to be changed once in a while (like 90 days).
 - 1.1.1.2 The account shall have a changeable and publicly available name (and surname) associated with the user.
 - 1.1.1.3 The account shall have a changeable and publicly available profile picture associated with the user.
