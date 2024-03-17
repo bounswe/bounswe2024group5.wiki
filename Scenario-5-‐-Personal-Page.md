@@ -34,6 +34,6 @@ Melina is a struggling singer with a small but supportive fan base. She is quite
 
 > Requirement about the existence of a profile settings page
 
-> Requirement about being able to change username and profile related informations
-
+- 1.1.1.1 The account shall have a unique username associated with the user. The username will be able to be changed once in a while (like 90 days).
+- 1.1.1.2 The account shall have a changeable and publicly available name (and surname) associated with the user.
 - 1.1.1.3 The account shall have a changeable and publicly available profile picture associated with the user.
