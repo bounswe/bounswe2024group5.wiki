@@ -203,7 +203,7 @@ We utilized Figma to design our mockups. You can find our mockups in the related
 
 ## 7.3 Project Plan
 
-We utilize Github's Roadmap feature for project planning and progress tracking. You can observe our project plan [here](https://github.com/orgs/bounswe/projects/52/views/4).
+We utilize Github's Roadmap feature for project planning and progress tracking. Our previous issues are shown with the start and end dates. Our highly tentative plan for the upcoming weeks is also available. You can observe our project plan [here](https://github.com/orgs/bounswe/projects/52/views/4).
 
 ## 7.4 RAM (Responsibility Assignment Matrix)
 The Responsibility Assignment Matrix can be found in the [RAM Page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) in detail.
