@@ -11,3 +11,6 @@
 ## 4. User profile page
 ![user_profile_page](https://github.com/bounswe/bounswe2024group5/assets/43106673/29ab239f-fe76-45b4-9e91-24b136993c60)
 
+## 5. Mobile feed page
+<img width="365" alt="Mobile Mockup" src="https://github.com/bounswe/bounswe2024group5/assets/32364679/489812a3-82fe-42c4-8981-08b397d07415">
+
