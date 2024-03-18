@@ -38,3 +38,13 @@ Hi! I'm Utku. I'm a junior computer engineering student at Bogazici University. 
   | Document favorite GitHub repository | Documentation | 60 min | -- | [#8](https://github.com/bounswe/bounswe2024group5/issues/8) |
 
 </details>
+
+<details>
+  <summary>Week 5</summary>
+
+  | Task                                                   | Type          | Time taken | Outcome   | Related issue                                                  |
+  | ------------------------------------------------------ | ------------- | ---------- | --------- | -------------------------------------------------------------- |
+  | Issue: Add your image to the team members section of readme | Documentation | 10 min | Finished | [#75](https://github.com/bounswe/bounswe2024group5/issues/75) | 
+  | Create the mockups for the website                     | Design        | 120 min     | Finished  | [#98](https://github.com/bounswe/bounswe2024group5/issues/98) | 
+
+</details>
