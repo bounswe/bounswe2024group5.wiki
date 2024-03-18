@@ -39,6 +39,15 @@ Hi! I'm Utku. I'm a junior computer engineering student at Bogazici University. 
 
 </details>
 
+
+<details>
+  <summary>Week 3</summary>
+
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Attending the team meeting. | Meeting | 40 min      | ----      |     ----      | 
+</details>
+
 <details>
   <summary>Week 5</summary>
 
