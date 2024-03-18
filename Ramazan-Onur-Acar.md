@@ -48,3 +48,14 @@ American Football and Flag Football.
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Create project and first milestone | Enhancement   | 30 min      | ----      |      [#83](https://github.com/bounswe/bounswe2024group5/issues/83)      | 
 </details>
+
+<details>
+  <summary>Week 5</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Writing the Customer Milestone 1 Report, with Ebrar | Planning   | 240 min      | ----      |      [#85]
+  | Add Individual Contribution to the table | Enhancement   | 20 min      | ----      | ----
+(https://github.com/bounswe/bounswe2024group5/issues/85)      | 
+</details>
+
