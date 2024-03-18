@@ -32,9 +32,9 @@
 
 <details><summary>1.2.1. Post Requirements</summary><blockquote>
 
-- 1.2.1.1 A post can contain one or more from the followings: an image, a text-body or a video.
+- 1.2.1.1 A post shall contain one or more from the followings: an image, a text-body or a video.
 - 1.2.1.2 Users shall be able to post content of their choice in the context of music domain.
-- 1.2.1.3 In order to post content, user must use one of the provided post templates.
+- 1.2.1.3 In order to post content, user shall use one of the provided post templates.
 - 1.2.1.4 The post templates are designed as follows:
    * 1.2.1.4.1 musical instrument content
    * 1.2.1.4.2 song album content
@@ -75,15 +75,15 @@
 
 - 1.2.3.0 Users shall have a feed page that consists of the user's followed users and tags.
 
-- 1.2.3.1 The feed page should refresh automatically to show the latest posts.
+- 1.2.3.1 The feed page shall refresh automatically to show the latest posts.
 
-- 1.2.3.2 Users should be able to manually refresh the feed page for real-time updates.
+- 1.2.3.2 Users shall be able to manually refresh the feed page for real-time updates.
 
-- 1.2.3.3 The feed page should have a scroll feature to show older posts.
+- 1.2.3.3 The feed page shall have a scroll feature to show older posts.
 
-- 1.2.3.4 The feed page should have the post's functionalities, such as like and share, similar to the post's individual page.
+- 1.2.3.4 The feed page shall have the post's functionalities, such as like and share, similar to the post's individual page.
 
-- 1.2.3.5 The feed page's refresh time should be within an acceptable range.
+- 1.2.3.5 The feed page's refresh time shall be within an acceptable range.
 
 - 1.2.3.6 The feed page's loading time on posts, images, videos, and external links should be within an acceptable range.
 </blockquote>
@@ -109,14 +109,14 @@
 - 1.3.2.1.3 The account shall have passwords whose encrypted versions are securely stored in the system, along with an e-mail associated with the account to prevent easy spam accounts and to also ensure account recovery.
 - 1.3.2.1.4 The system shall allow the user to change their passwords, either through the old password or through account recovery with e-mails.
 - 1.3.2.1.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
-- 1.3.2.1.6 The system should allow for convenient measures of logging in without specifically registering to the site, especially through the music provider accounts, like Spotify, but also the general ones like Google or Meta.
+- 1.3.2.1.6 The system shall allow for convenient measures of logging in without specifically registering to the site, especially through the music provider accounts, like Spotify, but also the general ones like Google or Meta.
 
 </blockquote>
 </details>
 
 <details><summary> 1.3.2.2. Like and Comment Requirements</summary><blockquote>
 
-- 1.3.2.2.1 Users can like and leave comments on others' posts.
+- 1.3.2.2.1 Users shall like and leave comments on others' posts.
 
 </blockquote>
 </details>
@@ -135,7 +135,7 @@
 
 - 2.2.1 The app shall load within 3 seconds when it is first opened.
 - 2.2.2 The backend shall return results to the frontend within 1 seconds.
-- 2.2.3 The server should be up and responsive for the 99.9% of a month.
+- 2.2.3 The server shall be up and responsive for the 99.9% of a month.
 - 2.2.4 The app shall support up to 1000 concurrent users during peak usage periods.
 - 2.2.5 The backend shall be horizontally scalable so that if the number of users go up, it is easy to add more servers.
 - 2.2.6 The search API shall return a quantity of at least 10 entries that are most closely related to the search at a time.
@@ -162,7 +162,7 @@
 
 - 2.5.1 The app shall provide users with privacy controls so that they can choose what information can be seen to whom.
 - 2.5.2 The app shall comply with the data protection laws.
-- 2.5.3 User data shall be encripted when transferring in order to protect it from unauthorized access.
+- 2.5.3 User data shall be encrypted when transferring in order to protect it from unauthorized access.
 - 2.5.4 The backend shall regularly back up user data to prevent data loss in case of system failures.
 
 </blockquote>
