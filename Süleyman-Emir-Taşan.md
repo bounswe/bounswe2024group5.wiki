@@ -60,9 +60,20 @@ I love traveling, especially to historical cities and buildings. I love reading 
 <details>
   <summary>Week 6</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Create [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) | Documentation   | 100 min      |
-  | Revision search requirements | Documentation   | 30 min |
-  | Update previous issues for project | Documentation | 30 min |
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ------ |
+  | Create [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) | Documentation   | 100 min | [#92](https://github.com/bounswe/bounswe2024group5/issues/92) |
+  | Revision search requirements | Documentation   | 30 min | [#93](https://github.com/bounswe/bounswe2024group5/issues/93)|
+  | Construct communication plan table | Documentation | 10 min |  [#95](https://github.com/bounswe/bounswe2024group5/issues/95)|
+  | Add all previous issues to new Project | Planning | 20 min | [#101](https://github.com/bounswe/bounswe2024group5/issues/101)|
+</details>
+
+<details>
+   <summary> Works need to explain </summary>
+
+* **Web Application Development**: During a meeting with our friends, it was discussed that our project also included a web application, and it came to the fore that we needed to learn how to do this, and I wanted to take on this task voluntarily. After taking this task, I researched many sources on the internet and took various notes. These notes explained the basics of WAD and what was required for it. Later, I made these notes more descriptive and created the [Web Application Development](https://github.com/bounswe/bounswe2024group5/wiki/Web-Application-Development) page so that I could share them with my friends.
+
+* **Creating Responsibility Assignment Matrix**: During a recent meeting, the topic of creating RAM, a crucial deliverable for our Project 1 milestone, was brought to the table. Without hesitation, I volunteered to take on the task. However, initially, I found myself grappling with how exactly to structure it. Aware of the importance of clarity and organization, I delved into researching previous student works and consulted various resources on RAM production processes available online. After reviewing about ten examples, I began to form a clearer idea of what the table should entail. I crafted a design that I felt comfortable with and proceeded to create the RAM. Yet, upon reflection, I recognized the potential for improvement in both visual appeal and comprehensibility. Determined to enhance the presentation, I decided to integrate colored squares to aid in visualization and understanding.
+
+
 </details>
