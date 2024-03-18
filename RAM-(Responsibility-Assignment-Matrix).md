@@ -68,6 +68,8 @@ It will be continued accordingly to weekly assignments and milestones
 | Revision RAM | N | N | 🟦 R | N | N | N | N | N | 🟩 C | 
 | Provide project plan | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Revision for search requirements | N | N | N | N | 🟦 R | N | N | N | 🟩 C | 
+| Create the mock-ups | 🟩 C | N | N | 🟦 R | 🟩 C | 🟩 C | N | N | N | 
+| Create wiki page for mock-ups | 🟩 C | N | 🟦 R | N | N | N | N | N | N | 
 
 
 
