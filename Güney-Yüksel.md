@@ -70,7 +70,7 @@ I love movies and games. I also enjoy writing short stories, especially for game
   | Write User Scenarios. | Wiki | 240 min | We have 5 different user scenarios. |[#88](https://github.com/bounswe/bounswe2024group5/issues/88)|
   | Add your photo to the README. | Wiki & Documentation | 1 min | README has my photo. |[#75](https://github.com/bounswe/bounswe2024group5/issues/75)|
   | Write Individual Contributions. | Wiki & Documentation | 20 min | Our milestone report has my individual contributions part. |[#91](https://github.com/bounswe/bounswe2024group5/issues/91)|
-  | Review issues. | Review | 5 min | Necessary issues are reviewed. |[#61](https://github.com/bounswe/bounswe2024group5/issues/61), [#82](https://github.com/bounswe/bounswe2024group5/issues/82)|
+  | Review issues. | Review | 5 min | Necessary issues are reviewed. |[#61](https://github.com/bounswe/bounswe2024group5/issues/61), [#82](https://github.com/bounswe/bounswe2024group5/issues/82), [#98](https://github.com/bounswe/bounswe2024group5/issues/98)|
 </details>
 
 <details>
