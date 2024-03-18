@@ -34,7 +34,7 @@ American Football and Flag Football.
 </details>
 
 <details>
-  <summary>Week 3 - 4</summary>
+  <summary>Week 2 - 3</summary>
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
