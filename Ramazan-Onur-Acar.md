@@ -54,8 +54,7 @@ American Football and Flag Football.
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Writing the Customer Milestone 1 Report, with Ebrar | Planning   | 240 min      | ----      |      [#85]
-  | Add Individual Contribution to the table | Enhancement   | 20 min      | ----      | ----
-(https://github.com/bounswe/bounswe2024group5/issues/85)      | 
+  | Writing the Customer Milestone 1 Report, with Ebrar | Planning   | 240 min      | ----      |      [#85](https://github.com/bounswe/bounswe2024group5/issues/85)
+  | Add Individual Contribution to the table | Enhancement   | 20 min      | ----      | ----     | 
 </details>
 
