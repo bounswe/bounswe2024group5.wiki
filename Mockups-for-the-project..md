@@ -7,3 +7,7 @@
 ## Feed (therefore, posts) page
 
 ![feed_page](https://github.com/bounswe/bounswe2024group5/assets/52336937/24c5a800-6acc-49d8-a67d-d8d60f1a96e3)
+
+## User profile page
+![user_profile_page](https://github.com/bounswe/bounswe2024group5/assets/43106673/29ab239f-fe76-45b4-9e91-24b136993c60)
+
