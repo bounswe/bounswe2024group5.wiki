@@ -231,3 +231,5 @@ We initially conducted exhaustive research on utilizing Github efficiently. Then
 * [Wikidata, Linked Data and SPARQL](https://github.com/bounswe/bounswe2024group5/wiki/Wikidata,-Linked-Data-and-SPARQL)
 * [Semantic Information Browse and Search Application](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application)
 
+# Main Authors
+[Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
