@@ -21,7 +21,9 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 
 # Contributions
 <details>
+
   <summary>Week 1</summary>
+
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Setting up a personal page. | Documentation | 10 min  |  ----      | [#19](https://github.com/bounswe/bounswe2024group5/issues/19)  | 
@@ -29,7 +31,9 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
   | Reporting a github repo I like. | Assignment | 5 min  | ----      |  [#11](https://github.com/bounswe/bounswe2024group5/issues/11)    | 
 </details>
 <details>
+
   <summary>Week 2</summary>
+
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | | Documentation | 10 min  |  ----      | [#19](https://github.com/bounswe/bounswe2024group5/issues/19)  | 
@@ -37,7 +41,9 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
   |  | Assignment | 5 min  | ----      |  [#11](https://github.com/bounswe/bounswe2024group5/issues/11)    | 
 </details>
 <details>
+
   <summary>Week 3</summary>
+
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Setting up a personal page. | Documentation | 10 min  |  ----      | [#19](https://github.com/bounswe/bounswe2024group5/issues/19)  | 
