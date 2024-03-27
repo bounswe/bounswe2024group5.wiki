@@ -57,7 +57,7 @@ UML diagrams: class, use case, sequential
 
 * We have decided to create mockups for remaining scenarios. We will prepare the mobile versions of existing mockups + one more scenario that had not been done yet.
  
-*For the remaining parts of the mockup, we will decide in the next week.
+* For the remaining parts of the mockup, we will decide in the next week.
 
 
 ***
