@@ -6,13 +6,12 @@
 
 ⌛ **Duration**: 50
 
-📝 **Moderator**: [Güney Yüksel]()
+📝 **Moderator**: [Güney Yüksel](https://github.com/bounswe/bounswe2024group5/wiki/G%C3%BCney-Y%C3%BCksel)
 
 📝 **Note taker**: [Abdullah Umut Hamzaoğulları](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
 
 
 
-<!--- Do not forget to update the above link to the moderator's wiki page.-->
 
 ### 🧑🏼‍💻 Participants
 * -[x] Arınç Demir
@@ -27,7 +26,17 @@
 
 ***
 ### 💬 Agenda
-* write the agenda items we gather prior to the meeting.
+* Improve project plan (and other deliverables if necessary) according to feedback
+UML diagrams: class, use case, sequential
+
+* Communication plan revision
+
+* A name for the platform
+
+* Project Plan
+
+* Scenario Mock-Up's
+
 
 ***
 ### 📌 Discussions
