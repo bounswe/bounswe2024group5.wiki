@@ -63,5 +63,5 @@ UML diagrams: class, use case, sequential
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
 | 1 | Use Case Diagram | Arınç, Ramazan. Süleyman, Ebrar   | #issue number |   
-| 2 | Class Diagram | Abdullah Umut, Güney, Deniz, Süleyman   | #issue number |   
+| 2 | Class Diagram | Semih, Güney, Deniz, Süleyman   | #issue number |   
 | 3 | Mockup Improvements | Ebrar, Abdullah Umut   | #issue number |    
