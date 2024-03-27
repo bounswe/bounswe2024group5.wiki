@@ -6,7 +6,11 @@
 
 ⌛ **Duration**: 50
 
-📝 **Moderator**: [Abdullah Umut Hamzaoğulları](https://github.com/bounswe/bounswe2024group5/wiki/link-to-personal-page)
+📝 **Moderator**: [Güney Yüksel]()
+
+📝 **Note taker**: [Abdullah Umut Hamzaoğulları](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
+
+
 
 <!--- Do not forget to update the above link to the moderator's wiki page.-->
 
