@@ -1,6 +1,6 @@
-# **Meeting Notes #[NUMBER]**
+# **Meeting Notes #[6]**
 
-📆 **Date**: dd/mm/2024 hh:mm
+📆 **Date**: 27/03/2024 21:00
 
 📍 **Location**: Discord
 
@@ -30,17 +30,21 @@
 <!--- Outcomes should include our decisions that are not directly related to an issue or an action item. -->
 * write the decision points we made.
 
-For the project name, we have decided to open a poll for ideas till Saturday and on Sunday, we will open a poll to vote for them.
-We will split the writing of the diagram to three to four people and we will do them sequentially.
-For this week, we will start with the “Use Case Diagram”, then following with the “Class Diagram”, then “Sequential Diagram”.
+* For the project name, we have decided to open a poll for ideas till Saturday and on Sunday, we will open a poll to vote for them.
 
-Our team members Arınç, Ramazan, Süleyman assigned to prepare the Use Case Diagram. The deadline is Sunday night, March 5. and the reviewer is Ebrar.
+* We will split the writing of the diagram to three to four people and we will do them sequentially.
 
-For the writing of the Class Diagram. The deadline is April 5, the reviewer is Süleyman.
+* For this week, we will start with the “Use Case Diagram”, then following with the “Class Diagram”, then “Sequential Diagram”.
 
-For consistency, we have decided or a fixed meeting hour using when2meet. The hour that we were most available is Wednesday, 21.00, so for now, we are fixing our meeting schedule with the possibility of exceptions.
+* For the Use Case Diagram, the deadline is Sunday, March 31.
 
-We have decided to create mockups for remaining scenarios. We will prepare the mobile versions of existing mockups + one more scenario that had not been done yet. Ebrar and Umut is assigned. For the remaining parts, we will decide in the next week.
+* For the Class Diagram, the deadline is Friday, April 5.
+
+* For consistency, we have decided or a fixed meeting hour using when2meet. The hour that we were most available is Wednesday, 21.00, so for now, we are fixing our meeting schedule with the possibility of exceptions.
+
+* We have decided to create mockups for remaining scenarios. We will prepare the mobile versions of existing mockups + one more scenario that had not been done yet.
+ 
+*For the remaining parts of the mockup, we will decide in the next week.
 
 
 ***
