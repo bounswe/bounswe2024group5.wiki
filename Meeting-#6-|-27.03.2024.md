@@ -41,7 +41,6 @@ UML diagrams: class, use case, sequential
 ***
 ### 📌 Discussions
 <!--- Outcomes should include our decisions that are not directly related to an issue or an action item. -->
-* write the decision points we made.
 
 * For the project name, we have decided to open a poll for ideas till Saturday and on Sunday, we will open a poll to vote for them.
 
@@ -49,9 +48,7 @@ UML diagrams: class, use case, sequential
 
 * For this week, we will start with the “Use Case Diagram”, then following with the “Class Diagram”, then “Sequential Diagram”.
 
-* For the Use Case Diagram, the deadline is Sunday, March 31.
-
-* For the Class Diagram, the deadline is Friday, April 5.
+* For the Use Case Diagram, the deadline is Sunday, March 31. For the Class Diagram, the deadline is Friday, April 5.
 
 * For consistency, we have decided or a fixed meeting hour using when2meet. The hour that we were most available is Wednesday, 21.00, so for now, we are fixing our meeting schedule with the possibility of exceptions.
 
