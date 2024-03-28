@@ -65,4 +65,4 @@
 | - | ------------------ | -------    | ------ |
 | 1 | Use Case Diagram | Arınç, Ramazan, Süleyman, Ebrar (R)   | #issue number |   
 | 2 | Class Diagram | Semih, Güney, Deniz, Süleyman (R)  | #issue number |   
-| 3 | Mockup Improvements | Ebrar, Abdullah Umut   | #issue number |    
+| 3 | Mockup Improvements | Ebrar, Abdullah Umut   | [#103](https://github.com/bounswe/bounswe2024group5/issues/103) |    
