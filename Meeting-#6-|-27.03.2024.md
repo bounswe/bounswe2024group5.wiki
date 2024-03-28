@@ -1,4 +1,4 @@
-# **Meeting Notes #[6]**
+# **Meeting Notes #6**
 
 📆 **Date**: 27/03/2024 21:00
 
@@ -27,7 +27,8 @@
 ***
 ### 💬 Agenda
 * Improve project plan (and other deliverables if necessary) according to feedback
-UML diagrams: class, use case, sequential
+
+* UML diagrams: class, use case, sequential
 
 * Communication plan revision
 
@@ -62,6 +63,6 @@ UML diagrams: class, use case, sequential
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
-| 1 | Use Case Diagram | Arınç, Ramazan. Süleyman, Ebrar   | #issue number |   
-| 2 | Class Diagram | Semih, Güney, Deniz, Süleyman   | #issue number |   
+| 1 | Use Case Diagram | Arınç, Ramazan, Süleyman, Ebrar (R)   | #issue number |   
+| 2 | Class Diagram | Semih, Güney, Deniz, Süleyman (R)  | #issue number |   
 | 3 | Mockup Improvements | Ebrar, Abdullah Umut   | #issue number |    
