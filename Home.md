@@ -30,7 +30,6 @@ You can discover the details of our project in this wiki, and also get to know u
 * [Meeting #4 | 07.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%234)
 * [Meeting #3 | 03.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%233)
 * [Meeting #2 | 26.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%232)
-* [Meeting #1 | 19.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231)
 
 ## 📜 Resources
 * [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
