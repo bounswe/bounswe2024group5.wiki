@@ -71,6 +71,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Create the mock-ups | 🟩 C | N | N | 🟦 R | 🟩 C | 🟩 C | N | N | N | 
 | Create wiki page for mock-ups | 🟩 C | N | 🟦 R | N | N | N | N | N | N | 
 | Create the mock-ups for mobile | 🟩 C | N | N | 🟦 R | 🟩 C | 🟩 C | N | N | N | 
+| Create the missing mockups for mobile | 🟨 L | N | 🟩 C | N | N | N | 🟦 R | N | N | 
 
 
 
