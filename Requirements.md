@@ -56,17 +56,20 @@
 
 * 1.2.2.3 The system shall allow users to search for music genre.
 
-* 1.2.2.4 The system shall enable users to filter their searches.
-    * 1.2.2.4.1 The system shall allow users to filter results based on vocalist, singing group, name, release date, rating, and popularity.
+* 1.2.2.4 The system shall allow users to search for events like concert.
+    * 1.2.2.4.1 The system shall allow users to use music band, vocalist, name, date, location, and popularity to search an event.
 
-* 1.2.2.5 The system shall retain the previous searches of users who have the necessary permissions.
-    * 1.2.2.5.1 The system shall allow users to delete their previous searches upon request.
+* 1.2.2.5 The system shall enable users to filter their searches.
+    * 1.2.2.5.1 The system shall allow users to filter results based on vocalist, music band, name, release date, rating, and popularity.
 
-* 1.2.2.6 The system shall sort search results based on trends and location.
+* 1.2.2.6 The system shall retain the previous searches of users who have the necessary permissions.
+    * 1.2.2.6.1 The system shall allow users to delete their previous searches upon request.
 
-* 1.2.2.7 The system shall provide search results based on users' favorite songs and previous searches.
+* 1.2.2.7 The system shall sort search results based on trends and location.
 
-* 1.2.2.8 The system shall contain all of the above-written items in a separate search page.
+* 1.2.2.8 The system shall provide search results based on users' favorite songs and previous searches.
+
+* 1.2.2.9 The system shall contain all of the above-written items in a separate search page.
 
 </blockquote>
 </details>
