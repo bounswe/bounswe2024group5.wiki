@@ -63,6 +63,6 @@
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
-| 1 | Use Case Diagram | Arınç, Ramazan, Süleyman, Ebrar (R)   | #issue number |   
+| 1 | Use Case Diagram | Arınç, Ramazan, Süleyman, Ebrar (R)   | [#104](https://github.com/bounswe/bounswe2024group5/issues/104) |   
 | 2 | Class Diagram | Semih, Güney, Deniz, Süleyman (R)  | #issue number |   
 | 3 | Mockup Improvements | Ebrar, Abdullah Umut   | [#103](https://github.com/bounswe/bounswe2024group5/issues/103) |    
