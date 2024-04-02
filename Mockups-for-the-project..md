@@ -17,6 +17,9 @@
 ## 6. Followers Page
 ![Followers Page](https://github.com/bounswe/bounswe2024group5/assets/83813907/cd44bd04-49b9-4231-b9d8-12d5bae9d910)
 
-## 7. Mobile feed page
+## 7. Following Page
+![Following Page](https://github.com/bounswe/bounswe2024group5/assets/83813907/5514a047-ee88-4ad4-a141-2d84f585da2d)
+
+## 8. Mobile feed page
 <img width="365" alt="Mobile Mockup" src="https://github.com/bounswe/bounswe2024group5/assets/32364679/489812a3-82fe-42c4-8981-08b397d07415">
 
