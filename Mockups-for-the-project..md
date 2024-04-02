@@ -1,3 +1,5 @@
+# Web Mockups
+
 ## 1. Registration page
 ![registration_page_mockup](https://github.com/bounswe/bounswe2024group5/assets/52336937/10512570-ae1f-4b4c-beed-e51cc380dd0f)
 
@@ -20,6 +22,25 @@
 ## 7. Following Page
 ![Following Page](https://github.com/bounswe/bounswe2024group5/assets/83813907/5514a047-ee88-4ad4-a141-2d84f585da2d)
 
-## 8. Mobile feed page
-<img width="365" alt="Mobile Mockup" src="https://github.com/bounswe/bounswe2024group5/assets/32364679/489812a3-82fe-42c4-8981-08b397d07415">
+# Mobile Mockups
 
+## 1. Registration page
+![Sign up (1)](https://github.com/bounswe/bounswe2024group5/assets/83813907/5fb6226d-ea20-4ab9-88ab-60ae352ff70f)
+
+## 2. Log in page
+![Sign in (1)](https://github.com/bounswe/bounswe2024group5/assets/83813907/cac24125-ab2f-4048-8dba-cd6b1f6589ca)
+
+## 3. Feed (therefore, posts) page
+![feed (1)](https://github.com/bounswe/bounswe2024group5/assets/83813907/2be82b8d-dca9-48ac-bd31-037208034e3a)
+
+## 4. User profile page
+![Profile (1)](https://github.com/bounswe/bounswe2024group5/assets/83813907/aa2a2dde-197b-419a-a10c-f63db63cdb94)
+
+## 5. My Profile page
+![My Profile (1)](https://github.com/bounswe/bounswe2024group5/assets/83813907/5b4a6a06-ec6e-406a-9662-5f8e6b78248c)
+
+## 6. Followers Page
+![Followers Page](https://github.com/bounswe/bounswe2024group5/assets/83813907/030009b4-c8d8-42d8-96d3-b0f64cd53e8e)
+
+## 7. Following Page
+![Following Page](https://github.com/bounswe/bounswe2024group5/assets/83813907/a2427fd7-a99d-441b-93dd-f988ca0a9ec0)
