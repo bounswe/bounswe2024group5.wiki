@@ -34,6 +34,7 @@
 <details>
   <summary>📝 Meeting Notes</summary>
 
+* [Meeting #7 | 04.04.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%237-%7C-04.04.2024)
 * [Meeting #6 | 27.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%236-%7C-27.03.2024)
 * [Meeting #5 | 15.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-5)
 * [Customer Meeting #1 | 15.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Meeting-%231)
