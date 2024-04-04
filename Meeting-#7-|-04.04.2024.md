@@ -31,7 +31,7 @@
 ***
 ### 📌 Discussions
 <!--- Outcomes should include our decisions that are not directly related to an issue or an action item. -->
-* For API Design, we assigned it to two of our members. We may make changes to that plan if needed.
+* For API Design, we assigned it to two of our members. We set the deadline for this issue as 16/04/2024. We may make changes to that plan if needed.
 * We decided to extend deadlines to this week for past week's issues related to UML diagrams.
 * We had too many questions about diagrams. After our questions are answered, we will revisit this topic in our next meeting.
 * We also extended our deadline for platform [Platform Name Discussion](https://github.com/bounswe/bounswe2024group5/discussions/102). We will discuss it further in our next meeting.
