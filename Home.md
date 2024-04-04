@@ -25,11 +25,11 @@ You can discover the details of our project in this wiki, and also get to know u
 ## 📝 Recent Meeting Notes
 <!--- Keep the most recent five meeting notes here. -->
 
+* [Meeting #7 | 04.04.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%237-%7C-04.04.2024)
 * [Meeting #6 | 27.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%236-%7C-27.03.2024)
 * [Meeting #5 | 15.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-5)
 * [Meeting #4 | 07.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%234)
 * [Meeting #3 | 03.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%233)
-* [Meeting #2 | 26.02.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%232)
 
 ## 📜 Resources
 * [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
