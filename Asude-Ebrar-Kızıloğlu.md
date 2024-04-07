@@ -85,8 +85,26 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 | Crafting the Project Plan for the upcoming weeks | Planning | 20 min | We now have a tentative scheduled plan ahead of us for this project in the [roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) | [#94](https://github.com/bounswe/bounswe2024group5/issues/94) | 
 </details>
 
-<!--- <details>
+<details>
   <summary>Week 6</summary>
+
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Attending the team meeting in 27/03/2024 | Meeting | 50 mins |  | |
+| Adjusting the Project plan according to the feedback we received from the TA. | Planning | 20 mins | We now have the design milestone in our project plan, prior to implementation.
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Add new mockups for the scenarios, and expand the mobile mockups. | Design | 3 hours | We now have various [mockups](https://github.com/bounswe/bounswe2024group5/wiki/Mockups-for-the-project.) for different scenarios, both web and mobile. | [#103](https://github.com/bounswe/bounswe2024group5/issues/103)  | 
+| Study Sequence diagrams and other UML diagrams. | Research |  2 hours | 
+</details>
+
+<!--- <details>
+  <summary>Week 8</summary>
 
 | Task                     | Type      | Time taken | Outcome   | Related issue |
 | ------------------------ | --------- | -------    | --------- | ----------    |
