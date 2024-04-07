@@ -10,8 +10,11 @@ This is the first milestone report for our group project, group bounswe2024group
 * [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 * [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
+*** 
 
-# Table of Content
+<details>
+  <summary>Table of Contents</summary>
+
 - [1. Executive Summary](#1-executive-summary)
   * [1.1 Project Description](#11-project-description)
   * [1.2 Project Status](#12-project-status)
@@ -43,7 +46,7 @@ This is the first milestone report for our group project, group bounswe2024group
   * [7.4 RAM (Responsibility Assignment Matrix)](#74-ram-responsibility-assignment-matrix)
   * [7.5 Communication Plan](#75-communication-plan)
   * [7.6 Our Research](#76-our-research)
-
+</details>
 
 # 1. Executive Summary 
 
