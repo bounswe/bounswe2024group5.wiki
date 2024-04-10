@@ -31,11 +31,10 @@
 <details><summary> 1.1.2. Registration and Login Requirements</summary><blockquote>
 
 - 1.1.2.1 The user shall be able to register to the system with the following pieces of information: username, name/surname, e-mail, and password.
-- 1.1.2.2 The system shall assign usernames that uniquely identify the users, and the users should be able to choose their usernames initially.
-- 1.1.2.3 The account shall have passwords whose encrypted versions are securely stored in the system, along with an e-mail associated with the account to prevent easy spam accounts and to also ensure account recovery.
-- 1.1.2.4 The system shall allow the user to change their passwords, either through the old password or through account recovery with e-mails.
-- 1.1.2.5 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
-- 1.1.2.6 The system shall allow for convenient measures of logging in without specifically registering to the site, especially through the music provider accounts, like Spotify, but also the general ones like Google or Meta.
+- 1.1.2.2 The account shall have passwords whose encrypted versions are securely stored in the system, along with an e-mail associated with the account to prevent easy spam accounts and to also ensure account recovery.
+- 1.1.2.3 The system shall allow the user to change their passwords, either through the old password or through account recovery with e-mails.
+- 1.1.2.4 The system shall allow the user to simply log in with the entrance of username/e-mail and password information.
+- 1.1.2.5 The system shall allow for convenient measures of logging in without specifically registering to the site, especially through the music provider accounts, like Spotify, but also the general ones like Google or Meta.
 
 </blockquote>
 </details>
@@ -49,7 +48,7 @@
 
 <details><summary> 1.1.4. User-to-user Interaction Requirements</summary><blockquote>
 
-- 1.1.4.1 Users shall be able to see other users' profiles which should
+- 1.1.4.1 Users shall be able to see other users' profiles.
 - 1.1.4.2 Users shall be able to follow other users.
 - 1.1.4.3 Users shall be able to block other users to prevent them from seeing their profile and posts.
 - 1.1.4.4 Users shall be able to specify the visibility of their profile and posts by either making it public or private.
