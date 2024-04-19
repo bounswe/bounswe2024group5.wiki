@@ -103,8 +103,25 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 | Study Sequence diagrams and other UML diagrams. | Research |  2 hours | 
 </details>
 
-<!--- <details>
+<details>
   <summary>Week 8</summary>
+Spring Break
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Fixing the Software Requirements according to the feedback. | Planning | 15 min | Our requirements are now more cohesive. | [#107](https://github.com/bounswe/bounswe2024group5/issues/107) | 
+|  Reviewing the use-case diagram and working on it along with other assignees to finalize the diagram. | Planning | 120 mins. | I initially reviewed the diagram and left some comments for the assignees to the related issue. After some updates have been made, I held a meeting with Suleyman to further discuss the changes and finalize the use-case diagram. | [#104](https://github.com/bounswe/bounswe2024group5/issues/104) | 
+| After discussing the name of our platform in a meeting, I initiated a voting for it. | Organization | 5 mins. |  |   [#108](https://github.com/bounswe/bounswe2024group5/issues/108)
+</details>
+
+
+
+<!--- <details>
+  <summary>Week 10</summary>
 
 | Task                     | Type      | Time taken | Outcome   | Related issue |
 | ------------------------ | --------- | -------    | --------- | ----------    |
