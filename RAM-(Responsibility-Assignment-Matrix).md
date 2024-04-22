@@ -75,7 +75,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Create the use case diagram | N | 🟩 C |  🟦 R | N | N | N | 🟩 C | N | 🟩 C |
 | Create the class diagram | N | N |  N | 🟩 C | 🟩 C | N | N | 🟩 C | 🟦 R |
 | Create Sequence Diagrams | 🟩 C | 🟩 C |  🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
-
+| Learn React Native | N | 🟩 C |  N | N | N | N | N | N | N |
 
 
 
