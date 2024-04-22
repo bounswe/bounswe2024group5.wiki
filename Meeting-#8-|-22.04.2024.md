@@ -45,8 +45,8 @@
 * We are expected to deploy the initial implementation (MVP) of the our application.
 * We formed the sub-teams for implementation:
   - Back-end team: Utku, Semih, Suleyman
-  - Front-end team: Deniz, Abdullah Umut, 
-  - Mobile team: Ramazan, Arinc, 
+  - Front-end team: Deniz, Abdullah Umut, Guney
+  - Mobile team: Ramazan, Arinc, Ebrar
 * The teams will gather together to start working ASAP.
 * The mobile and front-end teams can start with the UI implementation.
 * Once the API design is complete (Utku will complete it), then, the front-end and mobile teams can apply it to implementation.
