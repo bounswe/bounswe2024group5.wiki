@@ -63,12 +63,12 @@
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
-| 1 | Update the class diagram according to TA's feedback. | Guney, Semih, Deniz | #issue number |   
-| 2 | Update the use-case diagram according to TA's feedback. | Ramazan, Arinc, Suleyman | #issue number |   
+| 1 | Update the class diagram according to TA's feedback. | Guney, Semih, Deniz | [106](https://github.com/bounswe/bounswe2024group5/issues/106) |   
+| 2 | Update the use-case diagram according to TA's feedback. | Ramazan, Arinc, Suleyman | [104](https://github.com/bounswe/bounswe2024group5/issues/104) |   
 | 3 | Design the sequence diagrams | everyone | #issue number | 
-| 4 | Finalize the API design. | Utku | #issue number |    
+| 4 | Finalize the API design. | Utku, Semih | [122](https://github.com/bounswe/bounswe2024group5/issues/122) |    
 | 5 | Create the second milestone on Github. | Arinc | #issue number |    
-| 6 | Initiate the customer milestone report wiki page. | Ebrar | #issue number |    
+| 6 | Initiate the customer milestone report wiki page. | Ebrar | [118](https://github.com/bounswe/bounswe2024group5/issues/118) |    
 | 7 | Update the RAM. | Suleyman | #issue number |    
 | 8 | Start with UI implementation on mobile. | mobile team | #issue number |    
 | 9 | Start with UI implementation on web. | front-end team | #issue number |    
