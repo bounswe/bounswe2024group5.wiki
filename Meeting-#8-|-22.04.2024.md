@@ -71,3 +71,4 @@
 | 6 | Initiate the customer milestone report wiki page. | Ebrar | #issue number |    
 | 7 | Update the RAM. | Suleyman | #issue number |    
 | 8 | Start with UI implementation on mobile. | mobile team | #issue number |    
+| 9 | Start with UI implementation on web. | front-end team | #issue number |    
