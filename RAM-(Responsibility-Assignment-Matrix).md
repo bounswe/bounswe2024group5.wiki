@@ -73,7 +73,9 @@ It will be continued accordingly to weekly assignments and milestones
 | Create the mock-ups for mobile | 🟩 C | N | N | 🟦 R | 🟩 C | 🟩 C | N | N | N | 
 | Create the missing mockups for mobile | 🟨 L | N | 🟩 C | N | N | N | 🟦 R | N | N | 
 | Create the use case diagram | N | 🟩 C |  🟦 R | N | N | N | 🟩 C | N | 🟩 C |
-| Create the use case diagram | N | N |  N | 🟩 C | 🟩 C | N | N | 🟩 C | 🟦 R |
+| Create the class diagram | N | N |  N | 🟩 C | 🟩 C | N | N | 🟩 C | 🟦 R |
+| Create Sequence Diagrams | 🟩 C | 🟩 C |  🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
+
 
 
 
