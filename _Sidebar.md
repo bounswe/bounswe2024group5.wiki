@@ -33,7 +33,7 @@
 
 <details>
   <summary>📝 Meeting Notes</summary>
-
+* [Meeting #8 | 22.04.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%238-%7C-22.04.2024)
 * [Meeting #7 | 04.04.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%237-%7C-04.04.2024)
 * [Meeting #6 | 27.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%236-%7C-27.03.2024)
 * [Meeting #5 | 15.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-5)
