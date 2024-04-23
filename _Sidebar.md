@@ -8,6 +8,7 @@
 * [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/Mockups-for-the-project.)
+* [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-2-Report)
 
 ### 📖 User Scenarios
 * [Scenario 1 - Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-1-‐-Feed-Page)
