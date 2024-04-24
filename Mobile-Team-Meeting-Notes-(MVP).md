@@ -1,35 +1,43 @@
-# Meeting 1 | 24.04.2024 
+ # **Mobile Team Meeting Note(MVP) #1**
 
-Date:
-Location:
+📆 **Date**: 24/04/2024 23:00
 
-Attendees:
-Agenda: 
+📍 **Location**: Discord
 
-* Initial planning.
-* Determined the tasks and 
-Task distribution.
+⌛ **Duration**: 40 mins
 
-Deadline: 27.04.2024
-Work with back-end for Authentication.
+### 🧑🏼‍💻 Participants
+* -[X] Arınç Demir
+* -[X] A. Ebrar Kızıloğlu
+* -[X] Ramazan Onur Acar
 
+***
+### 💬 Agenda
+* Initial planning of the application
+* Determine the tasks and distribute them.
 
-LOGIN:
-login screen background'ı gradient yerine concert image olacak (portrait), web'teki design'a benzer şekilde
-login screen mockup'a benzer olmalı
+***
+### 📌 Discussions
+#### Login
+* Login screen and background will be the concert image (in portrait), similar to the web design.
+* Login screen should look similar to the mockup.
+* Register screen should include confirm password like the mockup.
+* Register screen should look like the mockup.
+#### Profile Page
+* Profile page should allow us to see our profile.
+* Profile screen should have an edit profile button.
+* Profile screen should show followers, following, status just like the mockup.
+#### Profile Settings
+* Profile settings should look like the mockups (if mockup doesn't exist, check social media platforms)
+#### Extra
+* Might add a navigation layout at the bottom like many social media apps.
 
-REGISTER SCREEN:
-register'a mockup'taki gibi confirm password vs eklenebilir
-register screen mockup'a benzer olmalı
- 
-PROFILE PAGE:
-profile screen'de kendi profilimizi görüntüleme şeklinde ve edit profile butonu ile profile settings screen'e navigate etmeli
-followers, following, status(online, online 5 min ago etc.) eklenebilir
-mobil mockup'ını andıran bir profile sayfası
- 
-PROFILE SETTINGS:
-profil'de profile settings screen eklenebilir
-Settings mockup'ina benzer olmali (mockup yoksa ornek sosyal medyadan bakalim)
- 
-EXTRA:
-feed ve profil arasında geçiş için tab (boş dummy bir feed eklenebilir) 
+***
+### 🎯 Action Items
+<!--- Action items should be assigned to people and there should be corresponding issues created later. -->
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | Do the login and registration page | Ramazan | [#126](https://github.com/bounswe/bounswe2024group5/issues/126) |   
+| 1 | Do the profile page | Ebrar | [#126](https://github.com/bounswe/bounswe2024group5/issues/126) |   
+| 1 | Do the profile settings page | Arınç | [#126](https://github.com/bounswe/bounswe2024group5/issues/126) |   
+
