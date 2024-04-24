@@ -2,20 +2,25 @@
 
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 
-### 🚀 Project
+### 🚀 Important Project Files
+* [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report)
+* [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-2-Report)
+* [UML Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Diagram-‐-Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
+* [RAM | Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+
+<details>
+  <summary>🗃️ All Project Files</summary>
+
 * [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 * [Questions About the Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Questions-About-Requirements)
-* [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report)
-* [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/Mockups-for-the-project.)
-* [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-2-Report)
-
-### 📖 User Scenarios
-* [Scenario 1 - Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-1-‐-Feed-Page)
-* [Scenario 2 - Searching](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-2-‐-Searching)
-* [Scenario 3 - Posting](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-3-‐-Posting)
-* [Scenario 4 - Following](https://github.com/bounswe/bounswe2024group5/wiki/Scenario--4-‐-Following)
-* [Scenario 5 - Personal Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-5-‐-Personal-Page)
+* [User Scenario 1 - Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-1-‐-Feed-Page)
+* [User Scenario 2 - Searching](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-2-‐-Searching)
+* [User Scenario 3 - Posting](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-3-‐-Posting)
+* [User Scenario 4 - Following](https://github.com/bounswe/bounswe2024group5/wiki/Scenario--4-‐-Following)
+* [User Scenario 5 - Personal Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-5-‐-Personal-Page)
+</details>
 
 <details>
   <summary>🧑🏻‍💻 About Us</summary>
