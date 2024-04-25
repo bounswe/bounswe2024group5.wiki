@@ -1,10 +1,10 @@
 # Web Mockups
 
 ## 1. Registration page
-![registration_page_mockup](https://github.com/bounswe/bounswe2024group5/assets/52336937/10512570-ae1f-4b4c-beed-e51cc380dd0f)
+![registration_page_mockup](https://github.com/bounswe/bounswe2024group5/assets/32364679/0dbb5158-62d9-429f-b983-d1557e6981ec)
 
 ## 2. Log in page
-![log_in_page_mockup](https://github.com/bounswe/bounswe2024group5/assets/52336937/38d04fb8-cc6b-4d0c-8f41-22393e36ff95)
+![log_in_page_mockup](https://github.com/bounswe/bounswe2024group5/assets/32364679/2057fa34-d5d1-4836-ac3e-7df9db95a358)
 
 ## 3. Feed (therefore, posts) page
 
@@ -25,10 +25,10 @@
 # Mobile Mockups
 
 ## 1. Registration page
-![Sign up (1)](https://github.com/bounswe/bounswe2024group5/assets/83813907/5fb6226d-ea20-4ab9-88ab-60ae352ff70f)
+![Sign up (1)](https://github.com/bounswe/bounswe2024group5/assets/32364679/2c59017b-17b0-46d6-b74c-0525f8b10d11)
 
 ## 2. Log in page
-![Sign in (1)](https://github.com/bounswe/bounswe2024group5/assets/83813907/cac24125-ab2f-4048-8dba-cd6b1f6589ca)
+![Sign in (1)](https://github.com/bounswe/bounswe2024group5/assets/32364679/ae10eb30-b562-4aaf-b34a-06a994d6a0df)
 
 ## 3. Feed (therefore, posts) page
 ![feed (1)](https://github.com/bounswe/bounswe2024group5/assets/83813907/2be82b8d-dca9-48ac-bd31-037208034e3a)
