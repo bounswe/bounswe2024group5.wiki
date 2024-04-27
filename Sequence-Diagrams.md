@@ -99,3 +99,20 @@ sequenceDiagram
         Profile-->>-User: false
     end
 ```
+
+## Login
+```mermaid
+sequenceDiagram
+    actor User
+    participant API
+    participant Database
+    User->>+API: login(username: String, password: String)
+    API->>+Database: check_credentials(username: String, password: String)
+    alt credentials are valid
+        Database-->>API: true
+        API-->>User: true
+    else
+        Database-->>-API: false
+        API-->>-User: false
+    end
+```
