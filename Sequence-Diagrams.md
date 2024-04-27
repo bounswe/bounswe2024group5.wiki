@@ -32,7 +32,7 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor R as Registered User
-    alt Post
+    alt post
         R->>+ Post: createPost(post)
         Post->>+ Database: create_post(registered_user, post)
         alt insertion is successful
