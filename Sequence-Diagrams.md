@@ -110,9 +110,26 @@ sequenceDiagram
     API->>+Database: check_credentials(username: String, password: String)
     alt credentials are valid
         Database-->>API: true
-        API-->>User: true
+        API-->>User: 1
     else
         Database-->>-API: false
-        API-->>-User: false
+        API-->>-User: 0
+    end
+```
+
+## Register
+```mermaid
+sequenceDiagram
+    actor GuestUser
+    participant API
+    participant Database
+    GuestUser->>+API: register(username: String, password: String)
+    API->>+Database: add_user(username: String, password: String)
+    alt credentials are valid
+        Database-->>API: true
+        API-->>GuestUser: 1
+    else
+        Database-->>-API: false
+        API-->>-GuestUser: 0
     end
 ```
