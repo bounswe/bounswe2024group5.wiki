@@ -26,3 +26,21 @@ sequenceDiagram
         end
     end
 ```
+
+
+## Create Post
+```mermaid
+sequenceDiagram
+    actor R as Registered User
+    alt follow
+        R->>+ Post: createPost(post)
+        Post->>+ Database: create_post(registered_user, post)
+        alt insertion is successful
+            Database-->>Post: success
+            Post-->>R: success
+        else 
+            Database-->>-Post: failure
+            Post-->>-R: failure
+        end
+    end
+```
