@@ -49,16 +49,18 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor R as User
-    alt filterSongs
-        R->>+ SearchEngine: filterSongs(Map<K, V>)
-        SearchEngine->>+ Database: get_appropriate_songs(Map<K, V>)
-        alt searching is successful
-            Database-->>SearchEngine: songsReturnedAsList
-            SearchEngine-->>R: songsReturnedAsList
-        else searching is not successful
-            Database-->>-SearchEngine: noSongFound
-            SearchEngine-->>-R: noSongFound
-        end
+    create participant Filter
+    R->> Filter: initiate(Map<K,V>)
+    destroy Filter
+    Filter-->> R: filter:Filter
+    R->>+ SearchEngine: searchSongs(filter: Filter)
+    SearchEngine->>+ Database: get_appropriate_songs(Map<K, V>)
+    alt searching is successful
+        Database-->>SearchEngine: List<Song>
+        SearchEngine-->>R: List<Song>
+    else searching is not successful
+        Database-->>-SearchEngine: noSongFound
+        SearchEngine-->>-R: noSongFound
     end
 ```
 
@@ -66,16 +68,18 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor R as User
-    alt filterUserProfiles
-        R->>+ SearchEngine: filterUsers(Map<K, V>)
-        SearchEngine->>+ Database: get_appropriate_user_profiles(Map<K, V>)
-        alt searching is successful
-            Database-->>SearchEngine: profilesReturnedAsList
-            SearchEngine-->>R: profilesReturnedAsList
-        else searching is not successful
-            Database-->>-SearchEngine: noProfileFound
-            SearchEngine-->>-R: noProfileFound
-        end
+    create participant Filter
+    R->> Filter: initiate(Map<K,V>)
+    destroy Filter
+    Filter-->> R: filter:Filter
+    R->>+ SearchEngine: searchUsers(filter: Filter)
+    SearchEngine->>+ Database: get_appropriate_user_profiles(Map<K, V>)
+    alt searching is successful
+        Database-->>SearchEngine: List<Profile>
+        SearchEngine-->>R: List<Profile>
+    else searching is not successful
+        Database-->>-SearchEngine: noProfileFound
+        SearchEngine-->>-R: noProfileFound
     end
 ```
 
