@@ -80,6 +80,7 @@ sequenceDiagram
 ```
 
 ## Change Profile Details
+```mermaid
 sequenceDiagram
     actor User
     participant Profile
