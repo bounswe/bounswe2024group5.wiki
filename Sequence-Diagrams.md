@@ -50,8 +50,8 @@ sequenceDiagram
 sequenceDiagram
     actor R as User
     alt filterSongs
-        R->>+ SearchEngine: filterSongs(parameters ...)
-        SearchEngine->>+ Database: get_appropriate_songs(parameters ...)
+        R->>+ SearchEngine: filterSongs(Map<K, V>)
+        SearchEngine->>+ Database: get_appropriate_songs(Map<K, V>)
         alt searching is successful
             Database-->>SearchEngine: songsReturnedAsList
             SearchEngine-->>R: songsReturnedAsList
@@ -67,8 +67,8 @@ sequenceDiagram
 sequenceDiagram
     actor R as User
     alt filterUserProfiles
-        R->>+ SearchEngine: filterUsers(parameters ...)
-        SearchEngine->>+ Database: get_appropriate_user_profiles(parameters ...)
+        R->>+ SearchEngine: filterUsers(Map<K, V>)
+        SearchEngine->>+ Database: get_appropriate_user_profiles(Map<K, V>)
         alt searching is successful
             Database-->>SearchEngine: profilesReturnedAsList
             SearchEngine-->>R: profilesReturnedAsList
