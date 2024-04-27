@@ -78,3 +78,19 @@ sequenceDiagram
         end
     end
 ```
+
+## Change Profile Details
+sequenceDiagram
+    actor User
+    participant Profile
+    participant Database
+    User->>+Profile: setBio(bio: String)
+    Profile->>+Database: update_bio(String)
+    alt update is successful
+        Database-->>Profile: success
+        Profile-->>User: true
+    else
+        Database-->>-Profile: failure
+        Profile-->>-User: false
+    end
+```
