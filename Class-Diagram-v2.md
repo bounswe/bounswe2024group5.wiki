@@ -1,0 +1,132 @@
+```mermaid
+classDiagram
+    class User{
+        -username: String
+        -password: String
+        -profile: Profile
+        -blockedUsers: List~User~
+        -likedPosts: List~Post~
+        +createPost(post: Post)
+        +createComment(comment: Comment)
+        +likePost(post: Post)
+        +unlikePost(post: Post)
+        +getUsername() String
+        +getPasword() String
+        +getProfile() Profile
+        +getBlockedUsers() List~User~
+        +setUsername(username: String)
+        +setPassword(password: String)
+        +blockUser(username: String)
+        +unblockUser(username: String)
+        +followUser(user: User)
+        +unfollowUser(user: User)
+        +updateProfile(parameters: Map~key: String, value: Object~)
+        +logout() : int
+    }
+
+    class UserController{
+        +register(username: String, password: String, email: String) int
+        +login(username: String, password: String) int
+        +logout(username: String) int
+    }
+
+    class Profile{
+        -followingList: List~User~
+        -followerList: List~User~
+        -sharedPosts: List~Post~
+        -bio: String
+        -publicName: String
+        -profilePicture: String
+        -socialPlatforms: List~String~
+        -private: boolean
+        -searchHistory: List~String~
+        +getFollowingList() List~User~
+        +getFollowerList() List~User~
+        +getSharedPosts() List~Post~
+        +getBio() String
+        +getPublicName() String
+        +getProfilePicture() String
+        +getSocialPlatforms() List~String~
+        +getPrivate() boolean
+        +getSearchHistory() List~String~
+        +addFollower(follower: User) boolean
+        +addFollowing(followed: User) boolean
+        +addSharedPost(post: Post) boolean
+        +deleteFollower(follower: User) boolean
+        +deleteFollowing(followed: User) boolean
+        +deleteSharedPost(post: Post) boolean
+        +setBio(bio: String) boolean
+        +setPublicName(publicName: String) boolean
+        +setProfilePicture(picture: String) boolean
+        +addSocialPlatforms(socialPlatform: String) boolean
+        +deleteSocialPlatforms(socialPlatform: String) boolean
+        +setPrivate(isPrivate: boolean) boolean
+        +addSearchHistory(search: String) boolean
+        +deleteSearchHistory(search: String) boolean
+        +clearSearchHistory() boolean
+    }
+
+    class Content{
+        -author: User
+        -creationTimestamp: int
+        -editTimestamp: int
+        -text: String
+        -likeList: List~User~
+        +getAuthor() : User
+        +getCreationTimestamp() int
+        +getEditTimestamp() int
+        +editContent(text: String)
+        +getLikeList() List~User~
+    }
+    
+    class Post{
+        -postID: String
+        -comments: List~Comment~
+        -imageURL: String
+        -videoURL: String
+        -tag: String
+        +getPostID() String
+        +getComments() List~String~
+        +getImage() String
+        +getVideo() String
+        +getTag() String
+    }
+
+    class Comment{
+        -commentID: String
+        -parentPost: Post
+        +getCommentID() String
+        +getParentPost() String
+    }
+
+    class SearchEngine{
+        +searchUsers(user: User, query: String, filter: Filter) List~User~
+        +searchPosts(user: User, query: String, filter: Filter) List~Post~
+        +getFeed(user: User) List~Post~
+    }
+
+    class Filter{
+        -parameters: Map~fieldKey: String, fieldValue: Object~
+        +getParameters() Map~fieldKey: String, fieldValue: Object~
+        +addParameter(key: String, value: Object)
+        +removeParameter(key: String)
+    }
+
+    
+    Post "1" -- "0..*" User : interacts
+    Profile "1" --* "1" User : owns
+
+    Post "1" *-- "0..*" Comment : owns
+
+    User "0..*" -- "0..*" User : interacts
+
+    Content <|-- Post
+    Content <|-- Comment
+
+    Content "*" -- "1" User : owns
+
+    User -- SearchEngine : uses
+    UserController -- User : controls
+    SearchEngine ..> Filter : uses
+
+```
