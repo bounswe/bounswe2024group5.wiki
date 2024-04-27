@@ -125,7 +125,7 @@ sequenceDiagram
     participant Database
     GuestUser->>+API: register(username: String, password: String)
     API->>+Database: add_user(username: String, password: String)
-    alt credentials are valid
+    alt No existing user with same username
         Database-->>API: true
         API-->>GuestUser: 1
     else
