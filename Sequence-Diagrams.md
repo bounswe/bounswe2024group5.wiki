@@ -1,5 +1,5 @@
 
-## Follow-Unfollow User
+## 1. Follow-Unfollow User
 ```mermaid
 sequenceDiagram
     actor R as Registered User
@@ -28,7 +28,7 @@ sequenceDiagram
 ```
 
 
-## Create Post
+## 2. Create Post
 ```mermaid
 sequenceDiagram
     actor R as Registered User
@@ -45,7 +45,7 @@ sequenceDiagram
     end
 ```
 
-## Filter Songs
+## 3. Filter Songs
 ```mermaid
 sequenceDiagram
     actor R as User
@@ -64,7 +64,7 @@ sequenceDiagram
     end
 ```
 
-## Filter User Profiles
+## 4. Filter User Profiles
 ```mermaid
 sequenceDiagram
     actor R as User
@@ -83,7 +83,7 @@ sequenceDiagram
     end
 ```
 
-## Change Profile Details
+## 5. Change Profile Details
 ```mermaid
 sequenceDiagram
     actor User
@@ -100,7 +100,7 @@ sequenceDiagram
     end
 ```
 
-## Login
+## 6. Login
 ```mermaid
 sequenceDiagram
     actor User
@@ -117,7 +117,7 @@ sequenceDiagram
     end
 ```
 
-## Register
+## 7. Register
 ```mermaid
 sequenceDiagram
     actor GuestUser
@@ -133,3 +133,6 @@ sequenceDiagram
         API-->>-GuestUser: 0
     end
 ```
+
+## Authors
+
