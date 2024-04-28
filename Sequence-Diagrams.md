@@ -201,34 +201,29 @@ sequenceDiagram
 
 ## 12. Refresh Page
 ```mermaid
+
 sequenceDiagram
-    participant R as User
-    alt User is Logged In
-        R->>+API: isLoggedIn()
-        API->>+Database: checkLoggedInStatus(user_id)
-        alt User is logged in
-            Database-->>API: true
-            API-->>-R: true
-        else User is not logged in
-            Database-->>API: false
-            API-->>-R: false
-            break
-        end
-    end
-    R->>+Database: get_profile_details(user_id)
-    alt Profile details retrieval is successful
-        Database-->>-R: profile_details
-        FeedPage->>+Database: get_recommended_posts(user_id)
+actor R as User
+    alt Logged in
+        R->> Database: getProfilePicture()
+        Database-->> R: String
+        create participant SwitchToFeed
+        R->> SwitchToFeed: switch to the FeedPage
+        destroy SwitchToFeed
+        SwitchToFeed-->> R: switch:FeedPage
+        R->>+ FeedPage: loadFeed(switch: SwitchToFeed)
+        FeedPage->>+ Database: get_recommended_posts(user_id)
         alt Success
-            Database-->>FeedPage: List
+            Database-->>FeedPage: List<Posts>
+            FeedPage-->>R: listPosts(post_ids, sorting_criteria) 
         else Failure
             Database-->>-FeedPage: <ERR_CODE>
-            FeedPage-->>-R: displayError(ERR_CODE, 'Could not retrieve recommended posts')
+            FeedPage-->>-R: displayError(ERR_CODE, 'Post could not be found')
         end
-    else Failure
-        Database-->>-R: <ERR_CODE>
+    else Not logged in
+        R->>+ LoginPage: Go to login page
+        LoginPage -->>R: switch:LoginPage
     end
-    FeedPage-->>-R: List
 
 ```
 
