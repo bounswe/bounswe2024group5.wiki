@@ -22,8 +22,7 @@ It will be continued accordingly to weekly assignments and milestones
 | 7th meeting | N | 🟧 A | N | 🟥 M | N | 🟧 A | N | 🟧 A | 🟧 A | 
 | 8th meeting | 🟧 A | 🟧 A | 🟥 M | N | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 
 | **TASKS** |  |  |  |  |  |  |  |  |  | 
-| Discuss and suggest issue labels | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
-| Create issue labels | N | N | N | 🟩 C | N | N | N | N | N | 
+| Discuss and create issue labels | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create personal wikipage | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Add sidebar to wiki | N | N | 🟩 C | N | N | N | N | N | N | 
 | Create personal wikipage template | N | N | 🟩 C | N | N | N | N | N | N | 
@@ -34,19 +33,16 @@ It will be continued accordingly to weekly assignments and milestones
 | Explore Github basics | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create issue template | N | N | N | 🟩 C | N | N | N | N | N | 
 | Create meeting notes template | N | N | 🟩 C | N | N | N | N | N | N | 
-| Add weekly contributions | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Find new appropriate labels for issues | N | N | N | 🟩 C | N | N | 🟦 R | N | N | 
 | Add images to favorite repo | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create a issue form template | N | N | N | 🟩 C | N | N | N | 🟦 R | N | 
 | Add topic labels to our repo | N | N | N | N | N | N | 🟦 R | N | 🟩 C | 
 | Add description to our repo | N | N | N | N | N | N | 🟦 R | N | 🟩 C | 
-| Add weekly contributions | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create pages about API, Data Analysis, WAD, MAD | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Add weekly contributions | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Find a domain suggestion | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C |
 | Determine software requirements | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Find appropriate question about requirements | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
-| Gather requirement questions | N | 🟩 C | 🟨 L | 🟩 C | N | N | 🟩 C | N | 🟩 C | 
 | Add weekly contributions | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create project and first milestone | N | N | N | N | N | N | 🟩 C | N | 🟦 R | 
 | Write first milestone report | N | N | 🟨 L  | N | N | N | 🟩 C | N | 🟦 R | 
@@ -57,7 +53,6 @@ It will be continued accordingly to weekly assignments and milestones
 | Create RAM | N | N | N | 🟦 R | N | N | N | N | 🟩 C | 
 | Provide project plan | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create the mock-ups | 🟩 C | N | N | 🟦 R | 🟩 C | 🟩 C | N | N | N | 
-| Create wiki page for mock-ups | 🟩 C | N | 🟦 R | N | N | N | N | N | N | 
 | Create the mock-ups for mobile | 🟩 C | N | N | 🟦 R | 🟩 C | 🟩 C | N | N | N | 
 | Create the missing mockups for mobile | 🟨 L | N | 🟩 C | N | N | N | 🟦 R | N | N | 
 | Create the use case diagram | N | 🟩 C |  🟦 R | N | N | N | 🟩 C | N | 🟩 C |
