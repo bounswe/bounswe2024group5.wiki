@@ -38,6 +38,6 @@
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
 | 1 | Do the login and registration page | Ramazan | [#126](https://github.com/bounswe/bounswe2024group5/issues/126) |   
-| 1 | Do the profile page | Ebrar | [#126](https://github.com/bounswe/bounswe2024group5/issues/126) |   
+| 1 | Do the profile page | Ebrar | [#126](https://github.com/bounswe/bounswe2024group5/issues/126), [#136](https://github.com/bounswe/bounswe2024group5/issues/136) |   
 | 1 | Do the profile settings page | Arınç | [#126](https://github.com/bounswe/bounswe2024group5/issues/126) |   
 
