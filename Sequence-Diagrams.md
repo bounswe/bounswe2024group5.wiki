@@ -169,5 +169,20 @@ sequenceDiagram
     end
 ```
 
+## 10. Comment to a Post
+```mermaid
+sequenceDiagram
+    actor R as User
+    R->>+FeedPage: commentToAPost(post_id, comment)
+    FeedPage->>+ Database: addComment(user_id, post_id, comment)
+    alt Success
+        Database-->>FeedPage: <Comment added to Post>
+        FeedPage-->>R: updateComments(post_id, user_id, comment) 
+    else Failure
+        Database-->>-FeedPage: <ERR_CODE>
+        FeedPage-->>-R: displayError(ERR_CODE, 'Comment could not be added')
+    end
+```
+
 ## Authors
 [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan), [Utku](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
