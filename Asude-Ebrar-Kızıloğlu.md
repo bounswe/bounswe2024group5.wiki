@@ -118,10 +118,30 @@ Spring Break
 | After discussing the name of our platform in a meeting, I initiated a voting for it. | Organization | 5 mins. |  |   [#108](https://github.com/bounswe/bounswe2024group5/issues/108)
 </details>
 
+<details>
+  <summary>Week 10</summary>
 
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+|  Moderating the meeting on April 22. | Meeting | 45 min      | We discussed the customer milestone 2, finalized the design diagrams, initiated the MVP and distributed the sub teams (mobile, front-end and back-end). I took the [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%238-%7C-22.04.2024). |     ----      | 
+|  I initiated the Customer Milestone 2 Report. | Documentation | 30 mins. | The report [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-2-Report) is created.| [#118](https://github.com/bounswe/bounswe2024group5/issues/118)  | 
+|  I determined the titles for the sequence diagrams and distributed them among the team members.| Planning & Design | 20 mins. | Everyone will implement the sequence diagram they are assigned to. | [#110](https://github.com/bounswe/bounswe2024group5/issues/110) & [#111](https://github.com/bounswe/bounswe2024group5/issues/111) | 
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Attending the mobile team meeting on April 24th. | Meeting | 40 min      | We initiated the mobile for MVP. I was assigned to implement the personal profile page. |     ----      | 
+| Implement the Load feed page sequence diagram. | Design | 20 mins. | The diagram is available on [wiki](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams#8-load-feed-page). | [#112](https://github.com/bounswe/bounswe2024group5/issues/112)  | 
+| Implement two interact-with-post sequence diagrams. | Design | 30 mins. | The liked-a-post [diagram](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams#9-like-a-post) and comment-to-a-post [diagram](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams#10-comment-to-a-post) are available on wiki. | [#113](https://github.com/bounswe/bounswe2024group5/issues/113)  | 
+| Learn about mobile development and React Native. | Learning |  |  | [#119](https://github.com/bounswe/bounswe2024group5/issues/119) | 
+| Implement the mobile personal profile page for MVP. | Mobile Implementation | 90 mins. | The first draft of the page is available on branch [136-mobile-profile-page](https://github.com/bounswe/bounswe2024group5/tree/136-mobile-profile-page) | [#136](https://github.com/bounswe/bounswe2024group5/issues/136)  | 
+</details>
 
 <!--- <details>
-  <summary>Week 10</summary>
+  <summary>Week 12</summary>
 
 | Task                     | Type      | Time taken | Outcome   | Related issue |
 | ------------------------ | --------- | -------    | --------- | ----------    |
@@ -137,4 +157,5 @@ Spring Break
 * **Doing research on developing a semantic browse and search application**: Upon learning that our project would be on semantic search platform, I did an exhaustive research on the topic. I have explored several articles and tutorials on semantic browsing and gathered my notes on a [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application), for my teammates' benefit. Although, it took plenty of my time, researching on semantic search was an educational an fun journey. [ [#62](https://github.com/bounswe/bounswe2024group5/issues/62) ]
 * **Writing the Customer Milestone 1 Report**: For our first customer milestone, I took the lead on writing the milestone report, along with Ramazan. This was the most challenging task I have undertook so far in the scope of this project. I investigated previous years' repositories to figure out what kind of content we are expected to provide. I took notes from the document provided from the teaching staff, and I outlined the table of content of the report. Then, I initiated the [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report) and determined the subtasks. We divided the sections of the report equally with Ramazan. I wrote the project description & project status, and the organization and communication sections. I also provided a table for the status of the deliverables, as well as the table for the individual contributions. Additionally, I filled the deliverables section of the project by providing brief introductions for each deliverable and adding the related URIs. Moreover, as we discussed wth the team, I took initiative on preparing the [roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github for our project planning. I observed my teammates adding their issues to the project, and I sorted them accordingly, to obtain a nice time-flow in our project planning view. [ [#85](https://github.com/bounswe/bounswe2024group5/issues/85), [#91](https://github.com/bounswe/bounswe2024group5/issues/91), [#94](https://github.com/bounswe/bounswe2024group5/issues/94) ]
 * **Designing the Use-case UML Diagram**: Will be elaborated on... [[#104](https://github.com/bounswe/bounswe2024group5/issues/104)]
+* **Implementing the Mobile MVP**: Will be elaborated on...  [[#126](https://github.com/bounswe/bounswe2024group5/issues/126), [#136](https://github.com/bounswe/bounswe2024group5/issues/136)]
 </details>
