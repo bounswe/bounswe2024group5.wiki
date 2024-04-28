@@ -199,5 +199,39 @@ sequenceDiagram
     end
 ```
 
+## 12. Refresh Page
+```mermaid
+sequenceDiagram
+    participant R as User
+    alt User is Logged In
+        R->>+API: isLoggedIn()
+        API->>+Database: checkLoggedInStatus(user_id)
+        alt User is logged in
+            Database-->>API: true
+            API-->>-R: true
+        else User is not logged in
+            Database-->>API: false
+            API-->>-R: false
+            break
+        end
+    end
+    R->>+Database: get_profile_details(user_id)
+    alt Profile details retrieval is successful
+        Database-->>-R: profile_details
+        FeedPage->>+Database: get_recommended_posts(user_id)
+        alt Success
+            Database-->>FeedPage: List
+        else Failure
+            Database-->>-FeedPage: <ERR_CODE>
+            FeedPage-->>-R: displayError(ERR_CODE, 'Could not retrieve recommended posts')
+        end
+    else Failure
+        Database-->>-R: <ERR_CODE>
+    end
+    FeedPage-->>-R: List
+
+```
+
+
 ## Authors
-[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan), [Utku](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik), [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan), [Utku](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik), [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Abdullah Umut](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
