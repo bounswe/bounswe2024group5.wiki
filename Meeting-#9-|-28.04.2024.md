@@ -40,6 +40,6 @@
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
 | 1 | Open front end implementation issue for login and registration page. | Guney, Abdullah, Deniz | [144](https://github.com/bounswe/bounswe2024group5/issues/144) |   
-| 2 | Dockerize front end and integrate in with the rest of the containers. | Deniz | #issue 
+| 2 | Dockerize front end and integrate in with the rest of the containers. | Deniz, Güney, Abdullah | [145](https://github.com/bounswe/bounswe2024group5/issues/145) |    
 | 3 | Front end team will make a meeting. | Güney, Abdullah, Deniz | #issue number | 
 | 4 | Refactor and enhance backend end point implementations. | Utku, Süleyman | #issue     
