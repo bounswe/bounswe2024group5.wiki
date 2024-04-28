@@ -134,5 +134,24 @@ sequenceDiagram
     end
 ```
 
+## 8. Load Feed Page
+```mermaid
+sequenceDiagram
+    actor R as User
+    create participant SwitchToFeed
+    R->> SwitchToFeed: switch to the FeedPage
+    destroy SwitchToFeed
+    SwitchToFeed-->> R: switch:FeedPage
+    R->>+ FeedPage: loadFeed(switch: SwitchToFeed)
+    FeedPage->>+ Database: get_recommended_posts(Map<K, V>)
+    alt feed is successfully loaded
+        Database-->>FeedPage: List<Posts>
+        FeedPage-->>R: List<Posts>
+    else feed could not be loaded
+        Database-->>-FeedPage: noPostFound
+        FeedPage-->>-R: noPostFound
+    end
+```
+
 ## Authors
 
