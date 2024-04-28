@@ -65,7 +65,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Implement basics of back-end | N | N | N | N | N | 🟨 L | N | 🟩 C | 🟩 C |
 | Implement basics of front-end | 🟩 C | N | N | 🟩 C | 🟨 L | N | N | N | N |
 | Design the database tables | N | N | N | N | N | N | N | 🟩 C | 🟦 R |
-
+| Revise the project plan | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 
 
 
