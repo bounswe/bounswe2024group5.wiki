@@ -60,6 +60,8 @@ To sum up, we build a music-specific semantic information browser, on both web a
 Since the submission of the previous milestone, we made progress on our project on several different points. We initially worked on the design diagrams. Upon learning and doing research on UML diagrams, we distributed the [class](#151-class-diagram) and [use-case](#152-use-case-diagram) diagrams among the team members. Corresponding assignees of the diagrams worked together to create them. We also asked for feedback from the TA and improved our design accordingly. Then, we distributed the [sequence diagrams](#153-sequence-diagrams) among us. Every team member worked on one or more such diagrams. 
 
 Next, we determined the name of our music-specific platform via [voting](https://github.com/bounswe/bounswe2024group5/discussions/102). Then, we splitted the back-end, front-end, and mobile teams and pursued the implementation of MVP accordingly. 
+
+At this moment, the login and registration functionalities of our platform is ready for use. ..........
  
 In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Jump [here](#19-our-team-management-process) for more on our team management process. 
 
