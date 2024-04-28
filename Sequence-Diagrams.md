@@ -232,6 +232,43 @@ sequenceDiagram
 
 ```
 
+## 13. Filter Posts
+```mermaid
+sequenceDiagram
+    actor R as User
+    create participant Filter
+    R->> Filter: initiate(Map<K,V>)
+    destroy Filter
+    Filter-->> R: filter:Filter
+    R->>+ SearchEngine: searchPosts(filter: Filter)
+    SearchEngine->>+ Database: get_appropriate_Posts(Map<K, V>)
+    alt searching is successful
+        Database-->>SearchEngine: List<Post>
+        SearchEngine-->>R: List<Post>
+    else searching is not successful
+        Database-->>-SearchEngine: noPostFound
+        SearchEngine-->>-R: noPostFound
+    end
+```
+
+## 14. Filter Events
+```mermaid
+sequenceDiagram
+    actor R as User
+    create participant Filter
+    R->> Filter: initiate(Map<K,V>)
+    destroy Filter
+    Filter-->> R: filter:Filter
+    R->>+ SearchEngine: searchEvents(filter: Filter)
+    SearchEngine->>+ Database: get_appropriate_Events(Map<K, V>)
+    alt searching is successful
+        Database-->>SearchEngine: List<Event>
+        SearchEngine-->>R: List<Event>
+    else searching is not successful
+        Database-->>-SearchEngine: noEventFound
+        SearchEngine-->>-R: noEventFound
+    end
+```
 
 ## Authors
-[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan), [Utku](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik), [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Abdullah Umut](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
+[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan), [Utku](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik), [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Abdullah Umut](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1), [Güney](https://github.com/bounswe/bounswe2024group5/wiki/G%C3%BCney-Y%C3%BCksel)
