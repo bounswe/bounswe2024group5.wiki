@@ -191,11 +191,11 @@ sequenceDiagram
     R->>+ API: getSearchHistory(username: string)
     API ->>+ Database: getSearchHistory(username: string)
     alt search history found
-        Database-->>- API: search_history: string
-        API -->- R : search_history: string
+        Database-->> API: search_history: string
+        API --> R : search_history: string
     else 
-        Database-->> API: failure
-        API-->> R: failure
+        Database-->>- API: failure
+        API-->>- R: failure
     end
 ```
 
