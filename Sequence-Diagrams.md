@@ -143,13 +143,29 @@ sequenceDiagram
     destroy SwitchToFeed
     SwitchToFeed-->> R: switch:FeedPage
     R->>+ FeedPage: loadFeed(switch: SwitchToFeed)
-    FeedPage->>+ Database: get_recommended_posts(Map<K, V>)
-    alt feed is successfully loaded
+    FeedPage->>+ Database: get_recommended_posts(user_id)
+        alt Success
         Database-->>FeedPage: List<Posts>
-        FeedPage-->>R: List<Posts>
-    else feed could not be loaded
-        Database-->>-FeedPage: noPostFound
-        FeedPage-->>-R: noPostFound
+        FeedPage-->>R: listPosts(post_ids, sorting_criteria) 
+    else Failure
+        Database-->>-FeedPage: <ERR_CODE>
+        FeedPage-->>-R: displayError(ERR_CODE, 'Post could not be found')
+    end
+```
+
+## 9. Like a Post
+```mermaid
+sequenceDiagram
+    actor R as User
+
+    R->>+FeedPage: likePost(post_id)
+    FeedPage->>+ Database: likePost(user_id, post_id)
+    alt Success
+        Database-->>FeedPage: <Liked the Post>
+        FeedPage-->>R: updateLikes(post_id, updated_likes) 
+    else Failure
+        Database-->>-FeedPage: <ERR_CODE>
+        FeedPage-->>-R: displayError(ERR_CODE, 'Post could not be liked')
     end
 ```
 
