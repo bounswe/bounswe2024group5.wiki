@@ -34,6 +34,8 @@ You can discover the details of our project in this wiki, and also get to know u
 * [Meeting #5 | 15.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-5)
 * [Meeting #4 | 07.03.2024 ](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%234)
 
+* [Mobile Team Meeting Notes](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP))
+
 ## 📜 Resources
 * [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
 * [Our Favorite Repos](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos)
