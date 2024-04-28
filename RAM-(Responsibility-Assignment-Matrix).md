@@ -35,7 +35,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Create meeting notes template | N | N | 🟩 C | N | N | N | N | N | N | 
 | Find new appropriate labels for issues | N | N | N | 🟩 C | N | N | 🟦 R | N | N | 
 | Add images to favorite repo | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
-| Create a issue form template | N | N | N | 🟩 C | N | N | N | 🟦 R | N | 
+| Create an issue form template | N | N | N | 🟩 C | N | N | N | 🟦 R | N | 
 | Add topic labels to our repo | N | N | N | N | N | N | 🟦 R | N | 🟩 C | 
 | Add description to our repo | N | N | N | N | N | N | 🟦 R | N | 🟩 C | 
 | Create pages about API, Data Analysis, WAD, MAD | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
@@ -52,21 +52,19 @@ It will be continued accordingly to weekly assignments and milestones
 | Write individual contributions | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create RAM | N | N | N | 🟦 R | N | N | N | N | 🟩 C | 
 | Provide project plan | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
-| Create the mock-ups | 🟩 C | N | N | 🟦 R | 🟩 C | 🟩 C | N | N | N | 
-| Create the mock-ups for mobile | 🟩 C | N | N | 🟦 R | 🟩 C | 🟩 C | N | N | N | 
+| Create the mock-ups for web and mobile | 🟩 C | N | N | 🟦 R | 🟩 C | 🟩 C | N | N | N | 
 | Create the missing mockups for mobile | 🟨 L | N | 🟩 C | N | N | N | 🟦 R | N | N | 
-| Create the use case diagram | N | 🟩 C |  🟦 R | N | N | N | 🟩 C | N | 🟩 C |
-| Create the class diagram | N | N |  N | 🟩 C | 🟩 C | N | N | 🟩 C | 🟦 R |
-| Create Sequence Diagrams | 🟩 C | 🟩 C |  🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
+| Create the Use-Case diagram | N | 🟩 C |  🟦 R | N | N | N | 🟩 C | N | 🟩 C |
+| Create the Class diagram | N | N |  N | 🟩 C | 🟩 C | N | N | 🟩 C | 🟦 R |
+| Create the Sequence Diagrams | 🟩 C | 🟩 C |  🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
 | Find platform name ideas | 🟩 C | 🟩 C |  🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C |
 | Format the mobile meeting notes | N | 🟩 C |  N | N | N | N | N | N | N |
-| Implement MVP for Mobile | N | 🟩 C | 🟩 C | N | N | N | 🟨 L | N | N |
 | Dockerize the application | N | N | N | N | 🟦 R | 🟩 C | N | N | N |
 | Design APIs | N | N | N | N | N | 🟩 C | N | 🟩 C | 🟦 R |
+| Implement basics of Mobile | N | 🟩 C | 🟩 C | N | N | N | 🟨 L | N | N |
 | Implement basics of back-end | N | N | N | N | N | 🟨 L | N | 🟩 C | 🟩 C |
 | Implement basics of front-end | 🟩 C | N | N | 🟩 C | 🟨 L | N | N | N | N |
 | Design the database tables | N | N | N | N | N | N | N | 🟩 C | 🟦 R |
-
 
 
 
