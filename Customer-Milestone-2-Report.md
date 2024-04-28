@@ -25,7 +25,7 @@ This is the second milestone report for our group project, group bounswe2024grou
       * [1.5.2 Use-Case Diagram](#152-use-case-diagram)
       * [1.5.3 Sequence Diagrams](#153-sequence-diagrams)
   * [1.6 Updated Project Plan](#16-updated-project-plan)
-  * [1.7 Meeting Notes Specific to ... ](#17-meeting-notes-specific-to)
+  * [1.7 Implementation Specific Meeting Notes](#17-implementation-specific-meeting-notes)
   * [1.8 Lessons We Learned](#18-lessons-we-learned)
   * [1.9 Our Team Management Process](#19-our-team-management-process)
   * [1.10 Challenges We Addressed](#110-challenges-we-addressed)
@@ -43,30 +43,25 @@ This is the second milestone report for our group project, group bounswe2024grou
   * [3.1 Our Research](#31-our-research)
 </details>
 
-
 # 1. Executive Summary 
 
 ## 1.1 Project Summary
-<!---
-Our project is to build a music-specific semantic information browser (SIB). Our app allows users to semantically search for information. Users will share their posts related to music and search for others' content. We utilize the Wikidata API to support our semantic browsing. There will be a web and a mobile application provided.
+<!--- Most of the info below is direct copy-paste from the previous report. A serious revise and enhancement is needed. -->
+Our project is a music-specific semantic information browser. Our platform, **_Melodify_**, allows users to share their posts related to music and semantically search for others' content. We utilize the Wikidata API to support our semantic browsing.
 
-The objective of this project is to make use of semantic search to provide more enhanced searching experience to the users. This approach will not only improve the well-known social media experience but also provide a music-specific platform for the enthusiasts to enjoy without getting exposed to any unrelated / unwanted content.
+The objective is to utilize semantic search to provide more enhanced search experience to the users in the domain of music. Such approach does not only improve the well-known social media experience but also provides a music-specific platform for the enthusiasts to enjoy without getting exposed to any unrelated / unwanted content.
 
-Our platform requires users to register, initiate a user profile, and post using one of the various post templates given. Users can choose to post about a concert they attended, a musical instrument they are playing, or their favorite song. Through the usage of predetermined tags, users can enrich their posts, and also look for similar content under a tag they like. Such tags are provided for music-related topics, such as genres, albums, popular bands and more. 
+Users can register to Melo**_Melodify_**ify, set up a profile, and post using one of the various post templates given. Users can choose to post about a concert they attended, a musical instrument they are playing, or their favorite song. Through the usage of predetermined tags, users can enrich their posts, and also look for similar content under a tag they like. Such tags are provided for music-related topics, such as genres, albums, popular bands and more. 
 
-To sum up, we will be building a music-specific semantic information browser, on both web and mobile, for music enthusiasts to get socialize and share their music taste. 
--->
+To sum up, we build a music-specific semantic information browser, on both web and mobile, for music enthusiasts to get socialize and share their music taste. 
+
 
 ## 1.2 Project Status
-<!---
-From the initiation of our project, we have started building our GitHub repository for constant progress and enhancement. We established various wikipages for documentation purposes. Such pages include but not limited to team members' personal pages, meeting notes, and research notes. Moreover, we have utilized the issues, discussions, and projects features of Github, to achieve more productive and organized teamwork by keeping track of our development. 
+Since the submission of the previous milestone, we made progress on our project on several different points. We initially worked on the design diagrams. Upon learning and doing research on UML diagrams, we distributed the [class](#151-class-diagram) and [use-case](#152-use-case-diagram) diagrams among the team members. Corresponding assignees of the diagrams worked together to create them. We also asked for feedback from the TA and improved our design accordingly. Then, we distributed the [sequence diagrams](#153-sequence-diagrams) among us. Every team member worked on one or more such diagrams. 
 
-We established a communication plan and made use of several tools such as Discord, Whatsapp, and Github (jump [here](#5-evaluation-of-tools) for more) to ensure constant communication among the team members. We chose a communicator ([Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)). We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. 
-
-Upon receiving the concept of the project on semantic search, we did an exhaustive research on API, Wikidata, and application development (jump [here](#76-our-research)). Furthermore, we chose the _**music**_ domain for our application. For this, we determined the software requirements, and held a customer meeting to ask any questions we had on requirements. Then, we prepared user profile scenarios and designed mockups. 
-
-In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. 
--->
+Next, we determined the name of our music-specific platform via [voting](https://github.com/bounswe/bounswe2024group5/discussions/102). Then, we splitted the back-end, front-end, and mobile teams and pursued the implementation of MVP accordingly. 
+ 
+In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Jump [here](#19-our-team-management-process) for more on our team management process. 
 
 ## 1.3 Our Code
 
@@ -75,21 +70,42 @@ In terms of organization, we fill a responsibility assignment matrix for individ
 ## 1.5 Design Diagrams
 
 ### 1.5.1 Class Diagram
+The class diagram is available in the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/UML-Diagram-%E2%80%90-Class-Diagram). [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), and [Güney](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel) worked on it. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/106). 
 ### 1.5.2 Use-Case Diagram
+The use-case diagram is available in the [wiki page] add link!! [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), and [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) worked on it. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) reviewed it and made contribution for improvement. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/104). 
 ### 1.5.3 Sequence Diagrams
+The sequence diagrams are available in the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams). Everyone worked on one or more sequence diagrams. See the [issue disussion](https://github.com/bounswe/bounswe2024group5/issues/111). 
 
 ## 1.6 Updated Project Plan
+We utilize Github's Roadmap feature for project planning and progress tracking. We revised our project plan, as well as the tentative future plan. You can observe our project plan [here](https://github.com/orgs/bounswe/projects/52/views/4).
 
-## 1.7 Meeting Notes Specific to
+## 1.7 Implementation Specific Meeting Notes
+After splitting to back-end, front-end, and mobile teams, we held meetings to discuss the details of the implementation. We gathered the meeting notes in wiki. 
+* Back-end Team meeting notes can be viewed [here]().
+* Front-end Team meeting notes can be viewed [here]().
+* Mobile Team meeting notes can be viewed [here](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP)).
 
 ## 1.8 Lessons We Learned
+Some topics we can discuss here: 
+- docker related
+- implementation specific (react etc)
 
 ## 1.9 Our Team Management Process
+We kept constant communication among the team via WhatsApp and Discord. We held regular weekly team meetings according to the [communication plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan) we established. 
+After forming the sub-teams for implementation, we also held smaller team meetings for mobile, back-end and front-end separately. 
+Whenever we needed to have a discussion between the teams, if it is not something we can handle with immediate communication through messaging, we organized additional meeting. 
+
+Also, we made use of a Responsibility Assignment Matrix that can be viewed from the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)). Thanks to RAM, we kept track of individual progress as well.
 
 ## 1.10 Challenges We Addressed
 
 *** 
 # 2. Individual Contributions
+<!--- Each subsection should include:
+         Name of the member (as a heading)
+         Descriptions of their individual contributions to the practice application with links to important GitHub issues and wiki pages
+         Challenges faced during the design phase and the initial implementation, and solutions or ongoing plans to resolve them 
+-->
 
 ## 2.1 RAMAZAN ONUR ACAR
 ## 2.2 HALİL UTKU ÇELİK
