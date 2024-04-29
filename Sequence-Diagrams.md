@@ -109,11 +109,11 @@ sequenceDiagram
     User->>+API: login(username: String, password: String)
     API->>+Database: check_credentials(username: String, password: String)
     alt credentials are valid
-        Database-->>API: true
-        API-->>User: success
+        Database-->>API: success
+        API-->>User: Logged in successfully
     else
-        Database-->>-API: false
-        API-->>-User: failure
+        Database-->>-API: failure (Invalid credentials)
+        API-->>-User: Login failed: Invalid username or password
     end
 ```
 
