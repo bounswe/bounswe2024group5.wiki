@@ -110,10 +110,10 @@ sequenceDiagram
     API->>+Database: check_credentials(username: String, password: String)
     alt credentials are valid
         Database-->>API: true
-        API-->>User: 1
+        API-->>User: success
     else
         Database-->>-API: false
-        API-->>-User: 0
+        API-->>-User: failure
     end
 ```
 
@@ -127,10 +127,10 @@ sequenceDiagram
     API->>+Database: add_user(username: String, password: String)
     alt No existing user with same username
         Database-->>API: true
-        API-->>GuestUser: 1
+        API-->>GuestUser: success
     else
         Database-->>-API: false
-        API-->>-GuestUser: 0
+        API-->>-GuestUser: failure
     end
 ```
 
