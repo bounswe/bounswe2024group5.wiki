@@ -126,11 +126,11 @@ sequenceDiagram
     GuestUser->>+API: register(username: String, password: String)
     API->>+Database: add_user(username: String, password: String)
     alt No existing user with same username
-        Database-->>API: true
-        API-->>GuestUser: success
+        Database-->>API: success
+        API-->>GuestUser: Registered successfully
     else
-        Database-->>-API: false
-        API-->>-GuestUser: failure
+        Database-->>-API: failure (User exists)
+        API-->>-GuestUser: Registration failed: Username already exists
     end
 ```
 
