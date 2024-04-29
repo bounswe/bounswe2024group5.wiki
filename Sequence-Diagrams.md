@@ -104,16 +104,16 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor User
-    participant API
+    participant UserController
     participant Database
-    User->>+API: login(username: String, password: String)
-    API->>+Database: check_credentials(username: String, password: String)
+    User->>+UserController: login(username: String, password: String)
+    UserController->>+Database: check_credentials(username: String, password: String)
     alt credentials are valid
-        Database-->>API: success
-        API-->>User: Logged in successfully
+        Database-->>UserController: success
+        UserController-->>User: Logged in successfully
     else
-        Database-->>-API: failure (Invalid credentials)
-        API-->>-User: Login failed: Invalid username or password
+        Database-->>-UserController: failure (Invalid credentials)
+        UserController-->>-User: Login failed: Invalid username or password
     end
 ```
 
@@ -121,16 +121,16 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor GuestUser
-    participant API
+    participant UserController
     participant Database
-    GuestUser->>+API: register(username: String, password: String)
-    API->>+Database: add_user(username: String, password: String)
+    GuestUser->>+UserController: register(username: String, password: String)
+    UserController->>+Database: add_user(username: String, password: String)
     alt No existing user with same username
-        Database-->>API: success
-        API-->>GuestUser: Registered successfully
+        Database-->>UserController: success
+        UserController-->>GuestUser: Registered successfully
     else
-        Database-->>-API: failure (User exists)
-        API-->>-GuestUser: Registration failed: Username already exists
+        Database-->>-UserController: failure (User exists)
+        UserController-->>-GuestUser: Registration failed: Username already exists
     end
 ```
 
