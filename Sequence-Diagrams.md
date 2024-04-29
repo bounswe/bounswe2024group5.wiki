@@ -173,11 +173,15 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor R as User
+    create participant CreateAComment
+    R->> CreateAComment: write a Comment
+    destroy CreateAComment
+    CreateAComment-->> R: switch:FeedPage
     R->>+FeedPage: commentToAPost(post_id, comment)
-    FeedPage->>+ Database: addComment(user_id, post_id, comment)
+    FeedPage->>+ Database: addComment(comment: Comment)
     alt Success
         Database-->>FeedPage: <Comment added to Post>
-        FeedPage-->>R: updateComments(post_id, user_id, comment) 
+        FeedPage-->>R: Comment has been added to Post
     else Failure
         Database-->>-FeedPage: <ERR_CODE>
         FeedPage-->>-R: displayError(ERR_CODE, 'Comment could not be added')
