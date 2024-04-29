@@ -92,6 +92,7 @@
 * -[X] Ramazan Onur Acar
 * -[X] Utku Çelik
 * -[X] Süleyman Emir Taşan
+* -[X] Özgür Deniz Demir
 
 
 ***
