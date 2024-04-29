@@ -188,14 +188,14 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor R as Registered User
-    R->>+ API: getSearchHistory(username: string)
-    API ->>+ Database: getSearchHistory(username: string)
+    R->>+ SearchEngine: getSearchHistory(username: string)
+    SearchEngine ->>+ Database: getSearchHistory(username: string)
     alt search history found
-        Database-->> API: search_history: string
-        API --> R : search_history: string
+        Database-->> SearchEngine: search_history: string
+        SearchEngine --> R : search_history: string
     else 
-        Database-->>- API: failure
-        API-->>- R: failure
+        Database-->>- SearchEngine: failure
+        SearchEngine-->>- R: failure
     end
 ```
 
