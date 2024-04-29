@@ -7,6 +7,7 @@
 * [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-2-Report)
 * [UML Use-Case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram)
 * [UML Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Diagram-‐-Class-Diagram)
+* [Class Diagram v2](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram-v2)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
 * [RAM | Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 
