@@ -78,3 +78,67 @@
 | 2 | Implement Authentication together in the next meeting | everyone | |   
 
 </details>
+
+<details>
+  <summary>Mobile Team Meeting Notes #3 with the Back-End Support</summary>
+
+* 📆 **Date**: 29/04/2024 21:30
+* 📍 **Location**: Discord
+* ⌛ **Duration**: ?? mins
+
+### 🧑🏼‍💻 Participants
+* -[X] Arınç Demir
+* -[X] A. Ebrar Kızıloğlu
+* -[X] Ramazan Onur Acar
+* -[X] Utku Çelik
+* -[X] Süleyman Emir Taşan
+
+
+***
+### 💬 Agenda
+* Dockerizing Mobile.
+* Deploying Mobile with the back-end support
+
+***
+### 📌 Discussions
+* 
+* 
+
+***
+### 🎯 Action Items
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | ... | ... | [#issue no](https://github.com/bounswe/bounswe2024group5/issues/) |   
+
+</details>
+
+<!--- 
+<details>
+  <summary>Mobile Team Meeting Notes #??</summary>
+
+* 📆 **Date**: dd/05/2024 hh:mm
+* 📍 **Location**: Discord
+* ⌛ **Duration**: ?? mins
+
+### 🧑🏼‍💻 Participants
+* -[ ] Arınç Demir
+* -[ ] A. Ebrar Kızıloğlu
+* -[ ] Ramazan Onur Acar
+
+***
+### 💬 Agenda
+* 
+
+***
+### 📌 Discussions
+*
+*
+
+***
+### 🎯 Action Items
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | ... | ... | [#issue no](https://github.com/bounswe/bounswe2024group5/issues/) |   
+
+</details>
+-->
