@@ -2,20 +2,31 @@
 classDiagram
     class User{
         -username: String
+        -name: String
+        -surname: String
         -password: String
+        -email: String
         -profile: Profile
         -blockedUsers: List~User~
-        -likedPosts: List~Post~
-        +createPost(post: Post)
-        +createComment(comment: Comment)
-        +likePost(post: Post)
-        +unlikePost(post: Post)
+        -likedContents: List~Content~
+        -postedContents: List~Content~
+        +User(username: String, password: String, email: String)
+        +postContent(content: Content)
+        +deleteContent(content: Content)
+        +likeContent(content: Content)
+        +unlikeContent(content: Content)
         +getUsername() String
+        +getName() String
+        +getSurname() String
         +getPasword() String
         +getProfile() Profile
         +getBlockedUsers() List~User~
+        +getEmail() String
         +setUsername(username: String)
+        +setName(name: String)
+        +setSurname(surname: String)
         +setPassword(password: String)
+        +setEmail(email: String)
         +blockUser(username: String)
         +unblockUser(username: String)
         +followUser(user: User)
@@ -40,6 +51,7 @@ classDiagram
         -socialPlatforms: List~String~
         -private: boolean
         -searchHistory: List~String~
+        +Profile(publicName: String)
         +getFollowingList() List~User~
         +getFollowerList() List~User~
         +getSharedPosts() List~Post~
@@ -67,6 +79,7 @@ classDiagram
     }
 
     class Content{
+        <<abstract>>
         -author: User
         -creationTimestamp: int
         -editTimestamp: int
@@ -88,6 +101,7 @@ classDiagram
         -imageURL: String
         -videoURL: String
         -tag: String
+        +Post(author: User, text: String, tag: String)
         +getPostID() String
         +getComments() List~String~
         +getImage() String
@@ -95,11 +109,14 @@ classDiagram
         +getTag() String
         +addComment(comment: Comment) boolean
         +removeComment(comment: Comment) boolean
+        +setImage(imageURL: String) boolean
+        +setVideo(videoURL: String) boolean
     }
 
     class Comment{
         -commentID: String
         -parentPost: Post
+        +Comment(author: User, text: String, parentPost: Post)
         +getCommentID() String
         +getParentPost() String
     }
@@ -112,6 +129,7 @@ classDiagram
 
     class Filter{
         -parameters: Map~fieldKey: String, fieldValue: Object~
+        +Filter(Map~fieldKey: String, fieldValue: Object~)
         +getParameters() Map~fieldKey: String, fieldValue: Object~
         +addParameter(key: String, value: Object)
         +removeParameter(key: String)
