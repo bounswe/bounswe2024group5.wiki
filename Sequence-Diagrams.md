@@ -159,10 +159,10 @@ sequenceDiagram
     actor R as User
 
     R->>+FeedPage: likePost(post_id)
-    FeedPage->>+ Database: likePost(user_id, post_id)
+    FeedPage->>+ Database: addLikedUser(user: User)
     alt Success
         Database-->>FeedPage: <Liked the Post>
-        FeedPage-->>R: updateLikes(post_id, updated_likes) 
+        FeedPage-->>R: Post has been liked
     else Failure
         Database-->>-FeedPage: <ERR_CODE>
         FeedPage-->>-R: displayError(ERR_CODE, 'Post could not be liked')
