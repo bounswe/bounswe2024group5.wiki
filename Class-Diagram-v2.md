@@ -77,6 +77,9 @@ classDiagram
         +getEditTimestamp() int
         +editContent(text: String)
         +getLikeList() List~User~
+        +addLikedUser(user: User) boolean
+        +removeLikedUser(user: User) boolean
+        +editContent(text: String) boolean
     }
     
     class Post{
@@ -90,6 +93,8 @@ classDiagram
         +getImage() String
         +getVideo() String
         +getTag() String
+        +addComment(comment: Comment) boolean
+        +removeComment(comment: Comment) boolean
     }
 
     class Comment{
