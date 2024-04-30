@@ -21,6 +21,7 @@ It will be continued accordingly to weekly assignments and milestones
 | 6th meeting | 🟧 A | 🟧 A | 🟧 A | 🟥 M | 🟧 A | N | N | 🟧 A | 🟧 A | 
 | 7th meeting | N | 🟧 A | N | 🟥 M | N | 🟧 A | N | 🟧 A | 🟧 A | 
 | 8th meeting | 🟧 A | 🟧 A | 🟥 M | N | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 
+| 9th meeting | 🟧 A | N | 🟧 A | 🟧 A | 🟥 M | 🟧 A | N | N | 🟧 A | 
 | **TASKS** |  |  |  |  |  |  |  |  |  | 
 | Discuss and create issue labels | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create personal wikipage | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
