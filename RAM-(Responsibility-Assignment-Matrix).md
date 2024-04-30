@@ -69,8 +69,9 @@ It will be continued accordingly to weekly assignments and milestones
 | Revise the project plan | N | N | 🟩 C | N | N | N | N | N | 🟦 R |
 | Connect Mobile to Back-end | N | 🟩 C | 🟩 C | N | N | 🟦 R  | 🟨 L | N | N |
 | Implement basics of front-end | 🟩 C | N | N | 🟩 C | 🟨 L | 🟦 R | N | N | N |
-| Use JWT for Authentication (Back-End) | N | N | N | N | N | 🟨 L  | N | 🟩 C | 🟩 C |
+| Implement Authentication endpoints | N | N | N | N | N | 🟩 C  | N | N | 🟦 R |
 | Add back-end meeting notes | N | N | N | N | N | 🟩 C | N | 🟩 C | 🟨 L |
+| Deploy the project | N | N | N | N | N | 🟨 L  | N | N | 🟦 R |
 
 
 
