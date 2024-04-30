@@ -61,6 +61,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Find platform name ideas | 🟩 C | 🟩 C |  🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C |
 | Format the mobile meeting notes | N | 🟩 C |  N | N | N | N | N | N | N |
 | Dockerize the application | N | N | N | N | 🟦 R | 🟩 C | N | N | N |
+| Dockerize frontend | N | N | N | N | 🟩 C | 🟦 R | N | N | N |
 | Design APIs | N | N | N | N | N | 🟩 C | N | 🟩 C | 🟦 R |
 | Implement basics of Mobile | N | 🟩 C | 🟩 C | N | N | N | 🟨 L | N | N |
 | Implement basics of back-end | N | N | N | N | N | 🟨 L | N | 🟩 C | 🟩 C |
