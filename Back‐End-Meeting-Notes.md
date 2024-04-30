@@ -99,7 +99,7 @@
 <details>
   <summary>Back-End Meeting Notes #3</summary>
 
-* 📆 **Date**: 24/04/2024 23:00
+* 📆 **Date**: 30/04/2024 01.00
 * 📍 **Location**: Discord
 * ⌛ **Duration**: 120 mins
 
