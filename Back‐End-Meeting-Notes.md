@@ -67,8 +67,8 @@
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
 | 1 | Deploy project | Utku | [164](https://github.com/bounswe/bounswe2024group5/issues/164) |   
-| 2 | Implement wikidata API | Semih & Süleyman | [155](https://github.com/bounswe/bounswe2024group5/pull/155) |   
-| 3 | Implement tokens for authentication for login | Utku | [163](https://github.com/bounswe/bounswe2024group5/issues/163) |   
+| 2 | Implement wikidata API call | Semih & Süleyman | [155](https://github.com/bounswe/bounswe2024group5/pull/155) |   
+| 3 | Implement authentication endpoints | Utku | [163](https://github.com/bounswe/bounswe2024group5/issues/163) |   
 
 </details>
 
