@@ -67,7 +67,11 @@ It will be continued accordingly to weekly assignments and milestones
 | Design the database tables | N | N | N | N | N | N | N | 🟩 C | 🟦 R |
 | Revise the project plan | N | N | 🟩 C | N | N | N | N | N | 🟦 R |
 | Connect Mobile to Back-end | N | 🟩 C | 🟩 C | N | N | 🟦 R  | 🟨 L | N | N |
-| Connect Front-end to Back-end | 
+| Implement basics of front-end | 🟩 C | N | N | 🟩 C | 🟨 L | 🟦 R | N | N | N |
+| Use JWT for Authentication (Back-End) | N | N | N | N | N | 🟨 L  | N | 🟩 C | 🟩 C |
+| Add back-end meeting notes | N | N | N | N | N | 🟩 C | N | 🟩 C | 🟨 L |
+
+
 
 
 
