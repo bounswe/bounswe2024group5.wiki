@@ -72,7 +72,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Implement basics of front-end | 🟩 C | N | N | 🟩 C | 🟨 L | 🟦 R | N | N | N |
 | Implement Authentication endpoints | N | N | N | N | N | 🟩 C  | N | N | 🟦 R |
 | Add back-end meeting notes | N | N | N | N | N | 🟩 C | N | 🟩 C | 🟨 L |
-| Deploy the project | N | N | N | N | N | 🟨 L  | N | N | 🟦 R |
+| Deploy the project on GoogleCloud | N | N | N | N | N | 🟨 L  | N | N | 🟦 R |
 
 
 
