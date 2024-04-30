@@ -120,8 +120,8 @@ sequenceDiagram
     actor GuestUser
     participant UserController
     participant Database
-    GuestUser->>+UserController: register(username: String, password: String)
-    UserController->>+Database: add_user(username: String, password: String)
+    GuestUser->>+UserController: register(Map<K, V>)
+    UserController->>+Database: add_user(Map<K, V>)
     alt No existing user with same username
         Database-->>UserController: success
         UserController-->>GuestUser: Registered successfully
