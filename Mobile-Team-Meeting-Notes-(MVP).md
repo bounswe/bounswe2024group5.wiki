@@ -97,19 +97,14 @@
 
 ***
 ### 💬 Agenda
-* Dockerizing Mobile.
 * Deploying Mobile with the back-end support
 
 ***
 ### 📌 Discussions
-* 
-* 
+* We merged the mobile code to the main branch.
+* We discussed the endpoints of the back-end and built docker-compose up.
+* We utilized postman to confirm the login and registration functionalities work.
 
-***
-### 🎯 Action Items
-|   | Action             | Responsible| Issues |
-| - | ------------------ | -------    | ------ |
-| 1 | ... | ... | [#issue no](https://github.com/bounswe/bounswe2024group5/issues/) |   
 
 </details>
 
