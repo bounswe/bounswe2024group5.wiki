@@ -31,7 +31,6 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor R as Registered User
-    alt post
         R->>+ Post: createPost(post)
         Post->>+ Database: create_post(registered_user, post)
         alt insertion is successful
@@ -41,7 +40,6 @@ sequenceDiagram
             Database-->>-Post: failure
             Post-->>-R: failure
         end
-    end
 ```
 
 ## 3. Filter Songs
