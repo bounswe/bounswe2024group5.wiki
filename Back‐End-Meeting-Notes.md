@@ -29,7 +29,9 @@
 | - | ------------------ | -------    | ------ |
 | 1 | Learn basics of back-end | Süleyman |  |   
 | 2 | Learn basics of back-end | Semih |  |   
-| 3 | Initialize the back-end | Utku |  |   
+| 3 | Initialize the back-end | Utku | [141](https://github.com/bounswe/bounswe2024group5/issues/141) |   
+| 3 | Dockerize the application | Utku | [125](https://github.com/bounswe/bounswe2024group5/issues/125) |  
+| 4 | Design database | Semih | [132](https://github.com/bounswe/bounswe2024group5/issues/132) |   
 
 </details>
 
@@ -64,9 +66,9 @@
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
-| 1 | Deploy project | Utku |  |   
-| 2 | Implement wikidata API | Semih & Süleyman |  |   
-| 3 | Implement tokens for authentication for login | Utku |  |   
+| 1 | Deploy project | Utku | [164](https://github.com/bounswe/bounswe2024group5/issues/164) |   
+| 2 | Implement wikidata API | Semih & Süleyman | [155](https://github.com/bounswe/bounswe2024group5/pull/155) |   
+| 3 | Implement tokens for authentication for login | Utku | [163](https://github.com/bounswe/bounswe2024group5/issues/163) |   
 
 </details>
 
