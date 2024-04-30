@@ -9,6 +9,7 @@
 * [UML Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Diagram-‐-Class-Diagram)
 * [Class Diagram v2](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram-v2)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
+* [API Documentation](https://github.com/bounswe/bounswe2024group5/wiki/API-Documentation)
 * [RAM | Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 
 <details>
