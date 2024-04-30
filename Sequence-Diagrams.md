@@ -13,8 +13,7 @@ sequenceDiagram
             Database-->>-Profile: failure
             Profile-->>-R: failure
         end
-    end
-    alt unfollow
+    else unfollow
         R->>+ Profile: unfollowUser(user)
         Profile->>+ Database: delete_user_follow(registered_user, user)
         alt deletion is successful
