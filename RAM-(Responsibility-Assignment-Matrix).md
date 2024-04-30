@@ -63,9 +63,8 @@ It will be continued accordingly to weekly assignments and milestones
 | Dockerize the application | N | N | N | N | 🟦 R | 🟩 C | N | N | N |
 | Dockerize frontend | N | N | N | N | 🟩 C | 🟦 R | N | N | N |
 | Design APIs | N | N | N | N | N | 🟩 C | N | 🟩 C | 🟦 R |
-| Implement basics of Mobile | N | 🟩 C | 🟩 C | N | N | N | 🟨 L | N | N |
+| Implement basics of Mobile [Login - Registration] | N | 🟩 C | 🟩 C | N | N | N | 🟨 L | N | N |
 | Implement basics of back-end | N | N | N | N | N | 🟨 L | N | 🟩 C | 🟩 C |
-| Implement basics of front-end | 🟩 C | N | N | 🟩 C | 🟨 L | N | N | N | N |
 | Design the database tables | N | N | N | N | N | N | N | 🟩 C | 🟦 R |
 | Revise the project plan | N | N | 🟩 C | N | N | N | N | N | 🟦 R |
 | Connect Mobile to Back-end | N | 🟩 C | 🟩 C | N | N | 🟦 R  | 🟨 L | N | N |
@@ -73,6 +72,11 @@ It will be continued accordingly to weekly assignments and milestones
 | Implement Authentication endpoints | N | N | N | N | N | 🟩 C  | N | N | 🟦 R |
 | Add back-end meeting notes | N | N | N | N | N | 🟩 C | N | 🟩 C | 🟨 L |
 | Deploy the project on GoogleCloud | N | N | N | N | N | 🟨 L  | N | N | 🟦 R |
+| Implement Wikidata API Request for Mobile | N | N | 🟦 R | N | N | 🟦 R | 🟩 C | N | N |
+| Implement Create Post functionality for Mobile | N | 🟩 C | N | N | N | N | 🟨 L | N | N |
+| Build Mobile Application for the Milestone 2 | N | 🟩 C | 🟩 C | N | N |  🟦 R |  🟨 L | N | N |
+| Update Project Plan | N | N | 🟨 L | N | N | N | N | N | 🟩 C|
+
 
 
 
