@@ -10,7 +10,7 @@ You can discover the details of our project in this wiki, and also get to know u
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/Mockups-for-the-project.)
 * [UML Use-Case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram)
-* [UML Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Diagram-‐-Class-Diagram)
+* [UML Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
 * [API Documentation](https://github.com/bounswe/bounswe2024group5/wiki/API-Documentation)
 * [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-2-Report)
