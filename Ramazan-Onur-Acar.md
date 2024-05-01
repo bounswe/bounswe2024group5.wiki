@@ -82,7 +82,7 @@ American Football and Flag Football.
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Learn and Start Sequence Diagram| Planning   | 60 min      | ----      |  [#117](https://github.com/bounswe/bounswe2024group5/issues/117)     |  
-| Initialize mobile application with Expo and add Initial Pages | Enhancement   | 180 min      | ----      |  [#126](https://github.com/bounswe/bounswe2024group5/issues/126)  [#127](https://github.com/bounswe/bounswe2024group5/issues/127)    | 
+| Initialize mobile application with Expo and add Initial Pages | Enhancement   | 240 min      | ----      |  [#126](https://github.com/bounswe/bounswe2024group5/issues/126)  [#127](https://github.com/bounswe/bounswe2024group5/issues/127)    | 
 </details>
 
 <details>
@@ -92,6 +92,10 @@ American Football and Flag Football.
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Finalize Sequence Diagram| Planning   | 10 min      | ----      |  [#117](https://github.com/bounswe/bounswe2024group5/issues/117)     | 
   | Create Feed Page and add types| Enhancement   | 45 min      | ----      |  [#134](https://github.com/bounswe/bounswe2024group5/issues/134)  [#135](https://github.com/bounswe/bounswe2024group5/issues/135)| 
+  | Connect with Backend and add Create Post Page | Enhancement   | 90 min      | ----      |  [#152](https://github.com/bounswe/bounswe2024group5/issues/152)  [#153](https://github.com/bounswe/bounswe2024group5/issues/153)|
+  | Fix Minor Bugs In Mobile | Enhancement   | 240 min      | ----      |  [#158](https://github.com/bounswe/bounswe2024group5/issues/158)  |
+
 </details>
+
 
 
