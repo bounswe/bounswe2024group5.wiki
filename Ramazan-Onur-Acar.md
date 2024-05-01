@@ -69,10 +69,29 @@ American Football and Flag Football.
 </details>
 
 <details>
-  <summary>Week 7</summary>
+  <summary>Week 8</summary>
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Update and finalize the Use Case diagrams with other assignees according to feedbacks and reviews.| Planning   | 90 min      | ----      |  [#104](https://github.com/bounswe/bounswe2024group5/issues/104)     |  
 </details>
+
+<details>
+  <summary>Week 9 </summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Learn and Start Sequence Diagram| Planning   | 60 min      | ----      |  [#117](https://github.com/bounswe/bounswe2024group5/issues/117)     |  
+| Initialize movile applicaiton with Expo | Enhancement   | 10 min      | ----      |  [#126](https://github.com/bounswe/bounswe2024group5/issues/126)  [#127](https://github.com/bounswe/bounswe2024group5/issues/127)    | 
+</details>
+
+<details>
+  <summary>Week 10 </summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Finalize Squence Diagram| Planning   | 10 min      | ----      |  [#117](https://github.com/bounswe/bounswe2024group5/issues/117)     | 
+ 
+</details>
+
 
