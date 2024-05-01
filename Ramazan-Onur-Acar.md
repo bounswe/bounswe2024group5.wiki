@@ -59,3 +59,11 @@ American Football and Flag Football.
   | Add Previous Issues to the Roadmap of the New Project | Enhancement   | 20 min      | ----      | ----     |  
 </details>
 
+
+<details>
+  <summary>Week 7</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Start adding new parts (Feed Page etc.) to Use Case diagrams and transfer them to draw.io from lucidChar | Planning   | 90 min      | ----      |  [#104](https://github.com/bounswe/bounswe2024group5/issues/104)     |  
+</details>
