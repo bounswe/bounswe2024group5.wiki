@@ -56,7 +56,7 @@ Computer Engineering student at Boğaziçi University.
   | Task | Type | Time Taken | Link |
   | --------------------- | ----------------------- | ------------------------ | ------------------------ |
   | Attending the team meeting on 07/03/2024. | Meeting | 60 min | [Meeting 4](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%234)
-  | Specify user-to-user interaction requirements. | Planning | 60 min | [Here](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+  | Specify user-to-user interaction requirements. | Planning | 60 min | [#81](https://github.com/bounswe/bounswe2024group5/issues/81)
 
 </details>
 
@@ -75,7 +75,7 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken | Link |
   | --------------------- | ----------------------- | ------------------------ | ------------------------ |
-  | Create mockups | Design | 180 mins | [Here](https://github.com/bounswe/bounswe2024group5/wiki/Mockups-for-the-project.)
+  | Create mockups | Design | 180 mins | [#98](https://github.com/bounswe/bounswe2024group5/issues/98)
   | Attending the team meeting on 27/03/2024 | Meeting | 50 mins | [Meeting 6](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%236-%7C-27.03.2024)
 
 </details>
@@ -85,7 +85,7 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken | Link |
   | --------------------- | ----------------------- | ------------------------ | ------------------------ |
-  | Draw class diagrams | Design | 150 mins | [Here](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
+  | Draw class diagrams | Design | 150 mins | [#106](https://github.com/bounswe/bounswe2024group5/issues/106)
 
 </details>
 
@@ -101,7 +101,7 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken | Link |
   | --------------------- | ----------------------- | ------------------------ | ------------------------ |
-  | Draw create post sequence diagram | Design | 30 min | [Here](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
+  | Draw create post sequence diagram | Design | 30 min | [#131](https://github.com/bounswe/bounswe2024group5/issues/131)
 
 </details>
 
@@ -120,10 +120,10 @@ Computer Engineering student at Boğaziçi University.
   | Task | Type | Time Taken | Link |
   | --------------------- | ----------------------- | ------------------------ | ------------------------ |
   | Moderating the team meeting on 28/04/2024 | Meeting | 50 mins | [Meeting 9](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%239-%7C-28.04.2024)
-  | Initialize our front-end project. | Implementation | 60 mins |
-  | Implement login and. registration pages for our frontend | Implementation | 8 hours |
-  | Research docker | Research | 2 hours |
-  | Dockerize our front-end project | DevOps | 2 hours |
+  | Initialize our front-end project. | Implementation | 60 mins | -- |
+  | Implement login and. registration pages for our frontend | Implementation | 8 hours | [#144](https://github.com/bounswe/bounswe2024group5/issues/144)
+  | Research docker | Research | 2 hours | -- |
+  | Dockerize our front-end project | DevOps | 2 hours | [145](https://github.com/bounswe/bounswe2024group5/issues/145)
   
 
 </details>
