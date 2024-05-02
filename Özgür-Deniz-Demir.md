@@ -25,6 +25,7 @@ Computer Engineering student at Boğaziçi University.
 
 <details>
   <summary>Week 1</summary>
+
 </details>
 
 <details>
@@ -35,6 +36,7 @@ Computer Engineering student at Boğaziçi University.
   | Get to know the team. | Meeting | 30 min |
   | Create Personal Wiki Page | Documentation | 45 min |
   | Explore GitHub | Documentation | 30 min |
+  | Adding an image for my favorite Github repo. | Documentation | 10 min|
 
 </details>
 
@@ -44,7 +46,7 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
+  | Make research on mobile development | Research | 60 min |
 
 </details>
 
@@ -53,7 +55,8 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
+  | Attending the team meeting on 07/03/2024. | Meeting | 60 min |
+  | Specify user-to-user interaction requirements. | Planning | 60 min |
 
 </details>
 
