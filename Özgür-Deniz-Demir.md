@@ -24,11 +24,11 @@ Computer Engineering student at Boğaziçi University.
 # Contributions
 
 <details>
-  <summary>Week1</summary>
+  <summary>Week 1</summary>
 </details>
 
 <details>
-  <summary>Week2</summary>
+  <summary>Week 2</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
@@ -40,7 +40,7 @@ Computer Engineering student at Boğaziçi University.
 
 
 <details>
-  <summary>Week3</summary>
+  <summary>Week 3</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
@@ -49,7 +49,7 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
-  <summary>Week4</summary>
+  <summary>Week 4</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
@@ -58,7 +58,7 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
-  <summary>Week5</summary>
+  <summary>Week 5</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
@@ -67,7 +67,7 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
-  <summary>Week6</summary>
+  <summary>Week 6</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
@@ -76,7 +76,7 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
-  <summary>Week7</summary>
+  <summary>Week 7</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
@@ -85,7 +85,7 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
-  <summary>Week8</summary>
+  <summary>Week 8</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
@@ -94,7 +94,7 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
-  <summary>Week9</summary>
+  <summary>Week 9</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
@@ -103,7 +103,7 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
-  <summary>Week10</summary>
+  <summary>Week 10</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
@@ -112,7 +112,7 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
-  <summary>Week11</summary>
+  <summary>Week 11</summary>
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
