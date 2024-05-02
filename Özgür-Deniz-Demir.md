@@ -44,48 +44,48 @@ Computer Engineering student at Boğaziçi University.
 <details>
   <summary>Week 3</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Make research on mobile development | Research | 60 min |
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Make research on mobile development | Research | 60 min | [#59](https://github.com/bounswe/bounswe2024group5/issues/59) |
 
 </details>
 
 <details>
   <summary>Week 4</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Attending the team meeting on 07/03/2024. | Meeting | 60 min |
-  | Specify user-to-user interaction requirements. | Planning | 60 min |
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Attending the team meeting on 07/03/2024. | Meeting | 60 min | [Meeting 4](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%234)
+  | Specify user-to-user interaction requirements. | Planning | 60 min | [Here](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 
 </details>
 
 <details>
   <summary>Week 5</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Attending the team meeting on 15/03/2024. | Meeting | 75 mins |
-  | Add my issues to the project. | Planning | 15 mins |
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Attending the team meeting on 15/03/2024. | Meeting | 75 mins | [Meeting 5](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-5)
+  | Add my issues to the project. | Planning | 15 mins | -- |
 
 </details>
 
 <details>
   <summary>Week 6</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Create mockups | Design | 180 mins |
-  | Attending the team meeting on 27/03/2024 | Meeting | 50 mins |
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Create mockups | Design | 180 mins | [Here](https://github.com/bounswe/bounswe2024group5/wiki/Mockups-for-the-project.)
+  | Attending the team meeting on 27/03/2024 | Meeting | 50 mins | [Meeting 6](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%236-%7C-27.03.2024)
 
 </details>
 
 <details>
   <summary>Week 7</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Draw class diagrams | Design | 150 mins |
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Draw class diagrams | Design | 150 mins | [Here](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 
 </details>
 
@@ -99,26 +99,27 @@ Computer Engineering student at Boğaziçi University.
 <details>
   <summary>Week 9</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Draw create post sequence diagram | Design | 30 min |
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Draw create post sequence diagram | Design | 30 min | [Here](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
 
 </details>
 
 <details>
   <summary>Week 10</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Attending the team meeting on 22/04/2024 | Meeting | 45 mins |
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Attending the team meeting on 22/04/2024 | Meeting | 45 mins | [Meeting 8](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%238-%7C-22.04.2024)
 
 </details>
 
 <details>
   <summary>Week 11</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Moderating the team meeting on 28/04/2024 | Meeting | 50 mins | [Meeting 9](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%239-%7C-28.04.2024)
   | Initialize our front-end project. | Implementation | 60 mins |
   | Implement login and. registration pages for our frontend | Implementation | 8 hours |
   | Research docker | Research | 2 hours |
