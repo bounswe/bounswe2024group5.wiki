@@ -101,7 +101,7 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
+  | Draw create post sequence diagram | Design | 30 min |
 
 </details>
 
@@ -110,7 +110,7 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
+  | Attending the team meeting on 22/04/2024 | Meeting | 45 mins |
 
 </details>
 
@@ -119,6 +119,10 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
+  | Initialize our front-end project. | Implementation | 60 mins |
+  | Implement login and. registration pages for our frontend | Implementation | 8 hours |
+  | Research docker | Research | 2 hours |
+  | Dockerize our front-end project | Devops | 2 hours |
+  
 
 </details>
