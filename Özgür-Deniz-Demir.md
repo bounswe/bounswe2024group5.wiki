@@ -65,7 +65,8 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
+  | Attending the team meeting on 15/03/2024. | Meeting | 75 mins |
+  | Add my issues to the project. | Planning | 15 mins |
 
 </details>
 
@@ -74,7 +75,8 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
+  | Create mockups | Design | 180 mins |
+  | Attending the team meeting on 27/03/2024 | Meeting | 50 mins |
 
 </details>
 
@@ -83,16 +85,14 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken |
   | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
+  | Draw class diagrams | Design | 150 mins |
 
 </details>
 
 <details>
   <summary>Week 8</summary>
-
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
+  
+  Spring Break
 
 </details>
 
