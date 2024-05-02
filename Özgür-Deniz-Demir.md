@@ -31,12 +31,12 @@ Computer Engineering student at Boğaziçi University.
 <details>
   <summary>Week 2</summary>
 
-  | Task | Type | Time Taken |
-  | --------------------- | ----------------------- | ------------------------ |
-  | Get to know the team. | Meeting | 30 min |
-  | Create Personal Wiki Page | Documentation | 45 min |
-  | Explore GitHub | Documentation | 30 min |
-  | Adding an image for my favorite Github repo. | Documentation | 10 min|
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Get to know the team. | Meeting | 30 min | [Meeting 1](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-%231) |
+  | Create Personal Wiki Page | Documentation | 45 min | [#15](https://github.com/bounswe/bounswe2024group5/issues/15) |
+  | Explore GitHub | Documentation | 30 min | [#10](https://github.com/bounswe/bounswe2024group5/issues/10) |
+  | Adding an image for my favorite Github repo. | Documentation | 10 min | [Here](https://github.com/bounswe/bounswe2024group5/wiki/Group's-top-Repos#minecraft-clone)
 
 </details>
 
