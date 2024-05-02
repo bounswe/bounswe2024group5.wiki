@@ -66,6 +66,9 @@ At this moment, the login and registration functionalities of our platform is re
 In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Jump [here](#19-our-team-management-process) for more on our team management process. 
 
 ## 1.3 Our Code
+Our code repository resides in this link: https://github.com/bounswe/bounswe2024group5
+
+And the specific release tag for this milestone can be found at this link: https://github.com/bounswe/bounswe2024group5/releases/tag/Group5-Practice-App-Release-v0.1
 
 ## 1.4 The Deployed Application
 
