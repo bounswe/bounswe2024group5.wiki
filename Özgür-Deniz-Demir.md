@@ -122,7 +122,7 @@ Computer Engineering student at Boğaziçi University.
   | Initialize our front-end project. | Implementation | 60 mins |
   | Implement login and. registration pages for our frontend | Implementation | 8 hours |
   | Research docker | Research | 2 hours |
-  | Dockerize our front-end project | Devops | 2 hours |
+  | Dockerize our front-end project | DevOps | 2 hours |
   
 
 </details>
