@@ -84,7 +84,7 @@
 
 * 📆 **Date**: 29/04/2024 21:30
 * 📍 **Location**: Discord
-* ⌛ **Duration**: ?? mins
+* ⌛ **Duration**: 180 mins
 
 ### 🧑🏼‍💻 Participants
 * -[X] Arınç Demir
