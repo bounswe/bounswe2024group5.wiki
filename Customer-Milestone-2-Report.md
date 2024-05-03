@@ -108,6 +108,9 @@ Throughout the process of implementing the MVP of our project, we learned:
 - how to create a Spring Boot application from zero.
 - how to prepare an API Documentation using Swagger.
 - what is Bearer token, how it works, how we can use it in our backend, frontend, and mobile app.
+- when to use dockerized frontend and when to not in the development phase.
+- when to use abstraction when designing the interfaces in React.
+- how to work in sync with the backend as the frontend team. 
 
 ## 1.9 Our Team Management Process
 We kept constant communication among the team via WhatsApp and Discord. We held regular weekly team meetings according to the [communication plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan) we established. 
