@@ -116,7 +116,7 @@ Spring break
   | Review Database Design | Design  | 20 mins |[#132](https://github.com/bounswe/bounswe2024group5/issues/132) |
   | Testing endpoints | Testing  | 1 hour | |
   | Implement Wikidata API | Implementation | 1 hour | [#155](https://github.com/bounswe/bounswe2024group5/pull/155) |
-  | Create back-end meeting notes | Documentation | 30 mins |  |
+  | Create back-end meeting notes | Documentation | 30 mins | [#162](https://github.com/bounswe/bounswe2024group5/issues/162)  |
   | Help mobile team to dockerize project | Support | 2 hour |  |
 
 
