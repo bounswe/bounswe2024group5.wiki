@@ -89,11 +89,13 @@ After splitting into back-end, front-end, and mobile teams, we held several meet
 * Mobile Team meeting notes can be viewed [here](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP)).
 
 ## 1.8 Lessons We Learned
-- We learned how to contribute to a project using git and Github. We had to use branches and commits effectively in order not to mess up the code.
-- We learned how to create UML diagrams before getting our hands dirty with coding. This helps us organize our code effectively and communicate the way we want our program to function.
-- We learned how to create mobile apps using the React Native framework.
-- We learned how to use AndroidStudio and xCode to simulate mobile environments.
-- We learned how to connect our front-end code with the back-ends and APIs.
+Throughout the process of implementing the MVP of our project, we learned:
+- how to contribute to a project using Git and Github. We had to use branches and commits effectively to keep consistency between the versions of the code and to work collaboratively with the team members.
+- how to create UML diagrams before getting our hands dirty with coding. This helps us organize our code effectively and communicate the way we want our program to function.
+- how to create mobile apps using the React Native framework.
+- how to use Expo Go, AndroidStudio, and xCode to simulate mobile environments.
+- how to connect our front-end code with the back-ends and APIs.
+- how to apply the designs we had made through the UML diagrams into implementation. For instance, we applied the content of the class diagram to implement different [types](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/melodify/database/types.ts) in the mobile. 
 
 ## 1.9 Our Team Management Process
 We kept constant communication among the team via WhatsApp and Discord. We held regular weekly team meetings according to the [communication plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan) we established. 
