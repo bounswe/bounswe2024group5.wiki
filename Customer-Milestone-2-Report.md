@@ -39,8 +39,6 @@ This is the second milestone report for our group project, group bounswe2024grou
   * [2.7 SÜLEYMAN EMİR TAŞAN](#27-SÜLEYMAN-EMİR-TAŞAN)
   * [2.8 SEMİH YILMAZ](#28-SEMİH-YILMAZ)
   * [2.9 GÜNEY YÜKSEL](#29-GÜNEY-YÜKSEL)
-- [3. Other Notes](#3-other-notes)
-  * [3.1 Our Research](#31-our-research)
 </details>
 
 # 1. Executive Summary
@@ -172,11 +170,6 @@ The most challenging phase for me was the implementation phase. I learned a lot 
 Wrote the majority of the first version of [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram) alongside two of my teammates. Learned React on a basic level. Wrote the small part of the frontend part, one of the routers, to be precise. Wrote the [Filter Posts](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams#13-filter-posts) and [Filter Events](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams#14-filter-events) parts of the sequence diagrams.
 
 *** 
-# 3. Other Notes
-
-## 3.1 Our Research
-
-***
 
 # Main Authors
-[Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu),
+[Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Utku](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik), [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Abdullah Umut](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1).
