@@ -79,6 +79,9 @@ To build and deploy the application, run the following command in the main direc
 docker-compose up --build
 ```
 
+To run the mobile app:
+- follow the [instructions](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/instructions.md) in our repo.
+- make sure to downgrade to the proper node version `20.5.1` if you encounter the `DeprecationWarning`. 
 
 ## 1.5 Design Diagrams
 
