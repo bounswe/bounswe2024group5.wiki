@@ -67,6 +67,62 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Construct communication plan table | Documentation | 10 min |  [#95](https://github.com/bounswe/bounswe2024group5/issues/95)|
   | Add all previous issues to new Project | Planning | 20 min | [#101](https://github.com/bounswe/bounswe2024group5/issues/101)|
 </details>
+<details>
+  <summary>Week 7</summary>
+
+  | Task                     | Type      | Time taken | Related Issue |
+  | ------------------------ | --------- | -------    | ------- |
+  | Design Use-Case diagrams | Design | 2 hours | [#104](https://github.com/bounswe/bounswe2024group5/issues/104) |
+  | Study Class diagrams and Sequence diagrams | Research | 2 hours | |
+</details>
+<details>
+  <summary>Week 8</summary>
+Spring break
+</details>
+<details>
+  <summary>Week 9</summary>
+
+  | Task                     | Type      | Time taken | Related Issue |
+  | ------------------------ | --------- | -------    | ------- |
+  | Give feedback to Class diagram | 1 hour  | [#106](https://github.com/bounswe/bounswe2024group5/issues/106) |
+  | Revise use-case diagram with Ebrar | Design | 1 hour | [#104](https://github.com/bounswe/bounswe2024group5/issues/104) |
+  | First back-end meeting | 10 mins  |  |
+</details>
+<details>
+  <summary>Week 10</summary>
+
+  | Task                     | Type      | Time taken | Related Issue |
+  | ------------------------ | --------- | -------    | ------- |
+  | Design 2 sequence diagram | 1 hour  | [#114](https://github.com/bounswe/bounswe2024group5/issues/114) & [#115](https://github.com/bounswe/bounswe2024group5/issues/115) |
+  | Review all remaining sequence diagrams | Design | 3 hour | [#111](https://github.com/bounswe/bounswe2024group5/issues/111) |
+  | Learn basics of back-end | 3 hours  |  |
+</details>
+<details>
+  <summary>Week 11</summary>
+
+  | Task                     | Type      | Time taken | Related Issue |
+  | ------------------------ | --------- | -------    | ------- |
+  | Design 2 sequence diagram | 1 hour  | [#114](https://github.com/bounswe/bounswe2024group5/issues/114) & [#115](https://github.com/bounswe/bounswe2024group5/issues/115) |
+  | Review all remaining sequence diagrams | Design | 3 hour | [#111](https://github.com/bounswe/bounswe2024group5/issues/111) |
+  | Learn basics of back-end | 3 hours  |  |
+</details>
+<details>
+  <summary>Week 12</summary>
+
+  | Task                     | Type      | Time taken | Related Issue |
+  | ------------------------ | --------- | -------    | ------- |
+  | Revise RAM | 1 hour  | Documentation | [#138](https://github.com/bounswe/bounswe2024group5/issues/138)|
+  | Review API Design | Design | 30 mins | [#122](https://github.com/bounswe/bounswe2024group5/issues/122) |
+  | Review Database Design | Design  | 20 mins |[#132](https://github.com/bounswe/bounswe2024group5/issues/132) |
+  | Testing endpoints | Testing  | 1 hour | |
+  | Implement Wikidata API | Implementation | 1 hour |  |
+  | Create back-end meeting notes | Documentation | 30 mins |  |
+  | Help mobile team to dockerize project | Support | 2 hour |  |
+
+
+</details>
+
+
 
 <details>
    <summary> Works need to explain </summary>
@@ -75,5 +131,7 @@ I love traveling, especially to historical cities and buildings. I love reading 
 
 * **Creating Responsibility Assignment Matrix**: During a recent meeting, the topic of creating RAM, a crucial deliverable for our Project 1 milestone, was brought to the table. Without hesitation, I volunteered to take on the task. However, initially, I found myself grappling with how exactly to structure it. Aware of the importance of clarity and organization, I delved into researching previous student works and consulted various resources on RAM production processes available online. After reviewing about ten examples, I began to form a clearer idea of what the table should entail. I crafted a design that I felt comfortable with and proceeded to create the RAM. Yet, upon reflection, I recognized the potential for improvement in both visual appeal and comprehensibility. Determined to enhance the presentation, I decided to integrate colored squares to aid in visualization and understanding. Here you can see final version of [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)).
 
+* **UML Diagrams**: As one of the three responsible for use-case diagrams, we made the first version with my friends. Later, we received feedback from Ebrar and I revised it. Then, I made the final changes together with Ebrar according to the feedback received from TA. After this stage, I gave feedback to the first version as the reviewer of the Class diagrams. Later, the edit was made according to the feedback received from TA, and I evaluated it and gave it its final version. Then, together with my teammates, we created sequence diagrams according to use-cases and divided them among us. Everyone could receive a maximum of 2, and I took on 2 sequence diagrams. After finishing these 2, I checked all the remaining sequence diagrams, gave feedback and changed them.
 
+* **Back-end Implementation**: Since I did not have much experience, I first learned the back-end basics from various sources around the internet. Later, as a reviewer of API Design, I finalized the API designs. Later, we finalized the database tables with Semih (I was the reviewer). Meanwhile, Utku had completed many small implementations, so I ran endpoint tests and gave feedback to Utku for the necessary adjustments. Later, I helped the mobile team about dockerizing the project. Finally, I implemented the Wikidata API together with Semih.
 </details>
