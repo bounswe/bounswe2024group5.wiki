@@ -79,6 +79,7 @@ To build and deploy the application, run the following command in the main direc
 docker-compose up --build
 ```
 
+
 ## 1.5 Design Diagrams
 
 ### 1.5.1 Class Diagram
