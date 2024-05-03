@@ -46,14 +46,13 @@ This is the second milestone report for our group project, group bounswe2024grou
 # 1. Executive Summary 
 
 ## 1.1 Project Summary
-<!--- Most of the info below is direct copy-paste from the previous report. A serious revise and enhancement is needed. -->
-Our project is a music-specific semantic information browser. Our platform, **_Melodify_**, allows users to share their posts related to music and semantically search for others' content. We utilize the Wikidata API to support our semantic browsing.
+Our project is a music-specific semantic information browser. Our platform, **Melodify**, allows users to share their posts related to music and semantically search for others' content. We utilize the Wikidata API to support our semantic browsing.
 
-The objective is to utilize semantic search to provide more enhanced search experience to the users in the domain of music. Such approach does not only improve the well-known social media experience but also provides a music-specific platform for the enthusiasts to enjoy without getting exposed to any unrelated / unwanted content.
+The objective is to utilize semantic search to provide a more enhanced search experience to the users in the domain of music. Such an approach not only improves the well-known social media experience but also provides a music-specific platform for music enthusiasts to enjoy without getting exposed to any unrelated/unwanted content.
 
-Users can register to Melo**_Melodify_**ify, set up a profile, and post using one of the various post templates given. Users can choose to post about a concert they attended, a musical instrument they are playing, or their favorite song. Through the usage of predetermined tags, users can enrich their posts, and also look for similar content under a tag they like. Such tags are provided for music-related topics, such as genres, albums, popular bands and more. 
+Users can register to **Melodify**, set up a profile, and post using one of the various post templates given. Users can choose to post about a concert they attended, a musical instrument they are playing, or their favorite song. Through the usage of predetermined tags, users can enrich their posts and also look for similar content under a tag they like. Such tags are provided for music-related topics, such as genres, albums, popular bands, and more. 
 
-To sum up, we build a music-specific semantic information browser, on both web and mobile, for music enthusiasts to get socialize and share their music taste. 
+To sum up, we build a music-specific semantic information browser, on both the web and mobile, for music enthusiasts to socialize and share their music taste. Currently, the registration and login functionalities of the app are implemented. You can read more on the status of the project in the [next section](#11-project-summary).
 
 
 ## 1.2 Project Status
