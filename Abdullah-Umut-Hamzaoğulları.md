@@ -78,3 +78,53 @@ I am Abdullah Umut Hamzaoğulları, a third-year computer engineering & physics 
 
 </details>
 
+<details>
+  <summary>Week 6</summary>
+  
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Providing self-feedback to the Customer Milestone 1 | Team activity | 30 mins | 
+
+</details>
+<details>
+  <summary>Week 7</summary>
+
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Review some sequence diagrams | Design | 10 mins | [#106](https://github.com/bounswe/bounswe2024group5/issues/131)
+
+</details>
+
+<details>
+  <summary>Week 8</summary>
+  
+  Spring Break
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Create refresh page sequence diagram | Design | 90 min | [#131](https://github.com/bounswe/bounswe2024group5/issues/143)
+
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Attending the team meeting on 22/04/2024 | Meeting | 45 mins | [Meeting 8](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%238-%7C-22.04.2024)
+
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Implement login and registration pages for our frontend | Implementation | 8 hours | [#144](https://github.com/bounswe/bounswe2024group5/issues/144)
+  
+
