@@ -91,9 +91,11 @@ After splitting to back-end, front-end, and mobile teams, we held meetings to di
 * Mobile Team meeting notes can be viewed [here](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP)).
 
 ## 1.8 Lessons We Learned
-Some topics we can discuss here: 
-- docker related
-- implementation specific (react etc)
+- We learned how to contribute to a project using git and Github. We had to use branches and commits effectively in order not to mess up the code.
+- We learned how to create UML diagrams prior to getting our hands dirty with coding. This helps us organize our code effectively and communicate the way we want our program to function.
+- We learned how to create mobile apps using the React Native framework.
+- We learned how to use AndroidStudio and xCode in order to simulate mobile enviromnments.
+- We learned how to connect our front-end code with the back-ends and APIs.
 
 ## 1.9 Our Team Management Process
 We kept constant communication among the team via WhatsApp and Discord. We held regular weekly team meetings according to the [communication plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan) we established. 
