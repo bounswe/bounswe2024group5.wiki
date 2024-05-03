@@ -6,7 +6,7 @@ Hi! I'm Süleyman Emir. I use both my names. I am junior CS student at Bogazici.
    * Python / Java / C
 
 * ### Softwares
-   * PostgreSQL / Spring
+   * MySQL / PostgreSQL / Spring
 * ### Soft Skills
    * Communication, Crisis Management 
 
