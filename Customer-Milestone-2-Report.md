@@ -96,6 +96,9 @@ Throughout the process of implementing the MVP of our project, we learned:
 - how to use Expo Go, AndroidStudio, and xCode to simulate mobile environments.
 - how to connect our front-end code with the back-ends and APIs.
 - how to apply the designs we had made through the UML diagrams into implementation. For instance, we applied the content of the class diagram to implement different [types](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/melodify/database/types.ts) in the mobile. 
+- how to create a Spring Boot application from zero.
+- how to prepare an API Documentation using Swagger.
+- what is Bearer token, how it works, how we can use it in our backend, frontend, and mobile app.
 
 ## 1.9 Our Team Management Process
 We kept constant communication among the team via WhatsApp and Discord. We held regular weekly team meetings according to the [communication plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan) we established. 
