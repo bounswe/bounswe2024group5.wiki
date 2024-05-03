@@ -43,7 +43,7 @@ This is the second milestone report for our group project, group bounswe2024grou
   * [3.1 Our Research](#31-our-research)
 </details>
 
-# 1. Executive Summary 
+# 1. Executive Summary
 
 ## 1.1 Project Summary
 Our project is a music-specific semantic information browser. Our platform, **Melodify**, allows users to share their posts related to music and semantically search for others' content. We utilize the Wikidata API to support our semantic browsing.
@@ -54,20 +54,19 @@ Users can register to **Melodify**, set up a profile, and post using one of the 
 
 To sum up, we build a music-specific semantic information browser, on both the web and mobile, for music enthusiasts to socialize and share their music taste. Currently, the registration and login functionalities of the app are implemented. You can read more on the status of the project in the [next section](#11-project-summary).
 
-
 ## 1.2 Project Status
-Since the submission of the previous milestone, we made progress on our project on several different points. We initially worked on the design diagrams. Upon learning and doing research on UML diagrams, we distributed the [class](#151-class-diagram) and [use-case](#152-use-case-diagram) diagrams among the team members. Corresponding assignees of the diagrams worked together to create them. We also asked for feedback from the TA and improved our design accordingly. Then, we distributed the [sequence diagrams](#153-sequence-diagrams) among us. Every team member worked on one or more such diagrams. 
+Since the submission of the previous milestone, we made progress on our project on several different points. We initially worked on the design diagrams. Upon learning and researching UML diagrams, we distributed the [class](#151-class-diagram) and [use-case](#152-use-case-diagram) diagrams among the team members. Corresponding assignees of the diagrams worked together to create them. We also asked for feedback from the TA and improved our design accordingly. Then, we distributed the [sequence diagrams](#153-sequence-diagrams) among us. Every team member worked on one or more such diagrams. 
 
-Next, we determined the name of our music-specific platform via [voting](https://github.com/bounswe/bounswe2024group5/discussions/102). Then, we splitted the back-end, front-end, and mobile teams and pursued the implementation of MVP accordingly. 
+Next, we determined the name of our music-specific platform via [voting](https://github.com/bounswe/bounswe2024group5/discussions/102). Then, we split the back-end, front-end, and mobile teams and pursued the implementation of MVP accordingly. 
 
-At this moment, the login and registration functionalities of our platform is ready for use. ..........
+Currently, the login and registration functionalities of our platform are ready for use. We deployed this first version of our app, about which we further elaborated in the [next section](#13-our-code). Moreover, a basic search functionality for mobile is available. Users can search for a music-related query and we provide the most related results that we fetch from the Wikidata API. 
  
-In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Jump [here](#19-our-team-management-process) for more on our team management process. 
+In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Especially after splitting into mobile, front, and back-end groups, we held several meetings to discuss the implementation details. Sometimes, we did pair programming during these meetings to maximize our productivity. Jump [here](#19-our-team-management-process) for more on our team management process. 
 
 ## 1.3 Our Code
-Our code repository resides in this link: https://github.com/bounswe/bounswe2024group5
+Our implementation code resides in our [Github repository](https://github.com/bounswe/bounswe2024group5).
 
-And the specific release tag for this milestone can be found at this link: https://github.com/bounswe/bounswe2024group5/releases/tag/Group5-Practice-App-Release-v0.1
+We deployed our application for this milestone. The specific release tag can be found at release [Group5-Practice-App-Release-v0.1](https://github.com/bounswe/bounswe2024group5/releases/tag/Group5-Practice-App-Release-v0.1).
 
 ## 1.4 The Deployed Application
 
