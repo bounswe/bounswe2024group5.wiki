@@ -70,6 +70,15 @@ We deployed our application for this milestone. The specific release tag can be 
 
 ## 1.4 The Deployed Application
 
+URL: http://34.118.44.165/
+
+Our application is running on port 80, it does not support HTTPS yet.
+
+To build and deploy the application, run the following command in the main directory of the GitHub repository:
+```bash
+docker-compose up --build
+```
+
 ## 1.5 Design Diagrams
 
 ### 1.5.1 Class Diagram
