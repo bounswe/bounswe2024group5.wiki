@@ -76,7 +76,7 @@ It will be continued accordingly to weekly assignments and milestones
 | Implement Create Post functionality for Mobile | N | 🟩 C | N | N | N | N | 🟨 L | N | N |
 | Build Mobile Application for the Milestone 2 | N | 🟩 C | 🟩 C | N | N |  🟦 R |  🟨 L | N | N |
 | Update Project Plan | N | N | 🟨 L | N | N | N | N | N | 🟩 C|
-| Write Project 2 Report | 🟩 C | 🟩 C | 🟨🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C|
+| Write Customer Milestone 2 Report | 🟩 C | 🟩 C | 🟨🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C|
 
 
 
