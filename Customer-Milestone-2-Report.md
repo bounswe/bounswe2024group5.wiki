@@ -73,32 +73,32 @@ We deployed our application for this milestone. The specific release tag can be 
 ## 1.5 Design Diagrams
 
 ### 1.5.1 Class Diagram
-The class diagram is available in the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram). [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), and [Güney](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel) worked on it. [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) reviewed it and made contribution for improvement. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/106). 
+The class diagram is available on the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram). [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), and [Güney](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel) worked on it. [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) reviewed it and contributed to the improvement. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/106). 
 ### 1.5.2 Use-Case Diagram
-The use-case diagram is available in the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram) [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), and [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) worked on it. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) reviewed it and made contribution for improvement. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/104). 
+The use-case diagram is available on the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram). [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), and [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) worked on it. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) reviewed it and contributed to the improvement. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/104). 
 ### 1.5.3 Sequence Diagrams
-The sequence diagrams are available in the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams). Everyone worked on one or more sequence diagrams. See the [issue disussion](https://github.com/bounswe/bounswe2024group5/issues/111). 
+The sequence diagrams are available on the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams). Everyone worked on one or more sequence diagrams. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/111). 
 
 ## 1.6 Updated Project Plan
-We utilize Github's Roadmap feature for project planning and progress tracking. We revised our project plan, as well as the tentative future plan. You can observe our project plan [here](https://github.com/orgs/bounswe/projects/52/views/4).
+We utilize Github's Roadmap feature for project planning and progress tracking. We revised our project plan, as well as the tentative plan for the future weeks. You can observe our project plan [here](https://github.com/orgs/bounswe/projects/52/views/4). We also utilize a responsibility assignment matrix to split the workload among the team members and visually keep track of the work done. You can view our RAM on the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)).
 
 ## 1.7 Implementation Specific Meeting Notes
-After splitting to back-end, front-end, and mobile teams, we held meetings to discuss the details of the implementation. We gathered the meeting notes in wiki. 
-* Back-end Team meeting notes can be viewed [here]().
-* Front-end Team meeting notes can be viewed [here]().
+After splitting into back-end, front-end, and mobile teams, we held several meetings to discuss the details of our implementation. We gathered the meeting notes in the wiki. 
+* Back-end Team meeting notes can be viewed [here](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes).
+* Front-end Team meeting notes can be viewed [here](https://github.com/bounswe/bounswe2024group5/wiki/Frontend-Meeting-Notes-%231).
 * Mobile Team meeting notes can be viewed [here](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP)).
 
 ## 1.8 Lessons We Learned
 - We learned how to contribute to a project using git and Github. We had to use branches and commits effectively in order not to mess up the code.
-- We learned how to create UML diagrams prior to getting our hands dirty with coding. This helps us organize our code effectively and communicate the way we want our program to function.
+- We learned how to create UML diagrams before getting our hands dirty with coding. This helps us organize our code effectively and communicate the way we want our program to function.
 - We learned how to create mobile apps using the React Native framework.
-- We learned how to use AndroidStudio and xCode in order to simulate mobile enviromnments.
+- We learned how to use AndroidStudio and xCode to simulate mobile environments.
 - We learned how to connect our front-end code with the back-ends and APIs.
 
 ## 1.9 Our Team Management Process
 We kept constant communication among the team via WhatsApp and Discord. We held regular weekly team meetings according to the [communication plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan) we established. 
 After forming the sub-teams for implementation, we also held smaller team meetings for mobile, back-end and front-end separately. 
-Whenever we needed to have a discussion between the teams, if it is not something we can handle with immediate communication through messaging, we organized additional meeting. 
+Whenever we needed to have a discussion between the teams, if it is not something we can handle with immediate communication through messaging, we organized additional meetings. 
 
 Also, we made use of a Responsibility Assignment Matrix that can be viewed from the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)). Thanks to RAM, we kept track of individual progress as well.
 
