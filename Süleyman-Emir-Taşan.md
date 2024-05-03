@@ -84,27 +84,27 @@ Spring break
 
   | Task                     | Type      | Time taken | Related Issue |
   | ------------------------ | --------- | -------    | ------- |
-  | Give feedback to Class diagram | 1 hour  | [#106](https://github.com/bounswe/bounswe2024group5/issues/106) |
+  | Give feedback to Class diagram | Design |1 hour  | [#106](https://github.com/bounswe/bounswe2024group5/issues/106) |
   | Revise use-case diagram with Ebrar | Design | 1 hour | [#104](https://github.com/bounswe/bounswe2024group5/issues/104) |
-  | First back-end meeting | 10 mins  |  |
+  | First back-end meeting | Meeting |10 mins  |  |
 </details>
 <details>
   <summary>Week 10</summary>
 
   | Task                     | Type      | Time taken | Related Issue |
   | ------------------------ | --------- | -------    | ------- |
-  | Design 2 sequence diagram | 1 hour  | [#114](https://github.com/bounswe/bounswe2024group5/issues/114) & [#115](https://github.com/bounswe/bounswe2024group5/issues/115) |
+  | Design 2 sequence diagram | Design |1 hour  | [#114](https://github.com/bounswe/bounswe2024group5/issues/114) & [#115](https://github.com/bounswe/bounswe2024group5/issues/115) |
   | Review all remaining sequence diagrams | Design | 3 hour | [#111](https://github.com/bounswe/bounswe2024group5/issues/111) |
-  | Learn basics of back-end | 3 hours  |  |
+  | Learn basics of back-end | Research | 3 hours  |  |
 </details>
 <details>
   <summary>Week 11</summary>
 
   | Task                     | Type      | Time taken | Related Issue |
   | ------------------------ | --------- | -------    | ------- |
-  | Design 2 sequence diagram | 1 hour  | [#114](https://github.com/bounswe/bounswe2024group5/issues/114) & [#115](https://github.com/bounswe/bounswe2024group5/issues/115) |
-  | Review all remaining sequence diagrams | Design | 3 hour | [#111](https://github.com/bounswe/bounswe2024group5/issues/111) |
-  | Learn basics of back-end | 3 hours  |  |
+  | Revise RAM | Documentation | 1 hour  | [#138](https://github.com/bounswe/bounswe2024group5/issues/138) |
+  | Review all remaining sequence diagrams | Design | 90 mins | [#111](https://github.com/bounswe/bounswe2024group5/issues/111) |
+  | Learn basics of back-end | Research | 2 hours  |  |
 </details>
 <details>
   <summary>Week 12</summary>
