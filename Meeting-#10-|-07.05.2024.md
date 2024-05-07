@@ -1,6 +1,6 @@
 # **Meeting Notes #10**
 
-📆 **Date**: 07/05/2024 20:00
+📆 **Date**: 07/05/2024 19:00
 
 📍 **Location**: Discord
 
