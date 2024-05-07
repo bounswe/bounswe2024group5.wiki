@@ -108,6 +108,37 @@
 
 </details>
 
+<details>
+  <summary>Mobile Team Meeting Notes #4</summary>
+
+* 📆 **Date**: 07/05/2024 19:30
+* 📍 **Location**: Discord
+* ⌛ **Duration**: 15 mins
+
+### 🧑🏼‍💻 Participants
+* -[ ] Arınç Demir
+* -[X] A. Ebrar Kızıloğlu
+* -[X] Ramazan Onur Acar
+
+***
+### 💬 Agenda
+* Prioritize the Network Error. 
+* Implementation of the Feed page and Create Post.
+
+***
+### 📌 Discussions
+* Let's focus on the network error individually until tomorrow night.
+* If we cannot solve it, consult TA.
+* Start implementing the Feed page and Create Post functionality. 
+
+***
+### 🎯 Action Items
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | ... | ... | [#issue no](https://github.com/bounswe/bounswe2024group5/issues/) |   
+
+</details>
+
 <!--- 
 <details>
   <summary>Mobile Team Meeting Notes #??</summary>
