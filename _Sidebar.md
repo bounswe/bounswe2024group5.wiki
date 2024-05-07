@@ -42,6 +42,7 @@
 <details>
   <summary>📝 Meeting Notes</summary>
 
+* [Meeting #10 | 07.05.2024](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%2310-%7C-07.05.2024)
 * [Frontend Meeting Notes #1](https://github.com/bounswe/bounswe2024group5/wiki/Frontend-Meeting-Notes-%231)
 * [Backend Meeting Notes](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes)
 * [Mobile Team Meeting Notes](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP))
