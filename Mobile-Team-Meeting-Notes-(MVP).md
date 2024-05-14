@@ -139,6 +139,32 @@
 
 </details>
 
+
+<details>
+  <summary>Mobile Team Meeting Notes #5</summary>
+
+* 📆 **Date**: 14/05/2024 00:00
+* 📍 **Location**: Discord
+* ⌛ **Duration**: 20 mins
+
+### 🧑🏼‍💻 Participants
+* -[ ] Arınç Demir
+* -[X] A. Ebrar Kızıloğlu
+* -[X] Ramazan Onur Acar
+
+***
+### 💬 Agenda
+* Discussing where we are at mobile.
+* Planing the next steps.
+
+***
+### 📌 Discussions
+* Ramazan fixed the network issue we were having for a long time.
+* Ebrar implemented the Post component, a dummy feed page and commenting screens.
+* We will continue with the Search page and profile settings implementations.
+
+</details>
+
 <!--- 
 <details>
   <summary>Mobile Team Meeting Notes #??</summary>
