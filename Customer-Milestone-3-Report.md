@@ -57,14 +57,20 @@ Since the submission of the previous milestone, we made progress on our project 
 
 Currently, the login, registration, semantic search, post creation, post interaction, profile page and profile settings functionalities of our platform are ready for use. We deployed the second version of our app, about which we further elaborated in the [next section](#13-our-code). The users were able to login and register in the previous release. The users can now create posts using a text body, optional custom tags and optional image uploads. The other users can see those posts by the search tool or their feed pages. A user can change some properties of their profile like their profile picture or their display name. The semantic search functionality allows the users to see results that are connected in meaning to their search.
  
-In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Especially,we held several meetings to discuss the implementation details. Sometimes, we did pair programming during these meetings to maximize our productivity. Jump [here](#19-our-team-management-process) for more on our team management process. 
+In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Especially,we held several meetings to discuss the implementation details in both our respective groups and between the groups. Sometimes, we did pair programming during these meetings to maximize our productivity. Jump [here](#19-our-team-management-process) for more on our team management process. 
 
-## 1.3 Our Code
-Our implementation code resides in our [Github repository](https://github.com/bounswe/bounswe2024group5).
+## 1.3 Links
+* Code Repository:
+* Release Tag:
+* Docker Application:
+* APK File:
+* Documented API:
+* SRS:
+* Design Diagrams:
+* Project Plan: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+* Meeting Notes:
 
-We deployed our application for this milestone. The specific release tag can be found at release [Group5-Practice-App-Release-v0.1](https://github.com/bounswe/bounswe2024group5/releases/tag/Group5-Practice-App-Release-v0.1).
-
-## 1.4 The Deployed Application
+## 1.4 Instructions for Building and Deploying Docker Application
 
 URL: http://34.118.44.165/
 
@@ -81,15 +87,6 @@ To run the mobile app:
 
 ## 1.5 Design Diagrams
 
-### 1.5.1 Class Diagram
-The class diagram is available on the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram). [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), and [Güney](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel) worked on it. [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) reviewed it and contributed to the improvement. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/106). 
-### 1.5.2 Use-Case Diagram
-The use-case diagram is available on the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram). [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), and [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) worked on it. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) reviewed it and contributed to the improvement. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/104). 
-### 1.5.3 Sequence Diagrams
-The sequence diagrams are available on the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams). Everyone worked on one or more sequence diagrams. See the [issue discussion](https://github.com/bounswe/bounswe2024group5/issues/111). 
-
-## 1.6 Updated Project Plan
-We utilize Github's Roadmap feature for project planning and progress tracking. We revised our project plan, as well as the tentative plan for the future weeks. You can observe our project plan [here](https://github.com/orgs/bounswe/projects/52/views/4). We also utilize a responsibility assignment matrix to split the workload among the team members and visually keep track of the work done. You can view our RAM on the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)).
 
 ## 1.7 Implementation Specific Meeting Notes
 After splitting into back-end, front-end, and mobile teams, we held several meetings to discuss the details of our implementation. We gathered the meeting notes in the wiki. 
