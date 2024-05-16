@@ -60,15 +60,22 @@ Currently, the login, registration, semantic search, post creation, post interac
 In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Especially,we held several meetings to discuss the implementation details in both our respective groups and between the groups. Sometimes, we did pair programming during these meetings to maximize our productivity. Jump [here](#19-our-team-management-process) for more on our team management process. 
 
 ## 1.3 Links
-* Code Repository:
+* Code Repository: [repo](https://github.com/bounswe/bounswe2024group5)
 * Release Tag:
 * Docker Application:
 * APK File:
-* Documented API:
-* SRS:
+* Documented API: [swagger](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/main/doc/api-doc.yml)
+* SRS: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 * Design Diagrams:
+   - Use Case: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram)
+   - Class: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
+   - Sequence: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
 * Project Plan: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 * Meeting Notes:
+   - General: [#10](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%2310-%7C-07.05.2024), [#11](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%2311-%7C-11.05.2024)
+   - Mobile: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP))
+   - Front End: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Frontend-Meeting-Notes-%232-%7C-07.05.2024)
+   - Back End: [wiki page] (https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes)
 
 ## 1.4 Instructions for Building and Deploying Docker Application
 
