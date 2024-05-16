@@ -5,6 +5,7 @@
 ### 🚀 Important Project Files
 * [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report)
 * [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-2-Report)
+* [Customer Milestone 3 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-3-Report)
 * [UML Use-Case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram)
 * [UML Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
