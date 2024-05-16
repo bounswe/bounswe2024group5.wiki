@@ -75,7 +75,7 @@ In terms of organization, we fill a responsibility assignment matrix for individ
    - General: [#10](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%2310-%7C-07.05.2024), [#11](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%2311-%7C-11.05.2024)
    - Mobile: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP))
    - Front End: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Frontend-Meeting-Notes-%232-%7C-07.05.2024)
-   - Back End: [wiki page] (https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes)
+   - Back End: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes)
 
 ## 1.4 Instructions for Building and Deploying Docker Application
 
