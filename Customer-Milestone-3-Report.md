@@ -18,17 +18,10 @@ This is the thirt milestone report for our group project, group bounswe2024group
 - [1. Executive Summary](#1-executive-summary)
   * [1.1 Project Summary](#11-project-summary)
   * [1.2 Project Status](#12-project-status)
-  * [1.3 Our Code](#13-our-code)
-  * [1.4 The Deployed Application](#14-the-deployed-application)
-  * [1.5 Design Diagrams](#15-design-diagrams) 
-      * [1.5.1 Class Diagram](#151-class-diagram)
-      * [1.5.2 Use-Case Diagram](#152-use-case-diagram)
-      * [1.5.3 Sequence Diagrams](#153-sequence-diagrams)
-  * [1.6 Updated Project Plan](#16-updated-project-plan)
-  * [1.7 Implementation Specific Meeting Notes](#17-implementation-specific-meeting-notes)
-  * [1.8 Lessons We Learned](#18-lessons-we-learned)
-  * [1.9 Our Team Management Process](#19-our-team-management-process)
-  * [1.10 Challenges We Addressed](#110-challenges-we-addressed)
+  * [1.3 Links](#13-links)
+  * [1.4 Instructions for Building and Deploying Docker Application](#14-instructions-for-building-and-deploying-docker-application)
+  * [1.5 Challenges We Addressed](#15-challenges-we-addressed) 
+  * [1.6 Lessons We Learned](#16-lessons-we-learned)
 - [2. Individual Contributions](#2-individual-contributions)
   * [2.1 RAMAZAN ONUR ACAR](#21-RAMAZAN-ONUR-aCAR)
   * [2.2 HALİL UTKU ÇELİK](#22-HALİL-UTKU-ÇELİK)  
@@ -92,16 +85,12 @@ To run the mobile app:
 - follow the [instructions](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/instructions.md) in our repo.
 - make sure to downgrade to the proper node version `20.5.1` if you encounter the `DeprecationWarning`. 
 
-## 1.5 Design Diagrams
+
+## 1.5 Challenges We Addressed
 
 
-## 1.7 Implementation Specific Meeting Notes
-After splitting into back-end, front-end, and mobile teams, we held several meetings to discuss the details of our implementation. We gathered the meeting notes in the wiki. 
-* Back-end Team meeting notes can be viewed [here](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes).
-* Front-end Team meeting notes can be viewed [here](https://github.com/bounswe/bounswe2024group5/wiki/Frontend-Meeting-Notes-%231).
-* Mobile Team meeting notes can be viewed [here](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP)).
 
-## 1.8 Lessons We Learned
+## 1.6 Lessons We Learned
 Throughout the process of implementing the MVP of our project, we learned:
 - how to contribute to a project using Git and Github. We had to use branches and commits effectively to keep consistency between the versions of the code and to work collaboratively with the team members.
 - how to create UML diagrams before getting our hands dirty with coding. This helps us organize our code effectively and communicate the way we want our program to function.
@@ -116,22 +105,7 @@ Throughout the process of implementing the MVP of our project, we learned:
 - when to use abstraction when designing the interfaces in React.
 - how to work in sync with the backend as the frontend team. 
 
-## 1.9 Our Team Management Process
-We kept constant communication among the team via WhatsApp and Discord. We held regular weekly team meetings according to the [communication plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan) we established. 
-After forming the sub-teams for implementation, we also held smaller team meetings for mobile, back-end and front-end separately. 
-Whenever we needed to have a discussion between the teams, if it is not something we can handle with immediate communication through messaging, we organized additional meetings. 
 
-Also, we made use of a Responsibility Assignment Matrix that can be viewed from the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)). Thanks to RAM, we kept track of individual progress as well.
-
-## 1.10 Challenges We Addressed
-
-**Frontend Team**: One of the challenges we faced at the beginning of our frontend implementation was that we had to come up with a lot of names to serve as CSS classes so that we could effectively style our components. To solve this issue we decided to go with an inline styling option and we particularly opted for TailwindCSS. It provided a much easier and enjoyable developer experience in terms of styling our page. Another challenge we faced upon completing the layout of our page occurred when we tried to connect to our backend services to make HTTP requests. First, we got errors because we were sending the requests to the wrong URL. After troubleshooting that we got CORS errors. After discussing this issue with the backend team and adjusting the backend code to give the necessary permissions, we successfully connected our endpoints. Last but not least we realized there was an issue with the backend container because it was abruptly stopping. Later on, we realized that this was due to a race condition between containers. When our backend team revised the compose file, this issue was also resolved.
-
-**Mobile Team**:The biggest challenge was that each three of us was inexperienced with mobile development. We didn't even know where to start in order to learn the skill. However, after each of us did some research into the area on our own, we were able to come to the point where we could build a simple mobile app. After that, we researched features that we needed specifically, like Login, Registration, Feed, and Profile pages, and implemented them. Moreover, we encountered some difficulty working around the node versions. For the most updated version of npm, we encountered a `DeprecationWarning warning: The punycode module is deprecated` error. We resolved this issue by downgrading the node version to `20.5.1`. In addition, we had a hard time running mobile simulators on our computer in the beginning. We addressed the issue by Arınç being able to make it work on his computer and then helping others reproduce the steps necessary. Also, we initially could not connect mobile to the Backend properly. To resolve this, we received help from the back-end team and we held a joint meeting (see [Mobile Team Meeting Notes #3 with the Back-End Support](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP)) for more details). We worked together to deploy docker containers properly and also utilized Postman to confirm the authentication for registration and logins work fine in the mobile part.
-
-**Backend Team**: As the backend team, all tasks were challenging for us. The first challenge involved connecting to the database running in a container, not from the backend but from our local terminals. After a couple of hours, we discovered that the database should be bound to the 0.0.0.0 address. From that point on, we could successfully connect to the database. The second challenge also related to the database. When we started the database container, the "melodify" database was created, but the tables were not. After a few hours, we identified the problem as the Docker volume used for database files. When this volume contained data, MySQL assumed it should not run the initialization scripts and skipped those steps. Deleting the volume resolved this issue, allowing us to see our tables in the database. The third challenge was connecting the backend to the database. The backend could not establish a connection, resulting in the container exiting with status 1. Upon investigation, we realized that the backend was attempting to connect before the database container was ready. We added a dependency for the backend container to wait for the database. The final challenge involved using the latest versions of Spring Boot. Since we had no prior experience with Spring Boot, we looked for examples on GitHub and other resources, but all were for older versions and were incompatible with our version. Eventually, we found a guide for JWT authentication and adapted it for our implementation. When we overcome those challenges, all tasks in this milestone were finished.
-
-*** 
 # 2. Individual Contributions
 <!--- Each subsection should include:
          Name of the member (as a heading)
