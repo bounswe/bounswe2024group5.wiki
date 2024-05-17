@@ -54,9 +54,9 @@ In terms of organization, we fill a responsibility assignment matrix for individ
 
 ## 1.3 Links
 * Code Repository: [repo](https://github.com/bounswe/bounswe2024group5)
-* Release Tag:
+* Release Tag: [tag](https://github.com/bounswe/bounswe2024group5/releases/tag/Group5-Practice-App-Release-v0.2)
 * Docker Application:
-* APK File:
+* APK File: in the GitHub [release](https://github.com/bounswe/bounswe2024group5/releases/tag/Group5-Practice-App-Release-v0.2)
 * Documented API: [swagger](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/main/doc/api-doc.yml)
 * SRS: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 * Design Diagrams:
