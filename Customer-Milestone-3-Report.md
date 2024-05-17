@@ -88,10 +88,21 @@ To run the mobile app:
 
 ## 1.5 Challenges We Addressed
 
+### Network Error for Mobile
+... to do
+
+### Expo Go version updates - Node version compatibility challenges
+... to do
+
+###
 
 
 ## 1.6 Lessons We Learned
 Throughout the process of implementing our new version of the project, we learned:
+* How to make requests to backend endpoints from Mobile, and to always provide the necessary authentication token.
+* How to pass a parameter between mobile pages, and utilize this (kind of global variable) across pages of the platform.
+* How to parse the responses we get from backend to use the results in mobile.
+* To utilize postman to ensure the connections between backend and frontend, and to test our code.
 
 
 
@@ -135,7 +146,14 @@ The most challenging part of this milestone for me was errors that I encountered
 
 ## 2.6 ASUDE EBRAR KIZILOĞLU
 
+For this last milestone, I focused on our mobile application.
 
+3 most important issues:
+3 most importans PRs:
+wiki docs:
+requests to backend endpoints:
+
+Challenges faced: version incompatibilities, network issues, 
 
 ## 2.7 SÜLEYMAN EMİR TAŞAN
 
