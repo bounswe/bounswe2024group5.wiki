@@ -158,7 +158,21 @@ requests to backend endpoints:
 Challenges faced: version incompatibilities, network issues, 
 
 ## 2.7 SÜLEYMAN EMİR TAŞAN
+- **Pull Requests**
+    * [#212](https://github.com/bounswe/bounswe2024group5/pull/212) file upload
+    * [#222](https://github.com/bounswe/bounswe2024group5/pull/222) follow/unfollow
+- **Issues**
+    * [#240](https://github.com/bounswe/bounswe2024group5/issues/240) 
+    * [#209](https://github.com/bounswe/bounswe2024group5/issues/209)
+    - [#168](https://github.com/bounswe/bounswe2024group5/issues/168) with Semih
+- **Implemented API Functions**
+    | HTTP Method | API Endpoint                                 | Description                                      |
+    |-------------|---------------------------------------------|---------------------------------------------------|
+    | POST        | api/file/upload | upload a file to application                                |
+    | POST | api/users/follow/{username} | follow a username      |
+    | DELETE | api/users/follow/{username} | unfollow a username      |
 
+During the challenge I mentioned above, I gave feedback to the PRs opened by my teammates and tried to support them by giving feedback or insight about the API. I tried to make the best use of the limited time I had left immediately after the temporary solution. Unfortunately, I couldn't do 3 PRs during this time. I explained to you the most difficult part for me in this milestone in the "Docker MySQL Error for Backend (Süleyman)" section in 1.5. This challenge affected the entire process of this milestone, but it was a very valuable experience for me. It enabled me to implement endpoint in a short time and carefully.
 
 ## 2.8 SEMİH YILMAZ
 
