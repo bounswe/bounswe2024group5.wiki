@@ -120,7 +120,7 @@ Throughout this milestone, I learned to implement keyword-based search and data 
 
 
 ## 2.3 ARINÇ DEMİR
-
+My main contribution for this milestone is to write the bulk of this milestone report file. [issue](https://github.com/bounswe/bounswe2024group5/issues/218)
 
 ## 2.4 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir)
 
