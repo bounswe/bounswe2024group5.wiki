@@ -107,13 +107,7 @@ Throughout the process of implementing our new version of the project, we learne
 * To utilize postman to ensure the connections between backend and frontend, and to test our code.
 
 
-
 # 2. Individual Contributions
-<!--- Each subsection should include:
-         Name of the member (as a heading)
-         Descriptions of their individual contributions to the practice application with links to important GitHub issues and wiki pages
-         Challenges faced during the design phase and the initial implementation, and solutions or ongoing plans to resolve them 
--->
 
 ## 2.1 RAMAZAN ONUR ACAR
 
@@ -148,14 +142,24 @@ The most challenging part of this milestone for me was errors that I encountered
 
 ## 2.6 ASUDE EBRAR KIZILOĞLU
 
-For this last milestone, I focused on our mobile application.
+For this last milestone, I focused on our mobile application, with my teammate Ramazan. I initially implemented a Post component, a comment screen and extended the Feed page to display all the available posts on the platform, as well as the tagging and uploading image functionalities to create post screen [PR #203](https://github.com/bounswe/bounswe2024group5/pull/203). I then worked on the implementation of the requests to backend endpoints. With valuable support from Ramazan and the entire backend team, I implemented several connections between the mobile UI and our backend, ensuring a smooth functionality and user experience for our platform.
 
-3 most important issues:
-3 most importans PRs:
-wiki docs:
-requests to backend endpoints:
+As the communicator of my team, I ensured constant communication between the team and the teaching staff. Taking a step further, I closely followed the discord server for any announcements from the teaching staff and quickly informed my teammates about the matters. I mostly moderated, and [took notes](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP)) for the mobile meetings we held. Also, as a documentation geek, I paid significant attention to the wiki component of our group repository. I reviewed most of the wiki pages we had, fixed minor typos, added missing enumerations etc. You can see my contribution in most of the [wiki pages](https://github.com/bounswe/bounswe2024group5/wiki) we have. You can also view my personal [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) to see my weekly contributions. 
 
-Challenges faced: version incompatibilities, network issues, 
+- **Pull Requests**
+    * [#203](https://github.com/bounswe/bounswe2024group5/pull/203): Mobile UI screens
+    * [#215](https://github.com/bounswe/bounswe2024group5/pull/215) & [#229](https://github.com/bounswe/bounswe2024group5/pull/229): Mobile requests to backend for personal profile, comment and share post screens. 
+    * [#224](https://github.com/bounswe/bounswe2024group5/pull/224): Preserve the user info as a parameter between Mobile screens.
+- **Issues**
+    * [#190](https://github.com/bounswe/bounswe2024group5/issues/190): Improve create post screen.
+    * [#200](https://github.com/bounswe/bounswe2024group5/issues/200): Implement post component and extend feed page. 
+    * [#238](https://github.com/bounswe/bounswe2024group5/issues/238): Implement various requests to backend.
+- **Challenges and Solutions**
+    |    Challenge    |  Solution         |
+    |-----------------|-------------------|
+    | Expo Go and node version incompatibilities | I referred to official documentations and consulted ChatGPT to figure out which SDK version to update to. |
+    | Infamous network issue on Mobile | I brainstormed with Ramazan and asked to teammates, friends for possible solutions. [Ramazan was able to resolve this issue thanks to a suggestion from a classmate, as elaborated in detail in section 1.5.] |
+    | Parsing the response coming from the backend. | The types of the responses we obtained from backend varied from json to string format occasionally. I utilized postman to check for such response formatting and applied them accordingly to the mobile implementation. | 
 
 ## 2.7 SÜLEYMAN EMİR TAŞAN
 - **Pull Requests**
