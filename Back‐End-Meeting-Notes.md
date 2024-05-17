@@ -230,4 +230,16 @@
 * We discussed how can we implement feed page algorithm with following.
 * We discussed which platforms can we use for file uploading (we choose Google Cloud).
 
+***
+### 🎯 Action Items
+<!--- Action items should be assigned to people and there should be corresponding issues created later. -->
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | Add follow/unfollow | Süleyman |  |   
+| 2 | Add file upload | Süleyman |  |   
+| 3 | Implement search endpoint | Utku | [#205](https://github.com/bounswe/bounswe2024group5/issues/205) |   
+| 3 | Create Google Cloud Bucket | Utku | [#237](https://github.com/bounswe/bounswe2024group5/issues/237) |   
+| 5 | Implement user profile endpoints | Semih | [#226](https://github.com/bounswe/bounswe2024group5/pull/226) |  
+| 6 | Implement like endpoints | Semih | [#230](https://github.com/bounswe/bounswe2024group5/pull/230) |   
+
 </details>
