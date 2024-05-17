@@ -118,7 +118,17 @@ Throughout the process of implementing the MVP of our project, we learned:
 
 ## 2.2 HALİL UTKU ÇELİK
 
-Since the second milestone, I contributed to several tasks. I built a service to parse wiki data entities and created a database table for this data. I wrote SPARQL queries to fetch related entities from wiki data. To improve search functionality, I integrated Elasticsearch into the project. I also developed a service to search for wiki data using the wiki data API [#205](https://github.com/bounswe/bounswe2024group5/issues/205). I implemented the feed endpoint which returns posts ordered by their creation time, and learned pagination in the database repository with Spring Boot [#198](https://github.com/bounswe/bounswe2024group5/issues/198). I worked on deploying our application to Google Cloud. Additionally, I fixed some backend bugs, including the CORS problem. Finally, I helped the frontend and mobile teams integrate the app with the backend.
+Since the second milestone, I have contributed to several key tasks. I built a service to parse wiki data entities and created a database table for this data. I wrote SPARQL queries to fetch related entities from wiki data. To improve search functionality, I integrated Elasticsearch into the project. I also developed a service to search for wiki data using the wiki data API [#205](https://github.com/bounswe/bounswe2024group5/issues/205).
+
+I implemented the feed endpoint which returns posts ordered by creation time and learned pagination in the database repository with Spring Boot [#198](https://github.com/bounswe/bounswe2024group5/issues/198). I worked on deploying our application to Google Cloud and fixed several backend bugs, including a CORS issue.
+
+My most import contributions are in those pull requests: [#219](https://github.com/bounswe/bounswe2024group5/pull/219), [#199](https://github.com/bounswe/bounswe2024group5/pull/199), [#151](https://github.com/bounswe/bounswe2024group5/pull/151)
+
+I faced challenges connecting to the Elasticsearch repository from the backend due to misconfigurations, which I resolved by writing custom configurations. Importing ~700k wiki data entities initially took 4 hours; using JpaRepository.saveAll surprisingly decreased to 5 minutes.
+We encountered issues with MySQL when the latest version changed, which could not recognize an environment variable. We temporarily used the remote database in development and eventually switched to MySQL 8.3.0.
+
+Throughout this milestone, I learned to implement keyword-based search and data indexing using Elasticsearch, work with SPARQL queries, manage wiki data integrations, and handle pagination in Spring Boot. These contributions significantly enhanced our project's functionality and performance.
+
 
 ## 2.3 ARINÇ DEMİR
 
