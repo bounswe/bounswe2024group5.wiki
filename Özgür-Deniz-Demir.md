@@ -151,6 +151,6 @@ Computer Engineering student at Boğaziçi University.
 
   | Task | Type | Time Taken | Link |
   | --------------------- | ----------------------- | ------------------------ | ------------------------ |
-  | Moderating the team meeting on 28/04/2024 | Meeting | 50 mins | [Meeting 9](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%239-%7C-28.04.2024)
+  | Implement Search Functionality for Frontend | Implementation | 6 hours | [#235](https://github.com/bounswe/bounswe2024group5/issues/235)
 
 </details>
