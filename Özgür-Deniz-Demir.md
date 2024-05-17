@@ -127,3 +127,30 @@ Computer Engineering student at Boğaziçi University.
   
 
 </details>
+
+<details>
+  <summary>Week 12</summary>
+
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Moderating the team meeting on 28/04/2024 | Meeting | 50 mins | [Meeting 9](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%239-%7C-28.04.2024) 
+
+</details>
+
+<details>
+  <summary>Week 13</summary>
+
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Moderating the team meeting on 28/04/2024 | Meeting | 50 mins | [Meeting 9](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%239-%7C-28.04.2024) 
+
+</details>
+
+<details>
+  <summary>Week 14</summary>
+
+  | Task | Type | Time Taken | Link |
+  | --------------------- | ----------------------- | ------------------------ | ------------------------ |
+  | Moderating the team meeting on 28/04/2024 | Meeting | 50 mins | [Meeting 9](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%239-%7C-28.04.2024)
+
+</details>
