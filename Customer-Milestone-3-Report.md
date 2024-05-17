@@ -123,11 +123,11 @@ Since the second milestone, I contributed to several tasks. I built a service to
 ## 2.3 ARINÇ DEMİR
 
 
-## 2.4 ÖZGÜR DENİZ DEMİR
+## 2.4 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir)
 
 My main contribution to this milestone has been the implementation of the components that we use to display posts, create posts, make search, and view search results. For the post component([#172](https://github.com/bounswe/bounswe2024group5/issues/172)) I designed and implemented a reusable component content of which is populate with the data we get from our feed enpoint. For creating a post I implemented a dialog component ([#234](https://github.com/bounswe/bounswe2024group5/issues/234)). For search I implemented a search bar. And to view results, I made a component for viewing wikidata items. And also I implemented tabs so we can switch between feed and search results. ([#235](https://github.com/bounswe/bounswe2024group5/issues/235)). Other than that I connected those components to our backend endpoints and spent quite a bit of time troubleshooting api endpoint errors.
 
-Please see [this](https://github.com/bounswe/bounswe2024group5/pull/227) pull request.
+Please see [this](https://github.com/bounswe/bounswe2024group5/pull/227) pull request to inspect my most important contributions.
 
 ## 2.5 ABDULLAH UMUT HAMZAOĞULLARI
 
