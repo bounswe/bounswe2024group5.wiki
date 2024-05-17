@@ -159,7 +159,7 @@ Challenges faced: version incompatibilities, network issues,
 
 ## 2.7 SÜLEYMAN EMİR TAŞAN
 - **Pull Requests**
-    * [#212](https://github.com/bounswe/bounswe2024group5/pull/212) file upload
+    * [#212](https://github.com/bounswe/bounswe2024group5/pull/212) file upload using google cloud services
     * [#222](https://github.com/bounswe/bounswe2024group5/pull/222) follow/unfollow
 - **Issues**
     * [#240](https://github.com/bounswe/bounswe2024group5/issues/240) 
