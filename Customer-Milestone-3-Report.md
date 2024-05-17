@@ -187,16 +187,16 @@ Challenges faced: version incompatibilities, network issues,
     | GET         | api/users/{username}/following              |  Get users followed by a user                     |
     - **Sample API Call Transcripts**
         1. **Update Post**
-            Request
+            - Request
             ```http
-            PUT api/posts/12345 HTTP/1.1
+            PUT /api/posts/12345 HTTP/1.1
             Content-Type: application/json
 
             {
                 "text": "edited content"
             }
             ```
-            Response
+            - Response
             ```http
             HTTP/1.1 200 OK
             Content-Type: application/json
@@ -213,11 +213,11 @@ Challenges faced: version incompatibilities, network issues,
             }
             ```
         2. **Get Users Followed by a user**
-            Request
+            - Request
             ```http
-            GET api/users/john_doe/following HTTP/1.1
+            GET /api/users/john_doe/following HTTP/1.1
             ```
-            Response
+            - Response
             ```http
             HTTP/1.1 200 OK
             Content-Type: application/json
@@ -228,17 +228,14 @@ Challenges faced: version incompatibilities, network issues,
                 { "username": "mike_jones"    }
             ]
             ```
-
 - **Unit Tests**
 - **Other Significant Work**
-    I reviewed pull requests and gave feedback.
+    I reviewed pull requests and gave feedback. I gave technical assistence to front end and mobile teams especially for the usage of docker and API endpoints.
 - **Challenges and Solutions**
     |    Challenge    |  Solution         |
     |-----------------|-------------------|
     | Circular Dependency Among Classes | Directly referencing repository class instead of service class from one of the circularly dependent class |
-    |      |             |
-
-        
+    | Not Having up to date app behaviour  |  calling docker-compose with --build flag           |
 
 ## 2.9 GÜNEY YÜKSEL
 
