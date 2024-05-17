@@ -91,19 +91,8 @@ To run the mobile app:
 
 
 ## 1.6 Lessons We Learned
-Throughout the process of implementing the MVP of our project, we learned:
-- how to contribute to a project using Git and Github. We had to use branches and commits effectively to keep consistency between the versions of the code and to work collaboratively with the team members.
-- how to create UML diagrams before getting our hands dirty with coding. This helps us organize our code effectively and communicate the way we want our program to function.
-- how to create mobile apps using the React Native framework.
-- how to use Expo Go, AndroidStudio, and xCode to simulate mobile environments.
-- how to connect our front-end code with the back-ends and APIs.
-- how to apply the designs we had made through the UML diagrams into implementation. For instance, we applied the content of the class diagram to implement different [types](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/melodify/database/types.ts) in the mobile. 
-- how to create a Spring Boot application from zero.
-- how to prepare an API Documentation using Swagger.
-- what is Bearer token, how it works, how we can use it in our backend, frontend, and mobile app.
-- when to use dockerized frontend and when to not in the development phase.
-- when to use abstraction when designing the interfaces in React.
-- how to work in sync with the backend as the frontend team. 
+Throughout the process of implementing our new version of the project, we learned:
+
 
 
 # 2. Individual Contributions
