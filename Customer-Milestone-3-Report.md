@@ -160,6 +160,83 @@ Challenges faced: version incompatibilities, network issues,
 
 ## 2.8 SEMİH YILMAZ
 
+- **Pull Requests**
+    * [#196](https://github.com/bounswe/bounswe2024group5/pull/196) implemented post endpoints. (create, update, delete, get by params etc.)
+    * [#226](https://github.com/bounswe/bounswe2024group5/pull/226) implemented user profile endpoints. (get, update, get followers etc.)
+    * [#230](https://github.com/bounswe/bounswe2024group5/pull/230) implemented post like and unlike endpoints.
+- **Issues**
+    - [#168](https://github.com/bounswe/bounswe2024group5/issues/168) revised swagger API documentation.
+    - [#193](https://github.com/bounswe/bounswe2024group5/issues/193) implemented post related classes.
+    - [#195](https://github.com/bounswe/bounswe2024group5/issues/195) implemented tag class.
+- **Wiki Documentation:** [Personal Wiki Page](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+- **Implemented API Functions**
+    | HTTP Method | API Endpoint                                 | Description                                      |
+    |-------------|---------------------------------------------|---------------------------------------------------|
+    | POST        | api/posts                                   | Create a new post                                 |
+    | GET         | api/posts?author={author_username}&tag={your_tag} | Get posts optionally by author and tag      |
+    | GET         | api/posts/{postId}                          | Get a specific post by ID                         |
+    | PUT         | api/posts/{postId}                          | Update a specific post by ID                      |
+    | DELETE      | api/posts/{postId}                          | Delete a specific post by ID                      |
+    | POST        | api/posts/{postId}/like                     | Like a specific post by ID                        |
+    | DELETE      | api/posts/{postId}/like                     | Unlike a specific post by ID                      |
+    | GET         | api/users/{username}                        |   Get user profile                                |
+    | PUT         | api/users/{username}                        | Edit user profile                                 |
+    | GET         | api/users/{username}/followers              | Get user follows                                  |
+    | GET         | api/users/{username}/following              |  Get users followed by a user                     |
+    - **Sample API Call Transcripts**
+        1. **Update Post**
+            Request
+            ```http
+            PUT api/posts/12345 HTTP/1.1
+            Content-Type: application/json
+
+            {
+                "text": "edited content"
+            }
+            ```
+            Response
+            ```http
+            HTTP/1.1 200 OK
+            Content-Type: application/json
+
+            {
+                "id": "12345",
+                "author": "john_doe",
+                "text": "edited content",
+                "media_url": null,
+                "created_at": "2024-05-11 22:43:27.0",
+                "edited_at": "2024-05-11 23:44:45.0",
+                "tags": ["a tag","rock"],
+                "likes": 10
+            }
+            ```
+        2. **Get Users Followed by a user**
+            Request
+            ```http
+            GET api/users/john_doe/following HTTP/1.1
+            ```
+            Response
+            ```http
+            HTTP/1.1 200 OK
+            Content-Type: application/json
+
+            [
+                { "username": "jane_smith"    },
+                { "username": "michael_gates" },
+                { "username": "mike_jones"    }
+            ]
+            ```
+
+- **Unit Tests**
+- **Other Significant Work**
+    I reviewed pull requests and gave feedback.
+- **Challenges and Solutions**
+    |    Challenge    |  Solution         |
+    |-----------------|-------------------|
+    | Circular Dependency Among Classes | Directly referencing repository class instead of service class from one of the circularly dependent class |
+    |      |             |
+
+        
 
 ## 2.9 GÜNEY YÜKSEL
 
