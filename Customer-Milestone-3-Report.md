@@ -129,6 +129,8 @@ My main contribution to this milestone has been the implementation of the compon
 
 Please see [this](https://github.com/bounswe/bounswe2024group5/pull/227) pull request to inspect my most important contributions.
 
+The most challenging part of this miliestone for me was errors that I encountered during implementation phase. For example I kept getting CORS error and then I realized it was about the server configuration so I reported the issue to backend team and they solved it. Also there was an error where database container was abrubtly exiting. For this I had to connect to our remote database because I couldn't get it to work. But same error occured in our server as well. Upon detailed inspection we realized the latest version of mysql had introduced breaking changes. So we solved the problem by downgrading.
+
 ## 2.5 ABDULLAH UMUT HAMZAOĞULLARI
 
 
