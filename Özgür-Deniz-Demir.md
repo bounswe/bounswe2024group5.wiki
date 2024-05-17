@@ -143,6 +143,8 @@ Computer Engineering student at Boğaziçi University.
   | Task | Type | Time Taken | Link |
   | --------------------- | ----------------------- | ------------------------ | ------------------------ |
   | Implement create post dialog | Implementation | 4 hours | [#234](https://github.com/bounswe/bounswe2024group5/issues/234) 
+  | Attending the team meeting on 07/05/2024 | Meeting | 40 mins | [Meeting 10](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%2310-%7C-07.05.2024)
+  | Attending the team meeting on 01/05/2024 | Meeting | 30 mins | [Meeting 11](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%2311-%7C-11.05.2024)
 
 </details>
 
