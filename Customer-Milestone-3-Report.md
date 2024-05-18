@@ -146,7 +146,7 @@ The most challenging part of this milestone for me was errors that I encountered
 ## 2.5 ABDULLAH UMUT HAMZAOĞULLARI
 
 
-## 2.6 ASUDE EBRAR KIZILOĞLU
+## 2.6 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
 For this last milestone, I focused on our mobile application, with my teammate Ramazan. I initially implemented a Post component, a comment screen and extended the Feed page to display all the available posts on the platform, as well as the tagging and uploading image functionalities to create post screen [PR #203](https://github.com/bounswe/bounswe2024group5/pull/203). I then worked on the implementation of the requests to backend endpoints. With valuable support from Ramazan and the entire backend team, I implemented several connections between the mobile UI and our backend, ensuring a smooth functionality and user experience for our platform.
 
