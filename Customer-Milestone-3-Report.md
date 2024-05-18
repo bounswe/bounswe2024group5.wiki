@@ -33,6 +33,7 @@ This is the third milestone report for our group project, group bounswe2024group
   * [2.7 SÜLEYMAN EMİR TAŞAN](#27-SÜLEYMAN-EMİR-TAŞAN)
   * [2.8 SEMİH YILMAZ](#28-SEMİH-YILMAZ)
   * [2.9 GÜNEY YÜKSEL](#29-GÜNEY-YÜKSEL)
+- [3. Honor Code Statements](#3-honor-code-statements)
 </details>
 
 # 1. Executive Summary
@@ -130,7 +131,6 @@ I faced challenges connecting to the Elasticsearch repository from the backend d
 We encountered issues with MySQL when the latest version changed, which could not recognize an environment variable. We temporarily used the remote database in development and eventually switched to MySQL 8.3.0.
 
 Throughout this milestone, I learned to implement keyword-based search and data indexing using Elasticsearch, work with SPARQL queries, manage wiki data integrations, and handle pagination in Spring Boot. These contributions significantly enhanced our project's functionality and performance.
-
 
 ## 2.3 ARINÇ DEMİR
 My main contribution for this milestone is to write the bulk of this milestone report file. [issue](https://github.com/bounswe/bounswe2024group5/issues/218) Other than that, I tried the apk file on my virtual android device and confirmed that it works. [issue](https://github.com/bounswe/bounswe2024group5/issues/241)
@@ -294,11 +294,21 @@ During the challenge I mentioned above, I gave feedback to the PRs opened by my 
 
 *** 
 
-## Honor Code Statements
+# 3. Honor Code Statements
 
 ### <Enter Your Name>
 
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, <Enter Your Name>, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+### Asude Ebrar Kızıloğlu
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Asude Ebrar Kızıloğlu, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
