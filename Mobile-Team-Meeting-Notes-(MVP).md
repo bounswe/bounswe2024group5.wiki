@@ -139,7 +139,6 @@
 
 </details>
 
-
 <details>
   <summary>Mobile Team Meeting Notes #5</summary>
 
@@ -162,6 +161,59 @@
 * Ramazan fixed the network issue we were having for a long time.
 * Ebrar implemented the Post component, a dummy feed page and commenting screens.
 * We will continue with the Search page and profile settings implementations.
+
+</details>
+
+<details>
+  <summary>Mobile Team Meeting Notes #6</summary>
+
+* 📆 **Date**: 17/05/2024 00:00
+* 📍 **Location**: Discord
+* ⌛ **Duration**: 180 mins
+
+### 🧑🏼‍💻 Participants
+* -[ ] Arınç Demir
+* -[X] A. Ebrar Kızıloğlu
+* -[X] Ramazan Onur Acar
+
+***
+### 💬 Agenda
+* Pair programming.
+* Discussing and implementing the endpoints.
+
+***
+### 📌 Discussions
+* Ebrar had implemented the post component and commenting screens.
+* Ramazan had implemented the see post view.
+* Ramazan had implemented an exhaustive search page, with post-search and semantic wiki-search.
+* Ebrar and Ramazan together implemented the missing requests to backend, to obtain the user data, and the post data.
+* We tested the mobile app, while Semih from the backend implemented the missing endpoints in the backend simultaneously.
+
+</details>
+
+<details>
+  <summary>Mobile Team Meeting Notes #7 with the Back-End Support</summary>
+
+* 📆 **Date**: 17/05/2024 03:00
+* 📍 **Location**: Discord
+* ⌛ **Duration**: 180 mins
+
+### 🧑🏼‍💻 Participants
+* -[ ] Arınç Demir
+* -[X] A. Ebrar Kızıloğlu
+* -[X] Ramazan Onur Acar
+* -[X] Utku Çelik
+* -[X] Semih Yılmaz
+
+***
+### 💬 Agenda
+* Pair programming.
+* Finishing up the mobile app.
+
+***
+### 📌 Discussions
+* We implemented the requests from mobile to the newly created endpoints.
+* With the support of Utku and Semih from the backend team, we tested the mobile app, performed bugfixes to make the app ready for the final demo presentation to the customer.
 
 </details>
 
