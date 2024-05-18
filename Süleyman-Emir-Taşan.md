@@ -121,6 +121,23 @@ Spring break
 
 
 </details>
+<details>
+  <summary>Week 13-14</summary>
+
+  | Task                     | Type      | Time taken | Related Issue |
+  | ------------------------ | --------- | -------    | ------- |
+  | Attend meeting on 7th May | 40 min  | Meeting | --- |
+  | Revise API Design with Semih | Design | 2 hours | [#168](https://github.com/bounswe/bounswe2024group5/issues/168) |
+  | Revise Database Design | Design  | 20 mins | I forgot to open an issue for this. |
+  | Find a solution for docker error | Research | 4 days | --- |
+  | Implement file upload functionality | Back-end Implementation | 4 hours | [#212](https://github.com/bounswe/bounswe2024group5/pull/212)  |
+  | Implement follow/unfollow | Back-end Implementation | 3 hours | [#222](https://github.com/bounswe/bounswe2024group5/pull/222) |
+  | Revision for RAM | Wiki | 30 mins | No need to open an issue. |
+
+
+</details>
+
+
 
 
 
