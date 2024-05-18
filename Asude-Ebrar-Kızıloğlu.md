@@ -1,15 +1,11 @@
 # About Me
 Hello! I am Ebrar, a senior Computer Engineering student at Bogazici. I am interested in Machine Learning and NLP. I explore the realm of AI and seek for projects to train machines. 
-
 I am the communicator of my group in the Cmpe 352/451 Software Engineering courses. 
 
 # Skills
-* ### Programming Skills
-   * Python / C++ / Java
-* ### Softwares 
-   * TensorFlow / ML libraries of Python / MySQL
-* ### Soft Skills
-   * Communication / Organization / Documentation
+* **Programming Skills**: Python / C++ / Java
+* **Softwares**: TensorFlow / ML libraries of Python / MySQL / React Native
+* **Soft Skills**: Communication / Organization / Documentation
 
 # Hobbies
 I love traveling, reading and writing about life and everything within. I enjoy trying new cuisines and outdoor sports. 
@@ -20,6 +16,10 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 * [LinkedIn](https://www.linkedin.com/in/ebrarkiziloglu/)
 
 # Contributions
+
+<details>
+  <summary>Weekly Contributions</summary>
+
 <details>
   <summary>Week 1</summary>
 
@@ -138,24 +138,55 @@ Spring Break
 | Implement two interact-with-post sequence diagrams. | Design | 30 mins. | The liked-a-post [diagram](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams#9-like-a-post) and comment-to-a-post [diagram](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams#10-comment-to-a-post) are available on wiki. | [#113](https://github.com/bounswe/bounswe2024group5/issues/113)  | 
 | Learn about mobile development and React Native. | Learning |  |  | [#119](https://github.com/bounswe/bounswe2024group5/issues/119) | 
 | Implement the mobile personal profile page for MVP. | Mobile Implementation | 90 mins. | The first draft of the page is available on branch [136-mobile-profile-page](https://github.com/bounswe/bounswe2024group5/tree/136-mobile-profile-page) | [#136](https://github.com/bounswe/bounswe2024group5/issues/136)  | 
+| Revising the project plan. | Documentation | 60 mins | Our project plan is up-to-date with all of the previous issues and tentative plan for the remaning time. | [#139](https://github.com/bounswe/bounswe2024group5/issues/139) |
 </details>
 
-<!--- <details>
+<details>
   <summary>Week 12</summary>
 
 | Task                     | Type      | Time taken | Outcome   | Related issue |
 | ------------------------ | --------- | -------    | --------- | ----------    |
-|  | Meeting | 60 min      | ----      |     ----      | 
-|  | Organization |  |  | [#issue no](https://github.com/bounswe/bounswe2024group5/issues/)  | 
-|  | Planning |  |  | [#issue no](https://github.com/bounswe/bounswe2024group5/issues/) | 
-</details> -->
+|  Attending the team meeting on May 7. | Meeting | 40 min      | We determined priorities for the workload of milestone 3.   |     ----      | 
+|  Discussing how to proceed in Mobile. | Organization | 30 mins | I talked to my fellow mobile teammates, we distributed the workload and I initiated an issue to keep track of our progress on Mobile. | [#189](https://github.com/bounswe/bounswe2024group5/issues/189)  | 
+| Adding the image upload and tag inout box to create post page. | Mobile Implementation | 50 mins | The create post page on Mobile is now more comprehensive with all the necessary functionalities. | [#190](https://github.com/bounswe/bounswe2024group5/issues/190) | 
+| Implementing a post component on Mobile. | Mobile Implementation | 50 min | We now have a Post component to use to display posts on feed. | [#200](https://github.com/bounswe/bounswe2024group5/issues/200) |
+| Extending the mobile feed page to display posts. | Mobile Implementation | 100 min | The feed contains mock posts for now. | [#200](https://github.com/bounswe/bounswe2024group5/issues/200) |
+</details>
 
 <details>
-  <summary>My contribution that worth mentioning in detail</summary>
+  <summary>Week 13</summary>
 
-* **Initiating our wiki and creating templates**: At the very beginning of our group creation, I took initiative to build our wiki home page and sidebar. I created personel page template and meeting notes template. Such foundation allowed my team to keep consistent structure while filling our individual profile pages, and taking meeting notes that are highly elaborate and descriptive. This experience was one of my first encounters with the wiki syntax. Fortunately, the learning curve was not steep, and I enjoyed working on them. [ [#3](https://github.com/bounswe/bounswe2024group5/issues/3), [#4](https://github.com/bounswe/bounswe2024group5/issues/4), [#25](https://github.com/bounswe/bounswe2024group5/issues/25) ]
-* **Doing research on developing a semantic browse and search application**: Upon learning that our project would be on semantic search platform, I did an exhaustive research on the topic. I have explored several articles and tutorials on semantic browsing and gathered my notes on a [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application), for my teammates' benefit. Although, it took plenty of my time, researching on semantic search was an educational an fun journey. [ [#62](https://github.com/bounswe/bounswe2024group5/issues/62) ]
-* **Writing the Customer Milestone 1 Report**: For our first customer milestone, I took the lead on writing the milestone report, along with Ramazan. This was the most challenging task I have undertook so far in the scope of this project. I investigated previous years' repositories to figure out what kind of content we are expected to provide. I took notes from the document provided from the teaching staff, and I outlined the table of content of the report. Then, I initiated the [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report) and determined the subtasks. We divided the sections of the report equally with Ramazan. I wrote the project description & project status, and the organization and communication sections. I also provided a table for the status of the deliverables, as well as the table for the individual contributions. Additionally, I filled the deliverables section of the project by providing brief introductions for each deliverable and adding the related URIs. Moreover, as we discussed wth the team, I took initiative on preparing the [roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github for our project planning. I observed my teammates adding their issues to the project, and I sorted them accordingly, to obtain a nice time-flow in our project planning view. [ [#85](https://github.com/bounswe/bounswe2024group5/issues/85), [#91](https://github.com/bounswe/bounswe2024group5/issues/91), [#94](https://github.com/bounswe/bounswe2024group5/issues/94) ]
-* **Designing the Use-case UML Diagram**: Will be elaborated on... [[#104](https://github.com/bounswe/bounswe2024group5/issues/104)]
-* **Implementing the Mobile MVP**: Will be elaborated on...  [[#126](https://github.com/bounswe/bounswe2024group5/issues/126), [#136](https://github.com/bounswe/bounswe2024group5/issues/136)]
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Moderating the team meeting on May 11. | Meeting | 30 min      | We evaluated the progress we had so far in mobile, frontend, and backend, and commnunicated how to proceed.   |     ----      | 
+| Implementing requests to backend from Mobile for various pages. | Mobile Implementation |  400 mins | Now, the mobile pages can send requests to backend, and parse the incoming responses to utilize data in mobile UI. | [#238](https://github.com/bounswe/bounswe2024group5/issues/238)  | 
+|  Testing mobile and fixing plenty of bugs. | Mobile Implementation | 200 mins | Mobile app we released is now bug free. | [#239](https://github.com/bounswe/bounswe2024group5/issues/239) | 
 </details>
+
+</details>
+
+## My contribution that worth mentioning in detail
+
+### Initiating our wiki and creating templates
+At the very beginning of our group creation, I took initiative to build our wiki home page and sidebar. I created personel page template and meeting notes template. Such foundation allowed my team to keep consistent structure while filling our individual profile pages, and taking meeting notes that are highly elaborate and descriptive. This experience was one of my first encounters with the wiki syntax. Fortunately, the learning curve was not steep, and I enjoyed working on them. 
+* Issues [#3](https://github.com/bounswe/bounswe2024group5/issues/3), [#4](https://github.com/bounswe/bounswe2024group5/issues/4), [#25](https://github.com/bounswe/bounswe2024group5/issues/25).
+
+### Writing the Customer Milestone 1 Report
+For our first customer milestone, I took the lead on writing the milestone report, along with Ramazan. This was the most challenging task I have undertook so far in the scope of this project. I investigated previous years' repositories to figure out what kind of content we are expected to provide. I took notes from the document provided from the teaching staff, and I outlined the table of content of the report. Then, I initiated the [wikipage](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report) and determined the subtasks. We divided the sections of the report equally with Ramazan. I wrote the project description & project status, and the organization and communication sections. I also provided a table for the status of the deliverables, as well as the table for the individual contributions. Additionally, I filled the deliverables section of the project by providing brief introductions for each deliverable and adding the related URIs. Moreover, as we discussed wth the team, I took initiative on preparing the [roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github for our project planning. I observed my teammates adding their issues to the project, and I sorted them accordingly, to obtain a nice time-flow in our project planning view. 
+* Issues [#85](https://github.com/bounswe/bounswe2024group5/issues/85), [#91](https://github.com/bounswe/bounswe2024group5/issues/91), [#94](https://github.com/bounswe/bounswe2024group5/issues/94).
+
+### Designing the Use-case UML Diagram
+I was the reviewer of the use-case diagram. After my teammates designed the first draft, I provided an [exhaustive review](https://github.com/bounswe/bounswe2024group5/issues/104#issuecomment-2043397538) and held a meeting with Suleyman to further improve the diagram. Then, I took the initiative in my group to ask for feedback from the teaching staff for the class and use-case diagrams. I comminucated with the assignees of the use-case diagram several times during this process, to ensure we follow the feedback and general guidelines to obtain a good quality use-case diagram. This process of  
+* Issue [#104](https://github.com/bounswe/bounswe2024group5/issues/104).
+
+### Implementing our Mobile App
+For the Milestone 2, I implemented the [personal profile page](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/melodify/screens/ProfilePage.tsx) for mobile. Then, I worked on some design details to make personal and feed pages look similar to each other, and to the web design. I worked together with Ramazan to resolve the node version issue we encountered and took [notes](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/environment.md) of the solution in our repo. I worked with Ramazan on a connection with the back end. I also worked on resolving minor bugs, we encountered in mobile at the last minute, with Ramazan. For the demo of our project, I organized the flow of our demo and presented it with Suleyman and Abdullah Umut. 
+* Issues [#126](https://github.com/bounswe/bounswe2024group5/issues/126), [#136](https://github.com/bounswe/bounswe2024group5/issues/136), [#152](https://github.com/bounswe/bounswe2024group5/issues/152), [#158](https://github.com/bounswe/bounswe2024group5/issues/158).
+
+For the Milestone 3, I implemented a Post component, a comment screen and extended the Feed page to display all the available posts on the platform, as well as the tagging and uploading image functionalities to create post screen. I then worked on the implementation of the requests to backend endpoints. With valuable support from Ramazan and the entire backend team, I implemented several connections between the mobile UI and our backend, ensuring a smooth functionality and user experience for our platform.
+* PR [#203](https://github.com/bounswe/bounswe2024group5/pull/203): Mobile UI screens
+* PR [#215](https://github.com/bounswe/bounswe2024group5/pull/215) & [#229](https://github.com/bounswe/bounswe2024group5/pull/229): Mobile requests to backend for personal profile, comment and share post screens. 
+* PR [#224](https://github.com/bounswe/bounswe2024group5/pull/224): Preserve the user info as a parameter between Mobile screens.
+* Issue [#190](https://github.com/bounswe/bounswe2024group5/issues/190): Improve create post screen.
+* Issue [#200](https://github.com/bounswe/bounswe2024group5/issues/200): Implement post component and extend feed page. 
+* Issue [#238](https://github.com/bounswe/bounswe2024group5/issues/238): Implement various requests to backend.
