@@ -17,7 +17,8 @@ This is the third milestone report for our group project, group bounswe2024group
 
 - [1. Executive Summary](#1-executive-summary)
   * [1.1 Project Summary](#11-project-summary)
-  * [1.2 Project Status](#12-project-status)
+     * [1.1.1 Project Status](#111-project-status)
+  * [1.2 Functionality of our Application](#12-functionality-of-our-application)
   * [1.3 Links](#13-links)
   * [1.4 Instructions for Building and Deploying Docker Application](#14-instructions-for-building-and-deploying-docker-application)
   * [1.5 Challenges We Addressed](#15-challenges-we-addressed) 
@@ -45,12 +46,14 @@ Users can register to **Melodify**, set up a profile, and create posts with a te
 
 To sum up, we build a music-specific semantic information browser, on both the web and mobile, for music enthusiasts to socialize and share their music taste. Currently, the registration, login, create post, search, interact with post, profile and profile settings are implemented. This signifies that the fully functional application is complete. You can read more on the status of the project in the [next section](#12-project-status).
 
-## 1.2 Project Status
+### 1.1.1 Project Status
 Since the submission of the previous milestone, we made progress on our project on several different points. We mostly worked on finishing our web/mobile/back-end application. The teams that we created for these separate tasks have remained the same since we got more experienced in our tasks and became much more efficient.
 
 Currently, the login, registration, semantic search, post creation, post interaction, profile page and profile settings functionalities of our platform are ready for use. We released the version 2 our app, the link of which can be found in the [next section](#13-our-code). The users were able to login and register in the previous release. The users can now create posts using a text body, optional custom tags and optional image uploads. The other users can see those posts by the search tool or their feed pages. The semantic search functionality allows the users to see results that are connected in meaning to their search.
  
 In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilized the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Especially,we held several meetings to discuss the implementation details in both our respective groups and between the groups. Sometimes, we did pair programming during these meetings to maximize our productivity.
+
+## 1.2 Functionality of our Application
 
 ## 1.3 Links
 * Code Repository: [repo](https://github.com/bounswe/bounswe2024group5)
