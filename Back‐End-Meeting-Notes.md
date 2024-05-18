@@ -149,6 +149,14 @@
 * We did some research to usage about Wikidata API and semantic search.
 * We started to implement elastic search.
 
+***
+### 🎯 Action Items
+<!--- Action items should be assigned to people and there should be corresponding issues created later. -->
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | Revise API documentation | Süleyman | [#168](https://github.com/bounswe/bounswe2024group5/pull/168) |    
+| 2 | Implement elastic search | Utku |  |      
+| 3 | Implement post endpoints | Semih | [#193](https://github.com/bounswe/bounswe2024group5/pull/193) |   
 
 </details>
 
@@ -175,6 +183,14 @@
 * We discussed how can we use elastic search more effectively.
 * We discussed how can we activate the "Create post" feature.
 * We discussed how can we implement feed page algorithm without following.
+
+***
+### 🎯 Action Items
+<!--- Action items should be assigned to people and there should be corresponding issues created later. -->
+|   | Action             | Responsible| Issues |
+| - | ------------------ | -------    | ------ |
+| 1 | Implement feed endpoint | Utku | [#198](https://github.com/bounswe/bounswe2024group5/issues/198) |      
+ 
 
 </details>
 
@@ -235,10 +251,10 @@
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
-| 1 | Add follow/unfollow | Süleyman |  |   
-| 2 | Add file upload | Süleyman |  |   
+| 1 | Add follow/unfollow | Süleyman |  [#222](https://github.com/bounswe/bounswe2024group5/pull/222)|   
+| 2 | Add file upload | Süleyman | [#209](https://github.com/bounswe/bounswe2024group5/issues/209) |   
 | 3 | Implement search endpoint | Utku | [#205](https://github.com/bounswe/bounswe2024group5/issues/205) |   
-| 3 | Create Google Cloud Bucket | Utku | [#237](https://github.com/bounswe/bounswe2024group5/issues/237) |   
+| 4 | Create Google Cloud Bucket | Utku | [#237](https://github.com/bounswe/bounswe2024group5/issues/237) |   
 | 5 | Implement user profile endpoints | Semih | [#226](https://github.com/bounswe/bounswe2024group5/pull/226) |  
 | 6 | Implement like endpoints | Semih | [#230](https://github.com/bounswe/bounswe2024group5/pull/230) |   
 
