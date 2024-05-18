@@ -83,9 +83,14 @@ It will be continued accordingly to weekly assignments and milestones
 | Implement search screens in Mobile | N | N | N | N | N | N | 🟩 C  | N | N | 
 | Implement Mobile requests to Backend Endpoints | N | N | 🟩 C  | N | N | 🟦 R | 🟨 L | 🟩 C | N | 
 | Test and Bugfix Mobile | N | N | 🟩 C  | N | N | 🟦 R | 🟨 L | 🟦 R | N | 
-| Write Customer Milestone 2 Report | 🟩 C | 🟨 L| 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C|
+| Write Customer Milestone 3 Report | 🟩 C | 🟨 L| 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C|
 | Update Project Plan | N | N | 🟨 L | N | N | N | N | N | 🟩 C|
 | Implement file-upload functionality for Back-end | N | N | N | N | N | N | N | 🟦 R | 🟩 C |
 | Implement follow/unfollow feature for Back-end | N | N | N | N | N | N | N | 🟩 C | 🟩 C |
+| Revise database design | N | N | N | N | N | N | N | 🟦 R | 🟩 C |
+| Revise API Documentation | N | N | N | N | N | 🟩 C | N | 🟩 C | 🟩 C |
+| Implement post endpoints for Back-end | N | N | N | N | N | 🟦 R | N | 🟩 C | N |
+| Implement user profile endpoints for Back-end | N | N | N | N | N | 🟦 R | N | 🟩 C | N |
+| Implement like endpoints for Back-end | N | N | N | N | N | 🟦 R | N | 🟩 C | N |
 
 
