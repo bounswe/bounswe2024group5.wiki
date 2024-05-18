@@ -22,6 +22,8 @@ It will be continued accordingly to weekly assignments and milestones
 | 7th meeting | N | 🟧 A | N | 🟥 M | N | 🟧 A | N | 🟧 A | 🟧 A | 
 | 8th meeting | 🟧 A | 🟧 A | 🟥 M | N | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 
 | 9th meeting | 🟧 A | N | 🟧 A | 🟧 A | 🟥 M | 🟧 A | N | N | 🟧 A | 
+| 10th meeting | N |  🟧 A | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A  | 🟧 A | 
+| 11th meeting | N | N | 🟥 M | 🟧 A | 🟧 A | N | N |  🟧 A | N |
 | **TASKS** |  |  |  |  |  |  |  |  |  | 
 | Discuss and create issue labels | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create personal wikipage | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
@@ -77,11 +79,9 @@ It will be continued accordingly to weekly assignments and milestones
 | Build Mobile Application for the Milestone 2 | N | 🟩 C | 🟩 C | N | N |  🟦 R |  🟨 L | N | N |
 | Update Project Plan | N | N | 🟨 L | N | N | N | N | N | 🟩 C|
 | Write Customer Milestone 2 Report | 🟩 C | 🟩 C | 🟨🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C|
-
-
-
-
-
-
-
-
+| Implement View Post on Feed and Comment screens in Mobile | N | N | 🟨 L | N | N | N | 🟩 C  | N | N | 
+| Implement search screens in Mobile | N | N | N | N | N | N | 🟩 C  | N | N | 
+| Implement Mobile requests to Backend Endpoints | N | N | 🟩 C  | N | N | 🟦 R | 🟨 L | 🟩 C | N | 
+| Test and Bugfix Mobile | N | N | 🟩 C  | N | N | 🟦 R | 🟨 L | 🟦 R | N | 
+| Write Customer Milestone 2 Report | 🟩 C | 🟨 L| 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C|
+| Update Project Plan | N | N | 🟨 L | N | N | N | N | N | 🟩 C|
