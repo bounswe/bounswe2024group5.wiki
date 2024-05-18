@@ -1,5 +1,5 @@
 # Introduction
-This is the thirt milestone report for our group project, group bounswe2024group5. We are a group of enthusiastic students of the CmpE352 Introduction to Software Engineering course, committed to building a semantic information browser on the domain of Music that features posting about music, discovering others' contents, and interacting with other music enthusiasts. Our team members who have contributed to the project:
+This is the third milestone report for our group project, group bounswe2024group5. We are a group of enthusiastic students of the CmpE352 Introduction to Software Engineering course, committed to building a semantic information browser on the domain of **Music** that features posting about music, discovering others' contents, and interacting with other music enthusiasts. Our team members who have contributed to the project:
 * [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
 * [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
 * [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
@@ -39,18 +39,18 @@ This is the thirt milestone report for our group project, group bounswe2024group
 ## 1.1 Project Summary
 Our project is a music-specific semantic information browser. Our platform, **Melodify**, allows users to share their posts related to music and semantically search for others' content. We utilize the Wikidata API to support our semantic browsing.
 
-The objective is to utilize semantic search to provide a more enhanced search experience to the users in the domain of music. Such an approach not only improves the well-known social media experience but also provides a music-specific platform for music enthusiasts to enjoy without getting exposed to any unrelated/unwanted content.
+Our objective is to utilize semantic search to provide a more enhanced search experience to the users in the domain of music. Such an approach not only improves the well-known social media experience but also provides a music-specific platform for music enthusiasts to enjoy without getting exposed to any unrelated/unwanted content.
 
-Users can register to **Melodify**, set up a profile, and post using one of the various post templates given. Users can choose to post about a concert they attended, a musical instrument they are playing, or their favorite song. Through the usage of custom tags, users can enrich their posts and also look for similar content under a tag they like. The users can search for content related to music, see posts and wiki information through semantic search.
+Users can register to **Melodify**, set up a profile, and create posts with a text body, an optional image, and custom tags. Users can choose to post about a concert they attended, a musical instrument they are playing, or their favorite song. The users can search for content related to music, view related posts as well as some wiki information through semantic search.
 
 To sum up, we build a music-specific semantic information browser, on both the web and mobile, for music enthusiasts to socialize and share their music taste. Currently, the registration, login, create post, search, interact with post, profile and profile settings are implemented. This signifies that the fully functional application is complete. You can read more on the status of the project in the [next section](#12-project-status).
 
 ## 1.2 Project Status
 Since the submission of the previous milestone, we made progress on our project on several different points. We mostly worked on finishing our web/mobile/back-end application. The teams that we created for these separate tasks have remained the same since we got more experienced in our tasks and became much more efficient.
 
-Currently, the login, registration, semantic search, post creation, post interaction, profile page and profile settings functionalities of our platform are ready for use. We deployed the second version of our app, about which we further elaborated in the [next section](#13-our-code). The users were able to login and register in the previous release. The users can now create posts using a text body, optional custom tags and optional image uploads. The other users can see those posts by the search tool or their feed pages. A user can change some properties of their profile like their profile picture or their display name. The semantic search functionality allows the users to see results that are connected in meaning to their search.
+Currently, the login, registration, semantic search, post creation, post interaction, profile page and profile settings functionalities of our platform are ready for use. We released the version 2 our app, the link of which can be found in the [next section](#13-our-code). The users were able to login and register in the previous release. The users can now create posts using a text body, optional custom tags and optional image uploads. The other users can see those posts by the search tool or their feed pages. The semantic search functionality allows the users to see results that are connected in meaning to their search.
  
-In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilize the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Especially,we held several meetings to discuss the implementation details in both our respective groups and between the groups. Sometimes, we did pair programming during these meetings to maximize our productivity. Jump [here](#19-our-team-management-process) for more on our team management process. 
+In terms of organization, we fill a responsibility assignment matrix for individual contributions. Also, we utilized the [Roadmap view](https://github.com/orgs/bounswe/projects/52/views/4) of Github to visually keep track of our progress. Moreover, we continued to use several tools such as Discord, Whatsapp, and Github to ensure constant communication among us. We held weekly meetings, distributed the tasks among us, and took detailed [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki#-recent-meeting-notes) for good quality documentation. Especially,we held several meetings to discuss the implementation details in both our respective groups and between the groups. Sometimes, we did pair programming during these meetings to maximize our productivity.
 
 ## 1.3 Links
 * Code Repository: [repo](https://github.com/bounswe/bounswe2024group5)
@@ -63,11 +63,12 @@ In terms of organization, we fill a responsibility assignment matrix for individ
    - Use Case: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram)
    - Class: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
    - Sequence: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
-* Project Plan: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+* Project Plan: [wiki page](https://github.com/orgs/bounswe/projects/52/views/4)
+* Responsibility Assignment Matrix: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 * Meeting Notes:
-   - General: [#10](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%2310-%7C-07.05.2024), [#11](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-%2311-%7C-11.05.2024)
+   - General: [links to all meeting notes](https://github.com/bounswe/bounswe2024group5/wiki/Cmpe-352-All-Meeting-Notes)
    - Mobile: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP))
-   - Front End: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Frontend-Meeting-Notes-%232-%7C-07.05.2024)
+   - Front End: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Front%E2%80%90End-Meeting-Notes)
    - Back End: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes)
 
 ## 1.4 Instructions for Building and Deploying Docker Application
@@ -85,18 +86,17 @@ To run the mobile app:
 - follow the [instructions](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/instructions.md) in our repo.
 - make sure to downgrade to the proper node version `20.5.1` if you encounter the `DeprecationWarning`. 
 
-
 ## 1.5 Challenges We Addressed
 
 ### Network Error for Mobile
 ... to do
 
-### Expo Go version updates - Node version compatibility challenges
-... to do
+### Expo Go version updates - Node version compatibility challenges (Ebrar)
+Throughout the implementation of mobile app, we, the mobile team, utilized Expo Go to deploy our app. However, we encountered a build issue at some point, due to the most recent updates of Expo Go. Not knowing the issue was because of this outside reason, we spent some time troubleshooting. After examining the official documentation of Expo Go and searching the error online, we figured that the problem was due to the old version of Expo Go we were still using. Updating the SDK resolved this issue. Moreover, during the period of a month, when we were implementing the mobile app, we faced with several node version incompabilities. Some modules we were using in our code got  deprecated during this period of time, resulting in unmwanted compability errors on our side. As the mobile team, we often consulted internet to learn about the recent node updates, and how to bypass deprecated warnings via getting rid of the old modules or downgrading node versions. 
+
 
 ### Docker MySQL Error for Back-end (Süleyman)
-* After the task distributions were made, I ran Docker to perform my tasks, but I received the "mysql.plugin doesn't exist" error. To solve this, I first reset all containers, volumes and images in docker. When the problem persisted, I deleted mysql from my computer and tried again, but the problem still persisted. Then I tried it on Ubuntu 22.04.4 (using VM) but the same error persisted. Then, I installed the second operating system on my computer as Windows 10. However, this did not solve my problem. Then I upgraded the operating system to 11 and tried again but the result was the same. Throughout this process, I tried all the solutions on the internet, but none of the solutions worked. Then I contacted my friends, connected to the remote database and started my work from there. Unfortunately, this was a very challenging process and on the 5th day, remote db came to my mind with the suggestion of my teammates. During this period, I could not contribute to my team and fell behind the team, but I tried to make the most of the remaining time. Later I found out that the problem was that a new version of mysql was released and that was why I was getting this error. Unfortunately, it was a very painful experience. You can access [all error pictures](https://github.com/bounswe/bounswe2024group5/tree/main/.github)
-###
+After the task distributions were made, I ran Docker to perform my tasks, but I received the "mysql.plugin doesn't exist" error. To solve this, I first reset all containers, volumes and images in docker. When the problem persisted, I deleted mysql from my computer and tried again, but the problem still persisted. Then I tried it on Ubuntu 22.04.4 (using VM) but the same error persisted. Then, I installed the second operating system on my computer as Windows 10. However, this did not solve my problem. Then I upgraded the operating system to 11 and tried again but the result was the same. Throughout this process, I tried all the solutions on the internet, but none of the solutions worked. Then I contacted my friends, connected to the remote database and started my work from there. Unfortunately, this was a very challenging process and on the 5th day, remote db came to my mind with the suggestion of my teammates. During this period, I could not contribute to my team and fell behind the team, but I tried to make the most of the remaining time. Later I found out that the problem was that a new version of mysql was released and that was why I was getting this error. Unfortunately, it was a very painful experience. You can access [all error pictures](https://github.com/bounswe/bounswe2024group5/tree/main/.github).
 
 
 ## 1.6 Lessons We Learned
@@ -105,7 +105,8 @@ Throughout the process of implementing our new version of the project, we learne
 * How to pass a parameter between mobile pages, and utilize this (kind of global variable) across pages of the platform.
 * How to parse the responses we get from backend to use the results in mobile.
 * To utilize postman to ensure the connections between backend and frontend, and to test our code.
-
+* 
+* 
 
 # 2. Individual Contributions
 
@@ -144,7 +145,9 @@ The most challenging part of this milestone for me was errors that I encountered
 
 For this last milestone, I focused on our mobile application, with my teammate Ramazan. I initially implemented a Post component, a comment screen and extended the Feed page to display all the available posts on the platform, as well as the tagging and uploading image functionalities to create post screen [PR #203](https://github.com/bounswe/bounswe2024group5/pull/203). I then worked on the implementation of the requests to backend endpoints. With valuable support from Ramazan and the entire backend team, I implemented several connections between the mobile UI and our backend, ensuring a smooth functionality and user experience for our platform.
 
-As the communicator of my team, I ensured constant communication between the team and the teaching staff. Taking a step further, I closely followed the discord server for any announcements from the teaching staff and quickly informed my teammates about the matters. I mostly moderated, and [took notes](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP)) for the mobile meetings we held. Also, as a documentation geek, I paid significant attention to the wiki component of our group repository. I reviewed most of the wiki pages we had, fixed minor typos, added missing enumerations etc. You can see my contribution in most of the [wiki pages](https://github.com/bounswe/bounswe2024group5/wiki) we have. You can also view my personal [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) to see my weekly contributions. 
+As the communicator of my team, I ensured constant communication between the team and the teaching staff. Taking a step further, I closely followed the discord server for any announcements from the teaching staff and quickly informed my teammates about the matters. I mostly moderated, and [took notes](https://github.com/bounswe/bounswe2024group5/wiki/Mobile-Team-Meeting-Notes-(MVP)) for the mobile meetings we held. Also, as a documentation geek, I paid significant attention to the wiki component of our group repository. I reviewed most of the wiki pages we had, fixed minor typos, added missing enumerations etc. You can see my contribution in most of the [wiki pages](https://github.com/bounswe/bounswe2024group5/wiki) we have. Moreover, I put important effort into creating our project plan. I often reminded to add our issues and PRs to our [Project](https://github.com/orgs/bounswe/projects/52) as well as the [Milestone 3](https://github.com/bounswe/bounswe2024group5/milestone/3). I added start and end date to the issues, for them to be displayed properly in our [project plan](https://github.com/orgs/bounswe/projects/52/views/4). 
+
+You can view my personal [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) to see my weekly contributions. 
 
 - **Pull Requests**
     * [#203](https://github.com/bounswe/bounswe2024group5/pull/203): Mobile UI screens
@@ -176,7 +179,7 @@ As the communicator of my team, I ensured constant communication between the tea
     | POST | api/users/follow/{username} | follow a username      |
     | DELETE | api/users/follow/{username} | unfollow a username      |
 
-During the challenge I mentioned above, I gave feedback to the PRs opened by my teammates and tried to support them by giving feedback or insight about the API. I tried to make the best use of the limited time I had left immediately after the temporary solution. Unfortunately, I couldn't do 3 PRs during this time. I explained to you the most difficult part for me in this milestone in the "Docker MySQL Error for Backend (Süleyman)" section in 1.5. This challenge affected the entire process of this milestone, but it was a very valuable experience for me. It enabled me to implement endpoint in a short time and carefully.
+During the challenge I mentioned above, I gave feedback to the PRs opened by my teammates and tried to support them by giving feedback or insight about the API. I tried to make the best use of the limited time I had left immediately after the temporary solution. Unfortunately, I couldn't do 3 PRs during this time. I explained to you the most difficult part for me in this milestone in the "Docker MySQL Error for Backend (Süleyman)" section in [1.5](#15-challenges-we-addressed). This challenge affected the entire process of this milestone, but it was a very valuable experience for me. It enabled me to implement endpoint in a short time and carefully.
 
 ## 2.8 SEMİH YILMAZ
 
