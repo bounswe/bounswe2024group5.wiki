@@ -58,7 +58,7 @@ In terms of organization, we fill a responsibility assignment matrix for individ
 ## 1.3 Links
 * Code Repository: [repo](https://github.com/bounswe/bounswe2024group5)
 * Release Tag: [tag](https://github.com/bounswe/bounswe2024group5/releases/tag/Group5-Practice-App-Release-v0.2)
-* Docker Application:
+* Docker Application: http://34.118.44.165/
 * APK File: in the GitHub [release](https://github.com/bounswe/bounswe2024group5/releases/tag/Group5-Practice-App-Release-v0.2)
 * Documented API: [swagger](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/main/doc/api-doc.yml)
 * SRS: [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
@@ -108,8 +108,10 @@ Throughout the process of implementing our new version of the project, we learne
 * How to pass a parameter between mobile pages, and utilize this (kind of global variable) across pages of the platform.
 * How to parse the responses we get from backend to use the results in mobile.
 * To utilize postman to ensure the connections between backend and frontend, and to test our code.
-* 
-* 
+* How to document APIs with swagger.
+* How to structure SPARQL queries for wikidata.
+* How to utilize elastic search for in application searches.
+* How to build API endpoints.
 
 # 2. Individual Contributions
 
@@ -254,8 +256,27 @@ During the challenge I mentioned above, I gave feedback to the PRs opened by my 
             ```
       
 - **Unit Tests**
+    - A sample unit test:
+    ```java
+    @Test
+    void convertToResponseWithPostHavingNoTags() {
+        // Given
+        User user = new User();
+        Post post = new Post("text", user, "media_url");
+        post.setId(1L);
+        when(tagService.getTagsByPost(any(Post.class))).thenReturn(Collections.emptyList());
+        when(postLikeService.numberOfLikes(any(Long.class))).thenReturn(5);
+        // When
+        PostResponse postResponse = postService.convertToResponse(post);
+        // Then
+        assertEquals(1L, postResponse.getId());
+        assertTrue(postResponse.getTags().isEmpty());
+        assertEquals(5, postResponse.getLikes());
+    }
+    ```
 - **Other Significant Work**
-    - I reviewed pull requests and gave feedback. I gave technical assistence to front end and mobile teams especially for the usage of docker and API endpoints.
+    - I reviewed pull requests and gave feedback. 
+    - I gave technical assistence to front end and mobile teams especially for the usage of docker and API endpoints.
 - **Challenges and Solutions**
     |    Challenge    |  Solution         |
     |-----------------|-------------------|
