@@ -264,6 +264,11 @@ During the challenge I mentioned above, I gave feedback to the PRs opened by my 
 
 ## 2.9 GÜNEY YÜKSEL
 
+- In this milestone my work was solely focused on implementing the search part of the frontend. I created the initial page for the search functionality. I created the first version of the search preview componnet.
+
+- My main challange in this milestone and in the previous one is that until one month ago I've never coded anything in React and I'm still learning it. 
+
+- Most important issue and pull request related to my work is [#173](https://github.com/bounswe/bounswe2024group5/issues/173) and [#227](https://github.com/bounswe/bounswe2024group5/pull/227)
 
 
 *** 
@@ -291,6 +296,16 @@ Related to the submission of all the project deliverables for the project of the
 ### Semih Yılmaz
 
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Semih Yılmaz, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+### Güney Yüksel
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Güney, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
