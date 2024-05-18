@@ -41,9 +41,9 @@
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
-| 0 | THINK ABOUT WIKIDATA and SEMANTIC SEARCH. | everyone | #issue number |   
-| 1 | Finish the feed page for Mobile. | Mobile team | #issue number |   
-| 2 | Resolve the Backend bugs. | Backend team | #issue number |   
-| 3 | Implement the search page for mobile. | Mobile team | #issue number | 
-| 4 | Implement the search page for frontend. | Frontend team | #issue number |    
-| 5 | Implement Semantic Search. | Backend team | #issue number |   
+| 0 | THINK ABOUT WIKIDATA and SEMANTIC SEARCH. | everyone | |   
+| 1 | Finish the feed page for Mobile. | Mobile team | [#189](https://github.com/bounswe/bounswe2024group5/issues/189), [#190](https://github.com/bounswe/bounswe2024group5/issues/190) |   
+| 2 | Resolve the Backend bugs. | Backend team | |   
+| 3 | Implement the search page for mobile. | Mobile team | [#208](https://github.com/bounswe/bounswe2024group5/issues/208) | 
+| 4 | Implement the search page for frontend. | Frontend team | [#235](https://github.com/bounswe/bounswe2024group5/issues/235)|    
+| 5 | Implement Semantic Search. | Backend team | [#205](https://github.com/bounswe/bounswe2024group5/issues/205) |   
