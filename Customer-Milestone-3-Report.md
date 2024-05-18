@@ -252,9 +252,10 @@ During the challenge I mentioned above, I gave feedback to the PRs opened by my 
                 { "username": "mike_jones"    }
             ]
             ```
+      
 - **Unit Tests**
 - **Other Significant Work**
-    I reviewed pull requests and gave feedback. I gave technical assistence to front end and mobile teams especially for the usage of docker and API endpoints.
+    - I reviewed pull requests and gave feedback. I gave technical assistence to front end and mobile teams especially for the usage of docker and API endpoints.
 - **Challenges and Solutions**
     |    Challenge    |  Solution         |
     |-----------------|-------------------|
@@ -267,5 +268,27 @@ During the challenge I mentioned above, I gave feedback to the PRs opened by my 
 
 *** 
 
-# Main Authors
+## Honor Code Statements
+
+### <Enter Your Name>
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, <Enter Your Name>, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+### Semih Yılmaz
+
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Semih Yılmaz, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+## Main Authors
 [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
