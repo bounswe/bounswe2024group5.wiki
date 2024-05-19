@@ -112,10 +112,10 @@ American Football and Flag Football.
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Finalize Sequence Diagram| Planning   | 10 min      | ----      |  [#117](https://github.com/bounswe/bounswe2024group5/issues/117)     | 
-  | Create Feed Page and add types| Enhancement   | 45 min      | ----      |  [#134](https://github.com/bounswe/bounswe2024group5/issues/134)  [#135](https://github.com/bounswe/bounswe2024group5/issues/135)| 
-  | Connect with Backend and add Create Post Page | Enhancement   | 90 min      | ----      |  [#152](https://github.com/bounswe/bounswe2024group5/issues/152)  [#153](https://github.com/bounswe/bounswe2024group5/issues/153)|
-  | Fix Minor Bugs In Mobile | Enhancement   | 240 min      | ----      |  [#158](https://github.com/bounswe/bounswe2024group5/issues/158)  |
+  | Implement Profile Settings Screen | Enhancement   | 60 min      | ----      |  [#202](https://github.com/bounswe/bounswe2024group5/issues/202)     | 
+  | Implement Search Page | Enhancement   | 60 min      | ----      |  [#208](https://github.com/bounswe/bounswe2024group5/issues/208)|
+  | Implement Post Interactions Page | Enhancement   | 60 min      | ----      |  [#214](https://github.com/bounswe/bounswe2024group5/issues/214)  |
+  | Bugfix and Test | Test   | 240 min      | ----      |  [#239](https://github.com/bounswe/bounswe2024group5/issues/239)  |
 
 </details>
 
