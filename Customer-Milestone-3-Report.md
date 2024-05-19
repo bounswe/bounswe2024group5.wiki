@@ -56,6 +56,28 @@ In terms of organization, we fill a responsibility assignment matrix for individ
 
 ## 1.2 Functionality of our Application
 
+Our app has the following basic functionalities: 
+* Register as a user: A user can register with their name, surname, username, email and password.
+    - add screenshot
+* Login with your credentials: A registered user use their previously registered credentials to sign in.
+    - add screenshot
+* Create a post: A logged-in user can create a new post that includes a text body, an optional image, and optional and multiple tags. 
+    - add screenshot
+* View posts in feed: The home page has a feed that contains all of the previously added posts to the platform. A logged-in user can view these posts, the latest at top.
+    - add screenshot
+* View a specific post: A logged-in user can choose to view a specific post on its own, by simply clicking to it.
+    - add screenshot
+* Comment to a post: A logged-in user can comment on a post by clicking the small comment icon at the bottom of the post and inputing their comment. [THERE IS NO BACKEND CONNECTION for commenting. So maybe we should remove this point from this section?]
+    - add screenshot
+* Search query among the posts: A logged-in user can search for a music-related query to view the related posts.
+    - add screenshot
+* Search query in the wikidata: A logged-in user can search for a music-related query to view the related results that come from the wikidata, via Semantic search.
+    - add screenshot
+* View your profile details: A logged-in user can view their profile page that displays their registered name, surname, username, and bio. The profile photo that is displayed in this page is fixed for all users.
+    - add screenshot
+* Change your profile details: A logged-in user can change their profile details like their registered name, surname, username, or bio.
+    - add screenshot
+
 ## 1.3 Links
 * Code Repository: [repo](https://github.com/bounswe/bounswe2024group5)
 * Release Tag: [tag](https://github.com/bounswe/bounswe2024group5/releases/tag/Group5-Practice-App-Release-v0.2)
