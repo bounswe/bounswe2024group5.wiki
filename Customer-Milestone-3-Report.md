@@ -144,6 +144,7 @@ Throughout the process of implementing our new version of the project, we learne
 * How to structure SPARQL queries for wikidata.
 * How to utilize elastic search for in application searches.
 * How to build API endpoints.
+* How we need to strictly stick to our design plans, since most of them connect different areas of interest into a single page and ease communication between teams.
 
 # 2. Individual Contributions
 
