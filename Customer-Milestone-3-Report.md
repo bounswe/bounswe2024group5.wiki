@@ -116,6 +116,7 @@ Throughout the process of implementing our new version of the project, we learne
 * How to utilize elastic search for in application searches.
 * How to build API endpoints.
 * How we need to strictly stick to our design plans and diagrams, since most of them connect different areas of interest into a single page and ease communication between teams.
+* How to establish a connection between a server and the Google Cloud system.
 
 # 2. Individual Contributions
 
