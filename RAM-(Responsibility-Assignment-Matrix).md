@@ -92,5 +92,8 @@ It will be continued accordingly to weekly assignments and milestones
 | Implement post endpoints for Back-end | N | N | N | N | N | 🟦 R | N | 🟩 C | N |
 | Implement user profile endpoints for Back-end | N | N | N | N | N | 🟦 R | N | 🟩 C | N |
 | Implement like endpoints for Back-end | N | N | N | N | N | 🟦 R | N | 🟩 C | N |
+| Implement post component for web front-end | N | N | N | N | 🟩 C | N | N | N | N |
+| Implement create post dialog | N | N | N | N | 🟩 C | N | N | N | N |
+| Implement Search Functionality for Frontend | N | N | N | 🟩 C | 🟩 C | N | N | N | N |
 
 
