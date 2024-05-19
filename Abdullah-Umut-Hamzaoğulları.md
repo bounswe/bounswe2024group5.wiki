@@ -129,6 +129,7 @@ I am Abdullah Umut Hamzaoğulları, a third-year computer engineering & physics 
 
 </details>
 
+<details>
   <summary>Week 12</summary>
 
 | Task                     | Type      | Time taken | Outcome   | Related issue |
@@ -144,6 +145,7 @@ I am Abdullah Umut Hamzaoğulları, a third-year computer engineering & physics 
 | Task                     | Type      | Time taken | Outcome   | Related issue |
 | ------------------------ | --------- | -------    | --------- | ----------    |
 | Attending the team meeting on May 11. | Meeting | 30 min      | We evaluated our progress so far in mobile, frontend, and backend, and communicated how to proceed.   |     ----      | 
+
 </details>
 
   
