@@ -150,6 +150,19 @@ Throughout the process of implementing our new version of the project, we learne
 
 ## 2.1 RAMAZAN ONUR ACAR
 
+Initially, I focused on solving the network error that caused us to not sending a request to our backend. I focused on solving this because if we cannot serve a deployed build that our customers can use, that would be a total disaster. I mentioned about this in the subsection 1.5 above. Also, another minor challenge was getting responses from our backend, some of them were returning text instead of json, some of them with different status, opposite to the api design we checked via swagger, so, until we understand the issue, we lost some time.
+
+Later, I focused to create a standard for our mobile app by going over but not limited to the missing requirements and hence providing a better user experience. For that, we first meet with our mobile team and go over what should be done. Then, I self assigned myself to some sub-issues that need to be covered. They were, adding a search result page that could cover both semantic search and post related search, adding a profile settings screen, adding a new screen for showing post and their interactions separated from other post, and finally some fine-tuning in the app such as but not limited to adding a logout button to profile. Also, I was also in communication with Ebrar, we helped each other to go over the issues we faced in react-native and design. Below is my important PR's and issues. You can find detailed information about them in my wiki profile.
+
+- **Pull Requests**
+    * [#191](https://github.com/bounswe/bounswe2024group5/pull/191): Fixing network error (http request)
+    * [#215](https://github.com/bounswe/bounswe2024group5/pull/215) & [#229](https://github.com/bounswe/bounswe2024group5/pull/229): Mobile requests to backend for personal profile, comment and share post screens. 
+    * [#224](https://github.com/bounswe/bounswe2024group5/pull/224): Preserve the user info as a parameter between Mobile screens.
+- **Issues**
+    * [#190](https://github.com/bounswe/bounswe2024group5/issues/190): Improve create post screen.
+    * [#200](https://github.com/bounswe/bounswe2024group5/issues/200): Implement post component and extend feed page. 
+    * [#238](https://github.com/bounswe/bounswe2024group5/issues/238): Implement various requests to backend.x
+
 
 ## 2.2 HALİL UTKU ÇELİK
 
