@@ -158,11 +158,12 @@ Milestone as a whole, I focused to create a standard for our mobile app by going
     * [#191](https://github.com/bounswe/bounswe2024group5/pull/191): Fixing network error (http request).
     * [#204](https://github.com/bounswe/bounswe2024group5/pull/204): Profile settings and minor updates on profile.
     * [#206](https://github.com/bounswe/bounswe2024group5/pull/206) & [#223](https://github.com/bounswe/bounswe2024group5/pull/223): Search Result Page and its fixes.
-    * [#213](https://github.com/bounswe/bounswe2024group5/pull/191) & [#231](https://github.com/bounswe/bounswe2024group5/pull/231) : Post Interactions Screen (Showing 1 post).
+    * [#213](https://github.com/bounswe/bounswe2024group5/pull/213) & [#231](https://github.com/bounswe/bounswe2024group5/pull/231) : Post Interactions Screen (Showing 1 post).
 - **Issues**
-    * [#190](https://github.com/bounswe/bounswe2024group5/issues/190): Improve create post screen.
-    * [#200](https://github.com/bounswe/bounswe2024group5/issues/200): Implement post component and extend feed page. 
-    * [#238](https://github.com/bounswe/bounswe2024group5/issues/238): Implement various requests to backend.x
+    * [#192](https://github.com/bounswe/bounswe2024group5/issues/192): Fix network error.
+    * [#202](https://github.com/bounswe/bounswe2024group5/issues/202): Implement profile settings.
+    * [#208](https://github.com/bounswe/bounswe2024group5/issues/208): Implement search page.
+    * [#214](https://github.com/bounswe/bounswe2024group5/issues/214): Implement post interactions page.
 
 
 ## 2.2 HALİL UTKU ÇELİK
