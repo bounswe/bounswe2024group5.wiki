@@ -174,8 +174,9 @@ Please see [this](https://github.com/bounswe/bounswe2024group5/pull/227) pull re
 
 The most challenging part of this milestone for me was errors that I encountered during implementation phase. For example I kept getting CORS error and then I realized it was about the server configuration so I reported the issue to backend team and they solved it. Also there was an error where database container was abrubtly exiting. For this I had to connect to our remote database because I couldn't get local database to work. But same error occured in our server as well. Upon detailed inspection we realized the latest version of mysql had introduced breaking changes. So we solved the problem by downgrading.
 
-## 2.5 ABDULLAH UMUT HAMZAOĞULLARI
+## 2.5 [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
 
+I have initially organized the things that we have planned to do in the front-end team in the form of issues. The main issue is [this](https://github.com/bounswe/bounswe2024group5/issues/169). 
 
 ## 2.6 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
@@ -316,7 +317,7 @@ During the challenge I mentioned above, I gave feedback to the PRs opened by my 
 
 ## 2.9 GÜNEY YÜKSEL
 
-- In this milestone my work was solely focused on implementing the search part of the frontend. I created the initial page for the search functionality. I created the first version of the search preview componnet.
+- In this milestone my work was solely focused on implementing the search part of the frontend. I created the initial page for the search functionality. I created the first version of the search preview component.
 
 - My main challange in this milestone and in the previous one is that until one month ago I've never coded anything in React and I'm still learning it. 
 
