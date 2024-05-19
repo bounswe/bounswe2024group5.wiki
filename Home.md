@@ -14,6 +14,7 @@ You can discover the details of our project in this wiki, and also get to know u
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
 * [API Documentation](https://github.com/bounswe/bounswe2024group5/wiki/API-Documentation)
 * [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-2-Report)
+* [Customer Milestone 3 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-3-Report)
 
 ## 🧑🏻‍💻 Team Members
 * [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
