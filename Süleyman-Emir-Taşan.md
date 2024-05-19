@@ -133,6 +133,7 @@ Spring break
   | Implement file upload functionality | Back-end Implementation | 4 hours | [#212](https://github.com/bounswe/bounswe2024group5/pull/212)  |
   | Implement follow/unfollow | Back-end Implementation | 3 hours | [#222](https://github.com/bounswe/bounswe2024group5/pull/222) |
   | Revision for RAM | Wiki | 30 mins | No need to open an issue. |
+  | Write project report for milestone 3 | Documentation | 120 mins | No need to open an issue. |
 
 
 </details>
