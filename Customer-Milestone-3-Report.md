@@ -73,8 +73,6 @@ Our app has the following basic functionalities:
 
 * View a specific post: A logged-in user can choose to view a specific post on its own, by simply clicking to it.
     - add screenshot
-* Comment to a post: A logged-in user can comment on a post by clicking the small comment icon at the bottom of the post and inputing their comment. [THERE IS NO BACKEND CONNECTION for commenting. So maybe we should remove this point from this section?]
-    - add screenshot
 * Search query among the posts: A logged-in user can search for a music-related query to view the related posts.
     - add screenshot
 * Search query in the wikidata: A logged-in user can search for a music-related query to view the related results that come from the wikidata, via Semantic search.
