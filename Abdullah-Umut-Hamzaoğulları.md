@@ -126,5 +126,25 @@ I am Abdullah Umut Hamzaoğulları, a third-year computer engineering & physics 
   | Task | Type | Time Taken | Link |
   | --------------------- | ----------------------- | ------------------------ | ------------------------ |
   | Implement login and registration pages for our frontend | Implementation | 8 hours | [#144](https://github.com/bounswe/bounswe2024group5/issues/144)
+
+</details>
+
+  <summary>Week 12</summary>
+
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+|  Attending the team meeting on May 7. | Meeting | 40 min      | We determined priorities for the workload of milestone 3.   |     ----      | 
+|  Discussing how to proceed in front-end. | Organization | 50 mins | We've decided on a timeline to develop the features and what to develop as well. I initiated all the issues to keep track of the progress of our development. | [#169](https://github.com/bounswe/bounswe2024group5/issues/169)  | 
+
+</details>
+
+<details>
+  <summary>Week 13</summary>
+
+| Task                     | Type      | Time taken | Outcome   | Related issue |
+| ------------------------ | --------- | -------    | --------- | ----------    |
+| Attending the team meeting on May 11. | Meeting | 30 min      | We evaluated our progress so far in mobile, frontend, and backend, and communicated how to proceed.   |     ----      | 
+</details>
+
   
 
