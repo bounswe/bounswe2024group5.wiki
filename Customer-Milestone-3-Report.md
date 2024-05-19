@@ -389,7 +389,7 @@ Related to the submission of all the project deliverables for the project of the
 
 ### Özgür Deniz Demir
 
-Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, <Enter Your Name>, declare that:
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Deniz, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
