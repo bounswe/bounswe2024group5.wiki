@@ -19,7 +19,23 @@ I love traveling, especially to historical cities and buildings. I love reading 
 * [GitHub](https://github.com/set120120)
 * [LinkedIn](https://www.linkedin.com/in/s%C3%BCleyman-emir-ta%C5%9Fan-141a001b4/)
 
-# Contributions
+# Contributions during CMPE451
+
+<details>
+  <summary>Weekly Contributions</summary>
+
+<details>
+  <summary>Week 1</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Meet new friend, organize the personal wiki page. | Organization   | 40 min      | ----      |     ----      | 
+</details>
+
+</details>
+
+
+# Contributions during CMPE352
 <details>
   <summary>Week 2</summary>
 
