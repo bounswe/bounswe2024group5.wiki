@@ -25,6 +25,10 @@ Computer Engineering student at Boğaziçi University.
 
 <details>
   <summary>Week 1</summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+  | Archiving the 352 content in the repository, creating a .github file and a new readme file for the project. | Organization   | 60 min   |     ----      | 
 </details>
 
 <details>
