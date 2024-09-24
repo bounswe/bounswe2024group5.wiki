@@ -28,6 +28,7 @@
 
 <details>
   <summary>CmpE 352</summary>
+
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/352-Communication-Plan)
 
 ### 🚀 Important Project Files
