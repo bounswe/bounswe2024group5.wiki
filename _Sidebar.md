@@ -2,6 +2,33 @@
 
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 
+<details>
+  <summary>🧑🏻‍💻 About Us</summary>
+
+* [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
+* [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+* [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) (Communicator)
+* [GÜNEY YÜKSEL](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel)
+* [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
+* [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
+* [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+* [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+* [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+* ~ERENCEM ÖZBEY~
+</details>
+
+<details>
+  <summary>🗂️ Templates</summary>
+
+* [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
+* [Meeting notes template](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-template)
+* [Issue template](https://github.com/bounswe/bounswe2024group5/blob/main/.github/ISSUE_TEMPLATE/general_issue_template.md)
+* [Our Favorite Repo Documentation Template](https://github.com/bounswe/bounswe2024group5/wiki/Repo-Documentation-Template)
+</details>
+
+<details>
+  <summary>CmpE 352</summary>
+
 ### 🚀 Important Project Files
 * [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-1-Report)
 * [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group5/wiki/Customer-Milestone-2-Report)
@@ -23,21 +50,6 @@
 * [User Scenario 3 - Posting](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-3-‐-Posting)
 * [User Scenario 4 - Following](https://github.com/bounswe/bounswe2024group5/wiki/Scenario--4-‐-Following)
 * [User Scenario 5 - Personal Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-5-‐-Personal-Page)
-</details>
-
-<details>
-  <summary>🧑🏻‍💻 About Us</summary>
-
-* [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
-* [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
-* [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) (Communicator)
-* [GÜNEY YÜKSEL](https://github.com/bounswe/bounswe2024group5/wiki/Güney-Yüksel)
-* [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
-* [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
-* [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
-* [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
-* [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
-* ~ERENCEM ÖZBEY~
 </details>
 
 <details>
@@ -73,11 +85,4 @@
 * [Semantic Information Browse and Search Application](https://github.com/bounswe/bounswe2024group5/wiki/Semantic-Information-Browse-and-Search-Application)
 </details>
 
-<details>
-  <summary>🗂️ Templates</summary>
-
-* [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
-* [Meeting notes template](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-template)
-* [Issue template](https://github.com/bounswe/bounswe2024group5/blob/main/.github/ISSUE_TEMPLATE/general_issue_template.md)
-* [Our Favorite Repo Documentation Template](https://github.com/bounswe/bounswe2024group5/wiki/Repo-Documentation-Template)
 </details>
