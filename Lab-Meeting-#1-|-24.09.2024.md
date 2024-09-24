@@ -25,9 +25,6 @@
 ---
 
 ### 💬 Agenda
-
-- write the agenda items we gather prior to the meeting.
-
 --- Introducing and onboarding the new members
 
 --- Creating the communication plan
@@ -35,10 +32,6 @@
 --- Organisation of the old repo from CMPE352
 
 ### 📌 Discussions
-
-<!--- Outcomes should include our decisions that are not directly related to an issue or an action item. -->
-
-- write the decision points we made.
 
 --- We've set the dates for the meetings as Thursday (tentative).
 
