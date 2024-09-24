@@ -16,7 +16,7 @@ There will be a forum where users can ask questions and get answers from other u
 ## Backend
 - Utku Çelik
 - Semih Yılmaz
-- Süleyman Taşan
+- Süleyman Emir Taşan
 
 ## Frontend
 - Deniz Demir
