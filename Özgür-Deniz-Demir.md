@@ -24,6 +24,10 @@ Computer Engineering student at Boğaziçi University.
 # Contributions
 
 <details>
+  <summary>Week 1</summary>
+</details>
+
+<details>
   <summary>Weekly Contributions during the Cmpe 352</summary>
 
 <details>
