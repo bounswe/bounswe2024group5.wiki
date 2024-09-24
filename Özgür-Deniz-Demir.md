@@ -24,6 +24,9 @@ Computer Engineering student at Boğaziçi University.
 # Contributions
 
 <details>
+  <summary>Weekly Contributions during the Cmpe 352</summary>
+
+<details>
   <summary>Week 1</summary>
 
 </details>
@@ -154,5 +157,7 @@ Computer Engineering student at Boğaziçi University.
   | Task | Type | Time Taken | Link |
   | --------------------- | ----------------------- | ------------------------ | ------------------------ |
   | Implement Search Functionality for Frontend | Implementation | 6 hours | [#235](https://github.com/bounswe/bounswe2024group5/issues/235)
+
+</details>
 
 </details>
