@@ -49,3 +49,10 @@
 | --- | ---------------------------------------- | --------------- | --------------------------------------------------------------- |
 | 1   | Update personal README files             | Everyone        | [#253](https://github.com/bounswe/bounswe2024group5/issues/253) |
 | 2   | Request Fahreddin Özcan's access to repo | Fahreddin Özcan | [#256](https://github.com/bounswe/bounswe2024group5/issues/256) |
+| 3 | Archive the old project. | [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)   | [#246](https://github.com/bounswe/bounswe2024group5/issues/246) |   
+| 4 | Revise the Wiki Home page for the new project | [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)   | [#250](https://github.com/bounswe/bounswe2024group5/issues/250) |   
+| 5 | Create .github file | [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)    | [#251](https://github.com/bounswe/bounswe2024group5/issues/251) | 
+| 6 | Create readme file for the new project. | [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)    | [#254](https://github.com/bounswe/bounswe2024group5/issues/254) |      
+| 7 | Create the new Project for 451 | [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)   | [#255](https://github.com/bounswe/bounswe2024group5/issues/255) |       
+| 8 | Move your weekly contributions to archive for 352 in your personal pages. | everyone  | [#248](https://github.com/bounswe/bounswe2024group5/issues/248) |
+| 9 | Revise Wiki Sidebar Page | [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)   | [#257](https://github.com/bounswe/bounswe2024group5/issues/257) | 
