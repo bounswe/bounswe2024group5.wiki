@@ -19,3 +19,4 @@ We are the Group 5 taking the Cmpe 451 course this semester. Our project is on a
 | 7 | Revise Wiki Sidebar Page | [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)   | [#257](https://github.com/bounswe/bounswe2024group5/issues/257) | 
 | 8 | Write the General Plan Wiki page | [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)  | [#258](https://github.com/bounswe/bounswe2024group5/issues/258) | 
 | 9 | Prepare Lab Report 1 | [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)   | [#259](https://github.com/bounswe/bounswe2024group5/issues/259) | 
+| 10 | Write the Meeting Notes | Fahreddin | [#260](https://github.com/bounswe/bounswe2024group5/issues/260) | 
