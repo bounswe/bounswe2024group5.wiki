@@ -28,7 +28,7 @@ Computer Engineering student at Boğaziçi University.
 
   | Task                     | Type      | Time taken | Related issue |
   | ------------------------ | --------- | -------    | ----------    |
-  | Archiving the 352 content in the repository, creating a .github file and a new readme file for the project. | Organization   | 60 min   |     ----      | 
+  | Archiving the 352 content in the repository, creating a .github file and a new readme file for the project. | Organization   | 60 min   | [#246](https://github.com/bounswe/bounswe2024group5/issues/246), [#251](https://github.com/bounswe/bounswe2024group5/issues/251), [#254](https://github.com/bounswe/bounswe2024group5/issues/254) | 
 </details>
 
 <details>
