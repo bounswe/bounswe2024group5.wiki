@@ -18,8 +18,8 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 * [Email](mailto:semihyilmaz37@proton.me)
 * [GitHub](https://github.com/semihyilmaz37)
 * [LinkedIn](https://www.linkedin.com/in/semihyilmaz37)
-
-# Contributions
+<details>
+  <summary>352 Contributions</summary>
 <details>
 
   <summary>Week 1</summary>
@@ -155,6 +155,7 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
   | Attending the backend meeting 7 |  120 min | |
 
   
+</details>
 </details>
 
 
