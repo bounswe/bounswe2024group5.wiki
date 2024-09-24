@@ -4,6 +4,20 @@
 * 🎯 [General Plan](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan)
 
 <details>
+  <summary>📝 Lab Reports</summary>
+
+* [Lab Report #1 | 24.09.2025 ](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-1)
+
+</details>
+
+<details>
+  <summary>📝 Meeting Notes</summary>
+
+
+
+</details>
+
+<details>
   <summary>🧑🏻‍💻 About Us</summary>
 
 * [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
