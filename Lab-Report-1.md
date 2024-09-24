@@ -3,6 +3,10 @@
 📆 **Date**: 24/09/2024 15:00
 
 ***
+### Introduction
+We are the Group 5 taking the Cmpe 451 course this semester. Our project is on an English learning platform for Turkish speakers.
+
+***
 ### 🎯 Works Done
 |   | Task               | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
@@ -13,3 +17,5 @@
 | 5 | Create the new Project for 451 | [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)   | [#255](https://github.com/bounswe/bounswe2024group5/issues/255) |       
 | 6 | Move your weekly contributions to archive for 352 in your personal pages. | everyone  | [#248](https://github.com/bounswe/bounswe2024group5/issues/248) |
 | 7 | Revise Wiki Sidebar Page | [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)   | [#257](https://github.com/bounswe/bounswe2024group5/issues/257) | 
+| 8 | Write the General Plan Wiki page | [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)  | [#258](https://github.com/bounswe/bounswe2024group5/issues/258) | 
+| 9 | Prepare Lab Report 1 | [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)   | [#259](https://github.com/bounswe/bounswe2024group5/issues/259) | 
