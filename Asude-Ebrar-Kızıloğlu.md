@@ -25,6 +25,26 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Archiving the 352 content in the repo, organizing our wiki, determining the communication plan with my team. | Organization   | 60 min      | ----      |     ----      | 
+</details>
+
+</details>
+
+## My contribution that worth mentioning in detail
+
+# Weekly Contributions during the Cmpe 352
+
+<details>
+  <summary>My Weekly Contributions during the Cmpe 352</summary>
+
+<details>
+  <summary>Weekly Contributions</summary>
+
+<details>
+  <summary>Week 1</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
   | Collecting the team members' github usernames. | Communication   | 15 min      | ----      |     ----      | 
   | Scheduling the initial group meeting. | Meeting   | NA      | ----      |     ----      | 
   | Setting up a home wikipage. | Documentation | 5 min  | ----      |     ----      | 
@@ -190,3 +210,5 @@ For the Milestone 3, I implemented a Post component, a comment screen and extend
 * Issue [#190](https://github.com/bounswe/bounswe2024group5/issues/190): Improve create post screen.
 * Issue [#200](https://github.com/bounswe/bounswe2024group5/issues/200): Implement post component and extend feed page. 
 * Issue [#238](https://github.com/bounswe/bounswe2024group5/issues/238): Implement various requests to backend.
+
+</details>
