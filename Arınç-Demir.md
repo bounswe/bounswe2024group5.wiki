@@ -25,7 +25,17 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
 * [GitHub](https://github.com/arincdemir)
 * [LinkedIn](https://www.linkedin.com/in/ar%C4%B1n%C3%A7-demir-0647011b4/)
 
-# Contributions
+#Contributions
+<details>
+  <summary>Week 1</summary>
+
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Modified Personal Page for 451 | Documentation  |  15min     |
+</details>
+
+<details>
+<summary>Cmpe 352 Contributions</summary>
 <details>
   <summary>Week 1</summary>
 
@@ -64,5 +74,5 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Elicited Non-functional requirements | Planning | 45 min | [#74](https://github.com/bounswe/bounswe2024group5/issues/74) |
 
 </details>
-
+</details>
 
