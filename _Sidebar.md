@@ -12,8 +12,7 @@
 
 <details>
   <summary>📝 Meeting Notes</summary>
-
-
+* [Lab Meeting #1 | 24.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%231-%7C-24.09.2024)
 
 </details>
 
