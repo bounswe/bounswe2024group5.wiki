@@ -65,7 +65,7 @@
 
 |     | Action                                   | Responsible     | Issues                                                          |
 | --- | ---------------------------------------- | --------------- | --------------------------------------------------------------- |
-| 1   | Research on Linked data such as Wordnet and Lexvo             | Everyone        |  |
+| 1   | Research on Linked data such as Wordnet and Lexvo             | Everyone        | [#263](https://github.com/bounswe/bounswe2024group5/issues/263) |
 | 2   | Make suggestions about requirements | Everyone |  |
 | 3 | Find answers to various questions (below) to write a requirement. | Everyone   |  |   
 | 4 | Find new questions about project | Everyone |  |  
