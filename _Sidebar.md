@@ -14,6 +14,7 @@
   <summary>📝 Meeting Notes</summary>
 
 * [Lab Meeting #1 | 24.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%231-%7C-24.09.2024)
+* [General Meeting #1 | 27.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%231)
 
 </details>
 
