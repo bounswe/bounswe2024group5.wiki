@@ -22,8 +22,16 @@ American Football and Flag Football.
 * [GitHub](https://github.com/ramazanoacar)
 * [LinkedIn](https://www.linkedin.com/in/roacar/)
 
-# Contributions
+#Contributions
+<details>
+  <summary>Week 1</summary>
 
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Modified Personal Page for 451 | Documentation  |  10 min     |
+</details>
+
+<details>
 <summary>Cmpe 352 Contributions</summary>
 <details>
   <summary>Week 1</summary>
@@ -121,7 +129,6 @@ American Football and Flag Football.
 
 </details>
 </details>
-
 
 
 
