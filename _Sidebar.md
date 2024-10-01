@@ -61,7 +61,7 @@
 <details>
   <summary>🗃️ All Project Files</summary>
 
-* [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+* [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/352-Requirements)
 * [Questions About the Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Questions-About-Requirements)
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/Mockups-for-the-project.)
 * [User Scenario 1 - Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-1-‐-Feed-Page)
