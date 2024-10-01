@@ -120,7 +120,7 @@ American Football and Flag Football.
   | Bugfix and Test | Test   | 240 min      | ----      |  [#239](https://github.com/bounswe/bounswe2024group5/issues/239)  |
 
 </details>
-
+</details>
 
 
 
