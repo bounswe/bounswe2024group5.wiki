@@ -23,6 +23,8 @@ American Football and Flag Football.
 * [LinkedIn](https://www.linkedin.com/in/roacar/)
 
 # Contributions
+
+<summary>Cmpe 352 Contributions</summary>
 <details>
   <summary>Week 1</summary>
 
@@ -118,6 +120,7 @@ American Football and Flag Football.
   | Bugfix and Test | Test   | 240 min      | ----      |  [#239](https://github.com/bounswe/bounswe2024group5/issues/239)  |
 
 </details>
+
 
 
 
