@@ -1,5 +1,5 @@
 # About Me
-I'm Ramazan Onur and I'm a CMPE junior. I'm a player in Sultans and Offensive Coach in Sultans Flag. I work part time as a software engineer. Also, I will be a SA for CMPE 260 course this semester.
+I'm Ramazan Onur and I'm a CMPE senior. I'm a player in Sultans and Offensive Coach in Sultans Flag.
 
 # Skills
 * ### Programming Skills
