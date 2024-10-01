@@ -25,7 +25,20 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Archiving the 352 content in the repo, organizing our wiki, determining the communication plan with my team. | Organization   | 60 min      | ----      |     ----      | 
+  | Archiving the 352 content in the repo, organizing our wiki, and determining the communication plan with my team. | Organization   | 60 min      | ----      |     ----      | 
+  | Attending and moderating the team meeting. | Organization   | 60 min      | We planned the initial concept of our project and generated some questions for research regarding the use of linked data to generate quiz questions. |  | 
+  | Doing research on linked data resources, and seeking answers to the questions we asked during our weekly meeting about generating quiz questions. | Research   | 50 min      | Found out about WordNet and BabelNet, and wrote my comments on how to make use of linked data to generate quizzes and choices to the questions. | [#263](https://github.com/bounswe/bounswe2024group5/issues/263) | 
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending the lab where we discussed the software requirements and the usage of linked data for quiz question generation. | Organization   | 120 min      | ----      |     ----      | 
+ 
+</details>
+
 </details>
 
 </details>
