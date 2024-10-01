@@ -36,6 +36,7 @@ I love traveling, reading and writing about life and everything within. I enjoy 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Attending the lab where we discussed the software requirements and the usage of linked data for quiz question generation. | Organization   | 120 min      | ----      |     ----      | 
+   | Preparing the lab report 2. | Documentation   | 20 min      | [Lab Report 2](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-2) | [#267](https://github.com/bounswe/bounswe2024group5/issues/267)  | 
  
 </details>
 
