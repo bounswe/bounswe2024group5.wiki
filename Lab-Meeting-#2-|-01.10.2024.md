@@ -26,8 +26,11 @@
 
 ### 💬 Agenda
 --- Determining intermediate milestones
+
 --- Clarifying questions from previous week
+
 --- Defining task distribution for the milestones
+
 --- Define general concepts of the system
 
 ### 📌 Discussions
