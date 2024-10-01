@@ -9,14 +9,6 @@ We are the Group 5 taking the Cmpe 451 course this semester. Our project is on a
 ***
 ### Discussion
 
---- Determining intermediate milestones
-
---- Clarifying questions from previous week
-
---- Defining task distribution for the milestones
-
---- Define general concepts of the system
-
 * We planned the features of our platform:
    * The users will generate quizzes, by giving their choise of words.
    * The difficulty level of a user-generated quiz will be calculated by the system, as a kind of average of the words being used in the quiz.
