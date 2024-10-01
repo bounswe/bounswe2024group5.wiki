@@ -7,6 +7,7 @@
   <summary>📝 Lab Reports</summary>
 
 * [Lab Report #1 | 24.09.2025](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-1)
+* [Lab Report #2 | 01.10.2025](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-2)
 
 </details>
 
