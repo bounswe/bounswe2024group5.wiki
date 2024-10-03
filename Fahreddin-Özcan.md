@@ -24,5 +24,14 @@ I love outdoor sports, especially hiking and cycling.
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Preparing the meeting notes, creating issues for some of the updates on the repository| Organization   | 60 min      | ----      |     ----      | 
+  | Preparing the meeting notes, creating issues for some of the updates on the repository| Organization   | 60 min      | ----      |  [#260](https://github.com/bounswe/bounswe2024group5/issues/260)  |
+  | Doing research on LinkedData tools | Research | 120 min | ---  | [#263](https://github.com/bounswe/bounswe2024group5/issues/263)|
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Preparing the meeting notes for the lab meeting| Organization   | 60 min      | ----      | [#269](https://github.com/bounswe/bounswe2024group5/issues/269)     |
 </details>
