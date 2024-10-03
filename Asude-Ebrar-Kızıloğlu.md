@@ -37,6 +37,8 @@ I love traveling, reading and writing about life and everything within. I enjoy 
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Attending the lab where we discussed the software requirements and the usage of linked data for quiz question generation. | Organization   | 120 min      | ----      |     ----      | 
    | Preparing the lab report 2. | Documentation   | 20 min      | [Lab Report 2](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-2) | [#267](https://github.com/bounswe/bounswe2024group5/issues/267)  | 
+   | Initializing the Mobile project, with the Login, Register and Home screens. | Mobile Implementation   | 120 min      | [Mobile Project](https://github.com/bounswe/bounswe2024group5/tree/272/mobile-initialization/mobile/LearnEnglishApp) | [#272](https://github.com/bounswe/bounswe2024group5/issues/272) | 
+   | Working on the Proof of Concept on how to make use of linked data to generate quiz questions. | Research & Planning | ?? min | ?? | [#265](https://github.com/bounswe/bounswe2024group5/issues/265)  | 
  
 </details>
 
