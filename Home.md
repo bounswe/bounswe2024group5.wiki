@@ -27,6 +27,7 @@ There will be a forum where users can ask questions and get answers from other u
 <!--- Keep the most recent five meeting notes here. -->
 * [Lab Meeting #1 | 24.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%231-%7C-24.09.2024)
 * [General Meeting #1 | 28.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%231)
+* [Lab Meeting #2 | 01.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%232-%7C-01.10.2024)
 
 ## 📜 Resources
 * [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
