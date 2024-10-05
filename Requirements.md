@@ -16,7 +16,9 @@
 
 - 1.1.1.7 The user shall be able to see the created quizzes of their account.
 
-- 1.1.1.8 The user shall be able to change their account's changable details from the profile details page.
+- 1.1.1.8 The user shall be able to change their account's changeable details from the profile details page.
+
+- 1.1.1.9 The user shall be able to see their favorite questions in their profile page.
 
 </blockquote>
 </details>
@@ -34,7 +36,7 @@
 
 - 1.1.3.1 Users shall be able to create their own quizzes and share them with others.
 
-- 1.1.3.2 Users shall be able to add their liked questions to their quizzes.
+- 1.1.3.2 Users shall be able to add their favorited questions to their quizzes.
 
 - 1.1.3.3 Users shall accumulate points by completing quizzes within given time intervals.
 
