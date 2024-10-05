@@ -2,6 +2,7 @@
 
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 * 🎯 [General Plan](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan)
+* [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 
 <details>
   <summary>📝 Lab Reports</summary>
