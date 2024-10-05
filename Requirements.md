@@ -2,19 +2,19 @@
 <details><summary>1.1. User Requirements</summary><blockquote>
 <details><summary>1.1.1. Account Requirements</summary><blockquote>
 
-- 1.1.1.1 The account shall have a unique username associated with the user.
+- 1.1.1.1 The user shall be able to create an account with a unique username.
 
-- 1.1.1.2 The account shall have a changeable and publicly available name associated with the user.
+- 1.1.1.2 The user shall be able to change their publicly available profile name.
 
-- 1.1.1.3 The account shall have a changeable and publicly available profile picture associated with the user.
+- 1.1.1.3 The user shall be able to change their publicly available profile picture.
 
-- 1.1.1.4 The account shall have a field for users to specify their English proficiency level (e.g., beginner, intermediate, advanced).
+- 1.1.1.4 The user shall be able to set their supposed English proficiency level (e.g., beginner, intermediate, advanced).
 
-- 1.1.1.5 The account shall track and display the user's accumulated points over time.
+- 1.1.1.5 The user shall be able to track the accumulated points of their account.
 
-- 1.1.1.6 The account shall have an associated user profile that shows the quiz history, created quizzes, and points of the user.
+- 1.1.1.6 The user shall be able to see their quiz history of their account.
 
-- 1.1.1.7 The account's profile details shall be able to be changed with a profile details page.
+- 1.1.1.7 The user shall be able to see the created quizzes of their account.
 
 </blockquote>
 </details>
@@ -22,11 +22,9 @@
 
 - 1.1.2.1 The user shall be able to register to the system with the following pieces of information: username, name, e-mail, password, and English proficiency level.
 
-- 1.1.2.2 The account shall have passwords whose encrypted versions are securely stored in the system.
+- 1.1.2.2 The user shall be able to change their passwords, either through the old password or through account recovery with e-mails.
 
-- 1.1.2.3 The system shall allow the user to change their passwords, either through the old password or through account recovery with e-mails.
-
-- 1.1.2.4 The system shall allow the user to log in with their username/e-mail and password.
+- 1.1.2.3 The user shall be able to log in with their username/e-mail and password.
 
 </blockquote>
 </details>
@@ -34,9 +32,13 @@
 
 - 1.1.3.1 Users shall be able to create their own quizzes and share them with others.
 
-- 1.1.3.2 Users shall accumulate points by completing quizzes within given time intervals.
+- 1.1.3.2 Users shall be able to add their liked questions to their quizzes.
 
-- 1.1.3.3 Users shall be able to solve quizzes created by other users.
+- 1.1.3.3 Users shall accumulate points by completing quizzes within given time intervals.
+
+- 1.1.3.4 Users shall be able to solve quizzes created by other users.
+
+- 1.1.3.5 Users shall be able to view quizzes created by other users that fit their proficiency level.
 
 </blockquote>
 </details>
