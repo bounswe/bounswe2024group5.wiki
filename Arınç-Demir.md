@@ -35,6 +35,14 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
 </details>
 
 <details>
+  <summary>Week 2</summary>
+
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Made research about data for english language | Documentation  |  20min     |
+</details>
+
+<details>
 <summary>Cmpe 352 Contributions</summary>
 <details>
   <summary>Week 1</summary>
