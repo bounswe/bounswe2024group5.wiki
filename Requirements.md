@@ -16,6 +16,8 @@
 
 - 1.1.1.7 The user shall be able to see the created quizzes of their account.
 
+- 1.1.1.8 The user shall be able to change their account's changable details from the profile details page.
+
 </blockquote>
 </details>
 <details><summary>1.1.2. Registration and Login Requirements</summary><blockquote>
