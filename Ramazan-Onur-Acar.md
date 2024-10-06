@@ -26,10 +26,21 @@ American Football and Flag Football.
 <details>
   <summary>Week 1</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Modified Personal Page for 451 | Documentation  |  10 min     |
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    |----------    |
+  | Modified Personal Page for 451 | Documentation  |  10 min     | - |
 </details>
+
+<details>
+  <summary>Week 2 </summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+  | Working on the Proof of Concept on quiz generation and api usages. | Research & Planning | 120 min | [#265](https://github.com/bounswe/bounswe2024group5/issues/265)  | 
+  | Preparing the meeting notes for the second general meeting | Documentation | 30 min | [#278](https://github.com/bounswe/bounswe2024group5/issues/278)  | 
+
+</details>
+
 
 <details>
 <summary>Cmpe 352 Contributions</summary>
