@@ -1,8 +1,8 @@
 # **Lab Report #[NUMBER]**
 
-📆 **Date**: dd/mm/2024 hh:mm
-
-📝 **Report writer(s)**: [Moderator name](https://github.com/bounswe/bounswe2024group5/wiki/link-to-personal-page)
+|     | 📆 Date    | 🕗 Time | 📝 Report writer(s)   |
+| --- | ---------- | ------- | --------------------- |
+| --- | dd/mm/2024 | 15.00   | [Moderator name](https://github.com/bounswe/bounswe2024group5/wiki/link-to-personal-page) |
 
 ### 🧑🏼‍💻 Participants
 * -[ ] Arınç Demir
@@ -20,13 +20,27 @@
 We are the Group 5 taking the Cmpe 451 course this semester. Our project is on an English learning platform for Turkish speakers. This is the report on what we have completed during the Lab 2.
 
 ***
-### Discussion
+### 🎯 Lab Objectives
 
 * bullet points
    * sub-bullet points
 
 ***
-### 🎯 Works Done and to be Completed
+### 💬 Discussion
+
+* bullet points
+   * sub-bullet points
+
+***
+### 🚩 Challenges
+
+<!--- Consider removing this section f there is NO challenges encountered. -->
+
+* bullet points
+   * sub-bullet points
+
+***
+### ⚙️ Works Done and to be Completed
 
 |     | Task        | Responsible        | Issues  | Related Links |
 | --- | ------------| ------------------ | ------- | ------------- |
