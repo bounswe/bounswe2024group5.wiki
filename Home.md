@@ -35,6 +35,7 @@ There will be a forum where users can ask questions and get answers from other u
 
 ## 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
+* [Lab Report template](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-template)
 * [Meeting notes template](https://github.com/bounswe/bounswe2024group5/wiki/Meeting-Notes-template)
 * [Issue template](https://github.com/bounswe/bounswe2024group5/blob/main/.github/ISSUE_TEMPLATE/general_issue_template.md)
 * [Our Favorite Repo Documentation Template](https://github.com/bounswe/bounswe2024group5/wiki/Repo-Documentation-Template)
