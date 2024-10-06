@@ -1,20 +1,12 @@
 # About Me
 
-Hi! I'm Utku. I'm a junior computer engineering student at Bogazici University. Apart from school, I'm working as a part-time software engineer at Defia. I have started my coding journey with C in 2016 at 9th grade. I have participated several national and international algorithm contests and won awards since then.
+Hi, I'm Utku, a senior Computer Engineering student at Boğaziçi University. I began my coding journey in 2016 with C, during my 9th grade. Since then, I've actively participated in various national and international algorithm contests, earning several awards along the way.
 
 # Skills
 
-* ### Programming Skills
-    * C/C++
-    * Python
-    * Java
-    * Bash
-* ### Libraries/Frameworks/Tools
-    * QT
-    * Boost
-    * Jenkins
-    * Docker
-    
+* **Programming Skills**: C/C++, Python, Java, Bash
+* **Libraries/Frameworks/Tools**: QT, Boost, Jenkins, Docker
+
 # Hobbies
 
 * Playing guitar
@@ -27,6 +19,9 @@ Hi! I'm Utku. I'm a junior computer engineering student at Bogazici University. 
 * [LinkedIn](https://www.linkedin.com/in/halilutkucelik/)
 
 # Contributions
+
+<details>
+  <summary>CMPE352 Contributions</summary>
 
 <details>
   <summary>Week 1</summary>
@@ -84,5 +79,35 @@ Hi! I'm Utku. I'm a junior computer engineering student at Bogazici University. 
   | Task                                                   | Type          | Time taken | Outcome   | Related issue                                                  |
   | ------------------------------------------------------ | ------------- | ---------- | --------- | -------------------------------------------------------------- |
   | Initialize backend | Implementation | 8h | Backend endpoints are exposed and could response incoming requests. Backend-database connection is established. | [#129](https://github.com/bounswe/bounswe2024group5/pull/129) | 
+
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+  | Task                                                   | Type          | Time taken | Outcome   | Related issue                                                  |
+  | ------------------------------------------------------ | ------------- | ---------- | --------- | -------------------------------------------------------------- |
+  | Implement authentication endpoints | Implementation | 20h |  |  | 
+
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+  | Task                                                   | Type          | Time taken | Outcome   | Related issue                                                  |
+  | ------------------------------------------------------ | ------------- | ---------- | --------- | -------------------------------------------------------------- |
+  | Implement search endpoints | Implementation | 10h |  |  | 
+  | Integrate elastic search | Implementation | 20h |  |  | 
+
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+  | Task                                                   | Type          | Time taken | Outcome   | Related issue                                                  |
+  | ------------------------------------------------------ | ------------- | ---------- | --------- | -------------------------------------------------------------- |
+  | Deploy the application and test | Deployment | 5h |  |  | 
+
+</details>
 
 </details>
