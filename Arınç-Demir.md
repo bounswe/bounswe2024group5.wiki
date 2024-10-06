@@ -40,7 +40,8 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Task                     | Type      | Time taken |
   | ------------------------ | --------- | -------    |
   | Made research about data for english language | Research  |  20min     |
-| Created the requirements page structure | Documentation  |  10min     |
+  | Created the requirements page structure | Documentation  |  10min     |
+  | Modified the user requirements | Documentation  |  90min     |
 </details>
 
 <details>
