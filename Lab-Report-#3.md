@@ -61,4 +61,4 @@ Task        | Responsible        | Issues  |
 ### Requirements
 [wiki link](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 ### Scenario mockups
-[figma link](https://www.figma.com/design/m1jtnIUb4G6RHm7IQdEXkw/CmpE-451-Mockup?node-id=0-1&node-type=canvas)
+[wiki link](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
