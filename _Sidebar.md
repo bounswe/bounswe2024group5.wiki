@@ -3,6 +3,7 @@
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 * 🎯 [General Plan](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan)
 * [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+* [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 
 <details>
   <summary>📝 Lab Reports</summary>
@@ -60,7 +61,7 @@
 * [UML Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/Sequence-Diagrams)
 * [API Documentation](https://github.com/bounswe/bounswe2024group5/wiki/API-Documentation)
-* [RAM | Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+* [RAM | Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group5/wiki/352-%E2%80%90-RAM-(Responsibility-Assignment-Matrix))
 
 <details>
   <summary>🗃️ All Project Files</summary>
