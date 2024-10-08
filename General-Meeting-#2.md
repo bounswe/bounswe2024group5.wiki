@@ -27,7 +27,7 @@
 
 ### 💬 Agenda
 
---- Examining the scripts for Proof of Concept of quiz generation
+--- Examining the scripts for Proof of Concept of quiz generation (related scripts could be seen [here](https://github.com/bounswe/bounswe2024group5/issues/265)
 
 --- Validating and discussing about the ideas presented in the Proof of Concept of quiz generation
 
