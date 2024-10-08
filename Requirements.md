@@ -127,4 +127,41 @@
 
 <details><summary>2. Non-functional Requirements</summary><blockquote>
 
+
+<details><summary>2.1 Compatibility</summary><blockquote>
+
+- 2.1.1 The web app shall be compatible with the web browsers Chrome, Firefox, Safari, Edge and Opera.
+- 2.1.2 The mobile app shall be adaptable to various screen sizes and orientations, including smartphones and tablets.
+- 2.1.3 The mobile app for Apple devices shall be compatible with IOS 15 and up.
+- 2.1.4 The mobile app for Android devices shall be compatible with Android 9 and up.
+
+</blockquote></details>
+
+<details><summary>2.2 Performance and Reliability</summary><blockquote>
+
+- 2.2.1 The app shall load within 3 seconds when it is first opened.
+- 2.2.2 The server shall be up and responsive for the 99.9% of a month.
+- 2.2.3 The app shall support up to 1000 concurrent users during peak usage periods.
+- 2.2.4 The backend shall be horizontally scalable so that if the number of users go up, it is easy to add more servers.
+
+</blockquote></details>
+
+<details><summary>2.3 User Friendliness</summary><blockquote>
+
+- 2.3.1 The app shall provide user support channels such as FAQ, and contact mails.
+- 2.3.2 The app shall have an intuitive and user-friendly interface.
+- 2.3.3 The app shall enforce community guidelines to enforce positive interactions.
+
+</blockquote></details>
+
+<details><summary>2.4 Data & Privacy</summary><blockquote>
+
+- 2.4.1 The app shall provide users with privacy controls so that they can choose what information can be seen to whom.
+- 2.4.2 The app shall comply with the data protection laws GDPR and KVKK.
+- 2.4.3 User data shall be encrypted when transferring in order to protect it from unauthorized access.
+- 2.4.4 The backend shall regularly back up user data to prevent data loss in case of system failures.
+
+</blockquote>
+</details>
+
 </blockquote></details>
