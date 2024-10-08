@@ -80,6 +80,8 @@
 
 - 1.1.3.1.10 Users shall be able to manually type the wrong answers by ticking the "custom answers" button.
 
+- 1.1.3.1.11 Users could input multiple words at once to create quizzes faster.
+
 </blockquote>
 </details>
 
