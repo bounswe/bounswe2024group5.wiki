@@ -1,4 +1,4 @@
-# Responsibility Assignment Matrix (RAM) of Cmpe 352 Group 5
+# Responsibility Assignment Matrix (RAM) of Cmpe 451 Group 5
 
 <b><br> C-Contributor 🟩 </br>
 <br> R-Reviewer 🟦 </br>
@@ -9,22 +9,15 @@
 
 It will be continued accordingly to weekly assignments and milestones
 
-|  | Abdullah Umut Hamzaoğulları | Arınç Demir | Asude Ebrar Kızıloğlu  | Güney Yüksel | Özgür Deniz Demir | Halil Utku Çelik | Ramazan Onur Acar | Semih Yılmaz | Süleyman Emir Taşan | 
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
-| **MEETINGS** | | | | | | | | | | 
-| 1st Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
-| 2nd meeting | 🟧 A | N | 🟥 M | 🟧 A | N | N | 🟧 A | 🟧 A | 🟧 A | 
-| 3rd meeting | N | 🟧 A | 🟧 A | N | N | N | N | 🟧 A | 🟥 M | 
-| 4th meeting | 🟧 A | N | 🟧 A | 🟧 A | 🟥 M | 🟧 A | N | 🟧 A | 🟧 A | 
-| 1st customer meeting | 🟧 A | 🟧 A | 🟥 M  | 🟧 A | N | N | N | 🟧 A | 🟧 A | 
-| 5th meeting | 🟧 A | N | 🟥 M | 🟧 A | 🟧 A | N | 🟧 A | N | N | 
-| 6th meeting | 🟧 A | 🟧 A | 🟧 A | 🟥 M | 🟧 A | N | N | 🟧 A | 🟧 A | 
-| 7th meeting | N | 🟧 A | N | 🟥 M | N | 🟧 A | N | 🟧 A | 🟧 A | 
-| 8th meeting | 🟧 A | 🟧 A | 🟥 M | N | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 
-| 9th meeting | 🟧 A | N | 🟧 A | 🟧 A | 🟥 M | 🟧 A | N | N | 🟧 A | 
-| 10th meeting | N |  🟧 A | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A  | 🟧 A | 
-| 11th meeting | N | N | 🟥 M | 🟧 A | 🟧 A | N | N |  🟧 A | N |
-| **TASKS** |  |  |  |  |  |  |  |  |  | 
+| | Arınç Demir | Asude Ebrar Kızıloğlu  | Fahreddin Özcan | Halil Utku Çelik | Özgür Deniz Demir | Ramazan Onur Acar | Semih Yılmaz | Süleyman Emir Taşan | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **MEETINGS** | | | | | | | | | 
+| 1st Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
+| 2nd meeting | 🟧 A | N | 🟥 M | 🟧 A | N | N | 🟧 A | 🟧 A |
+| 3rd meeting | N | 🟧 A | 🟧 A | N | N | N | N | 🟧 A |
+| 4th meeting | 🟧 A | N | 🟧 A | 🟧 A | 🟥 M | 🟧 A | N | 🟧 A | 
+| 5th Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
+| **TASKS** |  |  |  |  |  |  |  |  |
 | Discuss and create issue labels | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Create personal wikipage | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
 | Add sidebar to wiki | N | N | 🟩 C | N | N | N | N | N | N | 
