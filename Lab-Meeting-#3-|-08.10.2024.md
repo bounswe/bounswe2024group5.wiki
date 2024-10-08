@@ -65,5 +65,5 @@
 | Finalize User Requirements | Arınç Demir, Fahreddin Özcan | [#270](https://github.com/bounswe/bounswe2024group5/issues/270)|
 | Finalize System Requirements| Süleyman Emir Taşan, Semih Yılmaz | |
 | Initialize frontend application | Özgür Deniz Demir, Fahreddin Özcan | [#274](https://github.com/bounswe/bounswe2024group5/issues/274)|
-| Create Mockup Designs | Asude Ebrar Kızıloğlu, Özgür Deniz Demir, Arınç Demir, Fahreddin Özcan | |
+| Create Mockup Designs | Asude Ebrar Kızıloğlu, Özgür Deniz Demir, Arınç Demir, Fahreddin Özcan | [#283](https://github.com/bounswe/bounswe2024group5/issues/283) |
 | Write use scenarios | Ramazan Onur Acar, Utku Çelik| |
