@@ -1,4 +1,4 @@
-# **Lab Report #[NUMBER]**
+# **Lab Report #3**
 
 📆 **Date**: 01/10/2024 15:00
 
