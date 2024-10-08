@@ -71,9 +71,16 @@
 <details><summary>1.2. System Requirements</summary><blockquote>
 <details><summary>1.2.1 Word/Quiz Requirements</summary><blockquote>
 
-- 1.2.1.1 The system shall keep the difficulty levels, definitions, translations, synonyms, antonyms, words with similar meanings, categories of words.
+- 1.2.1.1 The creation of quizzes shall utilize linked data sources to get senses and translations.
+- 1.2.1.2 The quizzes shall be in multiple formats:
+    - 1.2.1.2.1 matching an English word with its Turkish counterpart.
+    - 1.2.1.2.2 matching a Turkish word with its English counterpart.
+    - 1.2.1.2.3 matching an English word with a sense out of choices.
+- 1.2.1.3 The system shall have a mechanism to determine the difficulty level of any word.
+- 1.2.1.4 The system shall calculate the difficulty level of quizzes by averaging the difficulty of each word.
+- 1.2.1.5 The quizzes shall be created by giving a list of words.
+- 1.2.1.6 The system shall keep the difficulty levels, definitions, translations, synonyms, antonyms, words with similar meanings, categories of words.
 
-- 1.2.1.2 The system shall keep the average difficulty levels, categories (if exists) of quizzes.
 
 </blockquote>
 </details>
