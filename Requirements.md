@@ -32,17 +32,22 @@
 
 </blockquote>
 </details>
-<details><summary>1.1.3. Quiz Requirements</summary><blockquote>
+<details><summary>1.1.3. Quiz Solving Requirements</summary><blockquote>
 
-- 1.1.3.1 Users shall be able to create their own quizzes and share them with others.
+- 1.1.3.3 Users shall accumulate points by completing quizzes.
 
-- 1.1.3.2 Users shall be able to add their favorited questions to their quizzes.
-
-- 1.1.3.3 Users shall accumulate points by completing quizzes within given time intervals.
-
-- 1.1.3.4 Users shall be able to solve quizzes created by other users.
+- 1.1.3.4 Users shall be able to solve quizzes created by other users or themselves.
 
 - 1.1.3.5 Users shall be able to view quizzes created by other users that fit their proficiency level.
+
+- Users shall be able to see the body of the question and the answer options.
+
+- Users shall be able to select one of the options.
+
+- Users shall be able to see the solution after they answer their question.
+
+- Users shall be able to see the statistics(number of right and wrong answers) and outcomes(point increase) of the quiz after they are finished.
+
 
 </blockquote>
 </details>
