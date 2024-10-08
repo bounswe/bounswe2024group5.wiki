@@ -1,5 +1,6 @@
-<details><summary>1. Functional Requirements</summary><blockquote>
-<details><summary>1.1. User Requirements</summary><blockquote>
+# 1. Functional Requirements
+ 
+## 1.1. User Requirements
 <details><summary>1.1.1. Account Requirements</summary><blockquote>
 
 - 1.1.1.1 The user shall be able to create an account with a unique username.
@@ -32,53 +33,56 @@
 
 </blockquote>
 </details>
-<details><summary>1.1.3. Quiz Solving Requirements</summary><blockquote>
 
-- 1.1.3.3 Users shall accumulate points by completing quizzes.
+<details><summary>1.1.3. Quiz Requirements</summary><blockquote>
+<details><summary>1.1.3.1 Quiz Generation Requirements</summary><blockquote>
 
-- 1.1.3.4 Users shall be able to solve quizzes created by other users or themselves.
+- 1.1.3.1.1 Users shall be able to create their own quizzes and share them with others.
 
-- 1.1.3.5 Users shall be able to view quizzes created by other users that fit their proficiency level.
+- 1.1.3.1.2 Users shall be able to add their favorited questions to their quizzes.
 
-- Users shall be able to see the body of the question and the answer options.
+- 1.1.3.1.3 Users shall be able to create a quiz by clicking the create quiz button.
 
-- Users shall be able to select one of the options.
+- 1.1.3.1.4 Users shall be able to add a question by clicking a "+" button.
 
-- Users shall be able to see the solution after they answer their question.
+- 1.1.3.1.5 Users shall be able to select a question from their favorite questions.
 
-- Users shall be able to see the statistics(number of right and wrong answers) and outcomes(point increase) of the quiz after they are finished.
+- 1.1.3.1.6 Users shall be able to select from the 3 question types.
+
+- 1.1.3.1.7 Users shall be able to type a question "word" to the appeared text space.
+
+- 1.1.3.1.8 Users shall be able to select the answer to the question using the dropdown menu that appears.
+
+- 1.1.3.1.9 Users shall be able to leave the wrong answers for the system to figure out.
+
+- 1.1.3.1.10 Users shall be able to manually type the wrong answers by ticking the "custom answers" button.
+
+</blockquote>
+</details>
+<details><summary>1.1.3.2 Quiz Solving Requirements</summary><blockquote>
+
+- 1.1.3.2.1 Users shall accumulate points by completing quizzes.
+
+- 1.1.3.2.2 Users shall be able to solve quizzes created by other users or themselves.
+
+- 1.1.3.2.3 Users shall be able to view quizzes created by other users that fit their proficiency level.
+
+- 1.1.3.2.4 Users shall be able to see the body of the question and the answer options.
+
+- 1.1.3.2.5 Users shall be able to select one of the options.
+
+- 1.1.3.2.6 Users shall be able to see the solution after they answer their question.
+
+- 1.1.3.2.7 Users shall be able to see the statistics(number of right and wrong answers) and outcomes(point increase) of the quiz after they are finished.
+</blockquote>
+</details>
+
+
 
 
 </blockquote>
 </details>
 
-</blockquote>
-</details>
-<details><summary>1.1.4. Quiz Generation Requirements</summary><blockquote>
-
-- 1.1.3.1 Users shall be able to create their own quizzes and share them with others.
-
-- 1.1.3.2 Users shall be able to add their favorited questions to their quizzes.
-
-- Users shall be able to create a quiz by clicking the create quiz button.
-
-- Users shall be able to add a question by clicking a "+" button.
-
-- Users shall be able to select a question from their favorite questions.
-
-- Users shall be able to select from the 3 question types.
-
-- Users shall be able to type a question "word" to the appeared text space.
-
-- Users shall be able to select the answer to the question using the dropdown menu that appears.
-
-- Users shall be able to leave the wrong answers for the system to figure out.
-
-- Users shall be able to manually type the wrong answers by ticking the "custom answers" button.
-
-
-
-</blockquote>
 </details>
 <details><summary>1.1.4. User Interaction Requirements</summary><blockquote>
 
@@ -102,7 +106,7 @@
 </details>
 </blockquote></details>
 
-<details><summary>1.2. System Requirements</summary><blockquote>
+## 1.2. System Requirements
 <details><summary>1.2.1 Word/Quiz Requirements</summary><blockquote>
 
 - 1.2.1.1 The creation of quizzes shall utilize linked data sources to get senses and translations.
@@ -161,10 +165,10 @@
 
 
 
-</details></blockquote>
+</details>
 </details>
 
-<details><summary>2. Non-functional Requirements</summary><blockquote>
+# 2. Functional Requirements
 
 
 <details><summary>2.1 Compatibility</summary><blockquote>
@@ -203,4 +207,4 @@
 </blockquote>
 </details>
 
-</blockquote></details>
+</details>
