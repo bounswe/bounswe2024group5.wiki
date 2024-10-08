@@ -45,6 +45,16 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
 </details>
 
 <details>
+  <summary>Week 2</summary>
+
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Wrote the lab report| Documentation  |  30min     |
+  | Finalized the user requirements | Documentation  |  20min     |
+  | Learned figma and helped with the mockups | Documentation  |  40min     |
+</details>
+
+<details>
 <summary>Cmpe 352 Contributions</summary>
 <details>
   <summary>Week 1</summary>
