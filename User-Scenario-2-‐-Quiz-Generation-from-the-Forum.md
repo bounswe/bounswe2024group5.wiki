@@ -31,4 +31,4 @@ This Fall was his 5th semester, he was taking a course for advanced english cour
 - A seamless process of direct translation of a word and quiz generation from the forum.
 
 ### Author
-[Ramazan Onur ACar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+[Ramazan Onur Acar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
