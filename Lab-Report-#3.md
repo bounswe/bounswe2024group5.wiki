@@ -60,5 +60,5 @@ Task        | Responsible        | Issues  |
 
 ### Requirements
 [wiki link](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
-### Scenario mockups
+### Mockups
 [wiki link](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
