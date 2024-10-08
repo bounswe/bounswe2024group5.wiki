@@ -63,6 +63,6 @@ Task        | Responsible        | Issues  |
 ### Mockups
 [wiki link](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 ### User scenarios
-[scenario 1](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
+[scenario 1](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
 
-[scenario 2](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
+[scenario 2](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
