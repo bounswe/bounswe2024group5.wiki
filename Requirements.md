@@ -1,3 +1,16 @@
+# Glossary
+- **User**: A person who uses the application with the intention of interacting with various features.
+- **System**: The underlying set of functionalities that allow users to interact with the app.
+- **Register**: The process of creating an account on our platform. This will allow users to interact with the app.
+- **Login**: The initial authentication step where the user provides the necessary credentials to gain access to the app.
+- **Post**: User-generated, music-related content, which can be text, image, or video.
+- **Feed**: A stream of music-related posts from users' followed tags and users that the user sees after logging into the app as their home page.
+- **Tags**: Keywords that are associated with posts. Tags simplify the filtering process.
+- **Like**: A feature that allows the user to mark a post with his or her appreciation. This feature also allows the system to prepare various personalized experiences.
+- **Follow**: A feature that keeps the user up to date on the latest posts from the followed tag or user.
+- **Search**: A tool within the app that allows users to find their interested tags or accounts. This tool functions the same way that semantic browsers do. This tool uses the Wikidata API for external data.
+- **Profile**: A user's personal page that displays their shared contents and public information.
+
 # 1. Functional Requirements
  
 ## 1.1. User Requirements
