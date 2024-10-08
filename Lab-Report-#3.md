@@ -48,24 +48,13 @@ We are the Group 5 taking the Cmpe 451 course this semester. Our project is on a
   - The platform will support both English to Turkish and Turkish to English questions
   - This approach targets beginners who want to learn Turkish word origins as well
 
-***
-### 🚩 Challenges
-
-<!--- Consider removing this section f there is NO challenges encountered. -->
-
-* bullet points
-   * sub-bullet points
-
-***
 ### ⚙️ Works Done and to be Completed
 
-|     | Task        | Responsible        | Issues  | Related Links |
-| --- | ------------| ------------------ | ------- | ------------- |
-| 1   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
-| 2   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
-| 3   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
-| 4   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
-| 5   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
-| 6   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
-| 7   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
+Task        | Responsible        | Issues  | Related Links |
+ ------------| ------------------ | ------- | ------------- |
+| Finalize User Requirements | Arınç Demir, Fahreddin Özcan | [#270](https://github.com/bounswe/bounswe2024group5/issues/270)|
+| Finalize System Requirements| Süleyman Emir Taşan, Semih Yılmaz |[#268](https://github.com/bounswe/bounswe2024group5/issues/268) |
+| Initialize frontend application | Özgür Deniz Demir, Fahreddin Özcan | [#274](https://github.com/bounswe/bounswe2024group5/issues/274)|
+| Create Mockup Designs | Asude Ebrar Kızıloğlu, Özgür Deniz Demir, Arınç Demir, Fahreddin Özcan | [#283](https://github.com/bounswe/bounswe2024group5/issues/283) |
+| Write use scenarios | Ramazan Onur Acar, Utku Çelik| [282](https://github.com/bounswe/bounswe2024group5/issues/282)|
 
