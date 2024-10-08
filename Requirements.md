@@ -43,6 +43,8 @@
 
 </blockquote>
 </details>
+
+
 <details><summary>1.1.2. Registration and Login Requirements</summary><blockquote>
 
 - 1.1.2.1 The user shall be able to register to the system with the following pieces of information: username, name, e-mail, password, and English proficiency level.
@@ -53,6 +55,7 @@
 
 </blockquote>
 </details>
+
 
 <details><summary>1.1.3. Quiz Requirements</summary><blockquote>
 <details><summary>1.1.3.1 Quiz Generation Requirements</summary><blockquote>
@@ -79,6 +82,7 @@
 
 </blockquote>
 </details>
+
 <details><summary>1.1.3.2 Quiz Solving Requirements</summary><blockquote>
 
 - 1.1.3.2.1 Users shall accumulate points by completing quizzes.
@@ -104,6 +108,8 @@
 </details>
 
 </details>
+
+
 <details><summary>1.1.4. User Interaction Requirements</summary><blockquote>
 
 - 1.1.4.1 Users shall be able to see other users' profiles, including their created quizzes and points.
@@ -114,6 +120,8 @@
 
 </blockquote>
 </details>
+
+
 <details><summary>1.1.5. Forum Requirements</summary><blockquote>
 
 - 1.1.5.1 Users shall be able to create forum posts to ask questions about English words or language learning.
@@ -125,6 +133,9 @@
 </blockquote>
 </details>
 </blockquote></details>
+
+
+
 
 ## 1.2. System Requirements
 <details><summary>1.2.1 Word/Quiz Requirements</summary><blockquote>
