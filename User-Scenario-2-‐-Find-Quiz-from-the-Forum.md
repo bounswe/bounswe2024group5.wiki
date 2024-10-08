@@ -22,7 +22,7 @@ This Fall was his 5th semester, he was taking a course for advanced english cour
 
 ## Actions
 - Yazhu opens the application.
-- Yazhu registers to the app and then navigates to the Home Page
+- Yazhu registers to the app and then navigates to the Home Page.
 - Yazhu types in some simple words for translation.
 - Yazhu goes to forum page.
 - Yazhu sees a quiz and solve it.
