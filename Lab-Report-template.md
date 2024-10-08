@@ -2,7 +2,7 @@
 
 |     | 📆 Date    | 🕗 Time | 📝 Report writer(s)   |
 | --- | ---------- | ------- | --------------------- |
-| --- | dd/mm/2024 | 15.00   | [Moderator name](https://github.com/bounswe/bounswe2024group5/wiki/link-to-personal-page) |
+| --- | dd/mm/2024 | 15.00   | [author name](https://github.com/bounswe/bounswe2024group5/wiki/link-to-personal-page) |
 
 ### 🧑🏼‍💻 Participants
 * -[ ] Arınç Demir
