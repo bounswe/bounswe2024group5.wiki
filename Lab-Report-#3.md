@@ -50,11 +50,15 @@ We are the Group 5 taking the Cmpe 451 course this semester. Our project is on a
 
 ### ⚙️ Works Done and to be Completed
 
-Task        | Responsible        | Issues  | Related Links |
- ------------| ------------------ | ------- | ------------- |
+Task        | Responsible        | Issues  |
+ ------------| ------------------ | ------- |
 | Finalize User Requirements | Arınç Demir, Fahreddin Özcan | [#270](https://github.com/bounswe/bounswe2024group5/issues/270)|
 | Finalize System Requirements| Süleyman Emir Taşan, Semih Yılmaz |[#268](https://github.com/bounswe/bounswe2024group5/issues/268) |
 | Initialize frontend application | Özgür Deniz Demir, Fahreddin Özcan | [#274](https://github.com/bounswe/bounswe2024group5/issues/274)|
 | Create Mockup Designs | Asude Ebrar Kızıloğlu, Özgür Deniz Demir, Arınç Demir, Fahreddin Özcan | [#283](https://github.com/bounswe/bounswe2024group5/issues/283) |
 | Write use scenarios | Ramazan Onur Acar, Utku Çelik| [282](https://github.com/bounswe/bounswe2024group5/issues/282)|
 
+### Requirements
+[wiki link](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+### Scenario mockups
+[figma link](https://www.figma.com/design/m1jtnIUb4G6RHm7IQdEXkw/CmpE-451-Mockup?node-id=0-1&node-type=canvas)
