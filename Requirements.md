@@ -46,6 +46,33 @@
 
 </blockquote>
 </details>
+
+</blockquote>
+</details>
+<details><summary>1.1.4. Quiz Generation Requirements</summary><blockquote>
+
+- 1.1.3.1 Users shall be able to create their own quizzes and share them with others.
+
+- 1.1.3.2 Users shall be able to add their favorited questions to their quizzes.
+
+- Users shall be able to create a quiz by clicking the create quiz button.
+
+- Users shall be able to add a question by clicking a "+" button.
+
+- Users shall be able to select from the 3 question types.
+
+- Users shall be able to type a question "word" to the appeared text space.
+
+- Users shall be able to select the answer to the question using the dropdown menu that appears.
+
+- Users shall be able to leave the wrong answers for the system to figure out.
+
+- Users shall be able to manually type the wrong answers by ticking the "custom answers" button.
+
+
+
+</blockquote>
+</details>
 <details><summary>1.1.4. User Interaction Requirements</summary><blockquote>
 
 - 1.1.4.1 Users shall be able to see other users' profiles, including their created quizzes and points.
@@ -147,7 +174,7 @@
 <details><summary>2.2 Performance and Reliability</summary><blockquote>
 
 - 2.2.1 The app shall load within 3 seconds when it is first opened.
-- 2.2.2 The server shall be up and responsive for the 99% of a month.
+- 2.2.2 The server shall be up and responsive for the 99.9% of a month.
 - 2.2.3 The app shall support up to 1000 concurrent users during peak usage periods.
 - 2.2.4 The backend shall be horizontally scalable so that if the number of users go up, it is easy to add more servers.
 
@@ -155,7 +182,7 @@
 
 <details><summary>2.3 User Friendliness</summary><blockquote>
 
-- 2.3.1 The app shall provide user support channels such as FAQ.
+- 2.3.1 The app shall provide user support channels such as FAQ, and contact mails.
 - 2.3.2 The app shall have an intuitive and user-friendly interface.
 - 2.3.3 The app shall enforce community guidelines to enforce positive interactions.
 
