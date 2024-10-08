@@ -4,6 +4,7 @@
 * 🎯 [General Plan](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan)
 * [Software Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 * [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+* [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 
 <details>
   <summary>📝 Lab Reports</summary>
