@@ -17,11 +17,11 @@
 - -[ ] Arınç Demir
 - -[ ] Abdullah Umut Hamzaoğulları
 - -[X] A. Ebrar Kızıloğlu
-- -[X] Özgür Deniz Demir
-- -[ ] Ramazan Onur Acar
+- -[ ] Özgür Deniz Demir
+- -[X] Ramazan Onur Acar
 - -[X] Süleyman Emir Taşan
-- -[ ] Utku Çelik
-- -[X] Semih Yılmaz
+- -[X] Utku Çelik
+- -[ ] Semih Yılmaz
 - -[X] Fahreddin Özcan
 
 
