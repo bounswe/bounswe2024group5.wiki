@@ -39,6 +39,13 @@
 </details>
 
 <details>
+  <summary>🗃️ All Project Files</summary>
+
+* [User Scenario 1 - Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-1-‐-Feed-Page)
+* [User Scenario 2 ‐ Quiz Generation from the Forum](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-2-%E2%80%90-Quiz-Generation-from-the-Forum)
+</details>
+
+<details>
   <summary>🗂️ Templates</summary>
 
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
