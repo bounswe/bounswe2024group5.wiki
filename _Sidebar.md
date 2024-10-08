@@ -42,7 +42,7 @@
   <summary>🗃️ All Project Files</summary>
 
 * [User Scenario 1 - Feed Page](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-1-‐-Feed-Page)
-* [User Scenario 2 ‐ Quiz Generation from the Forum](https://github.com/bounswe/bounswe2024group5/wiki/Scenario-2-%E2%80%90-Quiz-Generation-from-the-Forum)
+* [User Scenario 2 ‐ Quiz Generation from the Forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Quiz-Generation-from-the-Forum)
 </details>
 
 <details>
