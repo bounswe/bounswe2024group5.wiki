@@ -59,6 +59,8 @@
 
 - Users shall be able to add a question by clicking a "+" button.
 
+- Users shall be able to select a question from their favorite questions.
+
 - Users shall be able to select from the 3 question types.
 
 - Users shall be able to type a question "word" to the appeared text space.
