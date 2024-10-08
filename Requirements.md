@@ -106,7 +106,7 @@
 <details><summary>1.2.1 Word/Quiz Requirements</summary><blockquote>
 
 - 1.2.1.1 The creation of quizzes shall utilize linked data sources to get senses and translations.
-- 1.2.1.2 The quizzes shall be in multiple formats:
+- 1.2.1.2 The quiz questions shall be in one of the multiple formats:
     - 1.2.1.2.1 matching an English word with its Turkish counterpart.
     - 1.2.1.2.2 matching a Turkish word with its English counterpart.
     - 1.2.1.2.3 matching an English word with a sense out of choices.
@@ -147,13 +147,11 @@
 
 - 1.2.3.1 The system shall suggest previously created quizzes to users based on the results of quizzes they have previously solved.
 
-- 1.2.3.2 The feed page's refresh time shall be within an acceptable range.
+- 1.2.3.2 The feed page shall refresh automatically to show the other quizzes.
 
-- 1.2.3.3 The feed page shall refresh automatically to show the other quizzes.
+- 1.2.3.3 The feed page shall have a scroll feature to show other related quizzes.
 
-- 1.2.3.4 The feed page shall have a scroll feature to show other related quizzes.
-
-- 1.2.3.5 Users shall be able to manually refresh the feed page for real-time updates.
+- 1.2.3.4 Users shall be able to manually refresh the feed page for real-time updates.
 
 
 
@@ -181,7 +179,7 @@
 <details><summary>2.2 Performance and Reliability</summary><blockquote>
 
 - 2.2.1 The app shall load within 3 seconds when it is first opened.
-- 2.2.2 The server shall be up and responsive for the 99.9% of a month.
+- 2.2.2 The server shall be up and responsive for the 99% of a month.
 - 2.2.3 The app shall support up to 1000 concurrent users during peak usage periods.
 - 2.2.4 The backend shall be horizontally scalable so that if the number of users go up, it is easy to add more servers.
 
@@ -189,7 +187,7 @@
 
 <details><summary>2.3 User Friendliness</summary><blockquote>
 
-- 2.3.1 The app shall provide user support channels such as FAQ, and contact mails.
+- 2.3.1 The app shall provide user support channels such as FAQ.
 - 2.3.2 The app shall have an intuitive and user-friendly interface.
 - 2.3.3 The app shall enforce community guidelines to enforce positive interactions.
 
