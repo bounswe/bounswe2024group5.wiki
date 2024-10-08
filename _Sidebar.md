@@ -4,7 +4,14 @@
 * 🎯 [General Plan](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan)
 * [Software Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 * [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+
+<details>
+  <summary>🗃️ All Project Files</summary>
+
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
+* [User Scenario 1 - Quiz generation](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
+* [User Scenario 2 ‐ Find quiz from the forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
+</details>
 
 <details>
   <summary>📝 Lab Reports</summary>
@@ -39,13 +46,6 @@
 * [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 * [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
 * ~ERENCEM ÖZBEY~
-</details>
-
-<details>
-  <summary>🗃️ All Project Files</summary>
-
-* [User Scenario 1 - Quiz generation](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
-* [User Scenario 2 ‐ Find quiz from the forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
 </details>
 
 <details>
