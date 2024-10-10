@@ -17,11 +17,11 @@
 <details>
   <summary>📝 Lab Reports</summary>
 
-* [Lab Report #1 | 24.09.2025](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-1)
-* [Lab Report #2 | 01.10.2025](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-2)
-* [Lab Report #3 | 08.10.2025](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-%233)
-* [Lab Report #4 | 15.10.2025]()
-* [Lab Report #5 | 22.10.2025]()
+* [Lab Report #1 | 24.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-1)
+* [Lab Report #2 | 01.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-2)
+* [Lab Report #3 | 08.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-%233)
+* [Lab Report #4 | 15.10.2024]()
+* [Lab Report #5 | 22.10.2024]()
 
 </details>
 
