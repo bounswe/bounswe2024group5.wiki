@@ -33,6 +33,14 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
+  <summary>Week 2</summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+  | Create a Proof of Concept script for questions generation for a given word. | Research | 180 min   | [#265](https://github.com/bounswe/bounswe2024group5/issues/265) | 
+</details>
+
+<details>
   <summary>Weekly Contributions during the Cmpe 352</summary>
 
 <details>
