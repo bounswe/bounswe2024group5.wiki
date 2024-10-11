@@ -46,6 +46,8 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Attending lab | Organization   | 120 min      | ----      |     ----      | 
   | Review System Requirements with Semih during the Lab | Design   | 1 hour      | [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)      | ---    | 
+  | Initialize the back-end | Implementation | ??      | ?      |     [#288](https://github.com/bounswe/bounswe2024group5/issues/288)      | 
+
 </details>
 </details>
 
