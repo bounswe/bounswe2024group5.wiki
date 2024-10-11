@@ -31,7 +31,22 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Meet new friend, organize the personal wiki page. | Organization   | 40 min      | ----      |     ----      | 
 </details>
+<details>
+  <summary>Week 2</summary>
 
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab to discuss requirements and the use of linked data usage | Organization   | 120 min      | ----      |     ----      | 
+  | Write System Requirements | Design   | 6 hours      | [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)      |     [#268](https://github.com/bounswe/bounswe2024group5/issues/268)      | 
+</details>
+<details>
+<summary>Week 3</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab | Organization   | 120 min      | ----      |     ----      | 
+  | Review System Requirements with Semih during the Lab | Design   | 1 hour      | [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)      | ---    | 
+</details>
 </details>
 
 
