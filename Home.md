@@ -1,16 +1,13 @@
 # 👋 Welcome to our wiki page!
 
-We are the bounswe2024group5! \
-You can discover the details of our project in this wiki, and also get to know us. 
+We are the bounswe2024group5! You can discover the details of our project in this wiki, and also get to know us. 
 
 ## 🚀 About Our Project
 ### English learning platform for Turkish speakers
 
 The project aims to create an application where Turkish speakers can learn English words with quizzes and accumulate points in a time interval, much like Duolingo. The users will be grouped by their English levels (e.g. advanced).
 
-Users will be able to create their own quizzes and share them with the others. Creation of quizzes will utilize Linked Data, such as Lexvo, to get the words, senses and translations. The users will see words that are predicted to be just in their reach, i.e. not too easy / difficult, in their quizzes. Quizzes should be in multiple formats: 1) matching an English word with its Turkish counterpart, 2) vice versa, 3) matching an English word with a sense out of choices. An example for the 1st quiz would be matching "demure" with "ağırbaşlı" out of choices "serin", "ağırbaşlı" and "temiz". An example for the 3rd quiz would be matching "demure" with "reserved, modest, and shy" out of choices "neither warm nor very cold", "reserved, modest, and shy" and "free from dirt or impurities".
-
-There will be a forum where users can ask questions and get answers from other users. Users should link their questions to Lexvo and people can search previous questions based on words and see related question posts as a result.
+Users will be able to create their own quizzes and share them with the others. Creation of quizzes will utilize Linked Data, such as Lexvo, to get the words, senses and translations. The users will see words that are predicted to be just in their reach, i.e. not too easy / difficult, in their quizzes. Quizzes should be in multiple formats: 1) matching an English word with its Turkish counterpart, 2) vice versa, 3) matching an English word with a sense out of choices. Moreover, there will be a forum where users can ask questions and get answers from other users. Users should link their questions to Lexvo and people can search previous questions based on words and see related question posts as a result.
 
 ## 🧑🏻‍💻 Team Members
 * [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
@@ -31,7 +28,6 @@ There will be a forum where users can ask questions and get answers from other u
 
 ## 📜 Resources
 * [Learning GitHub](https://github.com/bounswe/bounswe2024group5/wiki/Learning-Github)
-
 
 ## 🗂️ Templates
 * [Personal wikipage template](https://github.com/bounswe/bounswe2024group5/wiki/Personal-Wikipage-Template)
