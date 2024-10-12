@@ -41,6 +41,14 @@ Computer Engineering student at Boğaziçi University.
 </details>
 
 <details>
+  <summary>Week 3</summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+  | Desing the graphical user interface of our application in Figma. | Design | 360 min   | [#283](https://github.com/bounswe/bounswe2024group5/issues/283) | 
+</details>
+
+<details>
   <summary>Weekly Contributions during the Cmpe 352</summary>
 
 <details>
