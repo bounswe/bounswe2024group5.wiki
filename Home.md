@@ -13,7 +13,6 @@ Users will be able to create their own quizzes and share them with the others. C
 There will be a forum where users can ask questions and get answers from other users. Users should link their questions to Lexvo and people can search previous questions based on words and see related question posts as a result.
 
 ## 🧑🏻‍💻 Team Members
-* [ABDULLAH UMUT HAMZAOĞULLARI](https://github.com/bounswe/bounswe2024group5/wiki/Abdullah-Umut-Hamzao%C4%9Fullar%C4%B1)
 * [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
 * [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) (Communicator)
 * [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
