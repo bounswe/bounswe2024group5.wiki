@@ -8,7 +8,7 @@
 | ------------------ | ------------------- | ------------------- | ------------------- |
 | <img src="https://github.com/user-attachments/assets/9c4b3139-b7f2-4fc0-9b7e-abf9b65dac8f" width="250" height="510"> | <img src="https://github.com/user-attachments/assets/c4e7d6b5-9e6c-464f-ac2e-e258ebc394dc" alt="solve-quiz-page-1" width="250" height="510"> | <img src="https://github.com/user-attachments/assets/3346f16a-0aa4-48d8-9a6e-c8a10af3a814" alt="solve-quiz-page-2" width="250" height="510"> | <img src="https://github.com/user-attachments/assets/84fe93d8-12b1-45bc-a0de-846479fc15b2" alt="solve-quiz-page-3" width="250" height="510">  |
 
-| Form Page | View a discussion page | Ask a Question Page | Search Preview Page |
+| Form Page | View a discussion page | Ask a Question Page | Search a Word Page |
 | --------- | ---------------------- | ------------------- | ------------------- |
 | <img src="https://github.com/user-attachments/assets/f707cce2-4bed-4c8e-8d97-dd71127f42ac" alt="form-page" width="250" height="510"> | <img src="https://github.com/user-attachments/assets/19ff208d-8e89-466d-a2cb-4f1079b8ce77" alt="view-discussion-page" width="250" height="510"> | <img src="https://github.com/user-attachments/assets/9ff0f4f8-9708-4fae-9990-4071efd87ed6" alt="ask-question-page" width="250" height="510"> | <img src="https://github.com/user-attachments/assets/5eb3f4a5-6253-47e5-9ef9-9aed2f63dff4" alt="search-preview-page" width="250" height="510">  |
 
@@ -34,7 +34,7 @@
 | Form Page | View a discussion page |
 | --------- | ---------------------- |
 | <img src="https://github.com/user-attachments/assets/106b4762-021a-4d6f-a428-9e8b12978d04" alt="form-page" width="460" height="300"> | <img src="https://github.com/user-attachments/assets/650435e0-0eed-4887-952f-1b50a9c68e42" alt="view-discussion-page" width="460" height="300"> | 
-|Ask a Question Page | Search Preview Page | 
+|Ask a Question Page | Search a Word Page | 
 | <img src="https://github.com/user-attachments/assets/a15af053-199f-4de6-9ec1-a7cbcae0eb46" alt="ask-question-page" width="460" height="300"> | <img src="https://github.com/user-attachments/assets/d8cfe719-00cd-4cfc-9abb-4ab92e56d05f" alt="search-preview-page" width="460" height="300">  |
 
 | Login Page | Register page |
