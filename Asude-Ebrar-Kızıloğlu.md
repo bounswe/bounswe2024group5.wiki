@@ -37,9 +37,30 @@ I love traveling, reading and writing about life and everything within. I enjoy 
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Attending the lab where we discussed the software requirements and the usage of linked data for quiz question generation. | Organization   | 120 min      | ----      |     ----      | 
    | Preparing the lab report 2. | Documentation   | 20 min      | [Lab Report 2](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-2) | [#267](https://github.com/bounswe/bounswe2024group5/issues/267)  | 
-   | Initializing the Mobile project, with the Login, Register and Home screens. | Mobile Implementation   | 120 min      | [Mobile Project](https://github.com/bounswe/bounswe2024group5/tree/272/mobile-initialization/mobile/LearnEnglishApp) | [#272](https://github.com/bounswe/bounswe2024group5/issues/272) | 
-   | Working on the Proof of Concept on how to make use of linked data to generate quiz questions. | Research & Planning | ?? min | ?? | [#265](https://github.com/bounswe/bounswe2024group5/issues/265)  | 
+   | Initializing the Mobile project, with the Login, Register and Home screens. | Mobile Implementation   | 120 min      | [Mobile Project](https://github.com/bounswe/bounswe2024group5/tree/main/mobile/LearnEnglishApp) | [#272](https://github.com/bounswe/bounswe2024group5/issues/272) | 
+   | Working on the Proof of Concept on how to make use of linked data to generate quiz questions. | Research & Planning | 60 min | We gathered the scripts we implemented in the comment section of the related issue, and [discussed further](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%232) in our weekly meeting. | [#265](https://github.com/bounswe/bounswe2024group5/issues/265)  | 
  
+</details>
+
+<details>
+  <summary>Week 3</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Moderating the discussion around the PoC on how to generate quiz questions, during the lab. | Organization   | 120 min  | We decided to let the user choose the question type per question. We will utilize WordNet and the open-source database from Github together to provide the data to the user. | [#265](https://github.com/bounswe/bounswe2024group5/issues/265)  | 
+   | Designing the mockups for the project, with Deniz. | Design & Planning | 360 mins  | [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups) | [#283](https://github.com/bounswe/bounswe2024group5/issues/283)  | 
+   | Implementing the Forum page in mobile. | Mobile Implementation   | ?? min      | ?? | ??? | 
+
+</details>
+
+<details>
+  <summary>Week 4</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Lab ... . | Organization   | 120 min  | .... | [#](https://github.com/bounswe/bounswe2024group5/issues/)  | 
+  | .... | Mobile Implementation | ??? mins  | ... | 
+
 </details>
 
 </details>
