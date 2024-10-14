@@ -161,34 +161,28 @@
 - 1.2.2.1 The system shall implement both semantic search and basic text search.
 
 - 1.2.2.2 The system shall allow users to search for words.
-    - 1.2.2.2.2 The system shall show users definitions, translations, synonyms, antonyms, words with similar meanings, categories of the word, and example usages of the word as a result of the search. 
+    - 1.2.2.2.2 The system shall show users definitions, translations, synonyms, antonyms, categories of the word, and example usages of the word as a result of the search. 
 
-- 1.2.2.3 The system shall allow users to search for other quizzes.
+- 1.2.2.3 The system should allow users to search with the Turkish translation to find forum posts related to an English word.
+
+- 1.2.2.4 The system shall allow users to search for other quizzes.
    
-    - 1.2.2.3.1 The system shall show users the most popular quizzes according to search parameters.
+    - 1.2.2.4.1 The system shall show users the most popular quizzes according to search parameters.
 
-- 1.2.2.4 The system shall allow users to search for categories.
-
-- 1.2.2.5 The system shall allow users to use Turkish meanings to find an English word.
-
-- 1.2.2.6 The system shall retain the previous searches of users who have the necessary permissions.
-   
-    - 1.2.2.6.1 The system shall allow users to delete their previous searches upon request.
-
-- 1.2.2.7 The system shall contain all of the above-written items in a separate search page.
+- 1.2.2.5 The system shall contain all of the above-written items in a separate search page.
 
 </blockquote>
 </details>
 
-<details><summary>1.2.3 Feed Requirements</summary><blockquote>
+<details><summary>1.2.3 Home Page Requirements</summary><blockquote>
 
 - 1.2.3.1 The system shall suggest previously created quizzes to users based on the results of quizzes they have previously solved.
 
 - 1.2.3.2 The feed page shall refresh automatically to show the other quizzes.
 
-- 1.2.3.3 The feed page shall have a scroll feature to show other related quizzes.
+- 1.2.3.3 The system shall suggest quizzes according to user's English level.
 
-- 1.2.3.4 Users shall be able to manually refresh the feed page for real-time updates.
+- 1.2.3.4 The system shall allow users to see the other recommended quizzes.
 
 
 
@@ -201,7 +195,7 @@
 </details>
 </details>
 
-# 2. Functional Requirements
+# 2. Non-Functional Requirements
 
 
 <details><summary>2.1 Compatibility</summary><blockquote>
