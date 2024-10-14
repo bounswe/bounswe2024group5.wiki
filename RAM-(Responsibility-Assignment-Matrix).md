@@ -12,7 +12,32 @@ It will be continued accordingly to weekly assignments and milestones
 | | Arınç Demir | Asude Ebrar Kızıloğlu  | Fahreddin Özcan | Halil Utku Çelik | Özgür Deniz Demir | Ramazan Onur Acar | Semih Yılmaz | Süleyman Emir Taşan | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MEETINGS** | | | | | | | | | 
-| 1st Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
+| 1st Lab Meeting | 🟧 A | 🟥 M | 🟧 A | N | 🟧 A | N | 🟧 A | 🟧 A |
+| 2nd Lab Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
+| 3rd Lab Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
+| 1st General Meeting | N | 🟥 M | 🟧 A | N | 🟧 A | N | 🟧 A | 🟧 A |
+| 2nd General Meeting | N | 🟧 A | 🟧 A |🟧 A | N | 🟥 M | N | 🟧 A |
+| 3rd General Meeting | 🟧 A | N | N | 🟧 A | 🟧 A | 🟧 A | N | 🟥 M |
 | **TASKS** |  |  |  |  |  |  |  |  |
-| Discuss and create issue labels | 🟩 C | 🟩 C | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 
+| title | N | N | N  | N  | N | N | N  | N |
+| Archieve the old project | N | 🟦 R | N  | N | 🟩 C | N | N  | N |
+| Create readme file | N | 🟦 R  | N  | N  | 🟩 C | N | N | N |
+| Create .github file | N | 🟦 R  | N  | N  | 🟩 C | N | N | N |
+| Revise the Wiki Home page for the new project | N | 🟩 C | N  | N  | N | N | 🟦 R | N |
+| Move old weekly contributions | 🟩 C | 🟨 L | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
+| Revise Wiki Sidebar | N | N | N  | N  | N | N | 🟩 C  | 🟦 R |
+| Write the General Plan Wiki page | N | 🟩 C  | N  | N  | N | N | 🟦 R | N |
+| Create the new Project for 451  | N | 🟩 C  | N  | N  | 🟦 R | N | N | N |
+| Prepare lab report 1 | N | N | N  | N  | 🟦 R | N | 🟩 C  | N |
+| Prepare lab 1 meeting notes | N | N | 🟩 C | N  | N | N | 🟦 R | N |
+| Update Lab report | N | 🟦 R | N  | N  | N | N | N  | 🟩 C |
+| Write meeting 1 notes | N | N | 🟦 R | N  | N | N | N  | 🟩 C |
+| Research about linked data resources | 🟩 C | 🟩 C | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
+| Write Lab Report 2  | N | 🟩 C  | N  | N  | N | N | N | 🟦 R |
+| Write Requirements  | 🟩 C | N | 🟩 C | N | 🟦 R | N | 🟩 C | 🟩 C |
+| Quiz Generation PoC | N | 🟩 C | 🟦 R | 🟩 C| 🟩 C | 🟩 C | N | 🟦 R |
+| Write user scenarios | 🟦 R | N | N | 🟩 C| N | 🟩 C | N | N |
+| Desing mockups | N | 🟩 C | N | N| 🟩 C | N | N | 🟦 R |
+| Prepare lab 2 meeting notes | N | N | 🟩 C | N  | N | N | 🟦 R | N |
+| Prepare lab 3 meeting notes | N | N | 🟩 C | N  | N | N | N | 🟦 R |
 
