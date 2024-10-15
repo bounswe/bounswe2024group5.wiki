@@ -41,6 +41,8 @@
 
 - 1.1.1.9 The user shall be able to see their favorite questions in their profile page.
 
+- 1.1.1.10 The user shall be able to see their favorite quizzes in their profile page.
+
 </blockquote>
 </details>
 
