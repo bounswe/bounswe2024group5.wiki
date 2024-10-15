@@ -11,15 +11,34 @@ sequenceDiagram
         R->>+ Post: add(post)
         Post->>+ Database: create_post(registered_user, post_title, content, tag)
         alt insertion is successful
-            Database-->>Post: success: "add post to forum"
+            Database-->>Post: <Post added to forum>
             Post-->>R: success: "post is added."
         else 
-            Database-->>-Post: failure: "try again adding the post to the forum"
-            Post-->>-R: failure
+            Database-->>-Post: <ERR_CODE>
+            Post-->>-R: displayError(ERR_CODE, 'Try again adding the post to the forum')
         end
 ```
 
 ## 5. Comment to a Forum Post 
+```mermaid
+sequenceDiagram
+    actor R as User
+    R->>+ForumPage: click:choose a Post
+    ForumPage->>+Post: viewPost
+    create participant CreateAComment
+    R->> CreateAComment: write a Comment
+    destroy CreateAComment
+    CreateAComment-->> R: switch:PostPage
+    R->>+Post: commentToAPost(post_id, comment)
+    Post->>+ Database: addComment(content: Content, commenter: UserId)
+    alt Success
+        Database-->>Post: <Comment added to Post>
+        Post-->>R: Comment is added.
+    else Failure
+        Database-->>-Post: <ERR_CODE>
+        Post-->>-R: displayError(ERR_CODE, 'Comment could not be added')
+    end
+```
 
 ## 6. Search in Forum 
 
