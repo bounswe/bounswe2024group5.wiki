@@ -1,4 +1,17 @@
 ## 1. Create Quiz
+```mermaid
+sequenceDiagram
+    actor R as Registered User
+        R->>+ Quiz: createQuiz(quiz)
+        Quiz->>+ Database: create_quiz(registered_user, quiz)
+        alt insertion is successful
+            Database-->>Quiz: success
+            Quiz-->>R: success
+        else 
+            Database-->>-Quiz: failure
+            Quiz-->>-R: failure
+        end
+```
 
 ## 2. Solve Quiz
 
