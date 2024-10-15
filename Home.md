@@ -21,6 +21,7 @@ Users will be able to create their own quizzes and share them with the others. C
 
 ## 📝 Recent Meeting Notes
 <!--- Keep the most recent five meeting notes here. -->
+* [Lab Report #4 | 15.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-4)
 * [General Meeting #3 | 11.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%233)
 * [Lab Meeting #3 | 08.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%233-%7C-08.10.2024)
 * [General Meeting #2 | 06.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%232)
