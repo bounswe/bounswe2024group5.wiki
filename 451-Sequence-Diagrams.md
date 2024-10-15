@@ -16,6 +16,19 @@ sequenceDiagram
 ## 2. Solve Quiz
 
 ## 3. Edit Quiz
+```mermaid
+sequenceDiagram
+    actor R as Registered User
+        R->>+ Quiz: editQuiz(quiz)
+        Quiz->>+ Database: edit_quiz(registered_user, quiz)
+        alt insertion is successful
+            Database-->>Quiz: success
+            Quiz-->>R: success
+        else 
+            Database-->>-Quiz: failure
+            Quiz-->>-R: failure
+        end
+```
 
 ## 4. Create a Forum Post 
 ```mermaid
