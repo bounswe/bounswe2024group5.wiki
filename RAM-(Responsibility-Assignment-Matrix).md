@@ -39,5 +39,21 @@ It will be continued accordingly to weekly assignments and milestones
 | Write user scenarios | 🟦 R | N | N | 🟩 C| N | 🟩 C | N | N |
 | Desing mockups | N | 🟩 C | N | N| 🟩 C | N | N | 🟦 R |
 | Prepare lab 2 meeting notes | N | N | 🟩 C | N  | N | N | 🟦 R | N |
+| Initialize the Mobile project | N | 🟩 C  | N  | N  | N | 🟦 R | N | N |
+| Initiliaze the frontend | N | N | 🟩 C | N | 🟦 R | N | N  | N |
+| Create and Format requirements doc | 🟩 C | N |  🟦 R | N | N | N | N  | N |
+| Create lab report template | N | 🟩 C  | N  | N  | N | N | 🟦 R | N |
+| Write general meeting 2 notes | N | 🟦 R | N | N | N | 🟩 C | N | N |
 | Prepare lab 3 meeting notes | N | N | 🟩 C | N  | N | N | N | 🟦 R |
-
+| Create lab 3 report | 🟩 C | N  | N  | N  | N | N | N | N |
+| Design database | N | N | N | 🟩 C | N | N | 🟦 R | N |
+| Design API | N | N | N | 🟩 C | N | N | N | 🟦 R |
+| Initialize the backend | N | N | N | 🟦 R | N | N | 🟦 R | 🟩 C |
+| Create initial functionalities of mobile | 🟩 C | 🟩 C | N | 🟦 R| N | 🟩 C | N | N |
+| Write meeting 3 notes | 🟦 R | N | N | N  | N | N | N  | 🟩 C |
+| Implement Quiz Page | N | N | 🟩 C | N | 🟦 R | N | N  | N |
+| Implement Quiz Creation Page | N | N | 🟦 R | N | 🟩 C | N | N  | N |
+| Implement Quiz Listing Page | N | N | 🟩 C | N | 🟦 R | N | N  | N |
+| Create Quiz with in-app/ mock data | N | 🟩 C  | N  | N  | N | 🟦 R | N | N |
+| Create home page | 🟦 R | 🟩 C  | N  | N  | N | N | N | N |
+| Create the Quiz Solving Functionality in Mobile | 🟩 C | 🟦 R | N | N | N | N | N  | N |
