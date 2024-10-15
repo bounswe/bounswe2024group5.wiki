@@ -45,13 +45,14 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
 </details>
 
 <details>
-  <summary>Week 2</summary>
+  <summary>Week 3</summary>
 
   | Task                     | Type      | Time taken |
   | ------------------------ | --------- | -------    |
   | Wrote the lab report| Documentation  |  30min     |
   | Finalized the user requirements | Documentation  |  20min     |
   | Learned figma and helped with the mockups | Documentation  |  40min     |
+  | Did the quiz solving page for mobile | Development | 220 min |
 </details>
 
 <details>
