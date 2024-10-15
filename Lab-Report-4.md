@@ -93,7 +93,7 @@ Below is the endpoints drawing we worked on as the whole team:
 
 |     | Task        | Responsible        | Issues  | Related Links |
 | --- | ------------| ------------------ | ------- | ------------- |
-| 1   | Create Api Specifications | Utku Çelik, Semih Yılmaz, Süleyman Emir Taşan| [#286](https://github.com/bounswe/bounswe2024group5/issues/286) |   |
+| 1   | Create Api Specifications | Utku Çelik, Semih Yılmaz, Süleyman Emir Taşan| [#286](https://github.com/bounswe/bounswe2024group5/issues/286) | [Use Case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)   |
 | 2   | Create Class Diagram | Semih Yılmaz| [#307](https://github.com/bounswe/bounswe2024group5/issues/307) |   |
 | 3   | Create Sequence Diagrams | Asude Ebrar Kızıloğlu, Özgür Deniz Demir, Fahreddin Özcan| [#304](https://github.com/bounswe/bounswe2024group5/issues/304) |  [wiki](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams) |
 | 4   | Create Use Case Diagrams | Ramazan Onur Acar, Süleyman Emir Taşan, Arınç Demir | [#308](https://github.com/bounswe/bounswe2024group5/issues/308) |   |
