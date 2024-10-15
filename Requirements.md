@@ -49,7 +49,7 @@
 
 - 1.1.2.1 The user shall be able to register to the system with the following pieces of information: username, name, e-mail, password, and English proficiency level.
 
-- 1.1.2.2 The user shall be able to change their passwords, either through the old password or through account recovery with e-mails.
+- 1.1.2.2 The user shall be able to change their passwords through the old password.
 
 - 1.1.2.3 The user shall be able to log in with their username/e-mail and password.
 
@@ -79,8 +79,6 @@
 - 1.1.3.1.9 Users shall be able to leave the wrong answers for the system to figure out.
 
 - 1.1.3.1.10 Users shall be able to manually type the wrong answers by ticking the "custom answers" button.
-
-- 1.1.3.1.11 Users could input multiple words at once to create quizzes faster.
 
 </blockquote>
 </details>
