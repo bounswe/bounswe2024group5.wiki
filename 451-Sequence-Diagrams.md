@@ -75,4 +75,4 @@ sequenceDiagram
 
 # Authors
 
-Deniz, Ebrar, Fahreddin, Utku
+Deniz, [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), Fahreddin, Utku
