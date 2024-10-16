@@ -68,6 +68,29 @@ sequenceDiagram
 
 ## 6. Search in Forum 
 
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant FP as ForumPage
+    participant S as SearchEngine
+    participant DB as Database
+    participant LDS as LinkedDataSource
+
+    U->>+FP: enterSearchQuery(query)
+    FP->>+S: performSearch(query)
+    S->>+DB: searchPosts(query)
+    DB-->>-S: relatedPosts
+    S->>+LDS: getLexvoData(query)
+    LDS-->>-S: lexvoData
+    S-->>-FP: searchResults(relatedPosts, lexvoData)
+    FP-->>-U: displaySearchResults()
+
+    U->>+FP: selectPost(postId)
+    FP->>+DB: getPostDetails(postId)
+    DB-->>-FP: postDetails
+    FP-->>-U: displayPostDetails()
+```
+
 ## 7. Login 
 
 ## 8. Register
@@ -75,4 +98,4 @@ sequenceDiagram
 
 # Authors
 
-[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), Fahreddin, Utku
+[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan), Utku
