@@ -49,7 +49,7 @@ I love outdoor sports, especially hiking and cycling.
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Preparing the meeting notes for the lab meeting #4| Organization   | 60 min      | ----      | [#309 (https://github.com/bounswe/bounswe2024group5/issues/309) |
+  | Preparing the meeting notes for the lab meeting #4| Organization   | 60 min      | ----      | [#309](https://github.com/bounswe/bounswe2024group5/issues/309) |
   | Implementing Quiz Listing Page | Frontend Implementation | 120 min | Quiz Listing Page | [#314](https://github.com/bounswe/bounswe2024group5/pull/314) |
   | Reviewing Quiz Creation Page | Frontend Implementation/Review | 30 min | --- | [#292](https://github.com/bounswe/bounswe2024group5/issues/292)|
   | Solve quiz sequence diagram | Design/Documentation | 30 min | [sequence diagram](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams#2-solve-quiz) | [#312](https://github.com/bounswe/bounswe2024group5/issues/312) |
