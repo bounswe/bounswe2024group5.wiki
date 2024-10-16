@@ -14,6 +14,36 @@ sequenceDiagram
 ```
 
 ## 2. Solve Quiz
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant LP as ListingPage
+    participant QP as QuizPage
+    participant BE as Backend
+    participant DB as Database
+
+    U->>+LP: Select Quiz
+    LP->>+BE: Get Quiz Details(quizId)
+    BE->>+DB: Fetch Quiz
+    DB-->>-BE: Quiz Data
+    BE-->>-LP: Quiz Details
+    LP->>+QP: Navigate to Quiz(quizDetails)
+
+    loop For each question
+        QP->>U: Display Question
+        U->>QP: Select Answer
+        QP->>QP: Evaluate Answer
+        QP->>U: Show Result
+        U->>QP: Next Question
+    end
+
+    QP->>U: Display Final Score
+    QP->>+BE: Submit Quiz Results(score, answers)
+    BE->>+DB: Save Quiz Results
+    DB-->>-BE: Confirmation
+    BE-->>-QP: Submission Confirmed
+    QP->>U: Show Quiz Completion
+```
 
 ## 3. Edit Quiz
 ```mermaid
