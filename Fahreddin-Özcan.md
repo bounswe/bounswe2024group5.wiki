@@ -30,9 +30,9 @@ I love outdoor sports, especially hiking and cycling.
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Preparing the meeting notes for the lab meeting| Organization   | 60 min      | ----      | [#269 (https://github.com/bounswe/bounswe2024group5/issues/269)     |
-  | Writing the requirements of the project and ordering/design of files with Arınç | Documentation and Wiki |120 min| [Requirements page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)| [#276](https://github.com/bounswe/bounswe2024group5/issues/276)
-  | Initializing the frontend project with detailed configuration | Frontend Implementation | 120 min | [frontend project](https://github.com/bounswe/bounswe2024group5/tree/main/frontend) | [#275](https://github.com/bounswe/bounswe2024group5/pull/275)
+  | Preparing the meeting notes for the lab meeting| Organization   | 60 min      | ----      | [#269](https://github.com/bounswe/bounswe2024group5/issues/269)     |
+  | Writing the requirements of the project and ordering/design of files with Arınç | Documentation and Wiki |120 min| [Requirements page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)| [#276](https://github.com/bounswe/bounswe2024group5/issues/276) |
+  | Initializing the frontend project with detailed configuration | Frontend Implementation | 120 min | [frontend project](https://github.com/bounswe/bounswe2024group5/tree/main/frontend) | [#275](https://github.com/bounswe/bounswe2024group5/pull/275) |
 </details>
 
 <details>
@@ -54,8 +54,6 @@ I love outdoor sports, especially hiking and cycling.
   | Implementing Quiz Listing Page | Frontend Implementation | 120 min | Quiz Listing Page | [#314](https://github.com/bounswe/bounswe2024group5/pull/314) |
 
   | Reviewing Quiz Creation Page | Frontend Implementation/Review | 30 min | --- | [#292](https://github.com/bounswe/bounswe2024group5/issues/292)|
-
-  | 
 
 
 </details>
