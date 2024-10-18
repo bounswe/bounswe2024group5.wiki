@@ -1,0 +1,142 @@
+# Introduction
+This is the first milestone report for our group project, group bounswe2024group5. We are a group of enthusiastic students of CmpE451, committed to building an English Learning app that features posting and solving quizzes, interacting with other language learners in the forums.
+
+Our team members that have contributed to the project:
+* [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+* [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
+* [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
+* [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
+* [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+* [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+* [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+* [FAHREDDİN ÖZCAN]
+
+*** 
+
+<details>
+  <summary>Table of Contents</summary>
+
+- [1. Executive Summary](#1-executive-summary)
+  * [1.1 Project Description](#11-project-description)
+  * [1.2 Project Status](#12-project-status)
+- [2. Customer Feedback and Reflections](#2-customer-feedback-and-reflections)
+- [3. List and Status of Deliverables](#3-list-and-status-of-deliverables)
+- [3.1 Evaluation of the status of Deliverables](#31-evaluation-of-the-status-of-deliverables)
+- [4. Evaluation of Tools](#4-evaluation-of-tools)
+  * [4.1 GitHub](#41-github)
+  * [4.2 Discord](#42-discord)
+  * [4.3 WhatsApp](#43-whatsapp)
+  * [4.4 Figma](#44-figma)
+- [5. Organization and Communication](#5-organization-and-communication)
+  * [5.1 Communication Plan & Issue Management](#51-communication-plan--issue-management)
+  * [5.2 Team Meetings](#52-team-meetings)
+  * [5.3 Wiki Documentation](#53-wiki-documentation)
+  * [5.4 Project Plan](#54-project-plan)
+  * [5.5 Challenges We Faced](#55-challenges-we-faced)
+- [6. Individual Contribution Table](#6-individual-contribution-table)
+- [7. Deliverables](#7-deliverables)
+  * [7.1 Project Repository](#71-project-repository)
+  * [7.2 Requirements](#72-requirements)
+    * [7.2.1 Software Requirement Specification](#721-software-requirement-specification)
+    * [7.2.2 Software Design - UML Diagrams](#722-software-design---uml-diagrams)
+    * [7.2.3 Scenarios](#723-scenarios)
+    * [7.2.4 Mockups](#724-mockups)
+  * [7.3 Project Plan](#73-project-plan)
+  * [7.4 Communication Plan](#74-communication-plan)
+  * [7.5 RAM (Responsibility Assignment Matrix)](#75-ram-responsibility-assignment-matrix)
+  * [7.6 Weekly Lab Reports](#76-weekly-lab-reports)
+  * [7.7 Meeting Notes](#77-meeting-notes)
+  * [7.8 A pre-release Version of our Software](#78-a-pre-release-version-of-our-software)
+  * [7.9 Our Research](#79-our-research)
+</details>
+
+
+# 1. Executive Summary 
+
+## 1.1 Project Description
+
+## 1.2 Project Status
+
+*** 
+
+# 2. Customer Feedback and Reflections
+
+*** 
+
+# 3. List and Status of Deliverables
+
+Deliverable | Status | Related Link
+-- | -- | --
+Project Repository | ?? | ??
+Software Requirement Specification | ?? | ??
+User Profile Scenarios | Completed & Delivered | [jump](#723-scenarios)
+Mockups | Completed & Delivered | [jump](#724-mockups)
+Project plan | Completed & Delivered | [jump](#73-project-plan)
+Communication plan | Completed & Delivered | [jump](#74-communication-plan)
+RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#75-ram-responsibility-assignment-matrix)
+Milestone Report | Completed & Delivered | this report
+
+## 3.1 Evaluation of the status of Deliverables
+
+***
+
+# 4. Evaluation of Tools
+
+## 4.1 GitHub
+
+## 4.2 Discord
+
+## 4.3 WhatsApp
+
+## 4.4 Figma
+
+***
+
+# 5. Organization and Communication
+
+## 5.1 Communication Plan & Issue Management
+
+## 5.2 Team Meetings
+
+## 5.3 Wiki Documentation
+
+## 5.4 Project Plan
+
+## 5.5 Challenges We Faced
+
+*** 
+# 6. Individual Contribution Table
+
+
+Team member | Summary of Work done 
+-- | -- 
+[ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | ??
+[ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | ??
+[HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | ??
+[ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) | ??
+[RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) | ??
+[SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) | ??
+[SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) | ??
+
+***
+
+# 7. Deliverables
+
+## 7.1 Project Repository
+
+## 7.2 Requirements
+### 7.2.1 Software Requirement Specification
+### 7.2.2 Software Design - UML Diagrams
+### 7.2.3 Scenarios
+### 7.2.4 Mockups
+
+## 7.3 Project Plan
+## 7.4 Communication Plan
+## 7.5 RAM (Responsibility Assignment Matrix)
+## 7.6 Weekly Lab Reports
+## 7.7 Meeting Notes
+## 7.8 A pre-release Version of our Software
+## 7.9 Our Research
+
+# Main Authors
+Deniz, [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), Semih
