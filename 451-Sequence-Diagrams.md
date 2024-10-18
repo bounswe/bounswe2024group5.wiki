@@ -81,6 +81,7 @@ sequenceDiagram
     actor R as User
     R->>+ForumPage: click:choose a Post
     ForumPage->>+Post: viewPost
+    Post->>+R: displayPost
     create participant CreateAComment
     R->> CreateAComment: write a Comment
     destroy CreateAComment
