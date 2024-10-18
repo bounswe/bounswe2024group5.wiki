@@ -4,6 +4,7 @@
 * 🎯 [General Plan](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan)
 * [Software Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 * [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+* [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/451-Customer-Milestone-1-Report)
 
 <details>
   <summary>🗃️ All Project Files</summary>
