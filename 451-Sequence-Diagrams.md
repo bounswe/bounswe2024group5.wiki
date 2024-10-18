@@ -75,25 +75,25 @@ sequenceDiagram
         end
 ```
 
-## 5. Comment to a Forum Post 
+## 5. Reply to a Forum Post 
 ```mermaid
 sequenceDiagram
     actor R as User
     R->>+ForumPage: click:choose a Post
     ForumPage->>+Post: viewPost
     Post->>+R: displayPost
-    create participant CreateAComment
-    R->> CreateAComment: write a Comment
-    destroy CreateAComment
-    CreateAComment-->> R: switch:PostPage
-    R->>+Post: commentToAPost(post_id, comment)
-    Post->>+ Database: addComment(content: Content, commenter: UserId)
+    create participant replyToPost
+    R->> replyToPost: write a Reply
+    destroy replyToPost
+    replyToPost-->> R: switch:PostPage
+    R->>+Post: replyToAPost(post_id, reply)
+    Post->>+ Database: addReply(content: Content, replier: UserId)
     alt Success
-        Database-->>Post: <Comment added to Post>
-        Post-->>R: Comment is added.
+        Database-->>Post: <Reply added to Post>
+        Post-->>R: Reply is added.
     else Failure
         Database-->>-Post: <ERR_CODE>
-        Post-->>-R: displayError(ERR_CODE, 'Comment could not be added')
+        Post-->>-R: displayError(ERR_CODE, 'Reply could not be added')
     end
 ```
 
