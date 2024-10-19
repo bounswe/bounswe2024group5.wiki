@@ -54,6 +54,11 @@ Our team members that have contributed to the project:
 # 1. Executive Summary 
 
 ## 1.1 Project Description
+Quizzard is a language learning platform for Turkish speakers. It helps users acquire new vocabulary words by letting them solve quizzes. Those quizzes contain questions that are designed to help users commit new words to their long-term memory by matching words to their translations or meanings.
+
+Users can either solve quizzes that they themselves have created or quizzes created by other users. This enables a community of language learners help each other through their learning journey. But quiz sharing isn't the only mechanism through which users can help each other. They can also answer questions related to specific words that are asked by other users on the forum.
+
+On the whole, Quizzard's quiz and forum features are the main drivers of language advancement for Turkish speaking individuals in our project.
 
 ## 1.2 Project Status
 
