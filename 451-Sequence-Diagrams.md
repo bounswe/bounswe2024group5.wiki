@@ -122,11 +122,41 @@ sequenceDiagram
     FP-->>-U: displayPostDetails()
 ```
 
-## 7. Login 
+## 7. Login
+```mermaid
+sequenceDiagram
+    actor User
+    participant UserController
+    participant Database
+    User->>+UserController: login(username: String, password: String)
+    UserController->>+Database: check_credentials(username: String, password: String)
+    alt credentials are valid
+        Database-->>UserController: success
+        UserController-->>User: Logged in successfully
+    else
+        Database-->>-UserController: failure (Invalid credentials)
+        UserController-->>-User: Login failed: Invalid username or password
+    end
+```
 
 ## 8. Register
+```mermaid
+sequenceDiagram
+    actor GuestUser
+    participant UserController
+    participant Database
+    GuestUser->>+UserController: register(Map<K, V>)
+    UserController->>+Database: add_user(Map<K, V>)
+    alt No existing user with same username
+        Database-->>UserController: success
+        UserController-->>GuestUser: Registered successfully
+    else
+        Database-->>-UserController: failure (User exists)
+        UserController-->>-GuestUser: Registration failed: Username already exists
+    end
+```
 
 
 # Authors
 
-[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan), Utku
+[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan), [Utku](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
