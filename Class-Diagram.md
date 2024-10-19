@@ -1,155 +1,178 @@
-```mermaid
+``` mermaid
 classDiagram
-    class User{
-        -username: String
-        -name: String
-        -surname: String
-        -password: String
-        -email: String
-        -profile: Profile
-        -blockedUsers: List~User~
-        -likedContents: List~Content~
-        -postedContents: List~Content~
-        +User(username: String, password: String, email: String)
-        +postContent(content: Content)
-        +deleteContent(content: Content)
-        +likeContent(content: Content)
-        +unlikeContent(content: Content)
+    class User {
+        -int id
+        -String username
+        -String name
+        -String email
+        -String password
+        -String proficiencyLevel
+        -int points
+        -String profile_picture
+        -List~Quiz~ createdQuizzes
+        -List~QuizAttempt~ solvedQuizzes
+        -List~Question~ favoritedQuestions
+        -List~Quiz~ favoritedQuizzes
+        -List~ForumPost~ forumPosts
+        +createAccount()
+        +login()
+        +changeProfileDetails()
+        +viewProfile()
+        +createQuiz()
+        +favoriteQuiz()
+        +favoriteQuestion()
+        +createForumPost()
+        +replyForumPost()
+
+        +getId() int
         +getUsername() String
+        +setUsername(username : String)
         +getName() String
-        +getSurname() String
-        +getPasword() String
-        +getProfile() Profile
-        +getBlockedUsers() List~User~
+        +setName(name : String)
         +getEmail() String
-        +setUsername(username: String)
-        +setName(name: String)
-        +setSurname(surname: String)
-        +setPassword(password: String)
-        +setEmail(email: String)
-        +blockUser(username: String)
-        +unblockUser(username: String)
-        +followUser(user: User)
-        +unfollowUser(user: User)
-        +updateProfile(parameters: Map~key: String, value: Object~)
-        +logout() : int
-    }
-
-    class UserController{
-        +register(username: String, password: String, email: String) int
-        +login(username: String, password: String) int
-        +logout(username: String) int
-    }
-
-    class Profile{
-        -followingList: List~User~
-        -followerList: List~User~
-        -sharedPosts: List~Post~
-        -bio: String
-        -publicName: String
-        -profilePicture: String
-        -socialPlatforms: List~String~
-        -private: boolean
-        -searchHistory: List~String~
-        +Profile(publicName: String)
-        +getFollowingList() List~User~
-        +getFollowerList() List~User~
-        +getSharedPosts() List~Post~
-        +getBio() String
-        +getPublicName() String
+        +setEmail(email : String)
+        +getPassword() String
+        +setPassword(password : String)
+        +getProficiencyLevel() String
+        +setProficiencyLevel(proficiencyLevel : String)
+        +getPoints() int
+        +setPoints(points : int)
         +getProfilePicture() String
-        +getSocialPlatforms() List~String~
-        +getPrivate() boolean
-        +getSearchHistory() List~String~
-        +addFollower(follower: User) boolean
-        +addFollowing(followed: User) boolean
-        +addSharedPost(post: Post) boolean
-        +deleteFollower(follower: User) boolean
-        +deleteFollowing(followed: User) boolean
-        +deleteSharedPost(post: Post) boolean
-        +setBio(bio: String) boolean
-        +setPublicName(publicName: String) boolean
-        +setProfilePicture(picture: String) boolean
-        +addSocialPlatforms(socialPlatform: String) boolean
-        +deleteSocialPlatforms(socialPlatform: String) boolean
-        +setPrivate(isPrivate: boolean) boolean
-        +addSearchHistory(search: String) boolean
-        +deleteSearchHistory(search: String) boolean
-        +clearSearchHistory() boolean
+        +setProfilePicture(profile_picture : String)
+        +getCreatedQuizzes() List~Quiz~
+        +getSolvedQuizzes() List~QuizAttempt~
+        +getFavoritedQuestions() List~Question~
+        +getFavoritedQuizzes() List~Quiz~
+        +getForumPosts() List~ForumPost~
     }
 
-    class Content{
-        <<abstract>>
-        -author: User
-        -creationTimestamp: int
-        -editTimestamp: int
-        -text: String
-        -likeList: List~User~
-        +getAuthor() : User
-        +getCreationTimestamp() int
-        +getEditTimestamp() int
-        +editContent(text: String)
-        +getLikeList() List~User~
-        +addLikedUser(user: User) boolean
-        +removeLikedUser(user: User) boolean
-        +editContent(text: String) boolean
-    }
-    
-    class Post{
-        -postID: String
-        -comments: List~Comment~
-        -imageURL: String
-        -videoURL: String
-        -tag: String
-        +Post(author: User, text: String, tag: String)
-        +getPostID() String
-        +getComments() List~String~
+    class Quiz {
+        -int id
+        -String title
+        -String description
+        -String image
+        -User creator
+        -String difficultyLevel
+        -List~Question~ questions
+
+        +Quiz(title : String, description : String, image: String, creator: User)
+        +addQuestion()
+        +calculateDifficulty()
+
+        +getId() int
+        +getTitle() String
+        +setTitle(title : String)
+        +getDescription() String
+        +setDescription(description : String)
         +getImage() String
-        +getVideo() String
-        +getTag() String
-        +addComment(comment: Comment) boolean
-        +removeComment(comment: Comment) boolean
-        +setImage(imageURL: String) boolean
-        +setVideo(videoURL: String) boolean
+        +setImage(image : String)
+        +getCreator() User
+        +setCreator(creator : User)
+        +getDifficultyLevel() String
+        +setDifficultyLevel(difficultyLevel : String)
+        +getQuestions() List~Question~
+        +setQuestions(questions : List~Question~)
     }
 
-    class Comment{
-        -commentID: String
-        -parentPost: Post
-        +Comment(author: User, text: String, parentPost: Post)
-        +getCommentID() String
-        +getParentPost() String
+    class QuizAttempt{
+        -int id
+        -Quiz quiz
+        -User user
+        -List~QuestionAnswer~ questionAnswers
+        -int score
+        -Timestamp completed_at
+
+        +QuizAttempt(quiz : Quiz, user : User)
+
+        +getId() int
+        +getQuiz() Quiz
+        +setQuiz(quiz : Quiz)
+        +getUser() User
+        +setUser(user : User)
+        +getQuestionAnswers() List~QuestionAnswer~
+        +setQuestionAnswers(questionAnswers : List~QuestionAnswer~)
+        +getScore() int
+        +setScore(score : int)
+        +getCompletedAt() Timestamp
+        +setCompletedAt(completed_at : Timestamp)
     }
 
-    class SearchEngine{
-        +searchUsers(user: User, query: String, filter: Filter) List~User~
-        +searchPosts(user: User, query: String, filter: Filter) List~Post~
-        +getFeed(user: User) List~Post~
+    class Question {
+        -int id
+        -String questionType
+        -String questionText
+        -String correctAnswer
+        -List~String~ wrongAnswers
+
+        +Question(questionType : String, questionText: String, correctAnswer: String, wrongAnswers: List~String~)
+        +getDifficulty()
+
+        +getId() int
+        +getQuestionType() String
+        +setQuestionType(questionType : String)
+        +getQuestionText() String
+        +setQuestionText(questionText : String)
+        +getCorrectAnswer() String
+        +setCorrectAnswer(correctAnswer : String)
+        +getWrongAnswers() List~String~
+        +setWrongAnswers(wrongAnswers : List~String~)
     }
 
-    class Filter{
-        -parameters: Map~fieldKey: String, fieldValue: Object~
-        +Filter(Map~fieldKey: String, fieldValue: Object~)
-        +getParameters() Map~fieldKey: String, fieldValue: Object~
-        +addParameter(key: String, value: Object)
-        +removeParameter(key: String)
+    class QuestionAnswer {
+        -int id
+        -Question question
+        -String answer
+        -bool correct
+
+        +QuestionAnswer(question : Question, answer: String)
+
+        +getId() int
+        +getQuestion() Question
+        +setQuestion(question : Question)
+        +getAnswer() String
+        +setAnswer(answer : String)
+        +isCorrect() bool
+        +setCorrect(correct : bool)
     }
 
-    
-    Post "1" -- "0..*" User : interacts
-    Profile "1" --* "1" User : owns
+    class ForumPost {
+        -String postID
+        -String author
+        -String content
+        -List~Reply~ replies
 
-    Post "1" *-- "0..*" Comment : owns
+        +linkToLexvoEntry()
+        +addReply(reply : Reply)
 
-    User "0..*" -- "0..*" User : interacts
+        +getPostID() String
+        +getAuthor() String
+        +setAuthor(author : String)
+        +getContent() String
+        +setContent(content : String)
+        +getReplies() List~Reply~
+        +setReplies(replies : List~Reply~)
+    }
 
-    Content <|-- Post
-    Content <|-- Comment
+    class Reply {
+        -String replyID
+        -String content
+        -String author
 
-    Content "*" -- "1" User : owns
+        +getReplyID() String
+        +getContent() String
+        +setContent(content : String)
+        +getAuthor() String
+        +setAuthor(author : String)
+    }
 
-    User -- SearchEngine : uses
-    UserController -- User : controls
-    SearchEngine ..> Filter : uses
+    User "1" o-- "*" Quiz : creates
+    User --> Question : favorites
+    User --> Quiz : favorites
+    Quiz "1" *-- "*" Question : contains
+    User --> ForumPost : creates
+    ForumPost --> Reply : has replies
+    Quiz "1" <-- "*" QuizAttempt
+    User "1" *-- "*" QuizAttempt : attempts
+    QuizAttempt *-- QuestionAnswer
 
-```
+ ```
