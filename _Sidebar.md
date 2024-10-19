@@ -6,8 +6,7 @@
 * [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 * [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/451-Customer-Milestone-1-Report)
 
-<details>
-  <summary>🗃️ All Project Files</summary>
+### 🗃️ All Project Files
 
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
@@ -17,10 +16,8 @@
 * [User Scenario 2 ‐ Find quiz from the forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
 * [User Scenario 3 ‐ Ask Question in the Forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-3-%E2%80%90-Ask-Question-in-the-Forum)
 * [User Scenario 4 - Solve a Quiz Sent by Another User](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
-</details>
 
-<details>
-  <summary>📝 Lab Reports</summary>
+### 📝 Lab Reports
 
 * [Lab Report #1 | 24.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-1)
 * [Lab Report #2 | 01.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-2)
@@ -28,10 +25,8 @@
 * [Lab Report #4 | 15.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-4)
 * [Lab Report #5 | 22.10.2024]()
 
-</details>
 
-<details>
-  <summary>📝 Meeting Notes</summary>
+### 📝 Meeting Notes
 
 <details>
   <summary>Lab Meeting Notes</summary>
