@@ -11,7 +11,7 @@
 
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
-* Class Diagram
+* [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 * Use-Case Diagram
 * [User Scenario 1 - Quiz generation](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
 * [User Scenario 2 ‐ Find quiz from the forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
