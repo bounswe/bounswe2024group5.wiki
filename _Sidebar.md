@@ -2,22 +2,22 @@
 
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 * 🎯 [General Plan](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan)
-* [Software Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
-* [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
-* [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/451-Customer-Milestone-1-Report)
+* 📊 [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/451-Customer-Milestone-1-Report)
 
 ### 🗃️ All Project Files
 
-* [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
+* [Software Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+* [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 * [Sequence Diagram](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 * [Use-Case Diagram]
+* [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 * [User Scenario 1 - Quiz generation](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
 * [User Scenario 2 ‐ Find quiz from the forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
 * [User Scenario 3 ‐ Ask Question in the Forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-3-%E2%80%90-Ask-Question-in-the-Forum)
 * [User Scenario 4 - Solve a Quiz Sent by Another User](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
 
-### 📝 Lab Reports
+### 💻 Lab Reports
 
 * [Lab Report #1 | 24.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-1)
 * [Lab Report #2 | 01.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-2)
