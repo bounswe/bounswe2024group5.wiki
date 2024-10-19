@@ -101,9 +101,12 @@ Finally we used pull requests to ensure only high quality code makes it to our c
 We used discord to host our weekly meetings and also for brainstorming and file sharing. We thought it think it is a great tool for real-time communication with voice and video sharing. Also different channel on this platform helped us keep our conversations organized.
 
 ## 4.3 WhatsApp
-
+We used WhatsApp for texting related to issues that needed to be resolved fast. Because it was the platform that everyone received their messages in the shortest time compared to other platforms
 
 ## 4.4 Figma
+We used Figma to draw and design the user experience and the visual interface of our project. This is where we thought about what users are going to be doing when they open our application on the web or their mobile devices.
+
+Visualizing the different views from our application helped everyone have a better idea of what the final application will look like. Also it made us more excited about starting to create the actual application.
 
 ***
 
