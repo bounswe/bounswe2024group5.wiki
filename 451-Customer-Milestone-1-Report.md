@@ -65,6 +65,7 @@ On the whole, Quizzard's quiz and forum features are the main drivers of languag
 *** 
 
 # 2. Customer Feedback and Reflections
+For this milestone, our initial focus was ascertaining the exact type of functionalities that are required by our customer. Because there were some confusion as to whether the content of the application was going to be provided by users by creating quizzes or by application makers by providing a curated set of questions. Our discourse with the customer revealed that a user-provided content scheme would be more desirable for our application.
 
 *** 
 
@@ -87,11 +88,20 @@ Milestone Report | Completed & Delivered | this report
 
 # 4. Evaluation of Tools
 
+We used four major tools for team communication, and planning and design of our project.
+
 ## 4.1 GitHub
+GitHub has been the primary platform for project planning and tracking of our project. We constantly used issues to collaborate on and track project tasks and it enabled all team members to exactly know the status of our project and diffuse confusion as to who's supposed to do what.
+
+We used wiki section to share requirements, diagrams and design files. This easy access to project files helped us keep in sight what our final objective is at all times. We also used discussion section to determine the name of our project.
+
+Finally we used pull requests to ensure only high quality code makes it to our codebase. For this we only commmited reviewed and approved code to our main branch.
 
 ## 4.2 Discord
+We used discord to host our weekly meetings and also for brainstorming and file sharing. We thought it think it is a great tool for real-time communication with voice and video sharing. Also different channel on this platform helped us keep our conversations organized.
 
 ## 4.3 WhatsApp
+
 
 ## 4.4 Figma
 
