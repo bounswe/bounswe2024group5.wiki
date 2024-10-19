@@ -34,6 +34,14 @@ Our team members that have contributed to the project:
   * [5.4 Project Plan](#54-project-plan)
   * [5.5 Challenges We Faced](#55-challenges-we-faced)
 - [6. Individual Contribution Table](#6-individual-contribution-table)
+  * [6.1 ARINÇ DEMİR](#61-ARINÇ-DEMİR)
+  * [6.2 ASUDE EBRAR KIZILOĞLU](#62-ASUDE-EBRAR-KIZILOĞLU)
+  * [6.3 FAHREDDİN ÖZCAN](#63-FAHREDDİN-ÖZCAN)
+  * [6.4 HALİL UTKU ÇELİK](#64-HALİL-UTKU-ÇELİK)
+  * [6.5 ÖZGÜR DENİZ DEMİR](#65-ÖZGÜR-DENİZ-DEMİR)
+  * [6.6 RAMAZAN ONUR ACAR](#66-Ramazan-Onur-Acar)
+  * [6.7 SEMİH YILMAZ](#67-SEMİH-YILMAZ)
+  * [6.8 SÜLEYMAN EMİR TAŞAN](#68-SÜLEYMAN-EMİR-TAŞAN)
 - [7. Deliverables](#7-deliverables)
   * [7.1 Project Repository](#71-project-repository)
   * [7.2 Requirements](#72-requirements)
@@ -84,6 +92,8 @@ Milestone Report | Completed & Delivered | this report
 
 ## 3.1 Evaluation of the status of Deliverables
 
+<!--- Evaluation of the status of deliverables and its impact on your project plan (reflection). -->
+
 ***
 
 # 4. Evaluation of Tools
@@ -125,16 +135,60 @@ Visualizing the different views from our application helped everyone have a bett
 *** 
 # 6. Individual Contribution Table
 
+<!--- Required Format:
+Member: (Your name)
+Responsibilities: A general description of the responsibilities assigned to you.
+Main contributions: The overall description of your contributions to the project for
+Customer Milestone 1.
+Code-related significant issues: The issues that you have personally resolved or reviewed
+that contribute to the code base demonstrated during the demo. You must provide the
+relevant PRs and commits.
+Non-code-related significant issues: The issues that you have personally resolved or
+reviewed. With brief explanations.
+Pull requests that you have created, merged, and reviewed. If you experienced any
+conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts
+along with how they were resolved.
+Additional information: Mention any additional task you have performed that is not listed
+above.
+The qualities of good issues, commits, and pull/merge requests have been covered and
+reiterated numerous times throughout Cmpe352 and this semester. They must be well-written.
+Those that are closed must be done so appropriately (i.e. with links to relevant outcomes). -->
 
-Team member | Summary of Work done 
--- | -- 
-[ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | ??
-[ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | ??
-[HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | ??
-[ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) | ??
-[RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) | ??
-[SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) | ??
-[SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) | ??
+## 6.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+
+## 6.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
+
+Member: Asude Ebrar Kızıloğlu
+
+Responsibilities: Group communicator. Mobile team member. 
+
+Main contributions: <!--- The overall description of your contributions to the project for
+Customer Milestone 1. -->
+
+Code-related significant issues: <!--- The issues that you have personally resolved or reviewed
+that contribute to the code base demonstrated during the demo. You must provide the
+relevant PRs and commits. -->
+
+Non-code-related significant issues: <!--- The issues that you have personally resolved or
+reviewed. With brief explanations.
+Pull requests that you have created, merged, and reviewed. If you experienced any
+conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts
+along with how they were resolved. -->
+
+Additional information: <!--- Mention any additional task you have performed that is not listed
+above. -->
+
+## 6.3 FAHREDDİN ÖZCAN
+
+## 6.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
+
+## 6.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
+
+## 6.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+
+## 6.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+
+## 6.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
 ***
 
