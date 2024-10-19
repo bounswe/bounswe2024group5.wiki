@@ -98,7 +98,7 @@ We used wiki section to share requirements, diagrams and design files. This easy
 Finally we used pull requests to ensure only high quality code makes it to our codebase. For this we only commmited reviewed and approved code to our main branch.
 
 ## 4.2 Discord
-We used discord to host our weekly meetings and also for brainstorming and file sharing. We thought it think it is a great tool for real-time communication with voice and video sharing. Also different channel on this platform helped us keep our conversations organized.
+We used discord to host our weekly meetings and also for brainstorming and file sharing. We think it is a great tool for real-time communication with voice and video sharing. Also different channels on this platform helped us keep our conversations organized.
 
 ## 4.3 WhatsApp
 We used WhatsApp for texting related to issues that needed to be resolved fast. Because it was the platform that everyone received their messages in the shortest time compared to other platforms
@@ -157,4 +157,4 @@ Team member | Summary of Work done
 ## 7.9 Our Research
 
 # Main Authors
-Deniz, [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), Semih
+[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), Semih
