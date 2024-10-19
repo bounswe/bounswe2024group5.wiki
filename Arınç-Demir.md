@@ -55,6 +55,16 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Did the quiz solving page for mobile | Development | 220 min |
 </details>
 
+
+<details>
+  <summary>Week 4</summary>
+
+  | Task                     | Type      | Time taken |
+  | ------------------------ | --------- | -------    |
+  | Worked on use-case diagrams| Documentation  |  30min     |
+  | Modified use-case diagrams after Ebrar's review | Documentation  |  40min     |
+</details>
+
 <details>
 <summary>Cmpe 352 Contributions</summary>
 <details>
