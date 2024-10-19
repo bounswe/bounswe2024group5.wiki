@@ -91,7 +91,7 @@ Milestone Report | Completed & Delivered | this report
 We used four major tools for team communication, and planning and design of our project.
 
 ## 4.1 GitHub
-GitHub has been the primary platform for project planning and tracking of our project. We constantly used issues to collaborate on and track project tasks and it enabled all team members to exactly know the status of our project and diffuse confusion as to who's supposed to do what.
+GitHub has been the primary platform for planning and tracking of our project. We constantly used issues to collaborate on and track project tasks and it enabled all team members to exactly know the status of our project and diffuse confusion as to who's supposed to do what.
 
 We used wiki section to share requirements, diagrams and design files. This easy access to project files helped us keep in sight what our final objective is at all times. We also used discussion section to determine the name of our project.
 
