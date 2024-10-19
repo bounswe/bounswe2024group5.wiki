@@ -49,7 +49,9 @@ I love traveling, reading and writing about life and everything within. I enjoy 
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Moderating the discussion around the PoC on how to generate quiz questions, during the lab. | Organization   | 120 min  | We decided to let the user choose the question type per question. We will utilize WordNet and the open-source database from Github together to provide the data to the user. | [#265](https://github.com/bounswe/bounswe2024group5/issues/265)  | 
    | Designing the mockups for the project, with Deniz. | Design & Planning | 360 mins  | [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups) | [#283](https://github.com/bounswe/bounswe2024group5/issues/283)  | 
-   | Implementing the Forum page in mobile. | Mobile Implementation   | ?? min      | ?? | ??? | 
+   | Implementing Create Quiz functionalities for Mobile. | Mobile Implementation   |  3.5 hours   | [Quiz Creation Screen](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/QuizCreationScreen.tsx) | [#287](https://github.com/bounswe/bounswe2024group5/issues/287), [#293](https://github.com/bounswe/bounswe2024group5/issues/293) | 
+   | Implementing Home Screen View with mock quiz data for Mobile. | Mobile Implementation   |  2.5 hours | [Home Screen](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/HomeScreen.tsx) | [#287](https://github.com/bounswe/bounswe2024group5/issues/287), [#295](https://github.com/bounswe/bounswe2024group5/issues/295) | 
+   | Creating a lab report template. | Documentation  | 30 min  | [template wiki](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-template) | [#277](https://github.com/bounswe/bounswe2024group5/issues/277) | 
 
 </details>
 
@@ -58,8 +60,12 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-  | Lab ... . | Organization   | 120 min  | .... | [#](https://github.com/bounswe/bounswe2024group5/issues/)  | 
-  | .... | Mobile Implementation | ??? mins  | ... | 
+  | Attending the API design discussion during this week's lab. | Planning & Organization   | 60 min  | See the [lab report](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-4) for details. | --- | 
+  | Designing the Create Forum Post and Comment on Forum Post Sequence Diagrams | Planing | 40 mins  | [wiki](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams) |  [#305](https://github.com/bounswe/bounswe2024group5/issues/305), [#306](https://github.com/bounswe/bounswe2024group5/issues/306) |
+  | Preparing the lab report 4. | Documentation   | 30 min | [Lab Report 4](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-4) | [#311](https://github.com/bounswe/bounswe2024group5/issues/311)  | 
+  | Arranging the Project Plan. | Documentation   | 30 min | [roadmap](https://github.com/orgs/bounswe/projects/67/views/4) | [#317](https://github.com/bounswe/bounswe2024group5/issues/317)  | 
+  | Implementing API calls for Mobile for Quiz Generation. | Mobile Implementation   | 2 hours | ???  | 
+  | Writing the Customer Milestone 1 Report. | Documentation   | ?? min | [report wiki](https://github.com/bounswe/bounswe2024group5/wiki/451-Customer-Milestone-1-Report) | [#320](https://github.com/bounswe/bounswe2024group5/issues/320)  | 
 
 </details>
 
