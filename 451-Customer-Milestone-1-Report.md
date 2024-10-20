@@ -187,7 +187,7 @@ above. -->
 
 ## 6.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
 
-Responsibilities:
+Responsibilities: Conceptual Research, Graphical Design, Frontend Implementation
 <!--- A general description of the responsibilities assigned to you. -->
 
 Main contributions:
