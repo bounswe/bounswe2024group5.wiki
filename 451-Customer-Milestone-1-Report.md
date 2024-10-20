@@ -241,12 +241,15 @@ Main contributions: I researched various linked data resources to figure out how
 Code-related significant issues:
 <!--- The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits -->
 [#292](https://github.com/bounswe/bounswe2024group5/issues/292): I implemented quiz creation page.
+
 [#321](https://github.com/bounswe/bounswe2024group5/issues/321): I dockerized frontend web app.
 
 Non-code-related significant issues:
 <!--- The issues that you have personally resolved or reviewed. With brief explanations.-->
 [#263](https://github.com/bounswe/bounswe2024group5/issues/263): I researched linked data resources.
+
 [#265](https://github.com/bounswe/bounswe2024group5/issues/265): I wrote several scripts to use linked data resources for question generation.
+
 [#283](https://github.com/bounswe/bounswe2024group5/issues/283): I designed visual interface of our app with Figma.
 
 Pull requests:
