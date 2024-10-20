@@ -181,7 +181,52 @@ along with how they were resolved. -->
 Additional information: <!--- Mention any additional task you have performed that is not listed
 above. -->
 
-## 6.3 FAHREDDİN ÖZCAN
+## 6.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
+
+### Responsibilities
+
+Frontend Development, Conceptual Research, Meeting Notes Organiser and Documentation (Requirements and Diagrams)
+
+### Main Contrubutitons
+
+I actively noted down the topics covered in the meetings and created the meeting notes files for our lab sessions to keep the team synced and on track. I researched LinkedData tools to find the best fits for the project. I colloborated with Arınç on writing our project requirements and organising our wiki pages. For our frontend, I set up the project, implemented the quiz solving and listing pages and contributed to overall structures. I also created sequence diagrams for key functionalities such as solving a quiz and searching a post in the forum.
+
+### Code-related significant issues
+
+- [#274](https://github.com/bounswe/bounswe2024group5/issues/274): Initialized the frontent project with detailed configuration
+- [#290](https://github.com/bounswe/bounswe2024group5/issues/290): Created the quiz solving page and general project structure
+- [#298](https://github.com/bounswe/bounswe2024group5/issues/298): Implemented quiz listing page
+- [#323](https://github.com/bounswe/bounswe2024group5/issues/323): Implemented the frontend authentication pages
+- [#324](https://github.com/bounswe/bounswe2024group5/issues/324): Update/Refactor Quiz Creation Page UI
+
+### Non-code-related significant issues
+
+- [#313](https://github.com/bounswe/bounswe2024group5/issues/313): Search in the forum, sequence diagram
+- [#312](https://github.com/bounswe/bounswe2024group5/issues/312): Solve a quiz, sequence diagram
+- [#260](https://github.com/bounswe/bounswe2024group5/issues/260), [#269](https://github.com/bounswe/bounswe2024group5/issues/269), [#284](https://github.com/bounswe/bounswe2024group5/issues/284), [#309](https://github.com/bounswe/bounswe2024group5/issues/304): Taking notes in the meeting and writing the meeting notes files.
+- [#270](https://github.com/bounswe/bounswe2024group5/issues/270): Writing User Requirements
+- [#263](https://github.com/bounswe/bounswe2024group5/issues/263): Doing a research about linked data resources
+
+### Pull Requests
+
+#### Created
+
+- [#275](https://github.com/bounswe/bounswe2024group5/pull/275): Initialize Frontend Project
+- [#325](https://github.com/bounswe/bounswe2024group5/pull/325): Implement Authentication Pages
+- [#314](https://github.com/bounswe/bounswe2024group5/pull/314): Implementing quiz listing page
+- [#291](https://github.com/bounswe/bounswe2024group5/pull/291): Implement Quiz Solving Page
+-
+
+#### Reviewed/Merged
+
+- [#322](https://github.com/bounswe/bounswe2024group5/pull/322): Dockerizing Frontend Application
+- [#292](https://github.com/bounswe/bounswe2024group5/pull/303): Implement Quiz Creation Page
+- [#316](https://github.com/bounswe/bounswe2024group5/pull/316): Database Migrations and API Documentation
+
+#### Conflicts
+
+We haven't really faced any git conflicts, but while working asyncronously on the frontend project, each of us created our own Quiz/Question types considering different requirements. In one of the next PR's, we merged the types into one and solved the conflict.
+
 
 ## 6.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
 
