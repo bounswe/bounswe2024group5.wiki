@@ -69,6 +69,9 @@ Users can either solve quizzes that they themselves have created or quizzes crea
 On the whole, Quizzard's quiz and forum features are the main drivers of language advancement for Turkish speaking individuals in our project.
 
 ## 1.2 Project Status
+We were able to implement the user interfaces for web and mobile platforms of our application. On the web, users can create quizzes as well as solve them. On the mobile devices, users can not only create and solve quizzes, but they can also ask questions on the forum page and get answers.
+
+Those initial implementations are, of course, visual demonstrations of what the end product will look like. So they might lack session persistency and data sharing between different users, as our backend infrastructure hasn't been fully developed yet.
 
 *** 
 
