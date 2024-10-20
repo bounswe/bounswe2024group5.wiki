@@ -190,7 +190,7 @@ above. -->
 Responsibilities: Conceptual Research, Graphical Design, Frontend Implementation
 <!--- A general description of the responsibilities assigned to you. -->
 
-Main contributions:
+Main contributions: I researched various linked data resources to figure out how we can realize our project and wrote several scripts to prove that we could generate quiz question with those resources. (See this [issue](https://github.com/bounswe/bounswe2024group5/issues/263) and this [issue](https://github.com/bounswe/bounswe2024group5/issues/265).) Then I helped design the user interface out application in Figma. (See this [issue](https://github.com/bounswe/bounswe2024group5/issues/283).) Finally I implemented the quiz creation page of our web app and also dockerized the web app. (See this [issue](https://github.com/bounswe/bounswe2024group5/issues/292) and this [issue](https://github.com/bounswe/bounswe2024group5/issues/321).)
 <!--- The overall description of your contributions to the project for Customer Milestone 1. -->
 
 Code-related significant issues:
