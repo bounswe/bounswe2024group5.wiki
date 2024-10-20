@@ -235,7 +235,7 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 Responsibilities: Conceptual Research, Graphical Design, Frontend Implementation
 <!--- A general description of the responsibilities assigned to you. -->
 
-Main contributions: I researched various linked data resources to figure out how we can realize our project and wrote several scripts to prove that we could generate quiz question with those resources. (See this [issue](https://github.com/bounswe/bounswe2024group5/issues/263) and this [issue](https://github.com/bounswe/bounswe2024group5/issues/265).) Then I helped design the user interface out application in Figma. (See this [issue](https://github.com/bounswe/bounswe2024group5/issues/283).) Finally I implemented the quiz creation page of our web app and also dockerized the web app. (See this [issue](https://github.com/bounswe/bounswe2024group5/issues/292) and this [issue](https://github.com/bounswe/bounswe2024group5/issues/321).)
+Main contributions: I researched various linked data resources to figure out how we can realize our project and wrote several scripts to prove that we could generate quiz question with those resources. Then I helped design the user interface out application in Figma.  Finally I implemented the quiz creation page of our web app and also dockerized the web app.
 <!--- The overall description of your contributions to the project for Customer Milestone 1. -->
 
 Code-related significant issues:
@@ -267,8 +267,7 @@ Reviewed:
 - [#314](https://github.com/bounswe/bounswe2024group5/pull/314): Implementing quiz listing page
 - [#291](https://github.com/bounswe/bounswe2024group5/pull/291): Implement Quiz Solving Page
 
-Additional information:
-<!--- Mention any additional task you have performed that is not listed above. -->
+There was small conflict because of a lock file. The reason was I was using npm and [Fahreddin](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) was using pnpm. I switched to pnpm and conflict was resolved.
 
 ## 6.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
