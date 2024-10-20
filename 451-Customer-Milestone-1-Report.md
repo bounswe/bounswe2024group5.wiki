@@ -187,6 +187,24 @@ above. -->
 
 ## 6.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
 
+Responsibilities:
+<!--- A general description of the responsibilities assigned to you. -->
+
+Main contributions:
+<!--- The overall description of your contributions to the project for Customer Milestone 1. -->
+
+Code-related significant issues:
+<!--- The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits -->
+
+Non-code-related significant issues:
+<!--- The issues that you have personally resolved or reviewed. With brief explanations.-->
+
+Pull requests:
+<!--- Pull requests that you have created, merged, and reviewed. If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.-->
+
+Additional information:
+<!--- Mention any additional task you have performed that is not listed above. -->
+
 ## 6.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
 ## 6.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
