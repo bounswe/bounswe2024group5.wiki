@@ -55,6 +55,7 @@ Computer Engineering student at Boğaziçi University.
   | ------------------------ | --------- | -------    | ----------    |
   | Implement quiz creation page. | Implementation | 8 hours | [#292](https://github.com/bounswe/bounswe2024group5/issues/292) |
   | Draw sequence diagrams for creating and editing quiz. | Design | 15 mins | [#304](https://github.com/bounswe/bounswe2024group5/issues/304) |
+  | Dockerize frontend web application. | Implementation | 1 hour | [#321](https://github.com/bounswe/bounswe2024group5/issues/321) |
 </details>
 
 <details>
