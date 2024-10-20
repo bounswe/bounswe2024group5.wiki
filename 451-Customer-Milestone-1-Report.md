@@ -240,20 +240,32 @@ Main contributions: I researched various linked data resources to figure out how
 
 Code-related significant issues:
 <!--- The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits -->
-[#292](https://github.com/bounswe/bounswe2024group5/issues/292): I implemented quiz creation page.
 
-[#321](https://github.com/bounswe/bounswe2024group5/issues/321): I dockerized frontend web app.
+- [#292](https://github.com/bounswe/bounswe2024group5/issues/292): I implemented quiz creation page.
+- [#321](https://github.com/bounswe/bounswe2024group5/issues/321): I dockerized frontend web app.
 
 Non-code-related significant issues:
 <!--- The issues that you have personally resolved or reviewed. With brief explanations.-->
-[#263](https://github.com/bounswe/bounswe2024group5/issues/263): I researched linked data resources.
 
-[#265](https://github.com/bounswe/bounswe2024group5/issues/265): I wrote several scripts to use linked data resources for question generation.
-
-[#283](https://github.com/bounswe/bounswe2024group5/issues/283): I designed visual interface of our app with Figma.
+- [#263](https://github.com/bounswe/bounswe2024group5/issues/263): I researched linked data resources.
+- [#265](https://github.com/bounswe/bounswe2024group5/issues/265): I wrote several scripts to use linked data resources for question generation.
+- [#283](https://github.com/bounswe/bounswe2024group5/issues/283): I designed visual interface of our app with Figma.
 
 Pull requests:
 <!--- Pull requests that you have created, merged, and reviewed. If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.-->
+
+Created: 
+
+- [#322](https://github.com/bounswe/bounswe2024group5/pull/322): Dockerizing Frontend Application
+- [#292](https://github.com/bounswe/bounswe2024group5/pull/303): Implement Quiz Creation Page
+
+Reviewed:
+
+- [#316](https://github.com/bounswe/bounswe2024group5/pull/316): Database Migrations and API Documentation
+- [#275](https://github.com/bounswe/bounswe2024group5/pull/275): Initialize Frontend Project
+- [#325](https://github.com/bounswe/bounswe2024group5/pull/325): Implement Authentication Pages
+- [#314](https://github.com/bounswe/bounswe2024group5/pull/314): Implementing quiz listing page
+- [#291](https://github.com/bounswe/bounswe2024group5/pull/291): Implement Quiz Solving Page
 
 Additional information:
 <!--- Mention any additional task you have performed that is not listed above. -->
