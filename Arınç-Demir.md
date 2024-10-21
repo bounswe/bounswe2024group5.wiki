@@ -63,6 +63,9 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | ------------------------ | --------- | -------    |
   | Worked on use-case diagrams| Documentation  |  30min     |
   | Modified use-case diagrams after Ebrar's review | Documentation  |  40min     |
+  | Put the use-case diagram to wiki | Documentation | 5min |
+  | Did review on Meeting Notes 3 | Review | 10min |
+
 </details>
 
 <details>
