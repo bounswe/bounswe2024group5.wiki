@@ -215,13 +215,15 @@ I actively noted down the topics covered in the meetings and created the meeting
 - [#325](https://github.com/bounswe/bounswe2024group5/pull/325): Implement Authentication Pages
 - [#314](https://github.com/bounswe/bounswe2024group5/pull/314): Implementing quiz listing page
 - [#291](https://github.com/bounswe/bounswe2024group5/pull/291): Implement Quiz Solving Page
--
+- [#332](https://github.com/bounswe/bounswe2024group5/pull/332): Integrate Backend APIs with frontend
+- [#327](https://github.com/bounswe/bounswe2024group5/pull/327): Update quiz creation page UI
 
 #### Reviewed/Merged
 
 - [#322](https://github.com/bounswe/bounswe2024group5/pull/322): Dockerizing Frontend Application
 - [#292](https://github.com/bounswe/bounswe2024group5/pull/303): Implement Quiz Creation Page
 - [#316](https://github.com/bounswe/bounswe2024group5/pull/316): Database Migrations and API Documentation
+- [#330](https://github.com/bounswe/bounswe2024group5/pull/330): Integrating auth APIs with frontend
 
 #### Conflicts
 
