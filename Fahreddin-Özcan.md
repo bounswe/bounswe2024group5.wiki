@@ -54,6 +54,9 @@ I love outdoor sports, especially hiking and cycling.
   | Reviewing Quiz Creation Page | Frontend Implementation/Review | 30 min | --- | [#292](https://github.com/bounswe/bounswe2024group5/issues/292)|
   | Solve quiz sequence diagram | Design/Documentation | 30 min | [sequence diagram](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams#2-solve-quiz) | [#312](https://github.com/bounswe/bounswe2024group5/issues/312) |
   | Search in forum sequence diagram | Design/Documentation | 30 min | [sequence diagram](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams#6-search-in-forum)| [#313](https://github.com/bounswe/bounswe2024group5/issues/313)|
+  | Implement Authentication Pages | Frontend Implementation | 1.30h | The login and sign up pages are now available. | [#323](https://github.com/bounswe/bounswe2024group5/issues/323)| 
+  | Update Quiz Creation UI | Frontent Implementation | 1.30h | The theme of the quiz creation page wasn't consistent. We've updated it. | [#324](https://github.com/bounswe/bounswe2024group5/issues/324) |
+  | Backend API Integration on Frontend | Frontend Implementation | 3h | We're now fetching and mutating data on backend. | [#331](https://github.com/bounswe/bounswe2024group5/issues/331) |
 
 
 </details>
