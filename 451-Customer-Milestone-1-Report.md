@@ -189,7 +189,7 @@ Frontend Development, Conceptual Research, Meeting Notes Organiser and Documenta
 
 ### Main Contrubutitons
 
-I actively noted down the topics covered in the meetings and created the meeting notes files for our lab sessions to keep the team synced and on track. I researched LinkedData tools to find the best fits for the project. I colloborated with Arınç on writing our project requirements and organising our wiki pages. For our frontend, I set up the project, implemented the quiz solving and listing pages and contributed to overall structures. I also created sequence diagrams for key functionalities such as solving a quiz and searching a post in the forum.
+I actively noted down the topics covered in the meetings and created the meeting notes files for our lab sessions to keep the team synced and on track. I researched LinkedData tools to find the best fits for the project. I colloborated with Arınç on writing our project requirements and organising our wiki pages. For our frontend, I set up the project, implemented the quiz solving, quiz listing and authentication pages and contributed to overall structures. I also created sequence diagrams for key functionalities such as solving a quiz and searching a post in the forum.
 
 ### Code-related significant issues
 
@@ -198,6 +198,7 @@ I actively noted down the topics covered in the meetings and created the meeting
 - [#298](https://github.com/bounswe/bounswe2024group5/issues/298): Implemented quiz listing page
 - [#323](https://github.com/bounswe/bounswe2024group5/issues/323): Implemented the frontend authentication pages
 - [#324](https://github.com/bounswe/bounswe2024group5/issues/324): Update/Refactor Quiz Creation Page UI
+- [#331](https://github.com/bounswe/bounswe2024group5/issues/331): Integrate Backend APIs with frontend
 
 ### Non-code-related significant issues
 
