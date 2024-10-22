@@ -15,6 +15,7 @@ It will be continued accordingly to weekly assignments and milestones
 | 1st Lab Meeting | 🟧 A | 🟥 M | 🟧 A | N | 🟧 A | N | 🟧 A | 🟧 A |
 | 2nd Lab Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
 | 3rd Lab Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
+| 4th Lab Meeting | 🟧 A | 🟧 A | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
 | 1st General Meeting | N | 🟥 M | 🟧 A | N | 🟧 A | N | 🟧 A | 🟧 A |
 | 2nd General Meeting | N | 🟧 A | 🟧 A |🟧 A | N | 🟥 M | N | 🟧 A |
 | 3rd General Meeting | 🟧 A | N | N | 🟧 A | 🟧 A | 🟧 A | N | 🟥 M |
