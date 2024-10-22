@@ -77,3 +77,6 @@ It will be continued accordingly to weekly assignments and milestones
 | Implement auth (web) | N | N | 🟦 R | N | 🟩 C | N | N | N |
 | Quiz API requests (web)| N | N | 🟩 C | N  | 🟦 R | N | N | N |
 | Downgrade Tabler Icons Library | N | N | 🟩 C | N | 🟦 R | N | N | N |
+| Write build and deploy instructions | N | 🟦 R | N | 🟩 C | N | N | N | N |
+| Deploy the application | N | 🟦 R | N | 🟩 C | N | N | N | 🟩 C |
+| Add mobile deployment instructions | N | 🟩 C | N | 🟦 R | N | N | 🟦 R | N |
