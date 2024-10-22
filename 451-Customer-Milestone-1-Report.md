@@ -90,18 +90,42 @@ However the most significant feedback we got, pertaining to the functionality of
 
 Deliverable | Status | Related Link
 -- | -- | --
-Project Repository | ?? | ??
-Software Requirement Specification | ?? | ??
-User Profile Scenarios | Completed & Delivered | [jump](#723-scenarios)
+Project Repository | Delivered | [repo](https://github.com/bounswe/bounswe2024group5)
+Software Requirement Specification | Completed & Documented | [jump](#721-software-requirement-specification)
+Software Design (UML diagrams) | Completed & Delivered | [jump](#722-software-design---uml-diagrams)
+Scenarios | Completed & Delivered | [jump](#723-scenarios)
 Mockups | Completed & Delivered | [jump](#724-mockups)
 Project plan | Completed & Delivered | [jump](#73-project-plan)
 Communication plan | Completed & Delivered | [jump](#74-communication-plan)
 RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#75-ram-responsibility-assignment-matrix)
+Weekly Lab reports | Completed & Documented | [jump](#76-weekly-lab-reports)
+Meeting notes | Completed & Documented | [jump](#77-meeting-notes)
+Pre-release Version of our Software | Implemented & Released | [jump](#78-a-pre-release-version-of-our-software)
+Individual Contributions (see section below) | Completed & Documented | [jump](#6-individual-contribution-table)
 Milestone Report | Completed & Delivered | this report
+
 
 ## 3.1 Evaluation of the status of Deliverables
 
 <!--- Evaluation of the status of deliverables and its impact on your project plan (reflection). -->
+
+* **Software Requirement Specification**: We initiated this project with a comprehensive brainstorming session around the software requirements. This collaborative process allowed us to establish clear expectations for our project and to effectively plan our timeline for implementation. Our discussions regarding the use of linked data, particularly WordNet, were particularly significant. We gathered a list of [questions](https://github.com/bounswe/bounswe2024group5/issues/264) concerning these requirements and sought clarification from our TA. Overall, this deliverable was effective in enhancing our understanding of project expectations, aligning our team's efforts, and determining our project plan.
+
+* **Scenarios**: During the 2nd lab session, we engaged in an in-depth discussion regarding the quiz question generation feature of our app. While we talk on how to implement this feature, team members naturally came up with some user scenarios. Such scenarios played a crucial role in refining our design and implementation strategies. For example, we debated on whether to allow users to select the question type for each question or for the entire quiz. Through exploring various user scenarios, we decided to provide maximum flexibility by allowing users to choose the question type on a per-question basis. This approach not only enhanced our design choices but also ensured that our application meets user expectations, thereby positively impacting user satisfaction and engagement.
+
+* **Mockups**: The creation of mockups was vital in visualizing the UI for both our mobile and web app. Prior to this deliverable, we had not fully considered the detailed layout of our home screen. However, during the mockup process, we identified the need for two sections: one to display quizzes in the same level with the user and another to filter quizzes based on difficulty. Such UI design decisions, which were finalized during the mockup phase, have influenced our implementation, ensuring that our app meets users' needs.
+
+* **Software Design (UML diagrams)**: In the 4th lab session, we conducted a thorough discussion around the API design, particularly concerning the Quiz Creation, since it is the most significant and challenging aspect of our app. This discussion was significant in synchronizing our understanding of the necessary features for the project. This enabled us to outline the sequence diagrams, use cases, and classes required for our implementation. With a clear understanding of the features and functionalities, we were able to design the UML diagrams efficiently, distributing the work among team members.
+
+* **Project plan**: We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress.
+
+
+* **Weekly Lab reports**: 
+* **Meeting notes**: 
+* **Communication plan**:
+* **RAM (Responsibility Assignment Matrix)**:
+
+
 
 ***
 
