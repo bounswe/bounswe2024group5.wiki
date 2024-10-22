@@ -186,6 +186,7 @@ For our Mobile app, I set up the project, implemented the Login/Registration and
 
 ### Non-code-related significant issues
 
+- [#317](https://github.com/bounswe/bounswe2024group5/issues/317): Arrange the Project plan [Roadmap view](https://github.com/orgs/bounswe/projects/67/views/4).
 - [#306](https://github.com/bounswe/bounswe2024group5/issues/306): Designed the "Commenting on a forum post sequence diagram".
 - [#305](https://github.com/bounswe/bounswe2024group5/issues/305): Designed the "Creating a forum post sequence diagram".
 - [#283](https://github.com/bounswe/bounswe2024group5/issues/283): Designed the mockups with [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir).
