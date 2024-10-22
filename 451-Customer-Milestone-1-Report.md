@@ -167,25 +167,51 @@ Those that are closed must be done so appropriately (i.e. with links to relevant
 
 ## 6.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
-Member: Asude Ebrar Kızıloğlu
+### Responsibilities
 
-Responsibilities: Group communicator. Mobile team member. 
+Group Communicator, Mobile Development, Conceptual Research, Graphical Design.
 
-Main contributions: <!--- The overall description of your contributions to the project for
-Customer Milestone 1. -->
+### Main Contributions
 
-Code-related significant issues: <!--- The issues that you have personally resolved or reviewed
-that contribute to the code base demonstrated during the demo. You must provide the
-relevant PRs and commits. -->
+I often document lab reports. Also, I keep track of our [Project Plan](https://github.com/orgs/bounswe/projects/67/views/4). In the first weeks, I contribute to the research on LinkedData and initiated the discussion around the Proof of Concept on how to utilize linked data to generate quiz questions. I worked on a basic [script](https://github.com/bounswe/bounswe2024group5/issues/265#issuecomment-2395336067) to fetch similar words and word's meanings from WordNet. Then, I designed the [mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups) with [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir). I also created sequence diagrams for create forum post and commenting on a forum post functionalities.
 
-Non-code-related significant issues: <!--- The issues that you have personally resolved or
-reviewed. With brief explanations.
-Pull requests that you have created, merged, and reviewed. If you experienced any
-conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts
-along with how they were resolved. -->
+For our Mobile app, I set up the project, implemented the Login/Registration and Create Quiz functionalities, as well as the Home Screen. I also implemented the API requests from Mobile for solving Quizzes. I collaborated with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) to finalize the initial version of our Mobile app, which has the Solve Quiz feature fully implemented and connected to backend, along with Create Quiz and Forum functionalities with mock data. 
 
-Additional information: <!--- Mention any additional task you have performed that is not listed
-above. -->
+### Code-related significant issues
+
+- [#272](https://github.com/bounswe/bounswe2024group5/issues/272): Initialized the mobile project with Login, Register and Home screens.
+- [#293](https://github.com/bounswe/bounswe2024group5/issues/293): Implemented the Create Quiz screen and added the Create Quiz button to the Home screen.
+- [#295](https://github.com/bounswe/bounswe2024group5/issues/295): Implemented the Quiz View component for the Home page, prepared mock quiz data to display and finish up the Home screen view, with navigation bar.
+- [#319](https://github.com/bounswe/bounswe2024group5/issues/319): Implemented the API requests for user authentication, POST /quizzes and GET /quizzes.
+
+### Non-code-related significant issues
+
+- [#306](https://github.com/bounswe/bounswe2024group5/issues/306): Designed the "Commenting on a forum post sequence diagram".
+- [#305](https://github.com/bounswe/bounswe2024group5/issues/305): Designed the "Creating a forum post sequence diagram".
+- [#283](https://github.com/bounswe/bounswe2024group5/issues/283): Designed the mockups with [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir).
+- [#265](https://github.com/bounswe/bounswe2024group5/issues/265): Worked on the Proof of Concept for Quiz Question generations. 
+- [#263](https://github.com/bounswe/bounswe2024group5/issues/263): Did research about linked data resources.
+- [#258](https://github.com/bounswe/bounswe2024group5/issues/258), [#267](https://github.com/bounswe/bounswe2024group5/issues/267), [#277](https://github.com/bounswe/bounswe2024group5/issues/277), [#310](https://github.com/bounswe/bounswe2024group5/issues/310), [#311](https://github.com/bounswe/bounswe2024group5/issues/311): Prepared the lab reports, documented the project plan and general plan, initiated the milestone and keeping track of its issues. 
+
+### Pull Requests
+
+#### Created
+
+- [#273](https://github.com/bounswe/bounswe2024group5/pull/273): Initialize the Mobile Project (Login & Register).
+- [#296](https://github.com/bounswe/bounswe2024group5/pull/296): Implement Home and Create Quiz Screen and add the Quiz View for home screen.
+- [#336](https://github.com/bounswe/bounswe2024group5/pull/336): API requests for user authentication and GET /quizzes (with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)).
+- [#337](https://github.com/bounswe/bounswe2024group5/pull/337): Solve Quiz screen buttons and some fixes for Home Screen.
+
+#### Reviewed/Merged
+
+- [#299](https://github.com/bounswe/bounswe2024group5/pull/299): Implement Solve Quiz Screen with mock data.
+- [#316](https://github.com/bounswe/bounswe2024group5/pull/316): Database Migrations and API Documentation.
+- [#318](https://github.com/bounswe/bounswe2024group5/pull/318): Implement Forum Page with mock data.
+- [#334](https://github.com/bounswe/bounswe2024group5/pull/334): Write build and deploy instructions.
+
+### Additional Information
+
+I value the quality of documentation. Thus, I frequently review our wiki pages, specifically the home page and sidebar. I add links to missing recent meeting notes and lab reports. I also add the group's issues to the Github [Project](https://github.com/orgs/bounswe/projects/67), and add missing labels to the issues whenever I locate them. 
 
 ## 6.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
 
