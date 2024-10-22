@@ -80,7 +80,7 @@ Our customer feedback was really helpful and motivating for us, beacuse we were 
 
 Our quiz creation and solving interface was liked in general by the customer, however there was a comment about not having any pictures on the UI. We are going to be implementing cover picture for quizzes feature soon. Other than that, we were also acclaimed for using high-quality mock data for this demo session, because it allowed the customer to really imagine what the end product will look like.
 
-We were also told that not showing the correct answer right away when user choose the wrong answer and allowing multiple attempts might be a good idea. We will consider that.
+We were also told that not showing the correct answer right away when the user chooses the wrong answer and allowing multiple attempts might be a good idea. We will consider that.
 
 However the most significant feedback we got, pertaining to the functionality of the app, was that it should focus not only on translations and sense matching, but also on allowing the user to pick up how to actually use the word. Because being able to match a word to its meaning doesn't necessarily mean that word can be effectively used in a sentence by the language learner. For this, we might consider showing the user posts from the forum related the question they are solving when the user is solving a quiz. This way they can see how this word was used in sentences in posts or in comments for posts. Serving posts and comments from forum when solving a quiz might be implemented in the quiz solving page UI in various ways. We might also consider/explore other ways of helping user pick up usages of words.
 
