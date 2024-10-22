@@ -76,7 +76,11 @@ Those initial implementations are, of course, visual demonstrations of what the 
 *** 
 
 # 2. Customer Feedback and Reflections
-For this milestone, our initial focus was ascertaining the exact type of functionalities that are required by our customer. Because there were some confusion as to whether the content of the application was going to be provided by users by creating quizzes or by application makers by providing a curated set of questions. Our discourse with the customer revealed that a user-provided content scheme would be more desirable for our application.
+Our customer feedback was really helpful and motivating for us, beacuse we were mostly positively received, but were also given insightful feedback.
+
+Our quiz creation and solving interface was liked in general by the customer, however there was a comment about not having any pictures on the UI. We are going to be implementing cover picture for quizzes feature soon. Other than that, we were also acclaimed for using high-quality user data for this demo session, because it allowed the customer to really imagine what the end product will look like.
+
+However the most significant feedback we got, pertaining to the functionality of the app, was that it should focus not only on translations and sense matching, but also on allowing the user to pick up how to actually use the word. Because being able to match a word to its meaning doesn't necessarily mean that word can be effectively used in a sentence by the language learner. For this, we might consider showing the user posts from the forum related the question they are solving when the user is solving a quiz. This way they can see how this word was used in sentences in posts or in comments for posts. Serving posts and comments from forum when solving a quiz might be implemented in the quiz solving page UI in various ways. We might also consider/explore other ways of helping user pick up usages of words.
 
 *** 
 
