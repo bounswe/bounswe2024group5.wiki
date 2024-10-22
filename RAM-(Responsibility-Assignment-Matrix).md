@@ -57,3 +57,23 @@ It will be continued accordingly to weekly assignments and milestones
 | Create Quiz with in-app/ mock data | N | 🟩 C  | N  | N  | N | 🟦 R | N | N |
 | Create home page | 🟦 R | 🟩 C  | N  | N  | N | N | N | N |
 | Create the Quiz Solving Functionality in Mobile | 🟩 C | 🟦 R | N | N | N | N | N  | N |
+| Maintain RAM | N | N | N | N | N | N | 🟩 C | 🟦 R |
+| Design Sequence Diagrams | N | 🟩 C | 🟩 C | 🟩 C | 🟩 C | N | N | 🟦 R |
+| Design Use Case Diagrams | 🟩 C | 🟦 R | N | N | N | 🟩 C | N | 🟩 C |
+| Design Class Diagram | N | N | N | 🟦 R | N | N | 🟩 C | 🟦 R |
+| Prepare lab 4 meeting notes | N | N | 🟩 C | N  | 🟦 R | N | N | N |
+| Write lab report 4 | N | 🟩 C  | N  | N  | 🟦 R | N | N | N |
+| Create Milestone 2 and add issues | N | 🟩 C  | N  | N  | N | N | N | N |
+| Database and API design | N | 🟦 R | 🟦 R | 🟨 L | 🟦 R | N | 🟩 C | 🟩 C |
+| Arrange the projet plan | N | 🟩 C  | N  | N  | N | N | 🟦 R | N |
+| Add Forum page (mobile) | N | 🟦 R | N  | N | N | 🟩 C | N | N |
+| Implement API requests (mobile) | N | 🟩 C  | N  | N  | N | 🟩 C | N | N |
+| Write Customer Milestone 1 Report | N | 🟩 C | N | N | 🟩 C | 🟩 C | 🟩 C | 🟦 R |
+| Dockerize Frontend | N | N | 🟦 R | N | 🟩 C | N | N | N |
+| Implement login page (web)| N | N | 🟩 C | N  | 🟦 R | N | N | N |
+| Update quiz creation page (web)| N | N | 🟩 C | N  | 🟦 R | N | N | N |
+| Individual Contribution Table | 🟩 C | 🟩 C | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
+| Backend Quiz POST and GET Endpoints | N | N | N | N | N | N | 🟩 C | 🟩 C |
+| Implement auth (web) | N | N | 🟦 R | N | 🟩 C | N | N | N |
+| Quiz API requests (web)| N | N | 🟩 C | N  | 🟦 R | N | N | N |
+| Downgrade Tabler Icons Library | N | N | 🟩 C | N | 🟦 R | N | N | N |
