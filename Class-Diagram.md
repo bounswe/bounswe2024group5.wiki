@@ -7,22 +7,20 @@ classDiagram
         -String email
         -String password
         -String proficiencyLevel
-        -int points
+        -int eloPoints
         -String profile_picture
         -List~Quiz~ createdQuizzes
         -List~QuizAttempt~ solvedQuizzes
         -List~Question~ favoritedQuestions
         -List~Quiz~ favoritedQuizzes
         -List~ForumPost~ forumPosts
-        +createAccount()
-        +login()
-        +changeProfileDetails()
-        +viewProfile()
-        +createQuiz()
-        +favoriteQuiz()
-        +favoriteQuestion()
-        +createForumPost()
-        +replyForumPost()
+        +createAccount(username :String, email :String, password :String)
+        +login(username :String, password:String)
+        +createQuiz(title :String, description: String, questions :List~Question~)
+        +favoriteQuiz(quiz :Quiz)
+        +favoriteQuestion(question :Question)
+        +createForumPost(content :String)
+        +replyForumPost(postToReply :ForumPost, content :String)
 
         +getId() int
         +getUsername() String
@@ -52,12 +50,12 @@ classDiagram
         -String description
         -String image
         -User creator
-        -String difficultyLevel
+        -int difficulty
         -List~Question~ questions
 
         +Quiz(title : String, description : String, image: String, creator: User)
-        +addQuestion()
-        +calculateDifficulty()
+        +addQuestion(question: Question)
+        +calculateDifficulty() int
 
         +getId() int
         +getTitle() String
@@ -68,8 +66,8 @@ classDiagram
         +setImage(image : String)
         +getCreator() User
         +setCreator(creator : User)
-        +getDifficultyLevel() String
-        +setDifficultyLevel(difficultyLevel : String)
+        +getDifficulty() int
+        +setDifficulty(difficulty : int)
         +getQuestions() List~Question~
         +setQuestions(questions : List~Question~)
     }
@@ -105,7 +103,7 @@ classDiagram
         -List~String~ wrongAnswers
 
         +Question(questionType : String, questionText: String, correctAnswer: String, wrongAnswers: List~String~)
-        +getDifficulty()
+        +getDifficulty() int
 
         +getId() int
         +getQuestionType() String
@@ -136,29 +134,30 @@ classDiagram
     }
 
     class ForumPost {
-        -String postID
-        -String author
+        -int id
+        -User author
         -String content
         -List~Reply~ replies
 
-        +linkToLexvoEntry()
+        +ForumPost(author :User, content :String)
         +addReply(reply : Reply)
 
-        +getPostID() String
+        +getID() int
         +getAuthor() String
         +setAuthor(author : String)
         +getContent() String
         +setContent(content : String)
         +getReplies() List~Reply~
-        +setReplies(replies : List~Reply~)
     }
 
     class Reply {
-        -String replyID
+        -int id
         -String content
-        -String author
+        -User author
 
-        +getReplyID() String
+        +Reply(author :User, content: String)
+
+        +getId() int
         +getContent() String
         +setContent(content : String)
         +getAuthor() String
@@ -166,13 +165,15 @@ classDiagram
     }
 
     User "1" o-- "*" Quiz : creates
-    User --> Question : favorites
-    User --> Quiz : favorites
+    User "*" --> "*" Question : favorites
+    User "*" --> "*" Quiz : favorites
     Quiz "1" *-- "*" Question : contains
-    User --> ForumPost : creates
-    ForumPost --> Reply : has replies
-    Quiz "1" <-- "*" QuizAttempt
+    User "1" *-- "*" ForumPost : creates
+    ForumPost "1" *-- "*" Reply : has replies
+    Quiz "1" --o "*" QuizAttempt
     User "1" *-- "*" QuizAttempt : attempts
-    QuizAttempt *-- QuestionAnswer
+    QuizAttempt "*" *-- "*" QuestionAnswer
+    Question "1" --o "*" QuestionAnswer
+    User <--> Reply
 
  ```
