@@ -25,7 +25,7 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
 * [GitHub](https://github.com/arincdemir)
 * [LinkedIn](https://www.linkedin.com/in/ar%C4%B1n%C3%A7-demir-0647011b4/)
 
-#Contributions
+# Contributions
 <details>
   <summary>Week 1</summary>
 
