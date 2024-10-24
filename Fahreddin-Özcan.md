@@ -57,6 +57,8 @@ I love outdoor sports, especially hiking and cycling.
   | Implement Authentication Pages | Frontend Implementation | 1.30h | The login and sign up pages are now available. | [#323](https://github.com/bounswe/bounswe2024group5/issues/323)| 
   | Update Quiz Creation UI | Frontent Implementation | 1.30h | The theme of the quiz creation page wasn't consistent. We've updated it. | [#324](https://github.com/bounswe/bounswe2024group5/issues/324) |
   | Backend API Integration on Frontend | Frontend Implementation | 3h | We're now fetching and mutating data on backend. | [#331](https://github.com/bounswe/bounswe2024group5/issues/331) |
+  | Prerelease the application | Development | 15m | [release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-1)| [#342](https://github.com/bounswe/bounswe2024group5/issues/342)| 
+  | Review backend meeting notes | Documentation | 15m | --- | [#341](https://github.com/bounswe/bounswe2024group5/issues/341)|
 
 
 </details>
