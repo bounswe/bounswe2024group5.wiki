@@ -117,15 +117,15 @@ Milestone Report | Completed & Delivered | this report
 
 * **Software Design (UML diagrams)**: In the 4th lab session, we conducted a thorough discussion around the API design, particularly concerning the Quiz Creation, since it is the most significant and challenging aspect of our app. This discussion was significant in synchronizing our understanding of the necessary features for the project. This enabled us to outline the sequence diagrams, use cases, and classes required for our implementation. With a clear understanding of the features and functionalities, we were able to design the UML diagrams efficiently, distributing the work among team members.
 
-* **Project plan**: We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress.
+* **Project plan**: We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. 
 
+* **Meeting notes**: Meeting notes are beneficial in terms of keeping track of what we discussed and function as a reference point for us to go back whenever we need to remind of the specific discussions from the team meetings. We follow the template we produced in the last semester to take the notes, and we try to keep these notes as detailed as possible for the purpose of decent documentation. 
 
-* **Weekly Lab reports**: 
-* **Meeting notes**: 
-* **Communication plan**:
-* **RAM (Responsibility Assignment Matrix)**:
+* **Weekly Lab reports**: Similar to the meeting notes, lab reports are a great proof of the works we completed, during the labs. We take meeting notes during the lab and then prepare a report from the meeting notes. We follow a template to preserve consistency. Lab reports are also significant for us to show our accomplishments to the instructors. 
 
+* **Communication plan**: We determined the communication plan for the semester in the first week. Such planning allowed us to be clear on the means of communication among the team. We sometimes change the meeting day to meet the team's momentary availability. We also use our WhatsApp group for instant communication whenever we seek it.
 
+* **RAM (Responsibility Assignment Matrix)**: We keep track of our individual task distributions in this matrix, and we often review it. This semester, [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) volunteered for the RAM revision duty. Other team members also review the matrix to arrange their responsibilities. RAM is particularly important in terms of task distributions in the sub temas (mobile, backend, frontend). With this visualization, we find it easier to distribute the tasks fairly among us.
 
 ***
 
