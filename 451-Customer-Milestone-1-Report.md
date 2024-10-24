@@ -334,6 +334,35 @@ There was small conflict because of a lock file. The reason was I was using npm 
 ## 6.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 
 ## 6.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+Responsibilities: Backend Development, Conceptual Research, Meeting Moderator and Note Taker 
+
+Main Contribution: I attended all labs and meetings, even managed and took notes of the 1st and 3rd general meetings. I maintained positive communication with my team throughout the process. I researched LinkedData resources and introduced and suggested BabelNet to my team. I wrote the system requirements together with Semih. I made the use-case diagrams together with Arınç and Ramazan. I also edited them in detail according to Ebrar's feedback. I also provided important feedback to my team as a reviewer of the sequence and class diagrams. We edited the API-doc prepared by Utkun together with Semih and finalized it. I made the first version of the backend (dockerization and initialization). I also wrote the Quiz endpoints. Later, Semih finalized them. I also constantly edited the API while writing the endpoints. Finally, I deployed our application together with Utku.
+
+Code-Related Issues: 
+- [#288](https://github.com/bounswe/bounswe2024group5/issues/288): Initialization and dockerization of backend
+- [#300](https://github.com/bounswe/bounswe2024group5/issues/300): Preparing Login/Register
+- [#340](https://github.com/bounswe/bounswe2024group5/issues/340): Backend Quiz Endpoints
+- [#335](https://github.com/bounswe/bounswe2024group5/issues/335): Deploy the application
+
+Non-Code-Related Important Issues:
+- [#308](https://github.com/bounswe/bounswe2024group5/issues/308): UML Use-Case Diagram
+- [#268](https://github.com/bounswe/bounswe2024group5/issues/268): System Requirements
+- [#262](https://github.com/bounswe/bounswe2024group5/issues/262),[#289](https://github.com/bounswe/bounswe2024group5/issues/289), [#261](https://github.com/bounswe/bounswe2024group5/issues/261): Take, create, update notes
+- [#263](https://github.com/bounswe/bounswe2024group5/issues/263): Research about LinkedData resources
+
+Reviewed Important Issues:
+- [#307](https://github.com/bounswe/bounswe2024group5/issues/307): UML Class Diagram
+- [#304](https://github.com/bounswe/bounswe2024group5/issues/304): UML Sequence Diagrams
+- [#286](https://github.com/bounswe/bounswe2024group5/issues/286): API Design
+
+Pull Requests:
+Created:
+- [#328](https://github.com/bounswe/bounswe2024group5/pull/328): Quiz endpoints 
+- [#301](https://github.com/bounswe/bounswe2024group5/pull/301): Backend Initialization
+
+Reviewed:
+- [#316](https://github.com/bounswe/bounswe2024group5/pull/316): Database migration and API design
+- [#328](https://github.com/bounswe/bounswe2024group5/pull/328): Semih did last changes so I reviewed them.
 
 ***
 
