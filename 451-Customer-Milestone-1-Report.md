@@ -201,40 +201,30 @@ My biggest contribution was to implement the quiz solving page for mobile. In ad
 <!--- The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits -->
 
 - [#294](https://github.com/bounswe/bounswe2024group5/issues/294) I created the quiz solving page in mobile.[PR #299](https://github.com/bounswe/bounswe2024group5/pull/299)
-
 - [#295](https://github.com/bounswe/bounswe2024group5/issues/295) The issue for implementing the home page by Ebrar got closed automatically when I reviewed and merged [PR #296](https://github.com/bounswe/bounswe2024group5/pull/296)
 
 ### Non-code-related significant issues:
 <!--- The issues that you have personally resolved or reviewed. With brief explanations.-->
 
 - [#263](https://github.com/bounswe/bounswe2024group5/issues/263) I researched the data sources for english words.
-
 - [#270](https://github.com/bounswe/bounswe2024group5/issues/270) I wrote the User Requirements with Fahreddin.
-
 - [#281](https://github.com/bounswe/bounswe2024group5/issues/281) I wrote the lab report #3.
-
 - [#282](https://github.com/bounswe/bounswe2024group5/issues/282) I reviewed the user scenarios.
-
 - [#308](https://github.com/bounswe/bounswe2024group5/issues/308) I worked on the use-case diagrams.
-
 - [#289](https://github.com/bounswe/bounswe2024group5/issues/289) I did a review on Meeting Notes 3.
 
 ### Pull requests:
 <!--- Pull requests that you have created, merged, and reviewed. If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.-->
 
 - [PR #299](https://github.com/bounswe/bounswe2024group5/pull/299) I added a functioning quiz solving screen that fits our requirements.
-
 - [PR #296](https://github.com/bounswe/bounswe2024group5/pull/296) I reviewed and merged Ebrar's PR that included many Mobile additions.
 
 ### Additional information:
 <!--- Mention any additional task you have performed that is not listed above. -->
 
 - [#248](https://github.com/bounswe/bounswe2024group5/issues/248) I modified my personal page for 451.
-
 - [#276](https://github.com/bounswe/bounswe2024group5/issues/276) I created the structure for the requirements wiki page.
-
 - I tried learning Figma to help with the mockups. I worked on turning one of the pages to web layout.
-
 - [wiki](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451) I put the use-case diagram in its wiki page.
 
 
