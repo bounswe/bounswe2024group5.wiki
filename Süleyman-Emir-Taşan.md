@@ -60,6 +60,7 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Attending lab to discuss database and API design | Organization   | 120 min      | ----      |     ----      | 
   | Quiz Endpoints | Implementation | +6 hours      | [#328](https://github.com/bounswe/bounswe2024group5/pull/328)      |     [#340](https://github.com/bounswe/bounswe2024group5/issues/340)      | 
+  | Create backend meeting notes | Documentation   | 30 min      | [Backend Notes](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes-for-451)      |     [#341](https://github.com/bounswe/bounswe2024group5/issues/341)     | 
 </details>
 </details>
 
