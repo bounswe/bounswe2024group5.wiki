@@ -30,6 +30,7 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Meet new friend, organize the personal wiki page. | Organization   | 40 min      | ----      |     ----      | 
+  | Doing research on linked data resources, and seeking answers to the questions we asked during our weekly meeting about generating quiz question | Organization   | 40 min      | We found some crucial information about WordNet and BabelNet |     [#263](https://github.com/bounswe/bounswe2024group5/issues/263)     | 
 </details>
 <details>
   <summary>Week 2</summary>
