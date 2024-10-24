@@ -340,18 +340,22 @@ There was small conflict because of a lock file. The reason was I was using npm 
 # 7. Deliverables
 
 ## 7.1 Project Repository
-[Our repository](https://github.com/bounswe/bounswe2024group5)
+* [Our repository](https://github.com/bounswe/bounswe2024group5)
 
 ## 7.2 Requirements
 ### 7.2.1 Software Requirement Specification
-[Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+* [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 ### 7.2.2 Software Design - UML Diagrams
-[Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
-[Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
-[Use-case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
+* [Use-case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
 ### 7.2.3 Scenarios
-[User Scenario 1]()
+* [User Scenario 1](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
+* [User Scenario 2](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
+* [User Scenario 3](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-3-%E2%80%90-Ask-Question-in-the-Forum)
+* [User Scenario 4](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
 ### 7.2.4 Mockups
+* [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 
 ## 7.3 Project Plan
 ## 7.4 Communication Plan
