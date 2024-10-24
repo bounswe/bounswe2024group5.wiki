@@ -20,7 +20,6 @@ There will be a forum where users can ask questions and get answers from other u
 
 ## Frontend
 - Deniz Demir
-- Abdullah Umut Hamzaoğulları 
 - Fahreddin Özcan
 
 ## Mobile
