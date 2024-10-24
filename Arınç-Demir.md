@@ -29,30 +29,31 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
 <details>
   <summary>Week 1</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Modified Personal Page for 451 | Documentation  |  15min     |
+  | Task                     | Type      | Time taken | Related Link |
+  | ------------------------ | --------- | -------    | ----- |
+  | Modified Personal Page for 451 | Documentation  |  15min     | [248](https://github.com/bounswe/bounswe2024group5/issues/248)|
 </details>
 
 <details>
   <summary>Week 2</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Made research about data for english language | Research  |  20min     |
-  | Created the requirements page structure | Documentation  |  10min     |
-  | Modified the user requirements | Documentation  |  90min     |
+  | Task                     | Type      | Time taken | Related Link |
+  | ------------------------ | --------- | -------    | ----- |
+  | Made research about data for english language | Research  |  25min     | [#263](https://github.com/bounswe/bounswe2024group5/issues/263)|
+  | Created the requirements page structure | Documentation  |  10min     | [#276](https://github.com/bounswe/bounswe2024group5/issues/276)|
+  | Modified the user requirements | Documentation  |  90min     | [#270](https://github.com/bounswe/bounswe2024group5/issues/270) |
 </details>
 
 <details>
   <summary>Week 3</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Wrote the lab report| Documentation  |  30min     |
-  | Finalized the user requirements | Documentation  |  20min     |
-  | Learned figma and helped with the mockups | Documentation  |  40min     |
-  | Did the quiz solving page for mobile | Development | 220 min |
+  | Task                     | Type      | Time taken | Related Link |
+  | ------------------------ | --------- | -------    |---- |
+  | Wrote the lab report| Documentation  |  30 min     | [#281](https://github.com/bounswe/bounswe2024group5/issues/281)|
+  | Finalized the user requirements | Documentation  |  20 min     | [#270](https://github.com/bounswe/bounswe2024group5/issues/270) |
+  | Learned figma and helped with the mockups | Documentation  |  40 min     |
+  | Reviewed the User Scenarios | Review | 20 min | [#282](https://github.com/bounswe/bounswe2024group5/issues/282) |
+  | Did the quiz solving page for mobile | Development | 220 min | [PR #299](https://github.com/bounswe/bounswe2024group5/pull/299) |
 </details>
 
 
@@ -61,11 +62,11 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
 
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    | ---- |
-  | Worked on use-case diagrams| Documentation  |  40min     | [#308](https://github.com/bounswe/bounswe2024group5/issues/308)
-  | Modified use-case diagrams after Ebrar's review | Documentation  |  40min     | [#308](https://github.com/bounswe/bounswe2024group5/issues/308)
-  | Reviewed Ebrar's PR | Review | 15 min | [PR #296](https://github.com/bounswe/bounswe2024group5/pull/296)
-  | Put the use-case diagram to wiki | Documentation | 5min | [wiki](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
-  | Did review on Meeting Notes 3 | Review | 10min | [#289](https://github.com/bounswe/bounswe2024group5/issues/289) |
+  | Worked on use-case diagrams| Documentation  |  40 min     | [#308](https://github.com/bounswe/bounswe2024group5/issues/308) |
+  | Modified use-case diagrams after Ebrar's review | Documentation  |  40 min     | [#308](https://github.com/bounswe/bounswe2024group5/issues/308) |
+  | Reviewed Ebrar's PR | Review | 15 min | [PR #296](https://github.com/bounswe/bounswe2024group5/pull/296) |
+  | Put the use-case diagram to wiki | Documentation | 5min | [wiki](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)|
+  | Did review on Meeting Notes 3 | Review | 10 min | [#289](https://github.com/bounswe/bounswe2024group5/issues/289) |
 
 </details>
 
