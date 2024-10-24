@@ -59,12 +59,13 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
 <details>
   <summary>Week 4</summary>
 
-  | Task                     | Type      | Time taken |
-  | ------------------------ | --------- | -------    |
-  | Worked on use-case diagrams| Documentation  |  30min     |
-  | Modified use-case diagrams after Ebrar's review | Documentation  |  40min     |
-  | Put the use-case diagram to wiki | Documentation | 5min |
-  | Did review on Meeting Notes 3 | Review | 10min |
+  | Task                     | Type      | Time taken | Related Link |
+  | ------------------------ | --------- | -------    | ---- |
+  | Worked on use-case diagrams| Documentation  |  40min     | [#308](https://github.com/bounswe/bounswe2024group5/issues/308)
+  | Modified use-case diagrams after Ebrar's review | Documentation  |  40min     | [#308](https://github.com/bounswe/bounswe2024group5/issues/308)
+  | Reviewed Ebrar's PR | Review | 15 min | [PR #296](https://github.com/bounswe/bounswe2024group5/pull/296)
+  | Put the use-case diagram to wiki | Documentation | 5min | [wiki](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
+  | Did review on Meeting Notes 3 | Review | 10min | [#289](https://github.com/bounswe/bounswe2024group5/issues/289) |
 
 </details>
 
