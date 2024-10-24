@@ -340,11 +340,17 @@ There was small conflict because of a lock file. The reason was I was using npm 
 # 7. Deliverables
 
 ## 7.1 Project Repository
+[Our repository](https://github.com/bounswe/bounswe2024group5)
 
 ## 7.2 Requirements
 ### 7.2.1 Software Requirement Specification
+[Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
 ### 7.2.2 Software Design - UML Diagrams
+[Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
+[Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
+[Use-case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
 ### 7.2.3 Scenarios
+[User Scenario 1]()
 ### 7.2.4 Mockups
 
 ## 7.3 Project Plan
