@@ -37,6 +37,7 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Attending lab to discuss requirements and the use of linked data usage | Organization   | 120 min      | ----      |     ----      | 
+  | Create the general meeting #1 notes | Organization   | 120 min      | [#262](https://github.com/bounswe/bounswe2024group5/issues/262)      |     ----      | 
   | Write System Requirements | Design   | 6 hours      | [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)      |     [#268](https://github.com/bounswe/bounswe2024group5/issues/268)      | 
 </details>
 <details>
@@ -47,7 +48,17 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Attending lab | Organization   | 120 min      | ----      |     ----      | 
   | Review System Requirements with Semih during the Lab | Design   | 1 hour      | [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)      | ---    | 
   | Initialize the back-end | Implementation | ??      | ?      |     [#288](https://github.com/bounswe/bounswe2024group5/issues/288)      | 
+| Create the general meeting #3 notes | Documentation | 120 min      | [#289](https://github.com/bounswe/bounswe2024group5/issues/289)      |     ----      | 
+</details>
 
+
+<details>
+  <summary>Week 4</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab to discuss database and API design | Organization   | 120 min      | ----      |     ----      | 
+  | Quiz Endpoints | Implementation | +6 hours      | [#328](https://github.com/bounswe/bounswe2024group5/pull/328)      |     [#340](https://github.com/bounswe/bounswe2024group5/issues/340)      | 
 </details>
 </details>
 
