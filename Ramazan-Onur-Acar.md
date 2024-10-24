@@ -41,6 +41,21 @@ American Football and Flag Football.
 
 </details>
 
+<details>
+  <summary>Week 3 </summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+
+</details>
+
+<details>
+  <summary>Week 4 </summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+
+</details>
 
 <details>
 <summary>Cmpe 352 Contributions</summary>
