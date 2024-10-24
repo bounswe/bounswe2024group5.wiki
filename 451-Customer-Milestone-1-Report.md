@@ -195,7 +195,7 @@ Mobile Development, Requirements Elicitation, Use-case Diagrams
 
 ### Main contributions:
 <!--- The overall description of your contributions to the project for Customer Milestone 1. -->
-My biggest contribution was to implement the quiz solving page for mobile. In addition to that, I collaborated with Fahreddin on writing the User Requiremets. I also worked on the use-case diagrams with Süleyman and Ramazan. Those being my main contributions, I also worked on a lab report and a few issue and PR rewievs.
+My biggest contribution was to implement the quiz solving page for mobile. I created and linked a quiz solving page that looks similar to our mockups and has functionalities such as seeing the right and wrong answers when you choose one. In addition to that, I collaborated with Fahreddin on writing the User Requiremets. I also worked on the use-case diagrams with Süleyman and Ramazan. Those being my main contributions, I also worked on a lab report and a few issue and PR rewievs.
 
 ### Code-related significant issues:
 <!--- The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits -->
