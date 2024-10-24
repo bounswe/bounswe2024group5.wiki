@@ -256,6 +256,7 @@ I actively noted down the topics covered in the meetings and created the meeting
 - [#323](https://github.com/bounswe/bounswe2024group5/issues/323): Implemented the frontend authentication pages
 - [#324](https://github.com/bounswe/bounswe2024group5/issues/324): Update/Refactor Quiz Creation Page UI
 - [#331](https://github.com/bounswe/bounswe2024group5/issues/331): Integrate Backend APIs with frontend
+- [#342](https://github.com/bounswe/bounswe2024group5/issues/342): Prerelease the application
 
 ### Non-code-related significant issues
 
@@ -282,6 +283,7 @@ I actively noted down the topics covered in the meetings and created the meeting
 - [#292](https://github.com/bounswe/bounswe2024group5/pull/303): Implement Quiz Creation Page
 - [#316](https://github.com/bounswe/bounswe2024group5/pull/316): Database Migrations and API Documentation
 - [#330](https://github.com/bounswe/bounswe2024group5/pull/330): Integrating auth APIs with frontend
+- [#341](https://github.com/bounswe/bounswe2024group5/issues/341): Review Backend Meeting Notes
 
 #### Conflicts
 
