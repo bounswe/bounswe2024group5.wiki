@@ -26,26 +26,22 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
 * [LinkedIn](https://www.linkedin.com/in/ar%C4%B1n%C3%A7-demir-0647011b4/)
 
 # Contributions
-<details>
-  <summary>Week 1</summary>
+
+## Week 1
 
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    | ----- |
   | Modified Personal Page for 451 | Documentation  |  15min     | [248](https://github.com/bounswe/bounswe2024group5/issues/248)|
-</details>
 
-<details>
-  <summary>Week 2</summary>
+## Week 2
 
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    | ----- |
   | Made research about data for english language | Research  |  25min     | [#263](https://github.com/bounswe/bounswe2024group5/issues/263)|
   | Created the requirements page structure | Documentation  |  10min     | [#276](https://github.com/bounswe/bounswe2024group5/issues/276)|
   | Modified the user requirements | Documentation  |  90min     | [#270](https://github.com/bounswe/bounswe2024group5/issues/270) |
-</details>
 
-<details>
-  <summary>Week 3</summary>
+## Week 3
 
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    |---- |
@@ -54,11 +50,8 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Learned figma and helped with the mockups | Documentation  |  40 min     |
   | Reviewed the User Scenarios | Review | 20 min | [#282](https://github.com/bounswe/bounswe2024group5/issues/282) |
   | Did the quiz solving page for mobile | Development | 220 min | [PR #299](https://github.com/bounswe/bounswe2024group5/pull/299) |
-</details>
 
-
-<details>
-  <summary>Week 4</summary>
+# Week 4
 
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    | ---- |
@@ -67,8 +60,6 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Reviewed Ebrar's PR | Review | 15 min | [PR #296](https://github.com/bounswe/bounswe2024group5/pull/296) |
   | Put the use-case diagram to wiki | Documentation | 5min | [wiki](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)|
   | Did review on Meeting Notes 3 | Review | 10 min | [#289](https://github.com/bounswe/bounswe2024group5/issues/289) |
-
-</details>
 
 <details>
 <summary>Cmpe 352 Contributions</summary>
