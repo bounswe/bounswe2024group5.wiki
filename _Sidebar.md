@@ -44,6 +44,7 @@
 * [General Meeting #1 | 27.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%231)
 * [General Meeting #2 | 06.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%232)
 * [General Meeting #3 | 11.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%233)
+* [Backend Meeting Notes](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes-for-451)
 </details>
 
 </details>
