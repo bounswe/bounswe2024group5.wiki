@@ -27,8 +27,8 @@
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
-| 1 | Finalize the API and Database design | Both |  |   
-| 2 | Dockerize the application | Both |  |   
+| 1 | Finalize the API and Database design | Both | [#286](https://github.com/bounswe/bounswe2024group5/issues/286) & [#285](https://github.com/bounswe/bounswe2024group5/issues/285) |   
+| 2 | Dockerize the application | Süleyman | [#288](https://github.com/bounswe/bounswe2024group5/issues/288) |   
 
 </details>
 
@@ -59,6 +59,6 @@
 <!--- Action items should be assigned to people and there should be corresponding issues created later. -->
 |   | Action             | Responsible| Issues |
 | - | ------------------ | -------    | ------ |
-| 1 | Deploy the project| Both |  |   
+| 1 | Deploy the project| Both | [#335](https://github.com/bounswe/bounswe2024group5/issues/335)  |   
 
 </details>
