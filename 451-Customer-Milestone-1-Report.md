@@ -433,6 +433,39 @@ Previously, I worked on PoC of Quiz Generation and moderated one of our general 
 
 ## 5.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 
+### Responsibilities
+
+Backend Development, Class Design, API Design
+
+### Main Contributions
+
+I took responsibility to write [system requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements#12-system-requirements) and [non-functional requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements#2-non-functional-requirements). I designed [class diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram). I also keep the [responsibility assignment matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) up to date.  
+I reviewed and edited [API design](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml) according to feedbacks from client side teams. I reviewed our database design and implemented quiz related endpoints with [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan).
+
+### Code-related significant issues
+
+- [#340](https://github.com/bounswe/bounswe2024group5/issues/340): Implemented backend endpoints for quiz operations.
+
+### Non-code-related significant issues
+
+- [#307](https://github.com/bounswe/bounswe2024group5/issues/307): Designed [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
+- [#302](https://github.com/bounswe/bounswe2024group5/issues/302): Prepared [Responsibility-Assignment-Matrix](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+- [#279](https://github.com/bounswe/bounswe2024group5/issues/279): Wrote [Non-functional Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements#2-non-functional-requirements)
+- [#268](https://github.com/bounswe/bounswe2024group5/issues/268): Wrote [System Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements#12-system-requirements) with [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+- [#259](https://github.com/bounswe/bounswe2024group5/issues/259): Prepared [Lab Report 1](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-1)
+- [#257](https://github.com/bounswe/bounswe2024group5/issues/257): Revised Wiki Sidebar Page
+
+### Pull Requests
+
+#### Created
+
+- [#328](https://github.com/bounswe/bounswe2024group5/pull/328): Backend Quiz POST and GET Endpoints.
+
+#### Reviewed/Merged
+
+- [#301](https://github.com/bounswe/bounswe2024group5/pull/301): Backend initialization for Quizzard
+- [#316](https://github.com/bounswe/bounswe2024group5/pull/316): Database Migrations and API Documentation.
+
 ## 5.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 Responsibilities: Backend Development, Conceptual Research, Meeting Moderator and Note Taker 
 
@@ -470,7 +503,6 @@ Reviewed:
 
 ## 6.1 Project Repository
 * [Our repository](https://github.com/bounswe/bounswe2024group5)
-
 ## 6.2 Requirements
 ### 6.2.1 Software Requirement Specification
 * [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
@@ -512,4 +544,4 @@ Reviewed:
 ## 6.9 Our Research
 
 # Main Authors
-[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), Semih
+[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
