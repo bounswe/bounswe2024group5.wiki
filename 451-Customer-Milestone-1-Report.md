@@ -399,7 +399,13 @@ Previously, I worked on PoC of Quiz Generation and moderated one of our general 
 ### Pull requests:
 <!--- Pull requests that you have created, merged, and reviewed. If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.-->
 
+#### Created
+
 - [#318](https://github.com/bounswe/bounswe2024group5/pull/318) Implementation of Forum, Search, and related Question Pages
+- [#336](https://github.com/bounswe/bounswe2024group5/pull/336) Implementation of API requests from Mobile
+
+#### Reviewed/Merged
+- [#272](https://github.com/bounswe/bounswe2024group5/pull/272) Initialization of Mobile
 - [#336](https://github.com/bounswe/bounswe2024group5/pull/336) Implementation of API requests from Mobile
 
 ### Additional information:
