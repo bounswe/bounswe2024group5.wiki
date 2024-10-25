@@ -46,7 +46,7 @@ American Football and Flag Football.
 
   | Task                     | Type      | Time taken | Related issue |
   | ------------------------ | --------- | -------    | ----------    |
-  | Write User Scenarios | Planning | 1 hours | [#282](https://github.com/bounswe/bounswe2024group5/issues/282) |
+  | Write User Scenarios | Planning | 1 hour | [#282](https://github.com/bounswe/bounswe2024group5/issues/282) |
 
 </details>
 
@@ -55,7 +55,7 @@ American Football and Flag Football.
 
   | Task                     | Type      | Time taken | Related issue |
   | ------------------------ | --------- | -------    | ----------    |
-  | Deciding database and API design in lab | Organization | 1 hours | ---- |
+  | Deciding database and API design in lab | Organization | 1 hour | ---- |
   | Implementing API calls for Mobile for 1st customer presentation presentation and generating an APK build | Mobile Implementation   | 6 hours | [#319](https://github.com/bounswe/bounswe2024group5/issues/319) | 
   | Implementing Forum Page, Search Screen, Question Generation Screen and Question Details Screen for functionalities required for Customer Presentation 1 | Mobile Implementation   | 2 hours | [#315](https://github.com/bounswe/bounswe2024group5/issues/315) | 
   | Work on UML Use Case Diagram | Planning   | 1 hours | [#308](https://github.com/bounswe/bounswe2024group5/issues/308) | 
