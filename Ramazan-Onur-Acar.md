@@ -46,6 +46,7 @@ American Football and Flag Football.
 
   | Task                     | Type      | Time taken | Related issue |
   | ------------------------ | --------- | -------    | ----------    |
+  | Write User Scenarios | Planning | 1 hours | [#282](https://github.com/bounswe/bounswe2024group5/issues/282) |
 
 </details>
 
