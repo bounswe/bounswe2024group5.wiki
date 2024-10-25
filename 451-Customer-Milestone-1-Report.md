@@ -372,6 +372,41 @@ There was small conflict because of a lock file. The reason was I was using npm 
 
 ## 6.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
+
+### Responsibilities:
+<!--- A general description of the responsibilities assigned to you. -->
+Mobile Development, Use-case Diagrams, Conceptual Research
+
+### Main contributions:
+<!--- The overall description of your contributions to the project for Customer Milestone 1. -->
+My main contribution was implementing Forum Page and related Question Screens. With respect to our choice for the 1st customer presentation, we were supposed to deliver Forum Page, Search Screen, Question Generation Screen and Question Details Screen with mock data from the app. 
+Previously, I worked on PoC of Quiz Generation and moderated one of our general meeting. For the planning part of the milestone, I worked on User Scenarios and Use Case Diagrams. Lastly, I implemented the API calls that are actively working with the assistance of Ebrar.
+
+### Code-related significant issues:
+<!--- The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits -->
+
+- [#319](https://github.com/bounswe/bounswe2024group5/issues/319) Implementing API calls for mobile
+- [#315](https://github.com/bounswe/bounswe2024group5/issues/315) Implementing Forum Page and relating pages
+- [#265](https://github.com/bounswe/bounswe2024group5/issues/265) Quiz Generation PoC
+
+### Non-code-related significant issues:
+<!--- The issues that you have personally resolved or reviewed. With brief explanations.-->
+
+- [#308](https://github.com/bounswe/bounswe2024group5/issues/308) UML Use Case Diagrams
+- [#282](https://github.com/bounswe/bounswe2024group5/issues/282) User Scenarios
+- [#278](https://github.com/bounswe/bounswe2024group5/issues/278) Moderating Meeting and Taking Notes
+
+### Pull requests:
+<!--- Pull requests that you have created, merged, and reviewed. If you experienced any conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts along with how they were resolved.-->
+
+- [#318](https://github.com/bounswe/bounswe2024group5/pull/318) Implementation of Forum, Search, and related Question Pages
+- [#336](https://github.com/bounswe/bounswe2024group5/pull/336) Implementation of API requests from Mobile
+
+### Additional information:
+<!--- Mention any additional task you have performed that is not listed above. -->
+
+-
+
 ## 6.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 
 ## 6.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
