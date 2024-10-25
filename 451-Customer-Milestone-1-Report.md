@@ -49,7 +49,6 @@ Our team members that have contributed to the project:
   * [6.6 Weekly Lab Reports](#66-weekly-lab-reports)
   * [6.7 Meeting Notes](#67-meeting-notes)
   * [6.8 A pre-release Version of our Software](#68-a-pre-release-version-of-our-software)
-  * [6.9 Our Research](#69-our-research)
 </details>
 
 
@@ -94,7 +93,7 @@ Communication plan | Completed & Delivered | [jump](#64-communication-plan)
 RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#65-ram-responsibility-assignment-matrix)
 Weekly Lab reports | Completed & Documented | [jump](#66-weekly-lab-reports)
 Meeting notes | Completed & Documented | [jump](#67-meeting-notes)
-Pre-release Version of our Software | Implemented & Released | [jump](#68-a-pre-release-version-of-our-software)
+Pre-release Version of our Software | Implemented & Released | [jump](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-1)
 Individual Contributions (see section below) | Completed & Documented | [jump](#5-individual-contribution-table)
 Milestone Report | Completed & Delivered | this report
 
@@ -120,6 +119,14 @@ Milestone Report | Completed & Delivered | this report
 * **Communication plan**: We determined the communication plan for the semester in the first week. Such planning allowed us to be clear on the means of communication among the team. We sometimes change the meeting day to meet the team's momentary availability. We also use our WhatsApp group for instant communication whenever we seek it.
 
 * **RAM (Responsibility Assignment Matrix)**: We keep track of our individual task distributions in this matrix, and we often review it. This semester, [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) volunteered for the RAM revision duty. Other team members also review the matrix to arrange their responsibilities. RAM is particularly important in terms of task distributions in the sub temas (mobile, backend, frontend). With this visualization, we find it easier to distribute the tasks fairly among us.
+
+## 3.2 Addressed Requirements
+
+The status of requirements is updated at their [page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements). The emojis symbolize three different state:
+
+* ✅ is for requirements that we finished implementing it.
+* ⚠️ is for requirements that we have started working on but not finished.
+* ❌ is for requirements that we have not started.
 
 ***
 
