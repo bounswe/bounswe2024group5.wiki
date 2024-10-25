@@ -54,6 +54,7 @@ American Football and Flag Football.
 
   | Task                     | Type      | Time taken | Related issue |
   | ------------------------ | --------- | -------    | ----------    |
+  | Implementing API calls for Mobile for 1st customer presentation presentation and generating an APK build | Mobile Implementation   | 6 hours | [#319](https://github.com/bounswe/bounswe2024group5/issues/319) | 
 
 </details>
 
