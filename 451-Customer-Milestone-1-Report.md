@@ -312,6 +312,43 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 
 ## 5.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
 
+
+### Responsibilities
+
+Backend development, Conceptual Research, Database Design, API design.
+
+### Main Contributions
+I researched quiz creation, word suggestions, and generating incorrect answers to improve quiz quality. I also designed the database and created migration scripts for smooth data handling. I wrote user scenarios to guide and improve the user experience.
+
+For the API, I planned out the endpoints and documented them using Swagger to keep everything clear. I helped set up the backend, and got the main framework running. Additionally, I helped dockerize the project to make deployment easier.
+
+Before the customer presentation, I deployed the application on Google Cloud with Suleyman and tested web features to ensure everything worked well.
+
+### Code-related significant issues
+- [#288](https://github.com/bounswe/bounswe2024group5/issues/288): Helped initialization and dockerization of backend
+
+### Non-code-related significant issues
+- [#263](https://github.com/bounswe/bounswe2024group5/issues/263): Researched data sources for english-turkish translations.
+- [#265](https://github.com/bounswe/bounswe2024group5/issues/265): Worked on the Proof of Concept for Quiz Question generations. 
+- [#282](https://github.com/bounswe/bounswe2024group5/issues/282): Wrote 2 user scenarios.
+- [#285](https://github.com/bounswe/bounswe2024group5/issues/285): Made database design and implemented migration script.
+- [#286](https://github.com/bounswe/bounswe2024group5/issues/286): Made API design and documented.
+- [#304](https://github.com/bounswe/bounswe2024group5/issues/304): Documented sequence diagrams for login and register.
+- [#335](https://github.com/bounswe/bounswe2024group5/issues/335): Deployed the application and tested.
+
+
+### Pull Requests
+
+#### Created
+- [#334](https://github.com/bounswe/bounswe2024group5/pull/334): Wrote build/deploy documentation.
+- [#316](https://github.com/bounswe/bounswe2024group5/pull/316): API and database design.
+
+#### Reviewed/Merged
+- [#338](https://github.com/bounswe/bounswe2024group5/pull/338): Reviewed mobile build instructions.
+
+### Additional Information
+- 
+
 ## 5.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
 
 Responsibilities: Conceptual Research, Graphical Design, Frontend Implementation
