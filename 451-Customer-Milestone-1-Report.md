@@ -36,20 +36,20 @@ Our team members that have contributed to the project:
   * [5.6 RAMAZAN ONUR ACAR](#56-Ramazan-Onur-Acar)
   * [5.7 SEMİH YILMAZ](#57-SEMİH-YILMAZ)
   * [5.8 SÜLEYMAN EMİR TAŞAN](#58-SÜLEYMAN-EMİR-TAŞAN)
-- [7. Deliverables](#7-deliverables)
-  * [7.1 Project Repository](#71-project-repository)
-  * [7.2 Requirements](#72-requirements)
-    * [7.2.1 Software Requirement Specification](#721-software-requirement-specification)
-    * [7.2.2 Software Design - UML Diagrams](#722-software-design---uml-diagrams)
-    * [7.2.3 Scenarios](#723-scenarios)
-    * [7.2.4 Mockups](#724-mockups)
-  * [7.3 Project Plan](#73-project-plan)
-  * [7.4 Communication Plan](#74-communication-plan)
-  * [7.5 RAM (Responsibility Assignment Matrix)](#75-ram-responsibility-assignment-matrix)
-  * [7.6 Weekly Lab Reports](#76-weekly-lab-reports)
-  * [7.7 Meeting Notes](#77-meeting-notes)
-  * [7.8 A pre-release Version of our Software](#78-a-pre-release-version-of-our-software)
-  * [7.9 Our Research](#79-our-research)
+- [6. Deliverables](#6-deliverables)
+  * [6.1 Project Repository](#61-project-repository)
+  * [6.2 Requirements](#62-requirements)
+    * [6.2.1 Software Requirement Specification](#621-software-requirement-specification)
+    * [6.2.2 Software Design - UML Diagrams](#622-software-design---uml-diagrams)
+    * [6.2.3 Scenarios](#623-scenarios)
+    * [6.2.4 Mockups](#624-mockups)
+  * [6.3 Project Plan](#63-project-plan)
+  * [6.4 Communication Plan](#64-communication-plan)
+  * [6.5 RAM (Responsibility Assignment Matrix)](#65-ram-responsibility-assignment-matrix)
+  * [6.6 Weekly Lab Reports](#66-weekly-lab-reports)
+  * [6.7 Meeting Notes](#67-meeting-notes)
+  * [6.8 A pre-release Version of our Software](#68-a-pre-release-version-of-our-software)
+  * [6.9 Our Research](#69-our-research)
 </details>
 
 
@@ -85,17 +85,17 @@ However the most significant feedback we got, pertaining to the functionality of
 Deliverable | Status | Related Link
 -- | -- | --
 Project Repository | Delivered | [repo](https://github.com/bounswe/bounswe2024group5)
-Software Requirement Specification | Completed & Documented | [jump](#721-software-requirement-specification)
-Software Design (UML diagrams) | Completed & Delivered | [jump](#722-software-design---uml-diagrams)
-Scenarios | Completed & Delivered | [jump](#723-scenarios)
-Mockups | Completed & Delivered | [jump](#724-mockups)
-Project plan | Completed & Delivered | [jump](#73-project-plan)
-Communication plan | Completed & Delivered | [jump](#74-communication-plan)
-RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#75-ram-responsibility-assignment-matrix)
-Weekly Lab reports | Completed & Documented | [jump](#76-weekly-lab-reports)
-Meeting notes | Completed & Documented | [jump](#77-meeting-notes)
-Pre-release Version of our Software | Implemented & Released | [jump](#78-a-pre-release-version-of-our-software)
-Individual Contributions (see section below) | Completed & Documented | [jump](#6-individual-contribution-table)
+Software Requirement Specification | Completed & Documented | [jump](#621-software-requirement-specification)
+Software Design (UML diagrams) | Completed & Delivered | [jump](#622-software-design---uml-diagrams)
+Scenarios | Completed & Delivered | [jump](#623-scenarios)
+Mockups | Completed & Delivered | [jump](#624-mockups)
+Project plan | Completed & Delivered | [jump](#63-project-plan)
+Communication plan | Completed & Delivered | [jump](#64-communication-plan)
+RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#65-ram-responsibility-assignment-matrix)
+Weekly Lab reports | Completed & Documented | [jump](#66-weekly-lab-reports)
+Meeting notes | Completed & Documented | [jump](#67-meeting-notes)
+Pre-release Version of our Software | Implemented & Released | [jump](#68-a-pre-release-version-of-our-software)
+Individual Contributions (see section below) | Completed & Documented | [jump](#5-individual-contribution-table)
 Milestone Report | Completed & Delivered | this report
 
 
@@ -429,33 +429,33 @@ Reviewed:
 
 ***
 
-# 7. Deliverables
+# 6. Deliverables
 
-## 7.1 Project Repository
+## 6.1 Project Repository
 * [Our repository](https://github.com/bounswe/bounswe2024group5)
 
-## 7.2 Requirements
-### 7.2.1 Software Requirement Specification
+## 6.2 Requirements
+### 6.2.1 Software Requirement Specification
 * [Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
-### 7.2.2 Software Design - UML Diagrams
+### 6.2.2 Software Design - UML Diagrams
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 * [Use-case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
-### 7.2.3 Scenarios
+### 6.2.3 Scenarios
 * [User Scenario 1](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
 * [User Scenario 2](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
 * [User Scenario 3](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-3-%E2%80%90-Ask-Question-in-the-Forum)
 * [User Scenario 4](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
-### 7.2.4 Mockups
+### 6.2.4 Mockups
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 
-## 7.3 Project Plan
-## 7.4 Communication Plan
-## 7.5 RAM (Responsibility Assignment Matrix)
-## 7.6 Weekly Lab Reports
-## 7.7 Meeting Notes
-## 7.8 A pre-release Version of our Software
-## 7.9 Our Research
+## 6.3 Project Plan
+## 6.4 Communication Plan
+## 6.5 RAM (Responsibility Assignment Matrix)
+## 6.6 Weekly Lab Reports
+## 6.7 Meeting Notes
+## 6.8 A pre-release Version of our Software
+## 6.9 Our Research
 
 # Main Authors
 [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), Semih
