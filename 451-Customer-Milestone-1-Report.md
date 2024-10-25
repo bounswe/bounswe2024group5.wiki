@@ -22,6 +22,7 @@ Our team members that have contributed to the project:
 - [2. Customer Feedback and Reflections](#2-customer-feedback-and-reflections)
 - [3. List and Status of Deliverables](#3-list-and-status-of-deliverables)
 - [3.1 Evaluation of the status of Deliverables](#31-evaluation-of-the-status-of-deliverables)
+- [3.2 Addressed Requirements](#32-addressed-requirements)
 - [4. Evaluation of Tools](#4-evaluation-of-tools)
   * [4.1 GitHub](#41-github)
   * [4.2 Discord](#42-discord)
@@ -230,10 +231,10 @@ For our Mobile app, I set up the project, implemented the Login/Registration and
 
 ### Code-related significant issues
 
-- [#272](https://github.com/bounswe/bounswe2024group5/issues/272): Initialized the mobile project with Login, Register and Home screens.
-- [#293](https://github.com/bounswe/bounswe2024group5/issues/293): Implemented the Create Quiz screen and added the Create Quiz button to the Home screen.
-- [#295](https://github.com/bounswe/bounswe2024group5/issues/295): Implemented the Quiz View component for the Home page, prepared mock quiz data to display and finish up the Home screen view, with navigation bar.
-- [#319](https://github.com/bounswe/bounswe2024group5/issues/319): Implemented the API requests for user authentication, POST /quizzes and GET /quizzes.
+- [#272](https://github.com/bounswe/bounswe2024group5/issues/272): Initialized the mobile project with Login, Register and Home screens. [PR #273](https://github.com/bounswe/bounswe2024group5/pull/273)
+- [#293](https://github.com/bounswe/bounswe2024group5/issues/293): Implemented the Create Quiz screen and added the Create Quiz button to the Home screen. [PR #296](https://github.com/bounswe/bounswe2024group5/pull/296)
+- [#295](https://github.com/bounswe/bounswe2024group5/issues/295): Implemented the Quiz View component for the Home page, prepared mock quiz data to display and finish up the Home screen view, with navigation bar. [PR #296](https://github.com/bounswe/bounswe2024group5/pull/296)
+- [#319](https://github.com/bounswe/bounswe2024group5/issues/319): Implemented the API requests for user authentication, POST /quizzes and GET /quizzes. [PR #336](https://github.com/bounswe/bounswe2024group5/pull/336)
 
 ### Non-code-related significant issues
 
