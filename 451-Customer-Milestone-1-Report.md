@@ -448,13 +448,30 @@ Reviewed:
 * [User Scenario 4](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
 ### 6.2.4 Mockups
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
-
 ## 6.3 Project Plan
+* [Project Plan](https://github.com/orgs/bounswe/projects/67/views/4)
 ## 6.4 Communication Plan
+* [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
 ## 6.5 RAM (Responsibility Assignment Matrix)
+* [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 ## 6.6 Weekly Lab Reports
+* [Lab Report #1 | 24.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-1)
+* [Lab Report #2 | 01.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-2)
+* [Lab Report #3 | 08.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-%233)
+* [Lab Report #4 | 15.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-4)
 ## 6.7 Meeting Notes
+### 6.7.1 Lab Meeting Notes
+* [Lab Meeting #1 | 24.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%231-%7C-24.09.2024)
+* [Lab Meeting #2 | 01.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%232-%7C-01.10.2024)
+* [Lab Meeting #3 | 08.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%233-%7C-08.10.2024)
+* [Lab Meeting #4 | 15.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%234-%7C-15.10.2024)
+### 6.7.2 Team Meeting Notes
+* [General Meeting #1 | 27.09.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%231)
+* [General Meeting #2 | 06.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%232)
+* [General Meeting #3 | 11.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%233)
+* [Backend Meeting Notes](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes-for-451)
 ## 6.8 A pre-release Version of our Software
+* [Pre-release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-1)
 ## 6.9 Our Research
 
 # Main Authors
