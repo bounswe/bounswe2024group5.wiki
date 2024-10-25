@@ -21,8 +21,8 @@ Our team members that have contributed to the project:
   * [1.2 Project Status](#12-project-status)
 - [2. Customer Feedback and Reflections](#2-customer-feedback-and-reflections)
 - [3. List and Status of Deliverables](#3-list-and-status-of-deliverables)
-- [3.1 Evaluation of the status of Deliverables](#31-evaluation-of-the-status-of-deliverables)
-- [3.2 Addressed Requirements](#32-addressed-requirements)
+  * [3.1 Evaluation of the status of Deliverables](#31-evaluation-of-the-status-of-deliverables)
+  * [3.2 Addressed Requirements](#32-addressed-requirements)
 - [4. Evaluation of Tools](#4-evaluation-of-tools)
   * [4.1 GitHub](#41-github)
   * [4.2 Discord](#42-discord)
@@ -250,7 +250,7 @@ For our Mobile app, I set up the project, implemented the Login/Registration and
 
 #### Created
 
-- [#273](https://github.com/bounswe/bounswe2024group5/pull/273): Initialize the Mobile Project (Login & Register).
+- [#273](https://github.com/bounswe/bounswe2024group5/pull/273): Initialize the Mobile Project (Login & Register). 
 - [#296](https://github.com/bounswe/bounswe2024group5/pull/296): Implement Home and Create Quiz Screen and add the Quiz View for home screen.
 - [#336](https://github.com/bounswe/bounswe2024group5/pull/336): API requests for user authentication and GET /quizzes (with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)).
 - [#337](https://github.com/bounswe/bounswe2024group5/pull/337): Solve Quiz screen buttons and some fixes for Home Screen.
@@ -278,13 +278,13 @@ I actively noted down the topics covered in the meetings and created the meeting
 
 ### Code-related significant issues
 
-- [#274](https://github.com/bounswe/bounswe2024group5/issues/274): Initialized the frontent project with detailed configuration
-- [#290](https://github.com/bounswe/bounswe2024group5/issues/290): Created the quiz solving page and general project structure
-- [#298](https://github.com/bounswe/bounswe2024group5/issues/298): Implemented quiz listing page
-- [#323](https://github.com/bounswe/bounswe2024group5/issues/323): Implemented the frontend authentication pages
-- [#324](https://github.com/bounswe/bounswe2024group5/issues/324): Update/Refactor Quiz Creation Page UI
-- [#331](https://github.com/bounswe/bounswe2024group5/issues/331): Integrate Backend APIs with frontend
-- [#342](https://github.com/bounswe/bounswe2024group5/issues/342): Prerelease the application
+- [#274](https://github.com/bounswe/bounswe2024group5/issues/274): Initialized the frontent project with detailed configuration [PR #275](https://github.com/bounswe/bounswe2024group5/pull/275)
+- [#290](https://github.com/bounswe/bounswe2024group5/issues/290): Created the quiz solving page and general project structure [PR #291](https://github.com/bounswe/bounswe2024group5/pull/291)
+- [#298](https://github.com/bounswe/bounswe2024group5/issues/298): Implemented quiz listing page [PR #314](https://github.com/bounswe/bounswe2024group5/pull/314)
+- [#323](https://github.com/bounswe/bounswe2024group5/issues/323): Implemented the frontend authentication pages [PR #325](https://github.com/bounswe/bounswe2024group5/pull/325)
+- [#324](https://github.com/bounswe/bounswe2024group5/issues/324): Update/Refactor Quiz Creation Page UI [PR #327](https://github.com/bounswe/bounswe2024group5/pull/327)
+- [#331](https://github.com/bounswe/bounswe2024group5/issues/331): Integrate Backend APIs with frontend [PR #332](https://github.com/bounswe/bounswe2024group5/pull/332)
+- [#342](https://github.com/bounswe/bounswe2024group5/issues/342): Prerelease the application [release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-1)
 
 ### Non-code-related significant issues
 
@@ -333,7 +333,7 @@ For the API, I planned out the endpoints and documented them using Swagger to ke
 Before the customer presentation, I deployed the application on Google Cloud with Suleyman and tested web features to ensure everything worked well.
 
 ### Code-related significant issues
-- [#288](https://github.com/bounswe/bounswe2024group5/issues/288): Helped initialization and dockerization of backend
+- [#288](https://github.com/bounswe/bounswe2024group5/issues/288): Helped initialization and dockerization of backend [PR #301](https://github.com/bounswe/bounswe2024group5/pull/301)
 
 ### Non-code-related significant issues
 - [#263](https://github.com/bounswe/bounswe2024group5/issues/263): Researched data sources for english-turkish translations.
@@ -368,8 +368,8 @@ Main contributions: I researched various linked data resources to figure out how
 Code-related significant issues:
 <!--- The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits -->
 
-- [#292](https://github.com/bounswe/bounswe2024group5/issues/292): I implemented quiz creation page.
-- [#321](https://github.com/bounswe/bounswe2024group5/issues/321): I dockerized frontend web app.
+- [#292](https://github.com/bounswe/bounswe2024group5/issues/292): I implemented quiz creation page. [PR #303](https://github.com/bounswe/bounswe2024group5/pull/303)
+- [#321](https://github.com/bounswe/bounswe2024group5/issues/321): I dockerized frontend web app. [PR #322](https://github.com/bounswe/bounswe2024group5/pull/322)
 
 Non-code-related significant issues:
 <!--- The issues that you have personally resolved or reviewed. With brief explanations.-->
@@ -411,8 +411,8 @@ Previously, I worked on PoC of Quiz Generation and moderated one of our general 
 ### Code-related significant issues:
 <!--- The issues that you have personally resolved or reviewed that contribute to the code base demonstrated during the demo. You must provide the relevant PRs and commits -->
 
-- [#319](https://github.com/bounswe/bounswe2024group5/issues/319) Implementing API calls for mobile
-- [#315](https://github.com/bounswe/bounswe2024group5/issues/315) Implementing Forum Page and relating pages
+- [#319](https://github.com/bounswe/bounswe2024group5/issues/319) Implementing API calls for mobile [PR #336](https://github.com/bounswe/bounswe2024group5/pull/336)
+- [#315](https://github.com/bounswe/bounswe2024group5/issues/315) Implementing Forum Page and relating pages [PR #318](https://github.com/bounswe/bounswe2024group5/pull/318)
 - [#265](https://github.com/bounswe/bounswe2024group5/issues/265) Quiz Generation PoC
 
 ### Non-code-related significant issues:
@@ -480,9 +480,9 @@ Responsibilities: Backend Development, Conceptual Research, Meeting Moderator an
 Main Contribution: I attended all labs and meetings, even managed and took notes of the 1st and 3rd general meetings. I maintained positive communication with my team throughout the process. I researched LinkedData resources and introduced and suggested BabelNet to my team. I wrote the system requirements together with Semih. I made the use-case diagrams together with Arınç and Ramazan. I also edited them in detail according to Ebrar's feedback. I also provided important feedback to my team as a reviewer of the sequence and class diagrams. We edited the API-doc prepared by Utkun together with Semih and finalized it. I made the first version of the backend (dockerization and initialization). I also wrote the Quiz endpoints. Later, Semih finalized them. I also constantly edited the API while writing the endpoints. Finally, I deployed our application together with Utku.
 
 Code-Related Issues: 
-- [#288](https://github.com/bounswe/bounswe2024group5/issues/288): Initialization and dockerization of backend
-- [#300](https://github.com/bounswe/bounswe2024group5/issues/300): Preparing Login/Register
-- [#340](https://github.com/bounswe/bounswe2024group5/issues/340): Backend Quiz Endpoints
+- [#288](https://github.com/bounswe/bounswe2024group5/issues/288): Initialization and dockerization of backend [PR #301](https://github.com/bounswe/bounswe2024group5/pull/301)
+- [#300](https://github.com/bounswe/bounswe2024group5/issues/300): Preparing Login/Register [PR #301](https://github.com/bounswe/bounswe2024group5/pull/301)
+- [#340](https://github.com/bounswe/bounswe2024group5/issues/340): Backend Quiz Endpoints [PR #328](https://github.com/bounswe/bounswe2024group5/pull/328)
 - [#335](https://github.com/bounswe/bounswe2024group5/issues/335): Deploy the application
 
 Non-Code-Related Important Issues:
@@ -551,4 +551,4 @@ Reviewed:
 * [Pre-release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-1)
 
 # Main Authors
-[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
+[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
