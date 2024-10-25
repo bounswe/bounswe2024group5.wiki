@@ -27,21 +27,15 @@ Our team members that have contributed to the project:
   * [4.2 Discord](#42-discord)
   * [4.3 WhatsApp](#43-whatsapp)
   * [4.4 Figma](#44-figma)
-- [5. Organization and Communication](#5-organization-and-communication)
-  * [5.1 Communication Plan & Issue Management](#51-communication-plan--issue-management)
-  * [5.2 Team Meetings](#52-team-meetings)
-  * [5.3 Wiki Documentation](#53-wiki-documentation)
-  * [5.4 Project Plan](#54-project-plan)
-  * [5.5 Challenges We Faced](#55-challenges-we-faced)
-- [6. Individual Contribution Table](#6-individual-contribution-table)
-  * [6.1 ARINÇ DEMİR](#61-ARINÇ-DEMİR)
-  * [6.2 ASUDE EBRAR KIZILOĞLU](#62-ASUDE-EBRAR-KIZILOĞLU)
-  * [6.3 FAHREDDİN ÖZCAN](#63-FAHREDDİN-ÖZCAN)
-  * [6.4 HALİL UTKU ÇELİK](#64-HALİL-UTKU-ÇELİK)
-  * [6.5 ÖZGÜR DENİZ DEMİR](#65-ÖZGÜR-DENİZ-DEMİR)
-  * [6.6 RAMAZAN ONUR ACAR](#66-Ramazan-Onur-Acar)
-  * [6.7 SEMİH YILMAZ](#67-SEMİH-YILMAZ)
-  * [6.8 SÜLEYMAN EMİR TAŞAN](#68-SÜLEYMAN-EMİR-TAŞAN)
+- [5. Individual Contribution Table](#5-individual-contribution-table)
+  * [5.1 ARINÇ DEMİR](#51-ARINÇ-DEMİR)
+  * [5.2 ASUDE EBRAR KIZILOĞLU](#52-ASUDE-EBRAR-KIZILOĞLU)
+  * [5.3 FAHREDDİN ÖZCAN](#53-FAHREDDİN-ÖZCAN)
+  * [5.4 HALİL UTKU ÇELİK](#54-HALİL-UTKU-ÇELİK)
+  * [5.5 ÖZGÜR DENİZ DEMİR](#55-ÖZGÜR-DENİZ-DEMİR)
+  * [5.6 RAMAZAN ONUR ACAR](#56-Ramazan-Onur-Acar)
+  * [5.7 SEMİH YILMAZ](#57-SEMİH-YILMAZ)
+  * [5.8 SÜLEYMAN EMİR TAŞAN](#58-SÜLEYMAN-EMİR-TAŞAN)
 - [7. Deliverables](#7-deliverables)
   * [7.1 Project Repository](#71-project-repository)
   * [7.2 Requirements](#72-requirements)
@@ -153,20 +147,7 @@ Visualizing the different views from our application helped everyone have a bett
 
 ***
 
-# 5. Organization and Communication
-
-## 5.1 Communication Plan & Issue Management
-
-## 5.2 Team Meetings
-
-## 5.3 Wiki Documentation
-
-## 5.4 Project Plan
-
-## 5.5 Challenges We Faced
-
-*** 
-# 6. Individual Contribution Table
+# 5. Individual Contribution Table
 
 <!--- Required Format:
 Member: (Your name)
@@ -187,7 +168,7 @@ The qualities of good issues, commits, and pull/merge requests have been covered
 reiterated numerous times throughout Cmpe352 and this semester. They must be well-written.
 Those that are closed must be done so appropriately (i.e. with links to relevant outcomes). -->
 
-## 6.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+## 5.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
 
 ### Responsibilities:
 <!--- A general description of the responsibilities assigned to you. -->
@@ -228,7 +209,7 @@ My biggest contribution was to implement the quiz solving page for mobile. I cre
 - [wiki](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451) I put the use-case diagram in its wiki page.
 
 
-## 6.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
+## 5.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
 ### Responsibilities
 
@@ -277,7 +258,7 @@ For our Mobile app, I set up the project, implemented the Login/Registration and
 
 I value the quality of documentation. Thus, I frequently review our wiki pages, specifically the home page and sidebar. I add links to missing recent meeting notes and lab reports. I also add the group's issues to the Github [Project](https://github.com/orgs/bounswe/projects/67), and add missing labels to the issues whenever I locate them. 
 
-## 6.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
+## 5.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
 
 ### Responsibilities
 
@@ -329,9 +310,9 @@ I actively noted down the topics covered in the meetings and created the meeting
 We haven't really faced any git conflicts, but while working asyncronously on the frontend project, each of us created our own Quiz/Question types considering different requirements. In one of the next PR's, we merged the types into one and solved the conflict.
 
 
-## 6.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
+## 5.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
 
-## 6.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
+## 5.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
 
 Responsibilities: Conceptual Research, Graphical Design, Frontend Implementation
 <!--- A general description of the responsibilities assigned to you. -->
@@ -370,7 +351,7 @@ Reviewed:
 
 There was small conflict because of a lock file. The reason was I was using npm and [Fahreddin](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) was using pnpm. I switched to pnpm and conflict was resolved.
 
-## 6.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+## 5.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
 
 ### Responsibilities:
@@ -413,9 +394,9 @@ Previously, I worked on PoC of Quiz Generation and moderated one of our general 
 
 -
 
-## 6.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+## 5.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 
-## 6.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+## 5.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 Responsibilities: Backend Development, Conceptual Research, Meeting Moderator and Note Taker 
 
 Main Contribution: I attended all labs and meetings, even managed and took notes of the 1st and 3rd general meetings. I maintained positive communication with my team throughout the process. I researched LinkedData resources and introduced and suggested BabelNet to my team. I wrote the system requirements together with Semih. I made the use-case diagrams together with Arınç and Ramazan. I also edited them in detail according to Ebrar's feedback. I also provided important feedback to my team as a reviewer of the sequence and class diagrams. We edited the API-doc prepared by Utkun together with Semih and finalized it. I made the first version of the backend (dockerization and initialization). I also wrote the Quiz endpoints. Later, Semih finalized them. I also constantly edited the API while writing the endpoints. Finally, I deployed our application together with Utku.
