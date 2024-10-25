@@ -444,7 +444,7 @@ I reviewed and edited [API design](https://editor.swagger.io/?url=https://raw.gi
 
 ### Code-related significant issues
 
-- [#340](https://github.com/bounswe/bounswe2024group5/issues/340): Implemented backend endpoints for quiz operations.
+- [#340](https://github.com/bounswe/bounswe2024group5/issues/340): Implemented backend endpoints for quiz operations. [PR #328](https://github.com/bounswe/bounswe2024group5/pull/328)
 
 ### Non-code-related significant issues
 
@@ -541,7 +541,6 @@ Reviewed:
 * [Backend Meeting Notes](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes-for-451)
 ## 6.8 A pre-release Version of our Software
 * [Pre-release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-1)
-## 6.9 Our Research
 
 # Main Authors
 [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
