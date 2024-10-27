@@ -18,6 +18,64 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 * [Email](mailto:semihyilmaz37@proton.me)
 * [GitHub](https://github.com/semihyilmaz37)
 * [LinkedIn](https://www.linkedin.com/in/semihyilmaz37)
+
+# Weekly Contributions
+
+<details>
+
+  <summary>Week 1</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Prepared Lab Report 1 | Documentation | 45 min  | [Lab Report 1](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-1)      | [#259](https://github.com/bounswe/bounswe2024group5/issues/259)  | 
+  | Attending the first lab | Meeting | 2h  |  ----      |     ----      | 
+  | Revised the wiki sidebar | Assignment | 15 min  | ----      |  [#257](https://github.com/bounswe/bounswe2024group5/issues/257)    | 
+</details>
+
+<details>
+
+  <summary>Week 2</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending the lab | Meeting | 2h  |  ----      |     ----      | 
+  | Write System Requirements | Planning | 3 hours | [System Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements#12-system-requirements)  | [#268](https://github.com/bounswe/bounswe2024group5/issues/268)  | 
+  | Write Non-functional Requirements | Planning | 2 hours | [Non-functional Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements#2-non-functional-requirements)   |  [#279](https://github.com/bounswe/bounswe2024group5/issues/279)    | 
+</details>
+
+<details>
+
+  <summary>Week 3</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending the lab | Meeting | 2h  |  ----      |     ----      | 
+  | Updated the RAM | Documentation | 1 hours | [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) | [#302](https://github.com/bounswe/bounswe2024group5/issues/302)  | 
+</details>
+
+<details>
+
+  <summary>Week 4</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending the lab | Meeting | 2h  |  ----      |     ----      | 
+  | Design Class Diagram | Planning | 5 hours | [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)  | [#307](https://github.com/bounswe/bounswe2024group5/issues/307)  | 
+| Updated the RAM | Documentation | 1 hours | [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) | [#302](https://github.com/bounswe/bounswe2024group5/issues/302)  | 
+  | Implement Quiz Endpoints | Implementation | 6 hours | [PR #328](https://github.com/bounswe/bounswe2024group5/pull/328)   |  [#340](https://github.com/bounswe/bounswe2024group5/issues/340)   | 
+</details>
+
+<details>
+
+  <summary>Week 5</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending the demo session | Meeting | 1h  |  ----      |     ----      | 
+  | Write Customer Milestone Report 1 | Documentation | 3 hours |  [the report](https://github.com/bounswe/bounswe2024group5/blob/main/reports/m1_group5.md) |  [#320](https://github.com/bounswe/bounswe2024group5/issues/320)   |
+</details>
+
+
 <details>
   <summary>352 Contributions</summary>
 <details>
