@@ -1,7 +1,11 @@
 # **Meeting Notes #5**
+
 📆 **Date**: 05/11/2024 16:00
+
 📍 **Location**: CMPE Building
+
 ⌛ **Duration**: 120 minutes
+
 📝 **Moderator**: [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-Özcan)
 
 ### 🧑🏼‍💻 Participants
