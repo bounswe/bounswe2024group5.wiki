@@ -40,6 +40,11 @@ ARIA, or Accessible Rich Internet Applications, is a set of attributes that add 
 
 ## Requirements:
 
+* Use ARIA Roles, States, and Properties Appropriately: Implement ARIA attributes only when necessary. For instance, use roles like button, navigation, and alert to identify interactive elements. States like aria-expanded, aria-checked, and aria-disabled should reflect the actual status of interactive elements.
+* Do Not Override Native Semantics: Use native HTML elements when possible (e.g., <button> for buttons) and apply ARIA attributes only to augment functionality or when no native element serves the purpose.
+* Provide Descriptive Labels: Ensure that elements with non-text content (such as icons) include descriptive aria-label or aria-labelledby attributes to provide context for users relying on screen readers.
+* Manage Focus Properly: Use aria-live for live regions that dynamically update and aria-hidden to hide irrelevant content from assistive technologies. Ensure that elements receiving user focus are intuitive and accessible.
+* Test with Assistive Technologies: Regularly test applications with screen readers (such as NVDA, VoiceOver, and TalkBack) and other accessibility tools to confirm correct ARIA implementation.
 
 ## How to enforce
 
