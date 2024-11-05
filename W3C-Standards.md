@@ -26,7 +26,9 @@ Should support expansion and compaction
 * Support validation and normalization
 * Enable SEO-friendly data structure
 
-# ... 
+# ARIA
+
+ARIA, or Accessible Rich Internet Applications, is a set of attributes that add accessibility information to web content and applications. It is designed to enhance the usability of web applications for individuals with disabilities by providing extra context that screen readers and other assistive technologies can use to interpret web elements. 
 
 ## Key Benefits:
 
