@@ -48,5 +48,9 @@ ARIA, or Accessible Rich Internet Applications, is a set of attributes that add 
 
 ## How to enforce
 
+* Accessibility Review as Part of Development Workflow: Integrate accessibility checks, including ARIA attribute validation, in code reviews and the QA process.
+* Manual Testing with Assistive Technologies: The team should test critical ARIA implementations, such as navigation and form controls, manually using screen readers to ensure correct behavior.
+* Accessibility Documentation and Guidelines: Maintain documentation that includes examples and guidelines for using ARIA attributes, updated regularly to reflect current best practices.
+
 # Resources:
 * https://www.w3.org/TR/json-ld11/
