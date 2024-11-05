@@ -35,6 +35,7 @@
 * [Lab Meeting #2 | 01.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%232-%7C-01.10.2024)
 * [Lab Meeting #3 | 08.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%233-%7C-08.10.2024)
 * [Lab Meeting #4 | 15.10.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%234-%7C-15.10.2024)
+* [Lab Meeting #5 | 05.11.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%235-%7C-05.11.2024)
 
 </details>
 
