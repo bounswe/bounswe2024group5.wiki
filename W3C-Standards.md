@@ -54,3 +54,4 @@ ARIA, or Accessible Rich Internet Applications, is a set of attributes that add 
 
 # Resources:
 * https://www.w3.org/TR/json-ld11/
+* https://www-w3-org.translate.goog/WAI/standards-guidelines/aria/?_x_tr_sl=en&_x_tr_tl=tr&_x_tr_hl=tr&_x_tr_pto=tc
