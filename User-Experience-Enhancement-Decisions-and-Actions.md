@@ -6,11 +6,11 @@ To realize this goal we took the following actions:
 
 - Write a user story to help us all imagine what kind of a user experience are we trying to achieve. ([@arincdemir](https://github.com/bounswe/bounswe2024group5/wiki/Arınç-Demir)) ([link](https://github.com/bounswe/bounswe2024group5/wiki/User-Stories))
 
-- Create necessary API endpoints to persist data between sessions. ([@semihYILMAZ37](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Yılmaz))
+- Create necessary API endpoints to persist data between sessions. ([@semihYILMAZ37](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Yılmaz)) ([link](https://github.com/bounswe/bounswe2024group5/pull/357)) ([link](https://github.com/bounswe/bounswe2024group5/pull/363))
 
-- Add mobile support ([@ebrarkiziloglu](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-Kızıloğlu))
+- Add mobile support ([@ebrarkiziloglu](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-Kızıloğlu)) ([link](https://github.com/bounswe/bounswe2024group5/pull/352))
 
-- Add web support ([@fahreddinozcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-Özcan))
+- Add web support ([@fahreddinozcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-Özcan)) ([link](https://github.com/bounswe/bounswe2024group5/pull/376))
 
 The second decision we made is to add an autocomplete feature so that users don't have to type whole words. They can instead choose a word from a drowdown menu in the user interface.
 
