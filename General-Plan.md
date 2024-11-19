@@ -44,8 +44,15 @@ Later, when we want to remember the forum post we created a while back, we go to
 ## Data Population Strategy
 
 ### Quiz Creation
+We need to create at least 3 quizzes at the database.
+- They should be of different difficulty levels.
+- They should be about different topics.
+- They should have at least 8 questions.
+- They should have images and descriptions.
 
-- 
+One of the quizzes will be the one we will solve in the demo.
+
+In the middle of the quiz, it should have a question that we will feel confused about.
 
 
 ### Forum Creation
