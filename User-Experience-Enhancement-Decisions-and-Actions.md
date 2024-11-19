@@ -5,3 +5,9 @@ The first desicion we made is to enable users to continue solving a quiz from wh
 To realize this goal we took the following actions:
 
 - Write a user story to help us all imagine what kind of a user experience are we trying to achieve. ([@arincdemir](https://github.com/bounswe/bounswe2024group5/wiki/Arınç-Demir))
+
+- Create necessary API endpoints to persist data between sessions. ([@semihYILMAZ37](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Yılmaz))
+
+- Add mobile support ([@ebrarkiziloglu](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-Kızıloğlu))
+
+- Add web support ([@fahreddinozcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-Özcan))
