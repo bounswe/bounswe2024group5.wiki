@@ -27,6 +27,23 @@ There will be a forum where users can ask questions and get answers from other u
 - Arınç Demir
 - Ebrar Kızıloğlu
 
+# Customer Milestone 2 Planning
+
+
+
+## Scenarios 
+
+solve quiz - user leaves half way. forum connection. 
+user -> elo's update
+
+Forum: use the same word. Search for word. alakali post cikiyor. add comment to the post. create a forum post for this word. 
+
+
+Plan for the demo next week, including data population strategy, scenario, etc.
+
+
+
+
 # Organization Plan
 
 We have our communication plan [here](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan).
