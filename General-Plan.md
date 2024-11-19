@@ -34,8 +34,7 @@ For the Customer Presentation 2, we plan to present our demo with the following 
 
 ### Scenario 1
 
-solve quiz - user leaves half way. forum connection. 
-user -> elo's update
+We start solving a quiz. When we are halfway done, we are confused about the question and decide to see the forum posts about the question word. We tap the see related postsbutton and navigate to the forum. After checking out a few posts, we return back to the quiz and complete it. We intentionally make mistakes in some questions. We check out the quiz completion page and see our elo being updated.
 
 ### Scenario 2
 
