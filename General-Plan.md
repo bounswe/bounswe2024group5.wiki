@@ -44,14 +44,14 @@ Later, when we want to remember the forum post we created a while back, we go to
 ## Data Population Strategy
 
 ### Quiz Creation
-
+- 
 
 
 ### Forum Creation
+- We will create posts related to some of the words used in the quizzes.
+- We will avoid creating posts for some specific quiz words (the "confusing" ones mentioned above), but we will create forum posts about closely-linked words instead. 
+- 
 
-
-
-Plan for the demo next week, including data population strategy, scenario, etc.
 
 
 # Organization Plan
