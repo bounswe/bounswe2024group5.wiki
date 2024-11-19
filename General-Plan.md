@@ -45,7 +45,8 @@ Later, when we want to remember the forum post we created a while back, we go to
 
 For our demo, we mainly need 2 types of data: quiz data and forum posts data. We will generate some synthetic quiz and forum data, with the help of friendly LLMs. To use anonymized real-world data, we will check for word lists and follow such lists to create some quiz data. For example, we will create an "animals" quiz to learn 10 A2-level animal vocabulary.
 
-We will ensure the data we populate doesn't contain any sensitive or personal information. This will be trivial since neither the quiz nor the forum posts include sensitive information.
+We plan to populate a few quiz and forum post data, enough varied to demonstrate the main functionality of our app without overwhelming our audience. We will ensure the data we populate doesn't contain any sensitive or personal information. This will be trivial since neither the quiz nor the forum posts include sensitive information.
+
 
 ### Quiz Creation
 We need to create at least 3 quizzes at the database.
@@ -54,8 +55,7 @@ We need to create at least 3 quizzes at the database.
 - They should have at least 8 questions.
 - They should have images and descriptions.
 
-One of the quizzes will be the one we will solve in the demo.
-
+One of the quizzes will be the one we will solve in the demo. \
 In the middle of the quiz, it should have a question that we will feel confused about.
 
 
@@ -66,28 +66,18 @@ In the middle of the quiz, it should have a question that we will feel confused 
 - We will add meaningful comments to the created forum posts. 
 
 
+<!---
 In the context of your lab objectives:
 For the demo next week, your data population strategy might involve creating or sourcing the data that the system will need to operate properly and showcase its functionality during the demonstration.
-
 
 Volume of Data:
 
 Define how much data you need: small samples for functionality testing or larger datasets for performance testing.
 Diversity and Edge Cases:
 
-Ensure the data covers typical, edge case, and unusual scenarios to demonstrate system reliability.
-
-Automation Tools:
-
-Use tools or scripts to populate the database automatically if possible.
-Integration:
-
-Ensure the data aligns with the format and requirements of your database and application.
-
 For Your Demo:
 Plan how the data aligns with your use case scenario to highlight key features.
-Populate the system with enough varied data to demonstrate its functionality effectively without overwhelming the audience.
-
+-->
 
 # Organization Plan
 
