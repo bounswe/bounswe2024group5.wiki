@@ -32,12 +32,10 @@ There will be a forum where users can ask questions and get answers from other u
 For the Customer Presentation 2, we plan to present our demo with the following 2 user scenarios.
 
 
-## Scenarios 
+### Scenario 1
 
 solve quiz - user leaves half way. forum connection. 
 user -> elo's update
-
-Forum: use the same word. Search for word. alakali post cikiyor. add comment to the post. create a forum post for this word. -> go to profile to see the newly created forum post
 
 ### Scenario 2
 
@@ -47,8 +45,6 @@ Later, when we want to remember the forum post we created a while back, we go to
 
 
 Plan for the demo next week, including data population strategy, scenario, etc.
-
-
 
 
 # Organization Plan
