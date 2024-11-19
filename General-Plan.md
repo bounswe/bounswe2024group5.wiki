@@ -62,6 +62,36 @@ In the middle of the quiz, it should have a question that we will feel confused 
 - We will add meaningful comments to the created forum posts. 
 
 
+In the context of your lab objectives:
+For the demo next week, your data population strategy might involve creating or sourcing the data that the system will need to operate properly and showcase its functionality during the demonstration.
+
+Key Components of a Data Population Strategy:
+Identify Data Needs:
+
+What data does your application require? (e.g., users, transactions, settings, messages, etc.)
+Identify different types of data required for the scenarios you'll demonstrate.
+Data Sources:
+
+Synthetic Data: Generate dummy data programmatically (e.g., with scripts or tools like Faker).
+Realistic Data: Use anonymized real-world data if available.
+Manually Entered Data: Input data directly for specific scenarios.
+Volume of Data:
+
+Define how much data you need: small samples for functionality testing or larger datasets for performance testing.
+Diversity and Edge Cases:
+
+Ensure the data covers typical, edge case, and unusual scenarios to demonstrate system reliability.
+Automation Tools:
+
+Use tools or scripts to populate the database automatically if possible.
+Integration:
+
+Ensure the data aligns with the format and requirements of your database and application.
+For Your Demo:
+Plan how the data aligns with your use case scenario to highlight key features.
+Populate the system with enough varied data to demonstrate its functionality effectively without overwhelming the audience.
+Ensure the data doesn't contain sensitive or personal information if shared in public settings.
+
 # Organization Plan
 
 We have our communication plan [here](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan).
