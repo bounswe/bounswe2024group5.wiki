@@ -4,7 +4,7 @@ The first desicion we made is to enable users to continue solving a quiz from wh
 
 To realize this goal we took the following actions:
 
-- Write a user story to help us all imagine what kind of a user experience are we trying to achieve. ([@arincdemir](https://github.com/bounswe/bounswe2024group5/wiki/Arınç-Demir))
+- Write a user story to help us all imagine what kind of a user experience are we trying to achieve. ([@arincdemir](https://github.com/bounswe/bounswe2024group5/wiki/Arınç-Demir)) ([link](https://github.com/bounswe/bounswe2024group5/wiki/User-Stories))
 
 - Create necessary API endpoints to persist data between sessions. ([@semihYILMAZ37](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Yılmaz))
 
@@ -16,7 +16,7 @@ The second decision we made is to add an autocomplete feature so that users don'
 
 To realize this gola we took the following actions:
 
-- Write a user story to help us all imagine what kind of a user experience are we trying to achieve. ([@arincdemir](https://github.com/bounswe/bounswe2024group5/wiki/Arınç-Demir))
+- Write a user story to help us all imagine what kind of a user experience are we trying to achieve. ([@arincdemir](https://github.com/bounswe/bounswe2024group5/wiki/Arınç-Demir)) ([link](https://github.com/bounswe/bounswe2024group5/wiki/User-Stories))
 
 - Create necessary API endpoints to persist data between sessions. ([@set120120](https://github.com/bounswe/bounswe2024group5/wiki/Süleyman-Emir-Taşan) & [@HutkuC](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-Çelik))
 
