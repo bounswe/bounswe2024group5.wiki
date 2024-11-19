@@ -38,6 +38,12 @@ user -> elo's update
 
 Forum: use the same word. Search for word. alakali post cikiyor. add comment to the post. create a forum post for this word. -> go to profile to see the newly created forum post
 
+### Scenario 2
+
+While solving the quiz, we are confused about one of the words in the quiz. So, after we solved the quiz, we navigate to the forum page to search for this confusing word. Although there is no posts about this word exactly, we view the related posts to this word. We view one of these posts and read the details, and comment to the post. Then, we navigate back to create a forum post of our own about this pretty "confusing" word. 
+
+Later, when we want to remember the forum post we created a while back, we go to our profile page to display all the forum posts we created previously. 
+
 
 Plan for the demo next week, including data population strategy, scenario, etc.
 
