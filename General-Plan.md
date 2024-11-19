@@ -27,8 +27,9 @@ There will be a forum where users can ask questions and get answers from other u
 - Arınç Demir
 - Ebrar Kızıloğlu
 
-# Customer Milestone 2 Planning
+# Customer Presentation 2 Planning
 
+For the Customer Presentation 2, we plan to present our demo with the following 2 user scenarios.
 
 
 ## Scenarios 
