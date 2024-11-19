@@ -18,10 +18,8 @@ To realize this gola we took the following actions:
 
 - Write a user story to help us all imagine what kind of a user experience are we trying to achieve. ([@arincdemir](https://github.com/bounswe/bounswe2024group5/wiki/Arınç-Demir)) ([link](https://github.com/bounswe/bounswe2024group5/wiki/User-Stories))
 
-- Create necessary API endpoints to persist data between sessions. ([@set120120](https://github.com/bounswe/bounswe2024group5/wiki/Süleyman-Emir-Taşan) & [@HutkuC](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-Çelik))
+- Create necessary API endpoints to provide autocomplete suggestions. ([@set120120](https://github.com/bounswe/bounswe2024group5/wiki/Süleyman-Emir-Taşan) & [@HutkuC](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-Çelik)) ([link](https://github.com/bounswe/bounswe2024group5/pull/354))
 
-- Add mobile support ([@ramazanoacar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar))
+- Add web support ([@odenizddd](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir)) ([link](https://github.com/bounswe/bounswe2024group5/pull/352))
 
-- Add web support ([@odenizddd](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir))
-
-Additionally we decided to make our web and mobile UI more similar to each other. ([@ramazanoacar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) & [@fahreddinozcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-Özcan))
+Additionally we decided to make our web and mobile UI more similar to each other. ([@ramazanoacar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) & [@fahreddinozcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-Özcan)) ([link](https://github.com/bounswe/bounswe2024group5/pull/352))
