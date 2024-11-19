@@ -43,6 +43,8 @@ Later, when we want to remember the forum post we created a while back, we go to
 
 ## Data Population Strategy
 
+For our demo, we mainly need 2 types of data: quiz data and forum posts data. We will generate some synthetic quiz and forum data, with the help of friendly LLMs. To use anonymized real-world data, we will check for word lists and follow such lists to create some quiz data. For example, we will create an "animals" quiz to learn 10 A2-level animal vocabulary.
+
 ### Quiz Creation
 We need to create at least 3 quizzes at the database.
 - They should be of different difficulty levels.
