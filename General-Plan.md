@@ -31,7 +31,6 @@ There will be a forum where users can ask questions and get answers from other u
 
 For the Customer Presentation 2, we plan to present our demo with the following 2 user scenarios.
 
-
 ### Scenario 1
 
 We start solving a quiz. When we are halfway done, we are confused about the question and decide to see the forum posts about the question word. We tap the see related postsbutton and navigate to the forum. After checking out a few posts, we return back to the quiz and complete it. We intentionally make mistakes in some questions. We check out the quiz completion page and see our elo being updated.
@@ -41,6 +40,15 @@ We start solving a quiz. When we are halfway done, we are confused about the que
 While solving the quiz, we are confused about one of the words in the quiz. So, after we solved the quiz, we navigate to the forum page to search for this confusing word. Although there is no posts about this word exactly, we view the related posts to this word. We view one of these posts and read the details, and comment to the post. Then, we navigate back to create a forum post of our own about this pretty "confusing" word. 
 
 Later, when we want to remember the forum post we created a while back, we go to our profile page to display all the forum posts we created previously. 
+
+## Data Population Strategy
+
+### Quiz Creation
+
+
+
+### Forum Creation
+
 
 
 Plan for the demo next week, including data population strategy, scenario, etc.
