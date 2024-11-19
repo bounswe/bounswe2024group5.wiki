@@ -36,7 +36,7 @@ There will be a forum where users can ask questions and get answers from other u
 solve quiz - user leaves half way. forum connection. 
 user -> elo's update
 
-Forum: use the same word. Search for word. alakali post cikiyor. add comment to the post. create a forum post for this word. 
+Forum: use the same word. Search for word. alakali post cikiyor. add comment to the post. create a forum post for this word. -> go to profile to see the newly created forum post
 
 
 Plan for the demo next week, including data population strategy, scenario, etc.
