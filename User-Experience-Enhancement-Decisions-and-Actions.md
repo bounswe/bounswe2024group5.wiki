@@ -23,3 +23,5 @@ To realize this gola we took the following actions:
 - Add mobile support ([@ramazanoacar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar))
 
 - Add web support ([@odenizddd](https://github.com/bounswe/bounswe2024group5/wiki/Özgür-Deniz-Demir))
+
+Additionally we decided to make our web and mobile UI more similar to each other. ([@ramazanoacar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) & [@fahreddinozcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-Özcan))
