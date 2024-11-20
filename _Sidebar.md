@@ -7,6 +7,7 @@
 ### 🗃️ All Project Files
 
 * [Software Requirements](https://github.com/bounswe/bounswe2024group5/wiki/Requirements)
+* [API Doc](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml)
 * [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 * [Sequence Diagram](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
