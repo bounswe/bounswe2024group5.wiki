@@ -51,7 +51,7 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Reviewed the User Scenarios | Review | 20 min | [#282](https://github.com/bounswe/bounswe2024group5/issues/282) |
   | Did the quiz solving page for mobile | Development | 220 min | [PR #299](https://github.com/bounswe/bounswe2024group5/pull/299) |
 
-# Week 4
+## Week 4
 
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    | ---- |
@@ -61,19 +61,37 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Put the use-case diagram to wiki | Documentation | 5min | [wiki](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)|
   | Did review on Meeting Notes 3 | Review | 10 min | [#289](https://github.com/bounswe/bounswe2024group5/issues/289) |
 
+## Week 5
 
-# Week 6
+  | Task                     | Type      | Time taken | Related Link |
+  | ------------------------ | --------- | -------    | ---- |
+  | Attend the Customer Presentation | Meeting  |40 min | |
+
+
+
+## Week 6
 
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    | ---- |
   | Peer Programming on Accessibility Features| Development |  50 min     | [PR#347](https://github.com/bounswe/bounswe2024group5/pull/347) |
 
-# Week 7
+## Week 7
 
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    | ---- |
   | Wrote 2 User Stories| Documentation  |  30 min     | [#353](https://github.com/bounswe/bounswe2024group5/issues/353) |
- 
+
+## Week 8
+  | Task                     | Type      | Time taken | Related Link |
+  | ------------------------ | --------- | -------    | ---- |
+  | Work on the Customer Presentation Plan| Documentation  |  50 min     | [PR#379](https://github.com/bounswe/bounswe2024group5/pull/379) |
+  | Added Proficiency Level Selection to Registration| Development | 50 min |[PR#405](https://github.com/bounswe/bounswe2024group5/pull/405) |
+  | Did Home Page Final Touches | Development | 120 min | [PR#370](https://github.com/bounswe/bounswe2024group5/pull/370) |
+  | Add a Quiz Welcome Page | Development | 60 min | [PR#374](https://github.com/bounswe/bounswe2024group5/pull/374) |
+  | | | | |
+  | | | | |
+  | | | | |
+  | | | | |
 <details>
 <summary>Cmpe 352 Contributions</summary>
 <details>
