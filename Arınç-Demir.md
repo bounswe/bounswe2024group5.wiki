@@ -80,6 +80,7 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    | ---- |
   | Wrote 2 User Stories| Documentation  |  30 min     | [#353](https://github.com/bounswe/bounswe2024group5/issues/353) |
+  | Reviewed Ebrar's PR | Review | 15 min | [PR#368](https://github.com/bounswe/bounswe2024group5/pull/368)
 
 ## Week 8
   | Task                     | Type      | Time taken | Related Link |
@@ -90,6 +91,8 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Add a Quiz Welcome Page | Development | 60 min | [PR#374](https://github.com/bounswe/bounswe2024group5/pull/374) |
   | Add Quiz Finish Page | Development | 160 min | [PR#408](https://github.com/bounswe/bounswe2024group5/pull/408) |
   | Do Some Final Fixes to Mobile | Development | 200 min | [PR#446](https://github.com/bounswe/bounswe2024group5/pull/446) |
+  | Reviewed Ramazan's PR | Review | 15 min | [PR#426](https://github.com/bounswe/bounswe2024group5/pull/426) |
+  | Reviewed Ebrar's PR | Review | 10 min | [PR#449](https://github.com/bounswe/bounswe2024group5/pull/449) |
 
 <details>
 <summary>Cmpe 352 Contributions</summary>
