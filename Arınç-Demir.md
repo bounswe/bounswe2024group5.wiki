@@ -61,6 +61,19 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Put the use-case diagram to wiki | Documentation | 5min | [wiki](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)|
   | Did review on Meeting Notes 3 | Review | 10 min | [#289](https://github.com/bounswe/bounswe2024group5/issues/289) |
 
+
+# Week 6
+
+  | Task                     | Type      | Time taken | Related Link |
+  | ------------------------ | --------- | -------    | ---- |
+  | Peer Programming on Accessibility Features| Development |  50 min     | [PR#347](https://github.com/bounswe/bounswe2024group5/pull/347) |
+
+# Week 7
+
+  | Task                     | Type      | Time taken | Related Link |
+  | ------------------------ | --------- | -------    | ---- |
+  | Wrote 2 User Stories| Documentation  |  30 min     | [#353](https://github.com/bounswe/bounswe2024group5/issues/353) |
+ 
 <details>
 <summary>Cmpe 352 Contributions</summary>
 <details>
