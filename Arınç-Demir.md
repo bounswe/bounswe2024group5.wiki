@@ -88,10 +88,9 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Added Proficiency Level Selection to Registration| Development | 50 min |[PR#405](https://github.com/bounswe/bounswe2024group5/pull/405) |
   | Did Home Page Final Touches | Development | 120 min | [PR#370](https://github.com/bounswe/bounswe2024group5/pull/370) |
   | Add a Quiz Welcome Page | Development | 60 min | [PR#374](https://github.com/bounswe/bounswe2024group5/pull/374) |
-  | | | | |
-  | | | | |
-  | | | | |
-  | | | | |
+  | Add Quiz Finish Page | Development | 160 min | [PR#408](https://github.com/bounswe/bounswe2024group5/pull/408) |
+  | Do Some Final Fixes to Mobile | Development | 200 min | [PR#446](https://github.com/bounswe/bounswe2024group5/pull/446) |
+
 <details>
 <summary>Cmpe 352 Contributions</summary>
 <details>
