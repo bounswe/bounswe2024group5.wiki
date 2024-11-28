@@ -206,6 +206,7 @@ I played a key role in implementing and integrating frontend features using back
 - [#347](https://github.com/bounswe/bounswe2024group5/issues/347): Lab 5 Content documentation and research
 - [#463](https://github.com/bounswe/bounswe2024group5/issues/463): Individual Contribution Table documentation
 - [#378](https://github.com/bounswe/bounswe2024group5/issues/378): Create Software Quality Plan
+- [#348](https://github.com/bounswe/bounswe2024group5/issues/348): Add Lab Meeting Reports #5
 
 ### Pull Requests
 
@@ -225,6 +226,7 @@ I played a key role in implementing and integrating frontend features using back
 - [#392](https://github.com/bounswe/bounswe2024group5/pull/392): Profile Page Implementation
 - [#376](https://github.com/bounswe/bounswe2024group5/pull/376): Add React Query Hooks for Attempts and Answers
 - [#347](https://github.com/bounswe/bounswe2024group5/pull/347): Lab 5 Content PR
+- [#352](https://github.com/bounswe/bounswe2024group5/pull/352): Worked on Mobile and Web UI Similarity
 
 #### Reviewed/Merged
 
