@@ -172,8 +172,68 @@ Those that are closed must be done so appropriately (i.e. with links to relevant
 
 ## 5.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
-
 ## 5.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
+
+### Responsibilities
+
+Frontend Development, Conceptual Research, Meeting Notes Organiser, Testing Implementation, Integration Management, and Documentation (Requirements and Diagrams)
+
+### Main Contrubutitons
+
+I played a key role in implementing and integrating frontend features using backend APIs, focusing on core functionalities like quiz management, authentication and user profiles. I established frontend testing practices and managed API integrations. I also contributed to documentation efforts and maintained project quality standards. I worked on improving the user experience through multiple subtle UI enhancements and implementing critical features like autocomplete and image upload capabilities.
+
+### Code-related significant issues
+
+- [#455](https://github.com/bounswe/bounswe2024group5/issues/455): Updated Results Page with improved UI and functionality [PR #455](https://github.com/bounswe/bounswe2024group5/pull/455)
+- [#453](https://github.com/bounswe/bounswe2024group5/issues/453): Added Frontend Tests with urgent priority [PR #453](https://github.com/bounswe/bounswe2024group5/pull/453)
+- [#445](https://github.com/bounswe/bounswe2024group5/issues/445): Implemented Subtle UI Fixes [PR #445](https://github.com/bounswe/bounswe2024group5/pull/445)
+- [#439](https://github.com/bounswe/bounswe2024group5/issues/439): Integrated Autocomplete API [PR #439](https://github.com/bounswe/bounswe2024group5/pull/439)
+- [#436](https://github.com/bounswe/bounswe2024group5/issues/436): Fixed Quiz Difficulty Intervals [PR #436](https://github.com/bounswe/bounswe2024group5/pull/436)
+- [#434](https://github.com/bounswe/bounswe2024group5/issues/434): Resolved Question Navigation Issue [PR #434](https://github.com/bounswe/bounswe2024group5/pull/434)
+- [#431](https://github.com/bounswe/bounswe2024group5/issues/431): Implemented Profile Photo Upload and Render [PR #431](https://github.com/bounswe/bounswe2024group5/pull/431)
+- [#420](https://github.com/bounswe/bounswe2024group5/issues/420): Added related forum posts to profile [PR #420](https://github.com/bounswe/bounswe2024group5/pull/420)
+- [#417](https://github.com/bounswe/bounswe2024group5/issues/417): Fixed Google Credentials Source [PR #417](https://github.com/bounswe/bounswe2024group5/pull/417)
+- [#403](https://github.com/bounswe/bounswe2024group5/issues/403): Implemented Quiz Images Upload [PR #403](https://github.com/bounswe/bounswe2024group5/pull/403)
+- [#392](https://github.com/bounswe/bounswe2024group5/issues/392): Created Profile Page feature [PR #392](https://github.com/bounswe/bounswe2024group5/pull/392)
+- [#376](https://github.com/bounswe/bounswe2024group5/issues/376): Added react query api hooks for attempts and answers [PR #376](https://github.com/bounswe/bounswe2024group5/pull/376)
+
+
+### Non-code-related significant issues
+
+- [#347](https://github.com/bounswe/bounswe2024group5/issues/347): Lab 5 Content documentation and research
+- [#463](https://github.com/bounswe/bounswe2024group5/issues/463): Individual Contribution Table documentation
+
+### Pull Requests
+
+#### Created
+
+- [#455](https://github.com/bounswe/bounswe2024group5/pull/455): Update Results Page
+- [#453](https://github.com/bounswe/bounswe2024group5/pull/453): Add Frontend Tests
+- [#445](https://github.com/bounswe/bounswe2024group5/pull/445): Subtle UI Fixes
+- [#439](https://github.com/bounswe/bounswe2024group5/pull/439): Autocomplete API Integration
+- [#436](https://github.com/bounswe/bounswe2024group5/pull/436): Fix Quiz Difficulty Intervals
+- [#434](https://github.com/bounswe/bounswe2024group5/pull/434): Fix Question Navigation Issue
+- [#431](https://github.com/bounswe/bounswe2024group5/pull/431): Profile Photo Upload and Render
+- [#420](https://github.com/bounswe/bounswe2024group5/pull/420): Add related forum posts to profile
+- [#417](https://github.com/bounswe/bounswe2024group5/pull/417): Fix Google Credentials Source
+- [#413](https://github.com/bounswe/bounswe2024group5/pull/413): Subtle UI and UX Improvements
+- [#403](https://github.com/bounswe/bounswe2024group5/pull/403): Implement Quiz Images Upload
+- [#392](https://github.com/bounswe/bounswe2024group5/pull/392): Profile Page Implementation
+- [#376](https://github.com/bounswe/bounswe2024group5/pull/376): Add React Query Hooks for Attempts and Answers
+- [#347](https://github.com/bounswe/bounswe2024group5/pull/347): Lab 5 Content PR
+
+#### Reviewed/Merged
+
+- [#322](https://github.com/bounswe/bounswe2024group5/pull/322): Dockerizing Frontend Application
+- [#292](https://github.com/bounswe/bounswe2024group5/pull/303): Implement Quiz Creation Page
+- [#316](https://github.com/bounswe/bounswe2024group5/pull/316): Database Migrations and API Documentation
+- [#330](https://github.com/bounswe/bounswe2024group5/pull/330): Integrating auth APIs with frontend
+- [#341](https://github.com/bounswe/bounswe2024group5/issues/341): Review Backend Meeting Notes
+
+#### Conflicts
+
+We haven't really faced any git conflicts, but while working asyncronously on the frontend project, each of us created our own Quiz/Question types considering different requirements. In one of the next PR's, we merged the types into one and solved the conflict.
+
 
 ## 5.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
 
