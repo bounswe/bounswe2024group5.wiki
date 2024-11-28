@@ -220,6 +220,9 @@ Those that are closed must be done so appropriately (i.e. with links to relevant
 ### 7.2.1 Backend 
 
 ### 7.2.2 Frontend
+<details>
+<summary>Report</summary>
+
 
 #### 7.2.2.1 Test Execution Summary
 - Total Test Files: 5 passed
@@ -265,7 +268,7 @@ Notable Coverage:
 2. Update deprecated test methods
 3. Improve coverage of critical user paths
 4. Set up CI for coverage tracking
-
+</details>
 
 ### 7.2.3 Mobile
 
