@@ -111,5 +111,6 @@ I love outdoor sports, especially hiking and cycling.
  | Forum Posts on Profile | Frontend Implementation | 2h | Profile enhancement | [#420](https://github.com/bounswe/bounswe2024group5/pull/420) |
  | Fix Google Credentials | Frontend Implementation | 1h | Auth fix | [#417](https://github.com/bounswe/bounswe2024group5/pull/417) |
  | UI/UX Improvements | Frontend Implementation | 2h | Better UX | [#413](https://github.com/bounswe/bounswe2024group5/pull/413) |
+ | Release Application | Software | 15m | Milestone Product |  |
 
 </details>
