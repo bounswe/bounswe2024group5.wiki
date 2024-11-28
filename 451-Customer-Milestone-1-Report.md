@@ -267,54 +267,42 @@ For our Mobile app, I set up the project, implemented the Login/Registration and
 I value the quality of documentation. Thus, I frequently review our wiki pages, specifically the home page and sidebar. I add links to missing recent meeting notes and lab reports. I also add the group's issues to the Github [Project](https://github.com/orgs/bounswe/projects/67), and add missing labels to the issues whenever I locate them. 
 
 ## 5.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
-
 ### Responsibilities
 
-Frontend Development, Conceptual Research, Meeting Notes Organiser, Testing Implementation, Integration Management, and Documentation (Requirements and Diagrams)
+Frontend Development, Conceptual Research, Meeting Notes Organiser and Documentation (Requirements and Diagrams)
 
 ### Main Contrubutitons
 
-I played a key role in implementing and integrating frontend features using backend APIs, focusing on core functionalities like quiz management, authentication and user profiles. I established frontend testing practices and managed API integrations. I also contributed to documentation efforts and maintained project quality standards. I worked on improving the user experience through multiple subtle UI enhancements and implementing critical features like autocomplete and image upload capabilities.
+I actively noted down the topics covered in the meetings and created the meeting notes files for our lab sessions to keep the team synced and on track. I researched LinkedData tools to find the best fits for the project. I colloborated with Arınç on writing our project requirements and organising our wiki pages. For our frontend, I set up the project, implemented the quiz solving, quiz listing and authentication pages and contributed to overall structures. I also created sequence diagrams for key functionalities such as solving a quiz and searching a post in the forum.
 
 ### Code-related significant issues
 
-- [#455](https://github.com/bounswe/bounswe2024group5/issues/455): Updated Results Page with improved UI and functionality [PR #455](https://github.com/bounswe/bounswe2024group5/pull/455)
-- [#453](https://github.com/bounswe/bounswe2024group5/issues/453): Added Frontend Tests with urgent priority [PR #453](https://github.com/bounswe/bounswe2024group5/pull/453)
-- [#445](https://github.com/bounswe/bounswe2024group5/issues/445): Implemented Subtle UI Fixes [PR #445](https://github.com/bounswe/bounswe2024group5/pull/445)
-- [#439](https://github.com/bounswe/bounswe2024group5/issues/439): Integrated Autocomplete API [PR #439](https://github.com/bounswe/bounswe2024group5/pull/439)
-- [#436](https://github.com/bounswe/bounswe2024group5/issues/436): Fixed Quiz Difficulty Intervals [PR #436](https://github.com/bounswe/bounswe2024group5/pull/436)
-- [#434](https://github.com/bounswe/bounswe2024group5/issues/434): Resolved Question Navigation Issue [PR #434](https://github.com/bounswe/bounswe2024group5/pull/434)
-- [#431](https://github.com/bounswe/bounswe2024group5/issues/431): Implemented Profile Photo Upload and Render [PR #431](https://github.com/bounswe/bounswe2024group5/pull/431)
-- [#420](https://github.com/bounswe/bounswe2024group5/issues/420): Added related forum posts to profile [PR #420](https://github.com/bounswe/bounswe2024group5/pull/420)
-- [#417](https://github.com/bounswe/bounswe2024group5/issues/417): Fixed Google Credentials Source [PR #417](https://github.com/bounswe/bounswe2024group5/pull/417)
-- [#403](https://github.com/bounswe/bounswe2024group5/issues/403): Implemented Quiz Images Upload [PR #403](https://github.com/bounswe/bounswe2024group5/pull/403)
-- [#392](https://github.com/bounswe/bounswe2024group5/issues/392): Created Profile Page feature [PR #392](https://github.com/bounswe/bounswe2024group5/pull/392)
-- [#376](https://github.com/bounswe/bounswe2024group5/issues/376): Added react query api hooks for attempts and answers [PR #376](https://github.com/bounswe/bounswe2024group5/pull/376)
-
+- [#274](https://github.com/bounswe/bounswe2024group5/issues/274): Initialized the frontent project with detailed configuration [PR #275](https://github.com/bounswe/bounswe2024group5/pull/275)
+- [#290](https://github.com/bounswe/bounswe2024group5/issues/290): Created the quiz solving page and general project structure [PR #291](https://github.com/bounswe/bounswe2024group5/pull/291)
+- [#298](https://github.com/bounswe/bounswe2024group5/issues/298): Implemented quiz listing page [PR #314](https://github.com/bounswe/bounswe2024group5/pull/314)
+- [#323](https://github.com/bounswe/bounswe2024group5/issues/323): Implemented the frontend authentication pages [PR #325](https://github.com/bounswe/bounswe2024group5/pull/325)
+- [#324](https://github.com/bounswe/bounswe2024group5/issues/324): Update/Refactor Quiz Creation Page UI [PR #327](https://github.com/bounswe/bounswe2024group5/pull/327)
+- [#331](https://github.com/bounswe/bounswe2024group5/issues/331): Integrate Backend APIs with frontend [PR #332](https://github.com/bounswe/bounswe2024group5/pull/332)
+- [#342](https://github.com/bounswe/bounswe2024group5/issues/342): Prerelease the application [release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-1)
 
 ### Non-code-related significant issues
 
-- [#347](https://github.com/bounswe/bounswe2024group5/issues/347): Lab 5 Content documentation and research
-- [#463](https://github.com/bounswe/bounswe2024group5/issues/463): Individual Contribution Table documentation
+- [#313](https://github.com/bounswe/bounswe2024group5/issues/313): Search in the forum, sequence diagram
+- [#312](https://github.com/bounswe/bounswe2024group5/issues/312): Solve a quiz, sequence diagram
+- [#260](https://github.com/bounswe/bounswe2024group5/issues/260), [#269](https://github.com/bounswe/bounswe2024group5/issues/269), [#284](https://github.com/bounswe/bounswe2024group5/issues/284), [#309](https://github.com/bounswe/bounswe2024group5/issues/304): Taking notes in the meeting and writing the meeting notes files.
+- [#270](https://github.com/bounswe/bounswe2024group5/issues/270): Writing User Requirements
+- [#263](https://github.com/bounswe/bounswe2024group5/issues/263): Doing a research about linked data resources
 
 ### Pull Requests
 
 #### Created
 
-- [#455](https://github.com/bounswe/bounswe2024group5/pull/455): Update Results Page
-- [#453](https://github.com/bounswe/bounswe2024group5/pull/453): Add Frontend Tests
-- [#445](https://github.com/bounswe/bounswe2024group5/pull/445): Subtle UI Fixes
-- [#439](https://github.com/bounswe/bounswe2024group5/pull/439): Autocomplete API Integration
-- [#436](https://github.com/bounswe/bounswe2024group5/pull/436): Fix Quiz Difficulty Intervals
-- [#434](https://github.com/bounswe/bounswe2024group5/pull/434): Fix Question Navigation Issue
-- [#431](https://github.com/bounswe/bounswe2024group5/pull/431): Profile Photo Upload and Render
-- [#420](https://github.com/bounswe/bounswe2024group5/pull/420): Add related forum posts to profile
-- [#417](https://github.com/bounswe/bounswe2024group5/pull/417): Fix Google Credentials Source
-- [#413](https://github.com/bounswe/bounswe2024group5/pull/413): Subtle UI and UX Improvements
-- [#403](https://github.com/bounswe/bounswe2024group5/pull/403): Implement Quiz Images Upload
-- [#392](https://github.com/bounswe/bounswe2024group5/pull/392): Profile Page Implementation
-- [#376](https://github.com/bounswe/bounswe2024group5/pull/376): Add React Query Hooks for Attempts and Answers
-- [#347](https://github.com/bounswe/bounswe2024group5/pull/347): Lab 5 Content PR
+- [#275](https://github.com/bounswe/bounswe2024group5/pull/275): Initialize Frontend Project
+- [#325](https://github.com/bounswe/bounswe2024group5/pull/325): Implement Authentication Pages
+- [#314](https://github.com/bounswe/bounswe2024group5/pull/314): Implementing quiz listing page
+- [#291](https://github.com/bounswe/bounswe2024group5/pull/291): Implement Quiz Solving Page
+- [#332](https://github.com/bounswe/bounswe2024group5/pull/332): Integrate Backend APIs with frontend
+- [#327](https://github.com/bounswe/bounswe2024group5/pull/327): Update quiz creation page UI
 
 #### Reviewed/Merged
 
