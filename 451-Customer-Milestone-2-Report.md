@@ -334,6 +334,7 @@ Notable Coverage:
 2. Get %100 rate for tests
 3. Improve coverage of services and controllers
 </details>
+
 ### 7.2.2 Frontend
 <details>
 <summary>Report</summary>
