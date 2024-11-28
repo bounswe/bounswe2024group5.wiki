@@ -1,0 +1,227 @@
+# Introduction
+This is the second milestone report for our group project, group bounswe2024group5. We are a group of enthusiastic students of CmpE451, committed to building an English Learning app that features posting and solving quizzes, interacting with other language learners in the forums.
+
+Our team members that have contributed to the project:
+* [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+* [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
+* [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
+* [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
+* [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+* [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+* [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+* [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
+
+*** 
+
+<details>
+  <summary>Table of Contents</summary>
+
+- [1. Executive Summary](#1-executive-summary)
+  * [1.1 Project Description](#11-project-description)
+  * [1.2 Project Status](#12-project-status)
+- [2. Customer Feedback and Reflections](#2-customer-feedback-and-reflections)
+- [3. List and Status of Deliverables](#3-list-and-status-of-deliverables)
+  * [3.1 Evaluation of the status of Deliverables](#31-evaluation-of-the-status-of-deliverables)
+  * [3.2 Addressed Requirements](#32-addressed-requirements)
+  * [3.3 Evaluation of Tools](#33-evaluation-of-tools)
+    * [3.3.1 GitHub](#331-github)
+    * [3.3.2 Discord](#332-discord)
+    * [3.3.3 WhatsApp](#333-whatsapp)
+- [4. Planning](#4-Planning)
+  * [4.1. Change Of Plans](#41-change-of-plans)
+  * [4.2 Plan for completing the project](#42-plan-for-completing-the-project)
+  * [4.3 Project plan](#43-project-plan]
+- [5. Individual Contribution Table](#5-individual-contribution-table)
+  * [5.1 ARINÇ DEMİR](#51-ARINÇ-DEMİR)
+  * [5.2 ASUDE EBRAR KIZILOĞLU](#52-ASUDE-EBRAR-KIZILOĞLU)
+  * [5.3 FAHREDDİN ÖZCAN](#53-FAHREDDİN-ÖZCAN)
+  * [5.4 HALİL UTKU ÇELİK](#54-HALİL-UTKU-ÇELİK)
+  * [5.5 ÖZGÜR DENİZ DEMİR](#55-ÖZGÜR-DENİZ-DEMİR)
+  * [5.6 RAMAZAN ONUR ACAR](#56-Ramazan-Onur-Acar)
+  * [5.7 SEMİH YILMAZ](#57-SEMİH-YILMAZ)
+  * [5.8 SÜLEYMAN EMİR TAŞAN](#58-SÜLEYMAN-EMİR-TAŞAN)
+- [6. Deliverables](#6-deliverables)
+  * [6.1 Project Repository](#61-project-repository)
+  * [6.2 Communication Plan](#62-communication-plan)
+  * [6.3 RAM (Responsibility Assignment Matrix)](#63-ram-responsibility-assignment-matrix)
+  * [6.4 Meeting Notes](#64-meeting-notes)
+  * [6.5 A pre-release Version of our Software](#65-a-pre-release-version-of-our-software)
+  * [6.6 UX Design](#64-ux-design)
+  * [6.7 Utilized Standard](#64-utilized-standard)
+  * [6.8 API documentation](#64-api-documentation)
+- [7. Testing](#6-testing)
+  * [7.1 General Testing Plan](#71-general-testing-plan)
+  * [7.2 Unit Tests](#72-unit-tests)
+   * [7.2.1 Backend](#721-backend)
+   * [7.2.2 Frontend](#721-frontend)
+   * [7.2.3 Mobile](#721-mobile)
+</details>
+
+
+# 1. Executive Summary 
+
+## 1.1 Project Description
+Quizzard is a language learning platform for Turkish speakers. It helps users acquire new vocabulary words by letting them solve quizzes. Those quizzes contain questions that are designed to help users commit new words to their long-term memory by matching words to their translations or meanings.
+
+Users can either solve quizzes that they themselves have created or quizzes created by other users. This enables a community of language learners help each other through their learning journey. But quiz sharing isn't the only mechanism through which users can help each other. They can also answer questions related to specific words that are asked by other users on the forum.
+
+On the whole, Quizzard's quiz and forum features are the main drivers of language advancement for Turkish speaking individuals in our project.
+
+## 1.2 Project Status
+....
+
+*** 
+
+# 2. Customer Feedback and Reflections
+...
+
+*** 
+
+# 3. List and Status of Deliverables
+
+CHANGE THE FOLLOWING OLD TABLE WHEN NECESSSARY: 
+
+Deliverable | Status | Related Link
+-- | -- | --
+Project Repository | Delivered | [repo](https://github.com/bounswe/bounswe2024group5)
+Software Requirement Specification | Completed & Documented | [jump](#621-software-requirement-specification)
+Software Design (UML diagrams) | Completed & Delivered | [jump](#622-software-design---uml-diagrams)
+Scenarios | Completed & Delivered | [jump](#623-scenarios)
+Mockups | Completed & Delivered | [jump](#624-mockups)
+Project plan | Completed & Delivered | [jump](#63-project-plan)
+Communication plan | Completed & Delivered | [jump](#64-communication-plan)
+RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#65-ram-responsibility-assignment-matrix)
+Weekly Lab reports | Completed & Documented | [jump](#66-weekly-lab-reports)
+Meeting notes | Completed & Documented | [jump](#67-meeting-notes)
+Pre-release Version of our Software | Implemented & Released | [jump](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-1)
+Individual Contributions (see section below) | Completed & Documented | [jump](#5-individual-contribution-table)
+Milestone Report | Completed & Delivered | this report
+
+
+## 3.1 Evaluation of the status of Deliverables
+
+<!--- Evaluation of the status of deliverables and its impact on your project plan (reflection). -->
+
+* **Project plan**: We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. 
+
+* **Meeting notes**: Meeting notes are beneficial in terms of keeping track of what we discussed and function as a reference point for us to go back whenever we need to remind of the specific discussions from the team meetings. We follow the template we produced in the last semester to take the notes, and we try to keep these notes as detailed as possible for the purpose of decent documentation. 
+
+* **RAM (Responsibility Assignment Matrix)**: We keep track of our individual task distributions in this matrix, and we often review it. This semester, [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) volunteered for the RAM revision duty. Other team members also review the matrix to arrange their responsibilities. RAM is particularly important in terms of task distributions in the sub temas (mobile, backend, frontend). With this visualization, we find it easier to distribute the tasks fairly among us.
+
+## 3.2 Addressed Requirements
+
+The status of requirements is updated at their [page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements). The emojis symbolize three different state:
+
+* ✅ is for requirements that we finished implementing it.
+* ⚠️ is for requirements that we have started working on but not finished.
+* ❌ is for requirements that we have not started.
+
+***
+
+## 3.3 Evaluation of Tools
+
+We used four major tools for team communication, and planning and design of our project.
+
+## 3.3.1 GitHub
+GitHub has been the primary platform for planning and tracking of our project. We constantly used issues to collaborate on and track project tasks and it enabled all team members to exactly know the status of our project and diffuse confusion as to who's supposed to do what.
+
+We used wiki section to share requirements, diagrams and design files. This easy access to project files helped us keep in sight what our final objective is at all times. We also used discussion section to determine the name of our project.
+
+Finally we used pull requests to ensure only high quality code makes it to our codebase. For this we only commmited reviewed and approved code to our main branch.
+
+## 3.3.2 Discord
+...
+
+## 3.3.3 WhatsApp
+...
+
+***
+
+# 4. Planning
+
+## 4.1 Change Of Plans
+
+## 4.2 Plan for completing the Project
+
+## 4.3 Project Plan
+
+***
+
+# 5. Individual Contribution Table
+
+<!--- Required Format:
+Member: (Your name)
+Responsibilities: A general description of the responsibilities assigned to you.
+Main contributions: The overall description of your contributions to the project for
+Customer Milestone 1.
+Code-related significant issues: The issues that you have personally resolved or reviewed
+that contribute to the code base demonstrated during the demo. You must provide the
+relevant PRs and commits.
+Non-code-related significant issues: The issues that you have personally resolved or
+reviewed. With brief explanations.
+Pull requests that you have created, merged, and reviewed. If you experienced any
+conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts
+along with how they were resolved.
+Additional information: Mention any additional task you have performed that is not listed
+above.
+The qualities of good issues, commits, and pull/merge requests have been covered and
+reiterated numerous times throughout Cmpe352 and this semester. They must be well-written.
+Those that are closed must be done so appropriately (i.e. with links to relevant outcomes). -->
+
+## 5.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+
+## 5.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
+
+
+## 5.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
+
+## 5.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
+
+
+
+## 5.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
+
+## 5.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+
+## 5.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+
+## 5.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+
+***
+
+# 6. Deliverables
+
+## 6.1 Project Repository
+* [Our repository](https://github.com/bounswe/bounswe2024group5)
+## 6.2 Communication Plan
+* [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
+## 6.3 RAM (Responsibility Assignment Matrix)
+* [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+## 6.4 Meeting Notes
+### 6.4.1 Lab Meeting Notes 
+
+### 6.4.2 Team Meeting Notes
+
+## 6.5 A pre-release Version of our Software
+* [Pre-release] ()
+
+## 6.6 UX Design
+
+## 6.7 Utilized Standard
+
+## 6.8 API Documentation
+
+# 7. Testing
+
+## 7.1 General Testing Plan
+
+## 7.2 Unit Tests
+
+### 7.2.1 Backend 
+
+### 7.2.2 Frontend
+
+### 7.2.3 Mobile
+
+# Main Authors
+[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
