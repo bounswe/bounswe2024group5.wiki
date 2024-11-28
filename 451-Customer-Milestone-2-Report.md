@@ -277,6 +277,34 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 ## 6.7 Utilized Standard
 
 ## 6.8 API Documentation
+You can access the our [API Document](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
+
+6.8.1 Post /auth/login
+
+- Example schema:  
+![image](https://github.com/user-attachments/assets/01d62a30-6697-48f4-892d-c59b1a86584c)
+
+
+- Responses:
+  - 200: 
+    - ![image](https://github.com/user-attachments/assets/7cf9145e-7e62-420e-9e09-ff7dafcf22b9)
+
+
+  - 401:
+    - ![image](https://github.com/user-attachments/assets/d1e98b17-0bbe-4151-aa8d-1445487c664d)
+  
+6.8.2 Get /autocomplete?prefix={prefix}&language={language}
+
+- Example schema:
+
+![image](https://github.com/user-attachments/assets/c8349a7a-5b62-438a-8163-d5a12d8c0c90)
+
+- Responses:
+  - 200:
+    - ![image](https://github.com/user-attachments/assets/6a69dc51-9867-48d1-a5cd-d8b0dd60fc43)
+  
+  - 400:
+    
 
 # 7. Testing
 
