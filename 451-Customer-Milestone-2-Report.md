@@ -270,7 +270,7 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 ### 6.4.2 Team Meeting Notes
 
 ## 6.5 A pre-release Version of our Software
-* [Pre-release] ()
+* [0.2.0-alpha release] (https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-2)
 
 ## 6.6 UX Design
 
