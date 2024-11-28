@@ -184,24 +184,28 @@ I played a key role in implementing and integrating frontend features using back
 
 ### Code-related significant issues
 
-- [#455](https://github.com/bounswe/bounswe2024group5/issues/455): Updated Results Page with improved UI and functionality [PR #455](https://github.com/bounswe/bounswe2024group5/pull/455)
-- [#453](https://github.com/bounswe/bounswe2024group5/issues/453): Added Frontend Tests with urgent priority [PR #453](https://github.com/bounswe/bounswe2024group5/pull/453)
-- [#445](https://github.com/bounswe/bounswe2024group5/issues/445): Implemented Subtle UI Fixes [PR #445](https://github.com/bounswe/bounswe2024group5/pull/445)
-- [#439](https://github.com/bounswe/bounswe2024group5/issues/439): Integrated Autocomplete API [PR #439](https://github.com/bounswe/bounswe2024group5/pull/439)
-- [#436](https://github.com/bounswe/bounswe2024group5/issues/436): Fixed Quiz Difficulty Intervals [PR #436](https://github.com/bounswe/bounswe2024group5/pull/436)
-- [#434](https://github.com/bounswe/bounswe2024group5/issues/434): Resolved Question Navigation Issue [PR #434](https://github.com/bounswe/bounswe2024group5/pull/434)
-- [#431](https://github.com/bounswe/bounswe2024group5/issues/431): Implemented Profile Photo Upload and Render [PR #431](https://github.com/bounswe/bounswe2024group5/pull/431)
-- [#420](https://github.com/bounswe/bounswe2024group5/issues/420): Added related forum posts to profile [PR #420](https://github.com/bounswe/bounswe2024group5/pull/420)
-- [#417](https://github.com/bounswe/bounswe2024group5/issues/417): Fixed Google Credentials Source [PR #417](https://github.com/bounswe/bounswe2024group5/pull/417)
-- [#403](https://github.com/bounswe/bounswe2024group5/issues/403): Implemented Quiz Images Upload [PR #403](https://github.com/bounswe/bounswe2024group5/pull/403)
-- [#392](https://github.com/bounswe/bounswe2024group5/issues/392): Created Profile Page feature [PR #392](https://github.com/bounswe/bounswe2024group5/pull/392)
-- [#376](https://github.com/bounswe/bounswe2024group5/issues/376): Added react query api hooks for attempts and answers [PR #376](https://github.com/bounswe/bounswe2024group5/pull/376)
+- [#452](https://github.com/bounswe/bounswe2024group5/issues/452): Add Frontend Integration and UI Tests [PR #453](https://github.com/bounswe/bounswe2024group5/pull/453)
+- [#442](https://github.com/bounswe/bounswe2024group5/issues/442): Subtle UI Fixes [PR #445](https://github.com/bounswe/bounswe2024group5/pull/445)
+- [#437](https://github.com/bounswe/bounswe2024group5/issues/437): Integrate Autocomplete API [PR #439](https://github.com/bounswe/bounswe2024group5/pull/439)
+- [#435](https://github.com/bounswe/bounswe2024group5/issues/435): Fix difficulty intervals [PR #436](https://github.com/bounswe/bounswe2024group5/pull/436)
+- [#433](https://github.com/bounswe/bounswe2024group5/issues/433): Fix Quiz Solving Question Navigation Issue [PR #434](https://github.com/bounswe/bounswe2024group5/pull/434)
+- [#419](https://github.com/bounswe/bounswe2024group5/issues/419): Show The Forum Posts on Profile [PR #420](https://github.com/bounswe/bounswe2024group5/pull/420)
+- [#416](https://github.com/bounswe/bounswe2024group5/issues/416): Fix Google Credentials [PR #417](https://github.com/bounswe/bounswe2024group5/pull/417)
+- [#412](https://github.com/bounswe/bounswe2024group5/issues/412): Frontend UI and Logic Fixes [PR #413](https://github.com/bounswe/bounswe2024group5/pull/413)
+- [#404](https://github.com/bounswe/bounswe2024group5/issues/404): Fix Featured Quizzes Card Sizes
+- [#402](https://github.com/bounswe/bounswe2024group5/issues/402): Implement Image Upload Feature [PR #431](https://github.com/bounswe/bounswe2024group5/pull/431)
+- [#395](https://github.com/bounswe/bounswe2024group5/issues/395): Introduce Tests to Frontend Project [PR #453](https://github.com/bounswe/bounswe2024group5/pull/453)
+
+- [#375](https://github.com/bounswe/bounswe2024group5/issues/375): Implement Quiz Attempts and Progression [PR #376](https://github.com/bounswe/bounswe2024group5/pull/376)
+- [#359](https://github.com/bounswe/bounswe2024group5/issues/359): Create Profile Page [PR #392](https://github.com/bounswe/bounswe2024group5/pull/392)
+- [#350](https://github.com/bounswe/bounswe2024group5/issues/350): Implement and Document WAI-ARIA standard [PR #347](https://github.com/bounswe/bounswe2024group5/pull/347)
 
 
 ### Non-code-related significant issues
 
 - [#347](https://github.com/bounswe/bounswe2024group5/issues/347): Lab 5 Content documentation and research
 - [#463](https://github.com/bounswe/bounswe2024group5/issues/463): Individual Contribution Table documentation
+- [#378](https://github.com/bounswe/bounswe2024group5/issues/378): Create Software Quality Plan
 
 ### Pull Requests
 
