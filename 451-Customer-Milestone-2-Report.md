@@ -265,6 +265,7 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 * [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
 ## 6.4 Meeting Notes
 ### 6.4.1 Lab Meeting Notes 
+[Lab Meeting #5 | 05.11.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%235-%7C-05.11.2024)
 
 ### 6.4.2 Team Meeting Notes
 
