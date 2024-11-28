@@ -282,6 +282,71 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 
 ## 7.1 General Testing Plan
 
+<details>
+<summary>Toggle Plan</summary>
+
+## 1. Test Coverage
+
+- Unit Tests
+- Integration Tests
+- E2E Tests
+
+## 2. Testing Scope
+
+### Backend (Spring)
+
+1. Coverage Goals
+* Service Layer: 80% coverage
+* Controller Layer: 80% coverage
+* Repository Layer: 70% coverage
+
+2. Testing Areas
+* API endpoints
+* Database integration
+* Authentication flows
+* Business logic validation
+
+### Frontend (React)
+
+1. Unit Testing
+* Components testing
+* Hooks testing
+* Utility functions
+* State management
+
+2. Integration Testing
+* React Router navigation
+* API integration
+* Form submissions
+* User flows
+
+3. Quality Metrics
+* Code coverage: 75%
+* Build status
+* Browser compatibility
+* Performance metrics
+
+### Mobile Application Testing (React Native)
+
+1. Unit Testing
+* Components testing
+* Native module integration
+* Platform-specific code
+* Offline functionality
+
+2. Integration Testing
+* Navigation stack
+* Device API integration
+* Push notifications
+* Data persistence
+
+3. Quality Metrics
+* Code coverage: 75%
+* App size and performance
+* Device compatibility
+
+</details>
+
 ## 7.2 Unit Tests
 
 ### 7.2.1 Backend 
