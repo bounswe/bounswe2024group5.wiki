@@ -284,7 +284,56 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 ## 7.2 Unit Tests
 
 ### 7.2.1 Backend 
+<details>
+<summary>Report</summary>
 
+
+#### 7.2.1.1 Test Execution Summary
+- Total Test Files: 13 file (3 controllers and 10 services)
+- Total Tests: 76 passed (88% pass rate)
+- Execution Time: 3.256s
+
+
+#### 7.2.1.2 Test Distribution
+- AutoCompleteTest.java: 1 test (passed)
+- PostControllerTest.java: 1 test (fail)
+- WordCheckerTest.java: 5 tests (5 passed)
+- AnswerSuggestionServiceTest.java: 6 tests (6 passed)
+- FavoriteQuizServiceTest.java: 7 tests (7 failed)
+- PostServiceTest.java: 14 tests (14 passed)
+- QuestionAnswerServiceTest.java: 7 tests (6 passed)
+- QuestionServiceTest.java: 4 tests (4 passed)
+- QuizAttemptServiceTest.java: 8 tests (8 passed)
+- QuizServiceTest.java: 8 tests (8 passed)
+- ReplyServiceTest.java: 8 tests (8 passed)
+- UpvoteServiceTest.java: 10 tests (9 passed)
+- UserServiceTest.java: 6 tests (6 passed)
+
+#### 7.2.1.3 Coverage Analysis
+Overall Coverage:
+- Classes: 40% (31/77)
+- Methods: 27% (70/257)
+- Lines: 39% (393/987)
+- Branches: 27% (123/451)
+
+Notable Coverage:
+- controller
+  - Classes: 7% (1/13)
+  - Methods: 1% (1/54)
+  - Lines: 6% (9/144)
+  - Branches: 20% (8/40)
+
+- service
+  - Classes: 78% (11/14)
+  - Methods: 69% (48/69)
+  - Lines: 62% (303/485)
+  - Branches: 48% (112/233)
+
+#### 7.2.1.4 Next Steps
+1. Create tests for untested components
+2. Get %100 rate for tests
+3. Improve coverage of services and controllers
+</details>
 ### 7.2.2 Frontend
 <details>
 <summary>Report</summary>
