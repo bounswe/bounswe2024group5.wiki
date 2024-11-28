@@ -30,7 +30,7 @@ Our team members that have contributed to the project:
 - [4. Planning](#4-Planning)
   * [4.1. Change Of Plans](#41-change-of-plans)
   * [4.2 Plan for completing the project](#42-plan-for-completing-the-project)
-  * [4.3 Project plan](#43-project-plan]
+  * [4.3 Project plan](#43-project-plan)
 - [5. Individual Contribution Table](#5-individual-contribution-table)
   * [5.1 ARINÇ DEMİR](#51-ARINÇ-DEMİR)
   * [5.2 ASUDE EBRAR KIZILOĞLU](#52-ASUDE-EBRAR-KIZILOĞLU)
@@ -46,15 +46,15 @@ Our team members that have contributed to the project:
   * [6.3 RAM (Responsibility Assignment Matrix)](#63-ram-responsibility-assignment-matrix)
   * [6.4 Meeting Notes](#64-meeting-notes)
   * [6.5 A pre-release Version of our Software](#65-a-pre-release-version-of-our-software)
-  * [6.6 UX Design](#64-ux-design)
-  * [6.7 Utilized Standard](#64-utilized-standard)
-  * [6.8 API documentation](#64-api-documentation)
-- [7. Testing](#6-testing)
+  * [6.6 UX Design](#66-ux-design)
+  * [6.7 Utilized Standard](#67-utilized-standard)
+  * [6.8 API documentation](#68-api-documentation)
+- [7. Testing](#7-testing)
   * [7.1 General Testing Plan](#71-general-testing-plan)
   * [7.2 Unit Tests](#72-unit-tests)
-   * [7.2.1 Backend](#721-backend)
-   * [7.2.2 Frontend](#721-frontend)
-   * [7.2.3 Mobile](#721-mobile)
+    * [7.2.1 Backend](#721-backend)
+    * [7.2.2 Frontend](#722-frontend)
+    * [7.2.3 Mobile](#723-mobile)
 </details>
 
 
