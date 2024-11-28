@@ -63,24 +63,29 @@ I love outdoor sports, especially hiking and cycling.
 
 <details>
  <summary>Week 5</summary>
+
  | Task                     | Type      | Time taken | Outcome   | Related issue |
  | ------------------------ | --------- | -------    | --------- | ----------    |
  | Lab Meeting #5 - Participation | Meeting | 2h | --- | [#348](https://github.com/bounswe/bounswe2024group5/issues/348) |
  | Lab Meeting #5 - Taking Notes | Documentation | 1h | Meeting notes | [#348](https://github.com/bounswe/bounswe2024group5/issues/348) |
  | WAI-ARIA Web Standards Implementation | Frontend Implementation | 3h | Improved accessibility | [#350](https://github.com/bounswe/bounswe2024group5/issues/350) |
  | Lab 5 Content and Documentation | Documentation | 2h | Content documented | [#347](https://github.com/bounswe/bounswe2024group5/pull/347) |
+
 </details>
 
 <details>
  <summary>Week 6</summary>
+
  | Task                     | Type      | Time taken | Outcome   | Related issue |
  | ------------------------ | --------- | -------    | --------- | ----------    |
  | Lab Meeting #6 - Participation | Meeting | 2h | --- | --- |
  | Mobile-Web UI Similarity Implementation | Frontend Implementation | 4h | Consistent UI | [#352](https://github.com/bounswe/bounswe2024group5/pull/352) |
+
 </details>
 
 <details>
  <summary>Week 7</summary>
+
  | Task                     | Type      | Time taken | Outcome   | Related issue |
  | ------------------------ | --------- | -------    | --------- | ----------    |
  | Lab Meeting #7 - Participation | Meeting | 2h | --- | --- |
@@ -88,10 +93,12 @@ I love outdoor sports, especially hiking and cycling.
  | React Query Hooks Implementation | Frontend Implementation | 4h | API integration | [#376](https://github.com/bounswe/bounswe2024group5/pull/376) |
  | Profile Page Development | Frontend Implementation | 5h | User profiles | [#392](https://github.com/bounswe/bounswe2024group5/pull/392) |
  | Quiz Image Upload Feature | Frontend Implementation | 3h | Image upload | [#403](https://github.com/bounswe/bounswe2024group5/pull/403) |
+
 </details>
 
 <details>
  <summary>Week 8</summary>
+
  | Task                     | Type      | Time taken | Outcome   | Related issue |
  | ------------------------ | --------- | -------    | --------- | ----------    |
  | Update Results Page | Frontend Implementation | 2h | Enhanced UI | [#455](https://github.com/bounswe/bounswe2024group5/pull/455) |
@@ -104,4 +111,5 @@ I love outdoor sports, especially hiking and cycling.
  | Forum Posts on Profile | Frontend Implementation | 2h | Profile enhancement | [#420](https://github.com/bounswe/bounswe2024group5/pull/420) |
  | Fix Google Credentials | Frontend Implementation | 1h | Auth fix | [#417](https://github.com/bounswe/bounswe2024group5/pull/417) |
  | UI/UX Improvements | Frontend Implementation | 2h | Better UX | [#413](https://github.com/bounswe/bounswe2024group5/pull/413) |
+
 </details>
