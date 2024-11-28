@@ -184,14 +184,14 @@ I played a key role in implementing and integrating frontend features using back
 
 ### Code-related significant issues
 
-- [#452](https://github.com/bounswe/bounswe2024group5/issues/452): Add Frontend Integration and UI Tests [PR #453](https://github.com/bounswe/bounswe2024group5/pull/453)
-- [#442](https://github.com/bounswe/bounswe2024group5/issues/442): Subtle UI Fixes [PR #445](https://github.com/bounswe/bounswe2024group5/pull/445)
-- [#437](https://github.com/bounswe/bounswe2024group5/issues/437): Integrate Autocomplete API [PR #439](https://github.com/bounswe/bounswe2024group5/pull/439)
+- [#452](https://github.com/bounswe/bounswe2024group5/issues/452): Add Frontend Integration and UI Tests [PR #453] (https://github.com/bounswe/bounswe2024group5/pull/453)
+- [#442](https://github.com/bounswe/bounswe2024group5/issues/442): Subtle UI Fixes [PR #445] (https://github.com/bounswe/bounswe2024group5/pull/445)
+- [#437](https://github.com/bounswe/bounswe2024group5/issues/437): Integrate Autocomplete API [PR #439] (https://github.com/bounswe/bounswe2024group5/pull/439)
 - [#435](https://github.com/bounswe/bounswe2024group5/issues/435): Fix difficulty intervals [PR #436](https://github.com/bounswe/bounswe2024group5/pull/436)
-- [#433](https://github.com/bounswe/bounswe2024group5/issues/433): Fix Quiz Solving Question Navigation Issue [PR #434](https://github.com/bounswe/bounswe2024group5/pull/434)
-- [#419](https://github.com/bounswe/bounswe2024group5/issues/419): Show The Forum Posts on Profile [PR #420](https://github.com/bounswe/bounswe2024group5/pull/420)
+- [#433](https://github.com/bounswe/bounswe2024group5/issues/433): Fix Quiz Solving Question Navigation Issue [PR #434] (https://github.com/bounswe/bounswe2024group5/pull/434)
+- [#419](https://github.com/bounswe/bounswe2024group5/issues/419): Show The Forum Posts on Profile [PR #420] (https://github.com/bounswe/bounswe2024group5/pull/420)
 - [#416](https://github.com/bounswe/bounswe2024group5/issues/416): Fix Google Credentials [PR #417](https://github.com/bounswe/bounswe2024group5/pull/417)
-- [#412](https://github.com/bounswe/bounswe2024group5/issues/412): Frontend UI and Logic Fixes [PR #413](https://github.com/bounswe/bounswe2024group5/pull/413)
+- [#412](https://github.com/bounswe/bounswe2024group5/issues/412): Frontend UI and Logic Fixes [PR #413] (https://github.com/bounswe/bounswe2024group5/pull/413)
 - [#404](https://github.com/bounswe/bounswe2024group5/issues/404): Fix Featured Quizzes Card Sizes
 - [#402](https://github.com/bounswe/bounswe2024group5/issues/402): Implement Image Upload Feature [PR #431](https://github.com/bounswe/bounswe2024group5/pull/431)
 - [#395](https://github.com/bounswe/bounswe2024group5/issues/395): Introduce Tests to Frontend Project [PR #453](https://github.com/bounswe/bounswe2024group5/pull/453)
