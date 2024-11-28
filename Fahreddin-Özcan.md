@@ -112,5 +112,8 @@ I love outdoor sports, especially hiking and cycling.
  | Fix Google Credentials | Frontend Implementation | 1h | Auth fix | [#417](https://github.com/bounswe/bounswe2024group5/pull/417) |
  | UI/UX Improvements | Frontend Implementation | 2h | Better UX | [#413](https://github.com/bounswe/bounswe2024group5/pull/413) |
  | Release Application | Software | 15m | Milestone Product |  |
+ | Wrote Frontend Test Report | Software Documentation | 30m | Test Coverage Report | [#460](https://github.com/bounswe/bounswe2024group5/issues/460) |
+ | Wrote General Testing Plan | Software Documentation | 1h | Testing Plan | [#460](https://github.com/bounswe/bounswe2024group5/issues/460) |
+
 
 </details>
