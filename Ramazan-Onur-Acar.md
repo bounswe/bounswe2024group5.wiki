@@ -87,7 +87,7 @@ American Football and Flag Football.
 
   | Task                     | Type      | Time taken | Related issue |
   | ------------------------ | --------- | -------    | ----------    |
-  | Add Mobile API calls for Forum Page and post details | Enhancement | 6 hours | [#423](https://github.com/bounswe/bounswe2024group5/issues/360) & [#361](https://github.com/bounswe/bounswe2024group5/issues/423)|
+  | Add Mobile API calls for Forum Page and post details | Enhancement | 6 hours | [#423](https://github.com/bounswe/bounswe2024group5/issues/423)|
   | Add additional API calls for profile screen and search page | Enhancement | 2 hours | ---- |
    
 
