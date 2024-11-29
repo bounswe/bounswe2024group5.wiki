@@ -1067,6 +1067,65 @@ The endpoint responds with a JSON array of up to five words matching the prefix 
 ]
 ```
 
+Also, one my other implementation is the integration for the `PUT /profile/me` endpoint in the mobile application, enabling users to update their profile settings. This functionality allows users to edit their name, email, and profile picture directly within the app. 
+
+#### **`PUT /profile/me` endpoint**  
+This endpoint is used to send updated user information to the server. Below is an example call to this endpoint:
+
+```javascript
+const response = await fetch(`${hostUrl}/api/profile/me`, {
+  method: "PUT",
+  headers: {
+    Authorization: `Bearer ${token}`,
+    "Content-Type": "application/json",
+  },
+  body: JSON.stringify({
+    name: name,
+    email: email,
+    profilePicture: uploadedProfilePictureUrl,
+  }),
+});
+
+if (response.ok) {
+  // Assuming the server returns JSON on successful update
+  const data = await response.json();
+  Alert.alert("Success", "Profile updated successfully.", [
+    {
+      text: "OK",
+      onPress: () => {
+        // Navigate back and trigger profile refresh
+        navigation.goBack();
+      },
+    },
+  ]);
+} else {
+  // Handle non-200 responses
+  let errorMessage = "Failed to update profile.";
+  try {
+    const errorData = await response.json();
+    errorMessage = errorData.message || errorMessage;
+  } catch (err) {
+    const errorText = await response.text();
+    console.error("Server Response:", errorText);
+    errorMessage = `Failed to update profile. Server responded with status ${response.status}.`;
+  }
+  Alert.alert("Error", errorMessage);
+}
+```
+
+The server responds with a JSON object confirming the updated profile information. For example, a successful response might look like this:
+
+```json
+{
+  "message": "Profile updated successfully",
+  "data": {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "profilePicture": "https://example.com/uploads/profile-pic.jpg"
+  }
+}
+```
+
 ### Code-related Significant Issues 
 
 * Add Domain-Specific Check to the Mobile, for Ensuring the Users Enter Valid Words [#349](https://github.com/bounswe/bounswe2024group5/issues/349) 
