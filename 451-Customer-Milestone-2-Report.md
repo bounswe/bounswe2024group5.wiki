@@ -274,7 +274,7 @@ const answersResponse = await fetch(
         });
 ```
 
-The response is a list of question answers:
+The response is a list of question answers. Every element in the list look like this:
 ```
 	id: 3 	// quiz ID
         quizAttemptId: 2
@@ -283,6 +283,62 @@ The response is a list of question answers:
         isCorrect: True
         updatedAt: 26/04/2024
 ```
+
+### Code-related significant issues
+
+- [#349](https://github.com/bounswe/bounswe2024group5/issues/349: Ensuring the Users Enter Valid Words (peer programming).
+- [#364](https://github.com/bounswe/bounswe2024group5/issues/364): Add Proficiency Level Selection to Registration. [PR#405](https://github.com/bounswe/bounswe2024group5/pull/405)
+- [#365](https://github.com/bounswe/bounswe2024group5/issues/365): Home Page Final Touches. [PR#370](https://github.com/bounswe/bounswe2024group5/pull/370)
+- [#371](https://github.com/bounswe/bounswe2024group5/issues/371): Add a Quiz Welcome Page [PR#374](https://github.com/bounswe/bounswe2024group5/pull/374)
+- [#389](https://github.com/bounswe/bounswe2024group5/issues/389): Add Quiz Finish Page Mobile. [PR #408](https://github.com/bounswe/bounswe2024group5/pull/408)
+
+### Management-related significant issues
+
+-
+
+### Pull Requests
+
+#### Created
+
+- [PR#370](https://github.com/bounswe/bounswe2024group5/pull/370): 
+    Created random elo and difficulty for quizzes since they don't exist in the backend yet.
+    Added placeholder image to quizzes since they don't exist in the backend yet.
+    Added a mock elo for the user to the home page. Also sort the quizzes for being the closest to the users elo.
+    Now selecting the dropdown on the "other quizzes" section filters the quizzes by their difficulty.
+- [PR#374](https://github.com/bounswe/bounswe2024group5/pull/374): I added the Quiz Welcome Page when we select a page from the home page.
+In that page, the details of the quiz are displayed.
+You can continue to solve the quiz or go back.
+- [PR#405](https://github.com/bounswe/bounswe2024group5/pull/405): Fixed bug where users were not authenticated after registration.
+Added picker for proficiency level in registration.
+Modified the API call to send field "englishProficiency".
+- [PR#408](https://github.com/bounswe/bounswe2024group5/pull/408): Fixed wrong answer not showing when you return back to a question in Quiz Solving.
+Added Quiz Finish Screen. It shows the number of right, wrong, empty answers.
+Added the buttons for Return Home, Quiz Description and Revise Answers.
+- [PR#408](https://github.com/bounswe/bounswe2024group5/pull/446): Added splash image and icon.
+Fixed home screen not taking user elo from api.
+Fixed home screen not getting difficulty from api.
+Fixed bug in quizzes for you filtering.
+Fixed quiz not finishing properly.
+Fixed false answer not showing red when you return back to previous questions.
+Fixed answered questions not showing when you return to attempt.
+Fixed quiz elo showing decimal points in home page.
+
+
+#### Reviewed/Merged
+
+- [PR#368](https://github.com/bounswe/bounswe2024group5/pull/368): My Quiz Preview Mobile (Ebrar)
+- [PR#426](https://github.com/bounswe/bounswe2024group5/pull/426): Add/mobile api calls for profile (Ramazan)
+- [PR#449](https://github.com/bounswe/bounswe2024group5/pull/449): Hotfix: Forum search Missing language parameter for Mobil (Ebrar)
+
+#### Challenges
+
+### Additional Information
+
+I wrote the two user stories [#353](https://github.com/bounswe/bounswe2024group5/issues/353)
+
+I built the apk for our release.
+
+I periodically update my personal page for my contributions.
 ## 5.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
 ### Responsibilities
