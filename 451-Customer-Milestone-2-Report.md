@@ -221,7 +221,7 @@ No splash image and icon, home screen not taking user elo from api, home screen 
 
 ### API Contributions
 
-I integrated several endpoints to mobile in the quiz creation, quiz solve, and profile screens. I will mention 2 of such endpoints I used:
+I integrated two endpoints. One in the home page and one in the quiz solving page.
 
 * **`Get /profile/me` endpoint**: The home page needed the elo of the user in order to sort the quizzes shown properly. I implemented this endpoint in order to get the elo of the user.
 
@@ -252,7 +252,7 @@ example:
 ```
 
 
-* **`PUT /question-answers?quizAttemptId={id}`` endpoint**:  This call was needed for getting the previous answers on a quiz solving attempt. In our app, the user can continue their solving attempt later. I needed to get the questions they already answered and show those as done in the solving screen.
+* **`PUT /question-answers?quizAttemptId={id}` endpoint**:  This call was needed for getting the previous answers on a quiz solving attempt. In our app, the user can continue their solving attempt later. I needed to get the questions they already answered and show those as done in the solving screen.
 ```py
 const answersResponse = await fetch(
         `${hostUrl}/api/question-answers?quizAttemptId=${attemptData.id}`,
@@ -286,7 +286,7 @@ The response is a list of question answers. Every element in the list look like 
 
 ### Code-related significant issues
 
-- [#349](https://github.com/bounswe/bounswe2024group5/issues/349: Ensuring the Users Enter Valid Words (peer programming).
+- [#349](https://github.com/bounswe/bounswe2024group5/issues/349): Ensuring the Users Enter Valid Words (peer programming).
 - [#364](https://github.com/bounswe/bounswe2024group5/issues/364): Add Proficiency Level Selection to Registration. [PR#405](https://github.com/bounswe/bounswe2024group5/pull/405)
 - [#365](https://github.com/bounswe/bounswe2024group5/issues/365): Home Page Final Touches. [PR#370](https://github.com/bounswe/bounswe2024group5/pull/370)
 - [#371](https://github.com/bounswe/bounswe2024group5/issues/371): Add a Quiz Welcome Page [PR#374](https://github.com/bounswe/bounswe2024group5/pull/374)
@@ -332,6 +332,10 @@ Fixed quiz elo showing decimal points in home page.
 
 #### Challenges
 
+The most challenging part was working with the API calls. The calls changed multiple times during the project, therefore I needed to update them.
+
+I also had a hard time deploying the backend on my own computer. I needed it to test my API calls before the cloud deployment. Somehow I couldn't make the localhost connection work.
+
 ### Additional Information
 
 I wrote the two user stories [#353](https://github.com/bounswe/bounswe2024group5/issues/353)
@@ -339,6 +343,7 @@ I wrote the two user stories [#353](https://github.com/bounswe/bounswe2024group5
 I built the apk for our release.
 
 I periodically update my personal page for my contributions.
+
 ## 5.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
 ### Responsibilities
