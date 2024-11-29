@@ -474,7 +474,7 @@ We are keeping track of the user's progression in the quizzes. When a user click
 
     - **POST `/api/question-answers`**: Records user's answers during quiz solving
   ```typescript
-  const response = await fetch(`${hostUrl}/api/question-answers`, {
+const response = await fetch(`${hostUrl}/api/question-answers`, {
   method: 'POST',
   headers: {
     'Authorization': `Bearer ${TOKEN}`,
@@ -485,25 +485,47 @@ We are keeping track of the user's progression in the quizzes. When a user click
     questionId,
     answer
   }),
-  });
+});
+
+// Response
+{
+  "id": 789,
+  "quizAttemptId": 123,
+  "questionId": 456,
+  "answer": "book",
+  "isCorrect": true,
+  "updatedAt": "2024-11-29T10:30:00Z"
+}
   ```
 
 By using the API above, we're now aware of the users quiz progression. In order to utilize this data, we fetch the attempt details from the api, and then render the quiz on the frontend with the data from the backend. Once we got the response, we fill in the users answer to quiz, and then navigate them to the last question unsolved.
 
   - **GET `/api/quiz-attempts`**: Fetches quiz progress and attempts
   ```typescript
-  const params = new URLSearchParams();
-  if (filters?.isCompleted) params.append('isCompleted', 'true');
-  if (filters?.quizId) params.append('quizId', quizId.toString());
+const params = new URLSearchParams();
+if (filters?.isCompleted) params.append('isCompleted', 'true');
+if (filters?.quizId) params.append('quizId', quizId.toString());
   
-  const response = await fetch(
+const response = await fetch(
     `${hostUrl}/api/quiz-attempts?${params.toString()}`,
     {
       headers: {
         'Authorization': `Bearer ${TOKEN}`,
       },
     }
-  );
+);
+
+[
+  {
+    "id": 123,
+    "userId": 456,
+    "quizId": 789,
+    "score": 85,
+    "completed": true,
+    "completedAt": "2024-11-29T10:35:00Z",
+    "updatedAt": "2024-11-29T10:35:00Z"
+  }
+]
   ```
 
 2. File Upload API
@@ -529,7 +551,9 @@ As per the feedback we've received in the milestone 1, we've decided to add imag
 
 
 			return (await response.text()) as string;
-		},
+		}
+// Response
+"https://storage.googleapis.com/quizzard-images/quiz-123.jpg"
   ```
 
 3. Word Autocomplete API
@@ -546,6 +570,15 @@ const response = await fetch(`${hostUrl}/api/autocomplete?${queryParams}`, {
     'Authorization': `Bearer ${TOKEN}`
   }
 });
+
+// Response
+[
+  "book",
+  "boot",
+  "boom",
+  "booth",
+  "bootstrap"
+]
 ```
 
 ### Code-related significant issues
