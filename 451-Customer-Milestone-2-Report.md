@@ -43,11 +43,10 @@ Our team members that have contributed to the project:
 - [6. Deliverables](#6-deliverables)
   * [6.1 Project Repository](#61-project-repository)
   * [6.2 RAM (Responsibility Assignment Matrix)](#62-ram-responsibility-assignment-matrix)
-  * [6.3 Meeting Notes](#63-meeting-notes)
-  * [6.4 A pre-release Version of our Software](#64-a-pre-release-version-of-our-software)
-  * [6.5 UX Design](#65-ux-design)
-  * [6.6 Utilized Standard](#66-utilized-standard)
-  * [6.7 API documentation](#67-api-documentation)
+  * [6.3 A pre-release Version of our Software](#63-a-pre-release-version-of-our-software)
+  * [6.4 UX Design](#64-ux-design)
+  * [6.5 Utilized Standard](#65-utilized-standard)
+  * [6.6 API documentation](#66-api-documentation)
 - [7. Testing](#7-testing)
   * [7.1 General Testing Plan](#71-general-testing-plan)
   * [7.2 Unit Tests](#72-unit-tests)
@@ -90,11 +89,10 @@ Deliverable | Status | Related Link
 Project Repository | Delivered | [repo](https://github.com/bounswe/bounswe2024group5)
 Project plan | Completed & Delivered | [jump](#43-project-plan)
 RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#62-ram-responsibility-assignment-matrix)
-Meeting notes | Completed & Documented | [jump](#63-meeting-notes)
-Pre-release Version of our Software | Implemented & Released | [jump](#64-a-pre-release-version-of-our-software)
-UX Design | Designed & Implemented | [jump](#65-ux-design)
-Utilized Standard | Designed & Implemented | [jump](#66-utilized-standard)
-API documentation | Designed & Implemented | [jump](#67-api-documentation)
+Pre-release Version of our Software | Implemented & Released | [jump](#63-a-pre-release-version-of-our-software)
+UX Design | Designed & Implemented | [jump](#64-ux-design)
+Utilized Standard | Designed & Implemented | [jump](#65-utilized-standard)
+API documentation | Designed & Implemented | [jump](#66-api-documentation)
 Individual Contributions (see section below) | Completed & Documented | [jump](#5-individual-contribution-table)
 Milestone Report | Completed & Delivered | this report
 
@@ -104,11 +102,9 @@ Milestone Report | Completed & Delivered | this report
 
 * **Project plan**: We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. [See](#43-project-plan) for more details.
 
-* **Meeting notes**: Meeting notes are beneficial in terms of keeping track of what we discussed and function as a reference point for us to go back whenever we need to remind of the specific discussions from the team meetings. We follow the template we produced in the last semester to take the notes, and we try to keep these notes as detailed as possible for the purpose of decent documentation. 
-
 * **RAM (Responsibility Assignment Matrix)**: We keep track of our individual task distributions in this matrix, and we often review it. This semester, [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) volunteered for the RAM revision duty. Other team members also review the matrix to arrange their responsibilities. RAM is particularly important in terms of task distributions in the sub temas (mobile, backend, frontend). With this visualization, we find it easier to distribute the tasks fairly among us.
 
-* **API documentation**: Our [API documentation](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml) includes detailed descriptions of available endpoints, including parameters, request methods, and sample responses. It forms the basis of a cohesive agreement between the different teams (front end, mobile and back end) in our group. In the image below, you can see the api-doc for the /autocomplete endpoint. [See](#67-api-documentation) for some API examples. 
+* **API documentation**: Our [API documentation](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml) includes detailed descriptions of available endpoints, including parameters, request methods, and sample responses. It forms the basis of a cohesive agreement between the different teams (front end, mobile and back end) in our group. In the image below, you can see the api-doc for the /autocomplete endpoint. [See](#66-api-documentation) for some API examples. 
 
 ![image](https://github.com/user-attachments/assets/672fa87c-69d1-40e4-8c44-124f3d5985c2)
 
@@ -282,26 +278,20 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 # 6. Deliverables
 
 ## 6.1 Project Repository
-* [Our repository](https://github.com/bounswe/bounswe2024group5)
+You can access our project [repository](https://github.com/bounswe/bounswe2024group5).
 ## 6.2 RAM (Responsibility Assignment Matrix)
-* [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
-## 6.3 Meeting Notes
-### 6.3.1 Lab Meeting Notes 
-[Lab Meeting #5 | 05.11.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%235-%7C-05.11.2024)
-
-### 6.3.2 Team Meeting Notes
-
-## 6.4 A pre-release Version of our Software
+You can access our project RAM [wiki](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+## 6.3 A pre-release Version of our Software
 * [customer-milestone-2 release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-2)
 
-## 6.5 UX Design
+## 6.4 UX Design
 
-## 6.6 Utilized Standard
+## 6.5 Utilized Standard
 
-## 6.7 API Documentation
+## 6.6 API Documentation
 You can access the our [API Document](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
 
-### 6.7.1 Post /auth/login
+### 6.6.1 Post /auth/login
 
 - Example schema:  
 ![image](https://github.com/user-attachments/assets/01d62a30-6697-48f4-892d-c59b1a86584c)
@@ -315,7 +305,7 @@ You can access the our [API Document](https://editor.swagger.io/?url=https://raw
   - 401:
     - ![image](https://github.com/user-attachments/assets/d1e98b17-0bbe-4151-aa8d-1445487c664d)
   
-### 6.7.2 Get /autocomplete?prefix={prefix}&language={language}
+### 6.6.2 Get /autocomplete?prefix={prefix}&language={language}
 
 - Example schema:
 
@@ -328,7 +318,7 @@ You can access the our [API Document](https://editor.swagger.io/?url=https://raw
   - 400:
     - ![image](https://github.com/user-attachments/assets/cea09acb-0ba3-4e6d-9574-82ff1342050b)
 
-### 6.7.3 Get /quizzes
+### 6.6.3 Get /quizzes
 
 - Example schema (with optional parameters):
 
@@ -340,7 +330,7 @@ You can access the our [API Document](https://editor.swagger.io/?url=https://raw
 
 
 
-### 6.7.4 Delete /quiz-attempts/{id}
+### 6.6.4 Delete /quiz-attempts/{id}
 
 - Example schema:
 
