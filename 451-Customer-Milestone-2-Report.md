@@ -647,12 +647,7 @@ Notable Coverage:
   - **Passed:** 0 (0% pass rate)
   - **Failed:** 3
 - **Execution Time:** 0.977s
-  - Transform: 
-  - Setup: 
-  - Collection: 
-  - Tests: 
-  - Environment: 
-  - Preparation: 
+
 
 #### 7.2.3.2 Test Distribution
 - `ProfileSettingsScreen.test.js`: 3 tests
