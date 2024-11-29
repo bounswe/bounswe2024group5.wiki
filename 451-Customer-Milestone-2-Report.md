@@ -538,13 +538,10 @@ Note that the delete request does not expect a response.
      - User registration and login
      - Profile updates
      - Data synchronization
-     - Notifications handling
 
 5. **Performance Benchmarks**
    - App launch time: < 2 seconds
    - Navigation responsiveness: < 100ms
-   - Memory usage: Optimized for low-end devices
-   - Frame rate: 60 FPS for animations
 
 </details>
 
