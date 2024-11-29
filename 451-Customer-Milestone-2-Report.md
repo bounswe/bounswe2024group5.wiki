@@ -191,7 +191,7 @@ Projects, take screenshots of the board and document them in your wiki, linking 
 section.
 ---> 
 
-We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. You can view the screenshot of our project plan below: (make this a toggle)
+We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. You can view the screenshot of our project plan from the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Project-Plan).
 
 ***
 
