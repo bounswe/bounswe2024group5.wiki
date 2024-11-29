@@ -29,15 +29,15 @@
 
 - 1.1.1.3 ❌ The user shall be able to change their publicly available profile picture.
 
-- 1.1.1.4 ⚠️ The user shall be able to set their supposed English proficiency level (e.g., beginner, intermediate, advanced).
+- 1.1.1.4 ✅ The user shall be able to set their supposed English proficiency level (e.g., beginner, intermediate, advanced).
 
-- 1.1.1.5 ❌The user shall be able to track the accumulated points of their account.
+- 1.1.1.5 ✅ The user shall be able to track the accumulated points of their account.
 
-- 1.1.1.6 ❌ The user shall be able to see their quiz history of their account.
+- 1.1.1.6 ⚠️ The user shall be able to see their quiz history of their account.
  
-- 1.1.1.7 ⚠️ The user shall be able to see the created quizzes of their account.
+- 1.1.1.7 ✅ The user shall be able to see the created quizzes of their account.
 
-- 1.1.1.8 ❌ The user shall be able to change their account's changeable details from the profile details page.
+- 1.1.1.8 ⚠️ The user shall be able to change their account's changeable details from the profile details page.
 
 - 1.1.1.9 ❌ The user shall be able to see their favorite questions in their profile page.
 
@@ -49,7 +49,7 @@
 
 <details><summary>1.1.2. Registration and Login Requirements</summary><blockquote>
 
-- 1.1.2.1 ⚠️ The user shall be able to register to the system with the following pieces of information: username, name, e-mail, password, and English proficiency level.
+- 1.1.2.1 ✅ The user shall be able to register to the system with the following pieces of information: username, name, e-mail, password, and English proficiency level.
 
 - 1.1.2.2 ⚠️ The user shall be able to change their passwords through the old password.
 
@@ -62,7 +62,7 @@
 <details><summary>1.1.3. Quiz Requirements</summary><blockquote>
 <details><summary>1.1.3.1 Quiz Generation Requirements</summary><blockquote>
 
-- 1.1.3.1.1 ⚠️ Users shall be able to create their own quizzes and share them with others.
+- 1.1.3.1.1 ✅ Users shall be able to create their own quizzes and share them with others.
 
 - 1.1.3.1.2 ❌ Users shall be able to add their favorited questions to their quizzes.
 
@@ -87,11 +87,11 @@
 
 <details><summary>1.1.3.2 Quiz Solving Requirements</summary><blockquote>
 
-- 1.1.3.2.1 ❌ Users shall accumulate points by completing quizzes.
+- 1.1.3.2.1 ✅ Users shall accumulate points by completing quizzes.
 
-- 1.1.3.2.2 ⚠️ Users shall be able to solve quizzes created by other users or themselves.
+- 1.1.3.2.2 ✅ Users shall be able to solve quizzes created by other users or themselves.
 
-- 1.1.3.2.3 ⚠️ Users shall be able to view quizzes created by other users that fit their proficiency level.
+- 1.1.3.2.3 ✅ Users shall be able to view quizzes created by other users that fit their proficiency level.
 
 - 1.1.3.2.4 ✅ Users shall be able to see the body of the question and the answer options.
 
@@ -99,7 +99,7 @@
 
 - 1.1.3.2.6 ✅ Users shall be able to see the solution after they answer their question.
 
-- 1.1.3.2.7 ❌ Users shall be able to see the statistics(number of right and wrong answers) and outcomes(point increase) of the quiz after they are finished.
+- 1.1.3.2.7 ✅ Users shall be able to see the statistics(number of right and wrong answers) and outcomes(point increase) of the quiz after they are finished.
 </blockquote>
 </details>
 
@@ -126,9 +126,9 @@
 
 <details><summary>1.1.5. Forum Requirements</summary><blockquote>
 
-- 1.1.5.1 ⚠️ Users shall be able to create forum posts to ask questions about English words or language learning.
+- 1.1.5.1 ✅ Users shall be able to create forum posts to ask questions about English words or language learning.
 
-- 1.1.5.2 ⚠️ Users shall be able to reply to forum posts and engage in discussions.
+- 1.1.5.2 ✅ Users shall be able to reply to forum posts and engage in discussions.
 
 - 1.1.5.3 ❌ Users shall be required to link their questions to relevant entries in Lexvo.
 
@@ -142,15 +142,15 @@
 ## 1.2. System Requirements
 <details><summary>1.2.1 Word/Quiz Requirements</summary><blockquote>
 
-- 1.2.1.1 ❌ The creation of quizzes shall utilize linked data sources to get senses and translations.
+- 1.2.1.1 ⚠️ The creation of quizzes shall utilize linked data sources to get senses and translations.
 - 1.2.1.2 ✅ The quiz questions shall be in one of the multiple formats:
     - 1.2.1.2.1 ⚠️ matching an English word with its Turkish counterpart.
     - 1.2.1.2.2 ⚠️ matching a Turkish word with its English counterpart.
     - 1.2.1.2.3 ⚠️ matching an English word with a sense out of choices.
-- 1.2.1.3 ❌ The system shall have a mechanism to determine the difficulty level of any word.
-- 1.2.1.4 ❌ The system shall calculate the difficulty level of quizzes by averaging the difficulty of each word.
+- 1.2.1.3 ⚠️ The system shall have a mechanism to determine the difficulty level of any word.
+- 1.2.1.4 ⚠️ The system shall calculate the difficulty level of quizzes by averaging the difficulty of each word.
 - 1.2.1.5 ⚠️ The quizzes shall be created by giving a list of words.
-- 1.2.1.6 ⚠️ The system shall keep the difficulty levels, definitions, translations, synonyms, antonyms, words with similar meanings, categories of words.
+- 1.2.1.6 ✅ The system shall keep the difficulty levels, definitions, translations, synonyms, antonyms, words with similar meanings, categories of words.
 
 
 </blockquote>
@@ -158,10 +158,10 @@
 
 <details><summary>1.2.2 Search Requirements</summary><blockquote>
 
-- 1.2.2.1 ❌ The system shall implement both semantic search and basic text search.
+- 1.2.2.1 ⚠️ The system shall implement both semantic search and basic text search.
 
-- 1.2.2.2 ❌ The system shall allow users to search for words.
-    - 1.2.2.2.1 ❌ The system shall show users definitions, translations, synonyms, antonyms, categories of the word, and example usages of the word as a result of the search. 
+- 1.2.2.2 ✅ The system shall allow users to search for words.
+    - 1.2.2.2.1 ⚠️ The system shall show users definitions, translations, synonyms, antonyms, categories of the word, and example usages of the word as a result of the search. 
 
 - 1.2.2.3 ❌ The system should allow users to search with the Turkish translation to find forum posts related to an English word.
 
@@ -180,16 +180,13 @@
 
 - 1.2.3.2 ⚠️ The feed page shall refresh automatically to show the other quizzes.
 
-- 1.2.3.3 ❌ The system shall suggest quizzes according to user's English level.
+- 1.2.3.3 ✅ The system shall suggest quizzes according to user's English level.
 
 - 1.2.3.4 ⚠️ The system shall allow users to see the other recommended quizzes.
 
 
-
 </blockquote>
 </details>
-
-
 
 
 </details>
