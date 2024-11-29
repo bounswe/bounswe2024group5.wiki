@@ -863,16 +863,24 @@ developer, or at least 1 complex API endpoint you have used if you worked as a
 front-end / mobile developer. Example call and response should be provided.
 Document here in what context / scenario the specific API endpoint is used in the
 project.
-* Code-related significant issues: Your issues (that you have resolved or reviewed
-significantly) that contribute to the code base demonstrated during the demo.
-* Management-related significant issues: Your issues (that you have resolved or
-reviewed significantly) that contribute to the management of the project.
-* Pull requests: You have created, merged, and reviewed. Please also briefly
-summarize what the conflict was (if you had any) and how it was resolved
-regarding the pull requests you have reviewed.
+### Code-related significant issues
+Add Domain-Specific Check to the Mobile, for Ensuring the Users Enter Valid Words [#349 (https://github.com/bounswe/bounswe2024group5/issues/349)
+Increase Similarity between Mobile and Web UI[#355](https://github.com/bounswe/bounswe2024group5/issues/355)
+Finalize Mobile Profile Pages for Milestone, add API Calls etc. [#360](https://github.com/bounswe/bounswe2024group5/issues/360)
+Initialize Profile and Profile Settings Page for Mobile [#361](https://github.com/bounswe/bounswe2024group5/issues/361)
+Add Mobile API Calls for Forum Page, Post Details, Comments and Upvotes [#423](https://github.com/bounswe/bounswe2024group5/issues/423)
+### Management-related significant issues: Your issues
+-
+
+### Pull Requests: 
+*Created
+Adding mobile api calls for profile: #426(https://github.com/bounswe/bounswe2024group5/pull/426)
+
+I faced no conflicts in my Pull Requests.
+
 ### Additional information
 
-Generally I take the apk builds. For this milestone's final apk build, I led the process of using expo and taking apk builds.
+Generally I take the APK builds. For this milestone's final apk build, I led the process of using expo and taking apk builds.
 
 ## 5.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 
