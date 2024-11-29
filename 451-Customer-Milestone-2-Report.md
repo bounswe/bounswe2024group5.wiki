@@ -150,23 +150,27 @@ We were already using WhatsApp for texting related to issues that needed to be r
 # 5. Individual Contribution Table
 
 <!--- Required Format:
-Member: (Your name)
-Responsibilities: A general description of the responsibilities assigned to you.
-Main contributions: The overall description of your contributions to the project for
-Customer Milestone 1.
-Code-related significant issues: The issues that you have personally resolved or reviewed
-that contribute to the code base demonstrated during the demo. You must provide the
-relevant PRs and commits.
-Non-code-related significant issues: The issues that you have personally resolved or
-reviewed. With brief explanations.
-Pull requests that you have created, merged, and reviewed. If you experienced any
-conflicts regarding the pull requests you have engaged in, briefly summarize the conflicts
-along with how they were resolved.
-Additional information: Mention any additional task you have performed that is not listed
-above.
-The qualities of good issues, commits, and pull/merge requests have been covered and
-reiterated numerous times throughout Cmpe352 and this semester. They must be well-written.
-Those that are closed must be done so appropriately (i.e. with links to relevant outcomes). -->
+* Member: (Your name)
+* Responsibilities: The overall description of responsibilities assigned to you
+* Main contributions: The overall description of your contributions to the project until
+Customer Milestone 2.
+* API contributions: Your contributions to the API development. Document here at
+least 1 complex API endpoint you have developed if you worked as a back-end
+developer, or at least 1 complex API endpoint you have used if you worked as a
+front-end / mobile developer. Example call and response should be provided.
+Document here in what context / scenario the specific API endpoint is used in the
+project.
+* Code-related significant issues: Your issues (that you have resolved or reviewed
+significantly) that contribute to the code base demonstrated during the demo.
+* Management-related significant issues: Your issues (that you have resolved or
+reviewed significantly) that contribute to the management of the project.
+* Pull requests: You have created, merged, and reviewed. Please also briefly
+summarize what the conflict was (if you had any) and how it was resolved
+regarding the pull requests you have reviewed.
+* Additional information: Mention any additional task you have performed that is not
+listed above.
+
+ -->
 
 ## 5.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
 
