@@ -672,7 +672,158 @@ I did the best I could trying to apply best frontend practices everywhere I coul
 
 ## 5.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
 
+### Responsibilities  
+Backend Development, Database Management, Deployment
 
+### Main Contributions  
+
+As a member of the backend team, my primary contributions in this milestone revolved around the creation and optimization of the dictionary database, as well as implementing and enhancing critical API endpoints. I also deployed the application before the customer presentation. Below is a detailed summary of my work:
+
+#### Database Contributions  
+1. **Dictionary Database Creation**:  
+   - Compiled English-to-Turkish translation data from a publicly available GitHub repository.  
+   - Imported WordNet data and used it to generate a **sense table**, linking words to their respective senses for semantic analysis.  
+
+2. **Word Scores Integration**:  
+   - Incorporated word scores into the English table. These scores were based on word usage frequency data provided by **Deniz** and **Süleyman**. My role involved integrating the scores seamlessly into the database.  
+
+3. **Optimization**:  
+   - Addressed performance issues in SQL queries fetching related posts by adding indexes to database tables, significantly improving query execution times.  
+
+#### API Contributions  
+1. **Endpoints Implementation**:  
+   - **Search Endpoint**:  
+     - Developed an endpoint to handle semantic search requests. This involved linking categories and synonyms from the database to provide more accurate and meaningful results.  
+
+   - **Related Posts Endpoint**:  
+     - Implemented an endpoint for fetching posts related to a given post. To enhance its performance:  
+       - Optimized slow SQL queries with additional indexing.  
+       - Introduced a caching mechanism to reduce response times from ~10 seconds to significantly faster subsequent executions.
+     - The query takes the post id as a parameter and returns the related posts. 
+        - **GET `/api/posts/{postId}/relatedPosts`**:
+        - Example Response:
+        ```json
+        [
+            {
+                "id": 5,
+                "username": "a",
+                "title": "An apple a day keeps the doctor away.",
+                "content": "I was wondering what does \"an apple a day keeps the doctor away\" mean?",
+                "tags": [
+                    "apple"
+                ],
+                "noUpvote": 1,
+                "noReplies": 3,
+                "createdAt": "2024-11-25T17:00:02.000+00:00",
+                "updatedAt": "2024-11-25T17:00:02.000+00:00"
+            },
+            {
+                "id": 16,
+                "username": "arinc",
+                "title": "Journey, Trip, Voyage",
+                "content": "I’m confused about the word 'journey.' How is it different from 'trip' or 'voyage'?",
+                "tags": [
+                    "journey",
+                    "trip",
+                    "voyage"
+                ],
+                "noUpvote": 1,
+                "noReplies": 1,
+                "createdAt": "2024-11-26T12:43:55.000+00:00",
+                "updatedAt": "2024-11-26T12:43:55.000+00:00"
+            }
+        ]
+
+        ```
+     - Here is the SQL query that I used to fetch related posts:
+     ```sql
+        SELECT fp.*
+        FROM (
+            SELECT post_id, MIN(query_order) AS query_order, MAX(max_category_id) AS max_category_id
+            FROM (
+                SELECT 
+                    post_id, 
+                    1 AS query_order, 
+                    NULL AS max_category_id
+                FROM post_tags
+                WHERE english_id IN (
+                    SELECT DISTINCT english_id
+                    FROM post_tags
+                    WHERE post_id = :postId
+                )
+                AND post_id != :postId
+                UNION ALL
+                SELECT 
+                    post_id, 
+                    2 AS query_order, 
+                    NULL AS max_category_id
+                FROM post_tags
+                WHERE english_id IN (
+                    SELECT DISTINCT english_id
+                    FROM word_to_sense
+                    WHERE sense_id IN (
+                        SELECT DISTINCT sense_id
+                        FROM word_to_sense
+                        WHERE english_id IN (
+                            SELECT DISTINCT english_id
+                            FROM post_tags
+                            WHERE post_id = :postId
+                        )
+                    )
+                )
+                AND post_id != :postId
+                UNION ALL
+                SELECT pt2.post_id AS post_id, 3 AS query_order, MAX(t2.category_id) AS max_category_id
+                FROM post_tags pt1
+                JOIN translate t1 ON pt1.english_id = t1.english_id
+                JOIN translate t2 ON t1.category_id = t2.category_id
+                JOIN post_tags pt2 ON t2.english_id = pt2.english_id
+                WHERE pt1.post_id = :postId
+                AND pt2.post_id <> :postId
+                GROUP BY pt2.post_id
+            ) combined
+            GROUP BY post_id
+        ) AS related_posts
+        LEFT JOIN forum_posts fp
+        ON related_posts.post_id = fp.id
+        ORDER BY related_posts.query_order ASC, related_posts.max_category_id DESC, related_posts.post_id DESC;
+     ```
+
+   - **Feed Endpoint**:  
+     - Created an endpoint that returns posts ordered by their creation timestamps.  
+
+2. **Pagination**:  
+   - Implemented pagination across all the endpoints mentioned above to reduce response sizes and avoid redundant posts in responses.  
+
+### Challenges Overcome  
+- Collaborated effectively with **Deniz** and **Süleyman** to integrate complex datasets and ensure accurate representation in the database.  
+- Tackled and resolved slow query execution issues through indexing and caching.  
+- Ensured efficient API performance by designing scalable and responsive database interactions.  
+
+These contributions significantly enhanced our application's backend functionality, ensuring smooth performance and improved user experience.
+
+#### Code-related significant issues
+- [#383](https://github.com/bounswe/bounswe2024group5/issues/383): Integrate WordNet Data and Scoring into Database
+- [#390](https://github.com/bounswe/bounswe2024group5/issues/390): Implement Search and Related Posts Endpoints
+
+#### Reviewed/Merged
+- [#444](https://github.com/bounswe/bounswe2024group5/pull/444)
+- [#443](https://github.com/bounswe/bounswe2024group5/pull/443)
+- [#441](https://github.com/bounswe/bounswe2024group5/pull/441)
+- [#406](https://github.com/bounswe/bounswe2024group5/pull/406)
+- [#399](https://github.com/bounswe/bounswe2024group5/pull/399)
+- [#386](https://github.com/bounswe/bounswe2024group5/pull/386)
+- [#373](https://github.com/bounswe/bounswe2024group5/pull/373)
+
+
+#### Pull Requests:
+- [#410](https://github.com/bounswe/bounswe2024group5/pull/410): Add search endpoints to api doc
+- [#407](https://github.com/bounswe/bounswe2024group5/pull/407): Implement Semantic Search
+- [#382](https://github.com/bounswe/bounswe2024group5/pull/382): 
+Add word senses and scores to database
+
+#### Additional Information
+I also deployed the application to the cloud before the customer presentation. After the deployment, I also tested the application and addressed the issues that occured after the deployment.
 
 ## 5.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
 
