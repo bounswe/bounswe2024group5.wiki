@@ -823,9 +823,23 @@ export const useFetchPosts = (params?: { username?: string; tag?: string }) => {
 
 #### Code-related significant issues
 
-[#345](https://github.com/bounswe/bounswe2024group5/issues/345): Implement forum frontend 
-[#438](https://github.com/bounswe/bounswe2024group5/issues/438): Integrate forum into quiz solving page
-[#448](https://github.com/bounswe/bounswe2024group5/issues/448): Forum search
+* [#345](https://github.com/bounswe/bounswe2024group5/issues/345): Implement forum frontend 
+* [#438](https://github.com/bounswe/bounswe2024group5/issues/438): Integrate forum into quiz solving page
+* [#448](https://github.com/bounswe/bounswe2024group5/issues/448): Forum search
+
+#### Management Related Significant Issues
+
+* [#379](https://github.com/bounswe/bounswe2024group5/issues/379): Document the user experience decisions made in the previous lab.
+
+#### Pull Requests:
+
+* [346](https://github.com/bounswe/bounswe2024group5/pull/346): implement forum
+* [406](https://github.com/bounswe/bounswe2024group5/pull/406): enable cors
+* [418](https://github.com/bounswe/bounswe2024group5/pull/418): save username to session storage
+* [447](https://github.com/bounswe/bounswe2024group5/pull/447): integrate forum to quiz solving page
+* [451](https://github.com/bounswe/bounswe2024group5/pull/451): implement forum search
+* [454](https://github.com/bounswe/bounswe2024group5/pull/454): related posts
+* [457](https://github.com/bounswe/bounswe2024group5/pull/457): fix reply error
 
 
 ## 5.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
