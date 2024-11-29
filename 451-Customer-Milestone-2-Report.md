@@ -939,7 +939,7 @@ Fail response:
     "message": "Full authentication is required to access this resource",
     "status": 401
 }
-json
+```
 Successful response:
 ```json
 "https://storage.googleapis.com/quizzard-bucket/dcebfb60-f928-48c1-94a2-4c3cbad85080-example.png"
