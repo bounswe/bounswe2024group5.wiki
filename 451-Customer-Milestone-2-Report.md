@@ -1281,6 +1281,18 @@ You can access the customer-milestone-2 [release](https://github.com/bounswe/bou
 
 ## 6.4 UX Design
 
+With the focus of domain specificity, we did some changes to our UX design, some of them including:
+
+* When user tries to input a word both in the forum post creation and quiz creation, we provide them with the suggestions of english words with a dropdown. With this, even the users with low english word knowledge can type in their target words.
+
+* We've implemented quiz progression tracking, which allows the users keep solving quizzes where they left off. So they don't have to type in the words they've already studied.
+
+* Users can see the quizzes other players have solved, which enables users to learn about new and high quality quizzes.
+
+* While solving quizzes, users can see the related posts for that word, which enables them to learn about the word at instant if they would like to have some guidance.
+
+* Within a forum post, users can see related posts, which enables them to access other resources and knowledge easier with fewer clicks.
+
 ## 6.5 Utilized Standards
 
 ### ARIA
