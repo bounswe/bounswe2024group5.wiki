@@ -901,7 +901,7 @@ One of the features we found necessary for users to be comfortable while using t
 
 Finally, I wrote unit tests for autocomplete, wordchecker controllers and favoritequiz service.
 
-Apart from these, I tried to make the biggest contribution I could to the development of our application by coming to all labs and staying in constant communication with my friends via teams and whatsapp.
+Apart from these, I tried to make the biggest contribution I could to the development of our application by coming to all labs and staying in constant communication with my friends via teams and whatsapp. Finally, I was one of the main writer of this report.
 
 ### API Contributions
 As I mentioned above, I wrote the file-upload, autocomplete, favoriteQuiz, favoriteQuestion, difficulty algorithm and scoring system that we thought were very necessary for our application.
@@ -1479,4 +1479,4 @@ Overall Coverage:
 
 
 # Main Authors
-[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
