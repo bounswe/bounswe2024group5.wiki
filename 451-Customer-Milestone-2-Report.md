@@ -886,7 +886,216 @@ Generally I take the APK builds. For this milestone's final apk build, I led the
 
 ## 5.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
-***
+### Responsibilities
+
+Back-end team, Documentation and Implementation, Testing Implementation
+
+### Main contributions
+
+Since our application is based on the user improving their language skills by solving quizzes, one of the conditions that must be certain in our application is that there is a scoring system for words, quizzes and users. In this scoring system, I developed an algorithm to calculate the scores of the words in our database. Then, by calculating the average scores of the words, I calculated the scores of the quizzes and therefore their difficulty levels. Then, I developed a score system for how the user score changes after solving the quiz. Then, after various trials, I mapped the scores according to the CEFR levels. This was the longest, most tiring and, in my opinion, the most important job I did in this milestone.
+
+Apart from these, I wrote the question and quiz favorite endpoints that we have not yet added to our application but prepared the backend side.
+
+One of the features that I consider essential in our application is uploading images and GIFs. I added the file/upload feature for the use of mobile and frontend teams. Thus, images and GIFs uploaded by the user were allowed in user profiles and quizzes. This added color to our application.
+
+One of the features we found necessary for users to be comfortable while using the application was the auto-complete feature. Thus, the user will be able to easily find a word that they do not fully remember in English and use it in quizzes and forums. I also developed this feature for Turkish.
+
+Finally, I wrote unit tests for autocomplete, wordchecker controllers and favoritequiz service.
+
+Apart from these, I tried to make the biggest contribution I could to the development of our application by coming to all labs and staying in constant communication with my friends via teams and whatsapp.
+
+### API Contributions
+As I mentioned above, I wrote the file-upload, autocomplete, favoriteQuiz, favoriteQuestion, difficulty algorithm and scoring system that we thought were very necessary for our application.
+
+#### 1. File upload:
+We let user to upload any image and GIF to quizzes and their profile pictures.
+
+ java 
+//Controller:
+@PostMapping("/upload")
+    public ResponseEntity<String> uploadFile(@RequestParam("file") MultipartFile file) {
+        try {
+            String fileUrl = fileUploadService.uploadFile(file);
+            return ResponseEntity.ok(fileUrl);
+        } catch (IOException e) {
+            return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body("Could not uploading file" + e.getMessage());
+        }
+    }
+//Service:
+public String uploadFile(MultipartFile file) throws IOException {
+        String fileName = UUID.randomUUID().toString() + "-" + file.getOriginalFilename();
+        BlobId blobId = BlobId.of(bucketName, fileName);
+        BlobInfo blobInfo = BlobInfo.newBuilder(blobId).build();
+        storage.create(blobInfo, file.getBytes());
+
+        return String.format("https://storage.googleapis.com/%s/%s", bucketName, fileName);
+    }
+
+json
+Fail response:
+{
+    "path": "/file/upload",
+    "error": "Unauthorized",
+    "message": "Full authentication is required to access this resource",
+    "status": 401
+}
+Successful response:
+"https://storage.googleapis.com/quizzard-bucket/dcebfb60-f928-48c1-94a2-4c3cbad85080-example.png"
+
+
+#### 2. Auto-complete:
+java
+//Controller:
+@GetMapping
+    public List<String> autoCompleteSuggestions(@RequestParam String prefix, @RequestParam String language) {
+
+        if (language.equals("turkish")) {
+            return turkishRepository.findTop5ByWordStartingWith(prefix)
+                    .stream()
+                    .toList();
+        } else if (language.equals("english")) {
+            return englishRepository.findTop5ByWordStartingWith(prefix)
+                    .stream()
+                    .toList();
+        } else {
+            return List.of();
+        }
+    }
+// Repository
+@Query("SELECT e.word FROM English e WHERE e.word LIKE :prefix% AND e.score != 2000 ORDER BY e.score LIMIT 10")
+    List<String> findTop5ByWordStartingWith(@Param("prefix") String prefix);
+@Query(value = """
+    SELECT word 
+    FROM (
+        SELECT t.word, MIN(e.score) AS score
+        FROM turkish t
+        INNER JOIN translate tr ON t.id = tr.turkish_id
+        INNER JOIN english e ON e.id = tr.english_id
+        WHERE t.word LIKE :prefix%
+          AND e.score != 2000
+          AND t.word NOT LIKE '% %'
+        GROUP BY t.word
+    ) AS sub
+    ORDER BY score
+    LIMIT 10
+    """,
+            nativeQuery = true)
+    List<String> findTop5ByWordStartingWith(@Param("prefix") String prefix);
+
+json
+Responses (for prefix "ne"):
+[
+    "new",
+    "need",
+    "never",
+    "next",
+    "news",
+    "needs",
+    "near",
+    "network",
+    "nearly",
+    "necessary"
+]
+
+#### 3. FavoriteQuiz:
+
+
+java
+//Controller for Post /favorite-quiz
+@PostMapping
+    public ResponseEntity<FavoriteQuizResponse> addFavoriteQuiz(@RequestHeader("Authorization") String jwtToken,
+                                                        @RequestBody FavoriteQuizRequest favoriteQuizRequest) {
+
+        FavoriteQuizResponse favoriteQuiz = favoriteQuizService.addFavoriteQuiz(jwtToken, favoriteQuizRequest);
+        URI location = ServletUriComponentsBuilder
+                .fromCurrentRequest()
+                .path("/{id}")
+                .buildAndExpand(favoriteQuiz.getId())
+                .toUri();
+        return ResponseEntity.created(location).body(favoriteQuiz);
+    }
+//Service
+public FavoriteQuizResponse addFavoriteQuiz(String jwtToken, FavoriteQuizRequest favoriteQuizRequest) {
+        String solverUsername = jwtUtils.getUserNameFromJwtToken(jwtToken.substring(7));
+        User user = userService.getOneUserByUsername(solverUsername);
+
+        FavoriteQuiz favoriteQuiz = favoriteQuizRepository.findByUserIdAndQuizId(user.getId(), favoriteQuizRequest.getQuizId())
+                .orElse(null);
+        if (favoriteQuiz != null) {
+            throw new RuntimeException("You have already added this quiz to favorites.");
+        }
+        Quiz quiz = quizRepository.findById(favoriteQuizRequest.getQuizId())
+                .orElseThrow(() -> new ResourceNotFoundException("Quiz not found with id: " + favoriteQuizRequest.getQuizId()));
+        FavoriteQuiz favoriteQuiz2 = new FavoriteQuiz();
+        favoriteQuiz2.setUser(user);
+        favoriteQuiz2.setQuiz(quiz);
+        favoriteQuiz2.setCreatedAt(new Date());
+        favoriteQuizRepository.save(favoriteQuiz2);
+        return new FavoriteQuizResponse(favoriteQuiz2);
+    }
+
+//Repository:
+Optional<FavoriteQuiz> findByUserIdAndQuizId(Long userId, Long quizId);
+
+json
+Request:
+{
+  "quizId": "2"
+}
+
+
+json
+Failed responses:
+{
+    "path": "/favorite-quiz",
+    "error": "Unauthorized",
+    "message": "Full authentication is required to access this resource",
+    "status": 401
+}
+"Quiz not found with id: 3"
+"You have already added this quiz to favorites."
+
+json
+Successful responses:
+{
+    "id": 2,
+    "userId": 7,
+    "quizId": 2,
+    "createdAt": "2024-11-29T17:24:03.650+00:00",
+    "updatedAt": "2024-11-29T17:24:03.650+00:00"
+}
+
+### Code related significant issues
+
+- [#424](https://github.com/bounswe/bounswe2024group5/issues/424): Revise for autocomplete
+- [#391](https://github.com/bounswe/bounswe2024group5/issues/391): Favorite quiz and question endpoints
+- [#387](https://github.com/bounswe/bounswe2024group5/issues/387): File upload
+- [#372](https://github.com/bounswe/bounswe2024group5/issues/372): Difficulty algorithm and score system
+- [#351](https://github.com/bounswe/bounswe2024group5/issues/351): Word checker
+
+### Pull requests
+
+#### Created
+
+- [#443](https://github.com/bounswe/bounswe2024group5/pull/443): Error about quiz score calculation fixed
+- [#440](https://github.com/bounswe/bounswe2024group5/pull/440): Implemented some unit tests
+- [#425](https://github.com/bounswe/bounswe2024group5/pull/425): Autocomplete for English words and Turkish words
+- [#422](https://github.com/bounswe/bounswe2024group5/pull/422): Favorite quiz and question endpoints
+- [#388](https://github.com/bounswe/bounswe2024group5/pull/388): File upload functionality for backend
+- [#373](https://github.com/bounswe/bounswe2024group5/pull/373): Difficulty algorithm and score system
+- [#354](https://github.com/bounswe/bounswe2024group5/pull/354): Initial version of autocomplete
+- [#347](https://github.com/bounswe/bounswe2024group5/pull/347): Word-checker endpoint
+
+#### Merged/Reviewed
+
+- [#429](https://github.com/bounswe/bounswe2024group5/pull/429): Small API correction
+- [#428](https://github.com/bounswe/bounswe2024group5/pull/428): Correct answer suggestion endpoint
+- [#421](https://github.com/bounswe/bounswe2024group5/pull/421): Update for /quizzes endpoints
+- [#382](https://github.com/bounswe/bounswe2024group5/pull/382): Word senses and scores
+- [#381](https://github.com/bounswe/bounswe2024group5/pull/381): Forum Post Related Endpoints
+- [#363](https://github.com/bounswe/bounswe2024group5/pull/363): Implemented question answers backend
+- [#357](https://github.com/bounswe/bounswe2024group5/pull/357): Implement quiz attempts backend
+
 
 # 6. Deliverables
 
