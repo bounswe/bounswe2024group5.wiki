@@ -279,10 +279,12 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 
 ## 6.1 Project Repository
 You can access our project [repository](https://github.com/bounswe/bounswe2024group5).
+
 ## 6.2 RAM (Responsibility Assignment Matrix)
-You can access our project RAM [wiki](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
+You can access our project RAM [wiki](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)).
+
 ## 6.3 A pre-release Version of our Software
-* [customer-milestone-2 release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-2)
+You can access the customer-milestone-2 [release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-2).
 
 ## 6.4 UX Design
 
