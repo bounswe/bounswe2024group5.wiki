@@ -909,7 +909,7 @@ As I mentioned above, I wrote the file-upload, autocomplete, favoriteQuiz, favor
 #### 1. File upload:
 We let user to upload any image and GIF to quizzes and their profile pictures.
 
- java 
+```java 
 //Controller:
 @PostMapping("/upload")
     public ResponseEntity<String> uploadFile(@RequestParam("file") MultipartFile file) {
@@ -929,21 +929,24 @@ public String uploadFile(MultipartFile file) throws IOException {
 
         return String.format("https://storage.googleapis.com/%s/%s", bucketName, fileName);
     }
-
-json
+```
 Fail response:
+```json
+
 {
     "path": "/file/upload",
     "error": "Unauthorized",
     "message": "Full authentication is required to access this resource",
     "status": 401
 }
+json
 Successful response:
+```json
 "https://storage.googleapis.com/quizzard-bucket/dcebfb60-f928-48c1-94a2-4c3cbad85080-example.png"
-
+```
 
 #### 2. Auto-complete:
-java
+```java
 //Controller:
 @GetMapping
     public List<String> autoCompleteSuggestions(@RequestParam String prefix, @RequestParam String language) {
@@ -980,9 +983,10 @@ java
     """,
             nativeQuery = true)
     List<String> findTop5ByWordStartingWith(@Param("prefix") String prefix);
-
-json
+```
 Responses (for prefix "ne"):
+```json
+
 [
     "new",
     "need",
@@ -995,11 +999,11 @@ Responses (for prefix "ne"):
     "nearly",
     "necessary"
 ]
-
+```
 #### 3. FavoriteQuiz:
 
 
-java
+```java
 //Controller for Post /favorite-quiz
 @PostMapping
     public ResponseEntity<FavoriteQuizResponse> addFavoriteQuiz(@RequestHeader("Authorization") String jwtToken,
@@ -1035,16 +1039,18 @@ public FavoriteQuizResponse addFavoriteQuiz(String jwtToken, FavoriteQuizRequest
 
 //Repository:
 Optional<FavoriteQuiz> findByUserIdAndQuizId(Long userId, Long quizId);
-
-json
+```
 Request:
+```json
+
 {
   "quizId": "2"
 }
+```
 
 
-json
 Failed responses:
+```json
 {
     "path": "/favorite-quiz",
     "error": "Unauthorized",
@@ -1053,9 +1059,10 @@ Failed responses:
 }
 "Quiz not found with id: 3"
 "You have already added this quiz to favorites."
+```
 
-json
 Successful responses:
+```json
 {
     "id": 2,
     "userId": 7,
@@ -1063,7 +1070,7 @@ Successful responses:
     "createdAt": "2024-11-29T17:24:03.650+00:00",
     "updatedAt": "2024-11-29T17:24:03.650+00:00"
 }
-
+```
 ### Code related significant issues
 
 - [#424](https://github.com/bounswe/bounswe2024group5/issues/424): Revise for autocomplete
