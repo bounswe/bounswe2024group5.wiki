@@ -635,6 +635,70 @@ Notable Coverage:
 </details>
 
 ### 7.2.3 Mobile
+<details>
+<summary>Report</summary>
+
+#### 7.2.3.1 Test Execution Summary
+- **Total Test Files:** 1
+- **Total Test Suites:** 1
+  - **Passed:** 0
+  - **Failed:** 1
+- **Total Tests:** 3
+  - **Passed:** 0 (0% pass rate)
+  - **Failed:** 3
+- **Execution Time:** 0.977s
+  - Transform: 
+  - Setup: 
+  - Collection: 
+  - Tests: 
+  - Environment: 
+  - Preparation: 
+
+#### 7.2.3.2 Test Distribution
+- `ProfileSettingsScreen.test.js`: 3 tests
+  - `successfully updates the profile without changing the profile picture`
+  - `successfully updates the profile with changing the profile picture`
+  - `handles API failure when updating the profile`
+
+#### 7.2.3.3 Coverage Analysis
+Overall Coverage:
+- Statements: *Data not available*
+- Branches: *Data not available*
+- Functions: *Data not available*
+- Lines: *Data not available*
+
+*Note: Coverage data is unavailable due to test failures.*
+
+#### 7.2.3.4 Issues
+- **Test Failures:**
+  - All test cases in `ProfileSettingsScreen.test.js` are failing.
+  - **Error Summary:**
+    - No tests were executed successfully.
+    - Possible reasons include:
+      - Incorrect test setup or configurations.
+      - Missing or improperly mocked dependencies.
+      - Syntax or runtime errors in test files.
+- **Environment Warnings:**
+  - Potential issues with React Native testing environment setup.
+  - Missing or outdated dependencies may contribute to test failures.
+
+#### 7.2.3.5 Next Steps
+1. **Investigate Test Failures:**
+   - Review error logs to identify the root causes of the test failures.
+   - Ensure all necessary dependencies and mocks are correctly configured.
+2. **Fix Test Configurations:**
+   - Verify the testing environment setup for React Native.
+   - Update or correct any misconfigurations in test files.
+3. **Implement Remaining Tests:**
+   - Implement all remaining test coverage by adding more test cases for all mobile components.
+   - Focus on critical user paths and functionalities.
+4. **Improve Coverage Metrics:**
+   - Once tests are passing, integrate coverage tools to monitor and improve test coverage.
+5. **Allocate Time for Testing:**
+   - Prioritize testing tasks in the project timeline to ensure comprehensive coverage in upcoming milestones.
+
+</details>
+
 
 # Main Authors
 [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
