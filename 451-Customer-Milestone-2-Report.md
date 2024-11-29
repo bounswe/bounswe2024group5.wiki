@@ -160,6 +160,27 @@ impact your process.
 
 ## 4.2 Plan for completing the Project
 
+With the milestone 2 coming to an end, we can say that we've implemented most of the necessary features that makes our application function, including all backend, mobile and frontend. It should also be noted that, almost none of the implemented features uses mock data, so everything works in sync with backend with real data from database. After this point, we can group the necessary further improvement towards completing the project in these groups:
+
+1. Fixing the existing bugs
+Since we're an agile team, we're implementing features in a fast manner and there are few flaws in some of the flows. This is our number one priority going forward.
+
+2. Test coverage
+To make sure that everything works as intended and maintain the software quality, we need to increase our test coverage.
+
+3. Feature Additions
+Throughout the development process and during customer presentations, we've collected feedbacks for possible features. One of the major focuses and the most time consuming one will be implementing these features. It's possible that not all are implemented at the final state, but our roadmap is as below:
+
+* First, we want to improve the learning experience. For that, we'll put more information about the word on the quiz solving page, so that there are enough resources to learn about the word while solving the quiz. This will include images, meaning, example usages.
+* We will improve the CRUD operations on quizzes and implement quiz update and deletion.
+* We will add quiz upvote and favourites list.
+* Photo suggestions from wikidata for quiz images
+* Improvements in the difficulty algorithm
+* Improvements in the user level detection and score gain algorithm
+* Follow action, followers and feed implementation
+etc.
+
+
 ## 4.3 Project Plan
 
 <!---
