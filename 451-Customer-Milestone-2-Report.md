@@ -454,7 +454,16 @@ Frontend Development, Conceptual Research, Meeting Notes Organiser, Testing Impl
 
 ### Main Contrubutitons
 
-I played a key role in implementing and integrating frontend features using backend APIs, focusing on core functionalities like quiz management, authentication and user profiles. I established frontend testing practices and managed API integrations. I also contributed to documentation efforts and maintained project quality standards. I worked on improving the user experience through multiple subtle UI enhancements and implementing critical features like autocomplete and image upload capabilities.
+During Milestone 2, I focused on establishing frontend testing practices and implementing core features using backend APIs. I set up React Testing Library infrastructure for component testing and developed comprehensive testing guidelines in our Software Quality Plan. This helped maintain code quality standards across the platform.
+
+For feature development, I implemented the quiz solving system which tracks user progress through questions, allows pausing/resuming attempts, and provides navigation between questions. I built this with an emphasis on user experience, adding features like progress indicators and difficulty badges. The system integrates with our backend APIs to store user answers and calculate scores.
+
+To improve data quality and user experience, I implemented word autocomplete functionality for both quiz questions and forum tags. This standardizes language input while helping users with word suggestions. I also added file upload capabilities for quiz images and profile photos using Google Cloud Storage, making the platform more visually engaging.
+
+I enhanced the profile system by integrating forum activity display and quiz history. The profile page now shows user's quiz attempts, created quizzes, and forum participation in a unified view. This required careful API integration and state management using React Query to handle complex data relationships.
+
+For project quality, I implemented WAI-ARIA accessibility standards and worked on maintaining consistent UI/UX between mobile and web platforms. I collaborated extensively with the mobile team to ensure feature parity and wrote c
+
 
 ### API Contributions
 
