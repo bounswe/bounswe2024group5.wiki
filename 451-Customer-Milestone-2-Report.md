@@ -881,7 +881,9 @@ No Issue.
 
 ### Pull Requests
 * Created Adding mobile api calls for Profile and Forum Page, enhancing forum Page: [#426](https://github.com/bounswe/bounswe2024group5/pull/426)
-* Initialize mobile Profile and Profile Settings Pages, fixing bugs in Home and Forum Screen: [#362] (https://github.com/bounswe/bounswe2024group5/pull/362) I faced no conflicts in my Pull Requests.
+* Initialize mobile Profile and Profile Settings Pages, fixing bugs in Home and Forum Screen: [#362](https://github.com/bounswe/bounswe2024group5/pull/362) 
+
+I faced no conflicts in my Pull Requests.
 
 ### Challenges
 
