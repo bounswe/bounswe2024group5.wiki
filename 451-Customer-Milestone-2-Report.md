@@ -821,6 +821,12 @@ export const useFetchPosts = (params?: { username?: string; tag?: string }) => {
 
 ```
 
+#### Code-related significant issues
+
+[#345](https://github.com/bounswe/bounswe2024group5/issues/345): Implement forum frontend 
+[#438](https://github.com/bounswe/bounswe2024group5/issues/438): Integrate forum into quiz solving page
+[#448](https://github.com/bounswe/bounswe2024group5/issues/448): Forum search
+
 
 ## 5.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
