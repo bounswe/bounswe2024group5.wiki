@@ -958,10 +958,49 @@ The ARIA (Accessible Rich Internet Applications) standard enhances web accessibi
 
 Examples
 
-- role="main"
+- **role="main"**: Describes the main content area of the page for screen readers.
 
 ```html
 <main role="main" aria-label="Quiz listing page">
+```
+
+- **aria-label** for buttons and links
+
+```html
+<Link to="/add-quiz" aria-label="Create a new quiz">
+```
+
+- **aria-labelledby** for section headings
+```html
+<section aria-labelledby="all-quizzes-section">
+  <h2 id="all-quizzes-section">All Quizzes</h2>
+```
+
+- **aria-label** for interactive components
+```html
+<select
+  aria-label="Filter quizzes by difficulty level"
+  aria-description="Filter quizzes by learning difficulty: beginner, intermediate, or advanced">
+```
+
+- **aria-label** for dynamic quiz listings
+```html
+<div role="listitem" aria-label="Educational quiz: Advanced Math - Advanced level quiz">
+```
+
+- **aria-label** for search input
+```html
+<input
+  aria-label="Search quizzes"
+  role="searchbox"
+/>
+```
+
+- **aria-label** for pagination
+```html
+<div aria-label="Quiz pagination">
+  <Pagination aria-label="Page 1 of 10" />
+</div>
 ```
 
 # 7. Testing
