@@ -42,13 +42,12 @@ Our team members that have contributed to the project:
   * [5.8 SÜLEYMAN EMİR TAŞAN](#58-SÜLEYMAN-EMİR-TAŞAN)
 - [6. Deliverables](#6-deliverables)
   * [6.1 Project Repository](#61-project-repository)
-  * [6.2 Communication Plan](#62-communication-plan)
-  * [6.3 RAM (Responsibility Assignment Matrix)](#63-ram-responsibility-assignment-matrix)
-  * [6.4 Meeting Notes](#64-meeting-notes)
-  * [6.5 A pre-release Version of our Software](#65-a-pre-release-version-of-our-software)
-  * [6.6 UX Design](#66-ux-design)
-  * [6.7 Utilized Standard](#67-utilized-standard)
-  * [6.8 API documentation](#68-api-documentation)
+  * [6.2 RAM (Responsibility Assignment Matrix)](#62-ram-responsibility-assignment-matrix)
+  * [6.3 Meeting Notes](#63-meeting-notes)
+  * [6.4 A pre-release Version of our Software](#64-a-pre-release-version-of-our-software)
+  * [6.5 UX Design](#65-ux-design)
+  * [6.6 Utilized Standard](#66-utilized-standard)
+  * [6.7 API documentation](#67-api-documentation)
 - [7. Testing](#7-testing)
   * [7.1 General Testing Plan](#71-general-testing-plan)
   * [7.2 Unit Tests](#72-unit-tests)
@@ -65,10 +64,17 @@ Quizzard is a language learning platform for Turkish speakers. It helps users ac
 
 Users can either solve quizzes that they themselves have created or quizzes created by other users. This enables a community of language learners help each other through their learning journey. But quiz sharing isn't the only mechanism through which users can help each other. They can also answer questions related to specific words that are asked by other users on the forum.
 
-On the whole, Quizzard's quiz and forum features are the main drivers of language advancement for Turkish speaking individuals in our project.
+Overall, Quizzard's quiz and forum features are the main drivers of language advancement for Turkish speaking individuals in our project.
 
 ## 1.2 Project Status
-....
+
+During this last month, sinse Milestone 1, we implemented the most of the backend infrastructure. Quiz creation, and quiz solve attempt, forum post creation, search and other functionalities endpoints were designed. Moreover, we integrated the open-source database we will use for the quiz data. 
+
+On the mobile client side, backend integration were implemented for several features. Web users are now able to use quiz and forum functionalities to the fullest. On the web client side, similar to the mobile, most of the necessary features were implemented. In addition, we added a section for related forum posts in the quiz-solve page, as a part of the customer feedback we received in the first customer presentation. 
+
+In terms of UI/UX, both mobile and web now has quiz images displayed. We also worked to make the UI for both clients similar to each other to keep consistent UI for our app. For a better user experience, we thought of users who start solving a quiz in our platform but leave on the half way for various reasons. To handle such occurrences, we introduced the "in progress" status for the quizzes so that whenever a user goes back to a quiz they solved half-way previously, we retrieve their previous answers to offer the users to continue from where they left off. This feature is fully implemented in the web and partially implemented in the mobile client, to be completed soon. 
+
+In addition, we started implementing the profile page on both clients, which is an ongoing feature that is being improved still. 
 
 *** 
 
@@ -79,34 +85,30 @@ On the whole, Quizzard's quiz and forum features are the main drivers of languag
 
 # 3. List and Status of Deliverables
 
-CHANGE THE FOLLOWING OLD TABLE WHEN NECESSSARY: 
-
 Deliverable | Status | Related Link
 -- | -- | --
 Project Repository | Delivered | [repo](https://github.com/bounswe/bounswe2024group5)
-Software Requirement Specification | Completed & Documented | [jump](#621-software-requirement-specification)
-Software Design (UML diagrams) | Completed & Delivered | [jump](#622-software-design---uml-diagrams)
-Scenarios | Completed & Delivered | [jump](#623-scenarios)
-Mockups | Completed & Delivered | [jump](#624-mockups)
-Project plan | Completed & Delivered | [jump](#63-project-plan)
-Communication plan | Completed & Delivered | [jump](#64-communication-plan)
-RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#65-ram-responsibility-assignment-matrix)
-Weekly Lab reports | Completed & Documented | [jump](#66-weekly-lab-reports)
-Meeting notes | Completed & Documented | [jump](#67-meeting-notes)
-Pre-release Version of our Software | Implemented & Released | [jump](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-1)
+Project plan | Completed & Delivered | [jump](#43-project-plan)
+RAM (Responsibility Assignment Matrix) | Completed & Delivered | [jump](#62-ram-responsibility-assignment-matrix)
+Meeting notes | Completed & Documented | [jump](#63-meeting-notes)
+Pre-release Version of our Software | Implemented & Released | [jump](#64-a-pre-release-version-of-our-software)
+UX Design | Designed & Implemented | [jump](#65-ux-design)
+Utilized Standard | Designed & Implemented | [jump](#66-utilized-standard)
+API documentation | Designed & Implemented | [jump](#67-api-documentation)
 Individual Contributions (see section below) | Completed & Documented | [jump](#5-individual-contribution-table)
 Milestone Report | Completed & Delivered | this report
-
 
 ## 3.1 Evaluation of the status of Deliverables
 
 <!--- Evaluation of the status of deliverables and its impact on your project plan (reflection). -->
 
-* **Project plan**: We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. 
+* **Project plan**: We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. [See](#43-project-plan) for more detail.
 
 * **Meeting notes**: Meeting notes are beneficial in terms of keeping track of what we discussed and function as a reference point for us to go back whenever we need to remind of the specific discussions from the team meetings. We follow the template we produced in the last semester to take the notes, and we try to keep these notes as detailed as possible for the purpose of decent documentation. 
 
 * **RAM (Responsibility Assignment Matrix)**: We keep track of our individual task distributions in this matrix, and we often review it. This semester, [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) volunteered for the RAM revision duty. Other team members also review the matrix to arrange their responsibilities. RAM is particularly important in terms of task distributions in the sub temas (mobile, backend, frontend). With this visualization, we find it easier to distribute the tasks fairly among us.
+
+* **API documentation**: 
 
 ## 3.2 Addressed Requirements
 
@@ -259,27 +261,25 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 
 ## 6.1 Project Repository
 * [Our repository](https://github.com/bounswe/bounswe2024group5)
-## 6.2 Communication Plan
-* [Communication Plan](https://github.com/bounswe/bounswe2024group5/wiki/Communication-Plan)
-## 6.3 RAM (Responsibility Assignment Matrix)
+## 6.2 RAM (Responsibility Assignment Matrix)
 * [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix))
-## 6.4 Meeting Notes
-### 6.4.1 Lab Meeting Notes 
+## 6.3 Meeting Notes
+### 6.3.1 Lab Meeting Notes 
 [Lab Meeting #5 | 05.11.2024](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Meeting-%235-%7C-05.11.2024)
 
-### 6.4.2 Team Meeting Notes
+### 6.3.2 Team Meeting Notes
 
-## 6.5 A pre-release Version of our Software
+## 6.4 A pre-release Version of our Software
 * [customer-milestone-2 release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-milestone-2)
 
-## 6.6 UX Design
+## 6.5 UX Design
 
-## 6.7 Utilized Standard
+## 6.6 Utilized Standard
 
-## 6.8 API Documentation
+## 6.7 API Documentation
 You can access the our [API Document](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
 
-6.8.1 Post /auth/login
+6.7.1 Post /auth/login
 
 - Example schema:  
 ![image](https://github.com/user-attachments/assets/01d62a30-6697-48f4-892d-c59b1a86584c)
@@ -293,7 +293,7 @@ You can access the our [API Document](https://editor.swagger.io/?url=https://raw
   - 401:
     - ![image](https://github.com/user-attachments/assets/d1e98b17-0bbe-4151-aa8d-1445487c664d)
   
-6.8.2 Get /autocomplete?prefix={prefix}&language={language}
+6.7.2 Get /autocomplete?prefix={prefix}&language={language}
 
 - Example schema:
 
