@@ -462,7 +462,7 @@ To improve data quality and user experience, I implemented word autocomplete fun
 
 I enhanced the profile system by integrating forum activity display and quiz history. The profile page now shows user's quiz attempts, created quizzes, and forum participation in a unified view. This required careful API integration and state management using React Query to handle complex data relationships.
 
-For project quality, I implemented WAI-ARIA accessibility standards and worked on maintaining consistent UI/UX between mobile and web platforms. I collaborated extensively with the mobile team to ensure feature parity and wrote c
+For project quality, I implemented WAI-ARIA accessibility standards and worked on maintaining consistent UI/UX between mobile and web platforms. I collaborated extensively with the mobile team to ensure feature parity and design system.
 
 
 ### API Contributions
@@ -629,11 +629,15 @@ const response = await fetch(`${hostUrl}/api/autocomplete?${queryParams}`, {
 
 #### Reviewed/Merged
 
-- [#322](https://github.com/bounswe/bounswe2024group5/pull/322): Dockerizing Frontend Application
-- [#292](https://github.com/bounswe/bounswe2024group5/pull/303): Implement Quiz Creation Page
-- [#316](https://github.com/bounswe/bounswe2024group5/pull/316): Database Migrations and API Documentation
-- [#330](https://github.com/bounswe/bounswe2024group5/pull/330): Integrating auth APIs with frontend
-- [#341](https://github.com/bounswe/bounswe2024group5/issues/341): Review Backend Meeting Notes
+- [#451](https://github.com/bounswe/bounswe2024group5/pull/451): Implement Forum Search
+- [#438](https://github.com/bounswe/bounswe2024group5/pull/438): Integrate Forum Into Quiz Solving Page
+- [#379](https://github.com/bounswe/bounswe2024group5/pull/379): Lab 7 Tasks
+- [#353](https://github.com/bounswe/bounswe2024group5/pull/353): Write User Stories
+- [#346](https://github.com/bounswe/bounswe2024group5/pull/346): Implement Forum Post Component
+- [#457](https://github.com/bounswe/bounswe2024group5/pull/457): Fix Reply Error
+- [#454](https://github.com/bounswe/bounswe2024group5/pull/454): Display Related Posts in the Post Page
+- [#418](https://github.com/bounswe/bounswe2024group5/pull/418): Save Username to Session on Registration
+- [Issue #341](https://github.com/bounswe/bounswe2024group5/issues/341): Create Backend Meeting Notes
 
 #### Conflicts
 
