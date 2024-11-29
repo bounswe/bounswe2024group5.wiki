@@ -950,6 +950,19 @@ API documentation provides detailed information on how to interact with our syst
 
 Note that the delete request does not expect a response.
 
+## 6.7 Web Standards
+
+### ARIA
+
+The ARIA (Accessible Rich Internet Applications) standard enhances web accessibility by adding roles, states, and properties to HTML elements. It helps assistive technologies (like screen readers) interpret complex UI components and make them accessible to users with disabilities.
+
+Examples
+
+- role="main"
+
+```html
+<main role="main" aria-label="Quiz listing page">
+```
 
 # 7. Testing
 
