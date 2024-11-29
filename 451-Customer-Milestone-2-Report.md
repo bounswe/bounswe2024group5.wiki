@@ -25,7 +25,7 @@ Our team members that have contributed to the project:
   * [3.2 Addressed Requirements](#32-addressed-requirements)
   * [3.3 Evaluation of Tools](#33-evaluation-of-tools)
     * [3.3.1 GitHub](#331-github)
-    * [3.3.2 Discord](#332-discord)
+    * [3.3.2 Google Meet](#332-google-meet)
     * [3.3.3 WhatsApp](#333-whatsapp)
 - [4. Planning](#4-Planning)
   * [4.1. Change Of Plans](#41-change-of-plans)
@@ -125,17 +125,15 @@ The status of requirements is updated at their [page](https://github.com/bounswe
 We used four major tools for team communication, and planning and design of our project.
 
 ## 3.3.1 GitHub
-GitHub has been the primary platform for planning and tracking of our project. We constantly used issues to collaborate on and track project tasks and it enabled all team members to exactly know the status of our project and diffuse confusion as to who's supposed to do what.
+GitHub continues to be the primary platform for planning and tracking of our project. We constantly make use of issues to collaborate on and track project tasks and this enables all team members to exactly know the status of our project and diffuse confusion as to who's supposed to do what.
 
-We used wiki section to share requirements, diagrams and design files. This easy access to project files helped us keep in sight what our final objective is at all times. We also used discussion section to determine the name of our project.
+We also use wiki section to document meeting notes, diagrams and design files. This easy access to project files enables us to keep in sight what our final objective is at all times. Finally we use pull requests to ensure only high quality code makes it to the main branch of our codebase. For this. we only commmit reviewed and approved code to our main branch.
 
-Finally we used pull requests to ensure only high quality code makes it to our codebase. For this we only commmited reviewed and approved code to our main branch.
-
-## 3.3.2 Discord
-...
+## 3.3.2 Google Meet
+The fact that Discord continues to be blocked in the country, we needed to use a new platform to hold our weekly meetings. We chose Google Meet for this job due to its longer meeting time allowance (for an hour). 
 
 ## 3.3.3 WhatsApp
-...
+We were already using WhatsApp for texting related to issues that needed to be resolved fast. But, specifically in this last month, since we had to discontinue using Discord to share brainstorming ideas and files, we used our whatsapp group chat for these tasks as well. 
 
 ***
 
