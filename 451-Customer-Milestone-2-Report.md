@@ -108,7 +108,8 @@ Milestone Report | Completed & Delivered | this report
 
 * **RAM (Responsibility Assignment Matrix)**: We keep track of our individual task distributions in this matrix, and we often review it. This semester, [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) volunteered for the RAM revision duty. Other team members also review the matrix to arrange their responsibilities. RAM is particularly important in terms of task distributions in the sub temas (mobile, backend, frontend). With this visualization, we find it easier to distribute the tasks fairly among us.
 
-* **API documentation**: 
+* **API documentation**: Our [API documentation](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml) includes detailed descriptions of available endpoints, including parameters, request methods, and sample responses. It forms the basis of a cohesive agreement between the different teams (front end, mobile and back end) in our group. In the image below, you can see the api-doc for the /autocomplete endpoint. 
+![image](https://github.com/user-attachments/assets/672fa87c-69d1-40e4-8c44-124f3d5985c2)
 
 ## 3.2 Addressed Requirements
 
