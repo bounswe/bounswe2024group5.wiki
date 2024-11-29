@@ -88,10 +88,6 @@ It will be continued accordingly to weekly assignments and milestones
 | Implement and Document WAI-ARIA standard (web) | N | N | 🟩 C | N | 🟩 C | N | 🟦 R | N |
 | Add Domain Specifity Check (backend) | N  | N  | N  | 🟦 R | N | N | 🟩 C | 🟩 C |
 | Lab 6 Content | 🟩 C | 🟩 C | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
-
-
-| | Arınç Demir | Asude Ebrar Kızıloğlu  | Fahreddin Özcan | Halil Utku Çelik | Özgür Deniz Demir | Ramazan Onur Acar | Semih Yılmaz | Süleyman Emir Taşan | 
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Write 2 User Stories | 🟩 C | N | 🟦 R | N | N | N | N | N |
 | Auto-complete endpoint | N | N | N | 🟩 C | N | N | 🟩 C | 🟨 L |
 | Increase similarity between mobile and web | N | N | 🟩 C | N | N | 🟩 C | 🟦 R | N |
@@ -109,76 +105,28 @@ It will be continued accordingly to weekly assignments and milestones
 | Add a quiz welcome page | 🟩 C | 🟦 R | N | N | N | N | N | N |
 | Implement Quiz Attempts and Progression | N | N | 🟩 C | N | 🟩 C | N | N | N |
 | Create Software Quality Plan | N | N | 🟩 C | N | N | N | 🟦 R | N |
+| Lab 7 Content | 🟩 C | 🟩 C | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
 | Integrate WordNet Data and Scoring into Database | N | N | N | 🟩 C | N | N | 🟦 R | 🟦 R |
-| Implement Backend for User Profile | N | N | N | 🟩 C | N | N | 🟩 C | N |
-| Enhance Backend for Quizzes and Questions | N | N | N | 🟩 C | N | N | 🟩 C | N |
-| File Upload Functionality | N | N | N | N | N | N | 🟩 C | 🟦 R |
+| Implement Backend for User Profile | N | N | N | 🟦 R | N | N | 🟩 C | N |
+| Enhance Backend for Quizzes and Questions | N | N | N | 🟦 R | N | N | 🟩 C | N |
+| File Upload Functionality | N | N | N | N | N | N | 🟦 R | 🟩 C |
 | Add Quiz Finish Page Mobile | N | 🟩 C | N | N | N | 🟦 R | N | N |
-| Implement Related Posts Endpoint | N | N | N | 🟩 C | N | N | 🟩 C | N |
-| Favorite Quizzes and Questions | N | N | N | N | N | N | 🟩 C | 🟦 R |
-| Update Forum Post Endpoints | N | N | N | N | 🟩 C | N | 🟩 C | N |
-| Introduce Tests to Frontend | N | N | 🟩 C | N | 🟩 C | N | N | N |
-| Resolve Registration Problem | N | N | N | N | 🟩 C | N | 🟩 C | N |
-| Implement Image Upload Feature | N | N | 🟩 C | N | 🟩 C | N | N | N |
-| Enable CORS for Delete and PUT | N | N | N | 🟩 C | 🟩 C | N | N | N |
-| Semantic Search | N | N | N | 🟩 C | N | N | 🟩 C | N |
-| Add Search Endpoints to API Doc | N | N | N | 🟩 C | N | N | 🟩 C | N |
+| Implement Related Posts Endpoint | N | N | N | 🟩 C | N | N | 🟦 R | N |
+| Favorite Quizzes and Questions | N | N | N | N | N | N | 🟦 R | 🟩 C |
+| Update Forum Post Endpoints | N | N | N | N | 🟦 R | N | 🟩 C | N |
+| Introduce Tests to Frontend | N | N | 🟩 C | N | 🟦 R | N | N | N |
+| Resolve Registration Problem | N | N | N | N | 🟦 R | N | 🟩 C | N |
+| Implement Image Upload Feature | N | N | 🟩 C | N | 🟦 R | N | N | N |
+| Enable CORS for Delete and PUT | N | N | N | 🟦 R | 🟩 C | N | N | N |
+| Semantic Search | N | N | N | 🟩 C | N | N | 🟦 R | N |
+| Add Search Endpoints to API Doc | N | N | N | 🟩 C | N | N | 🟦 R | N |
 | Mobile App Fixes & Missing API Calls | N | 🟩 C | N | N | N | 🟦 R | N | N |
-| Frontend UI and Logic Fixes | N | N | 🟩 C | N | 🟩 C | N | N | N |
-| Show The Forum Posts on Profile | N | N | 🟩 C | N | 🟩 C | N | N | N |
+| Frontend UI and Logic Fixes | N | N | 🟩 C | N | 🟦 R | N | N | N |
+| Show The Forum Posts on Profile | N | N | 🟩 C | N | 🟦 R | N | N | N |
 | API Update for /quizzes Endpoints | N | N | N | N | N | N | 🟩 C | 🟦 R |
-| Add Mobile API Calls for Forum | 🟩 C | N | N | N | N | 🟦 R | N | N |
+| Add Mobile API Calls for Forum | 🟦 R | N | N | N | N | 🟩 C | N | N |
 | Enhance Autocomplete Feature | N | N | N | N | N | N | 🟩 C | 🟨 L |
 | Correct Answer Suggestion Endpoint | N | N | N | N | N | N | 🟩 C | 🟦 R |
-| Add Unit Tests for Backend | N | N | N | 🟩 C | N | N | 🟩 C | N |
-| Optimize Related Posts Query and Implement Feed Endpoint | N | N | N | 🟩 C | N | N | 🟩 C | N |
-
-
-
-Write 2 User Stories arınç fahreddin(R)
-auto-complete endpoint süleyman (L), semih, utku
-Increase similarity between mobile and web fahreddin ramo semih(R)
-Implement Quiz Attempts Backend semih, süleyman(R)
-Implement Question Answers Backend semih, süleyman(R)
-Create Profile Page fahreddin deniz R
-Create Profile Page - Mobile ramo, ebrar R, arınç R
-Add proficiency level selection to Registration arınç ebrar R
-365 home page touches arınç ebrar R
-Add Create Quiz API calls for Mobile ebrar L, arınç, ramo R
-Quiz delete and update buttons (mobile) ebrar, arın. R
-Implement Forum Post Backend Semih, süleyman (R)
-Implement Forum Post Upvote & Reply Semih, süleyman (R)
-Difficulty Level of the Program süleyman, semih R, utku R
-Add a quiz welcome page arınç, ebrar R
-Implement Quiz Attempts and Progression fahreddin, deniz
-Create Software Quality Plan fahreddin, semih R
-| Lab 7 Content | 🟩 C | 🟩 C | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
-
-Integrate WordNet Data and Scoring into Database utku, süleyman R, semih R
-Implement Backend for User Profile semih, utku
-Enhance Backend for Quizzes and Questions semih, utku
-File Upload Funtionality süleyman, semih
-Add Quiz Finish Page Mobile ebrar, ramazan
-Implement Related Posts Endpoint utku, semih
-Favorite Quizzes and Questions süleyman, semih
-Update Forum Post Endpoints semih, deniz
-Introduce Tests to Frontend fahreddin, deniz
-Resolve Registration Problem semih, deniz
-Implement Image Upload Feature fahreddin, deniz
-enable cors for delete and put deniz, utku
-semantic search utku, semih
-Add search endpoints to api doc utku, semih
-Mobile App Fixes && Missing API calls ebrar, ramazan
-Frontend UI and Logic Fixes fahreddin, deniz
-Show The Forum Posts on Profile fahreddin, deniz
-API update for /quizzes endpoints semih, süleyman
-Add Mobile API calls for Forum ramazan, arınç
-Enhance autocomplete feature süleyman(L), semih
-Correct Answer Suggestion Endpoint semih, süleyman
-Add Unit Tests for Backend semih, utku
-Optimize related posts query and implement feed endpoint utku, semih
-
-
-
-
+| Add Unit Tests for Backend | N | N | N | 🟦 R | N | N | 🟩 C | N |
+| Optimize Related Posts Query and Implement Feed Endpoint | N | N | N | 🟩 C | N | N | 🟦 R| N |
 | Individual Contribution Table | 🟩 C | 🟩 C | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
