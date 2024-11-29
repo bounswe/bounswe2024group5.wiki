@@ -78,7 +78,18 @@ In addition, we started implementing the profile page on both clients, which is 
 *** 
 
 # 2. Customer Feedback and Reflections
-...
+
+Our customer feedback this time was extremely motivating for us because we were able to receive the the positive feedbacks from our improvements and design decisions. Moreover, we had complementary suggestions and feedback for our latest additions to the application.
+
+One of the most appreciated suggestions was to include images for questions, sourced from Wikidata, as it would make the quizzes more engaging and visually appealing. This feature could significantly improve the learning experience by providing context to the questions, especially for visual learners. We will work on these and focus on approaches of how to link an image for abstract words.
+
+Another key area of feedback was related to personalizing the learning experience through quiz recommendations. The customer suggested adding a feature to recommend quizzes on the home screen based on the users. This would provide a tailored experience and guide users toward appropriate challenges that match their skill level. Additionally, displaying recommendations after a quiz finishes could motivate users to continue learning by seamlessly transitioning them to the next suitable activity.
+
+A critical issue raised pertained to preventing repeated attempts on the same quiz by the same user. Currently, users can solve a quiz multiple times and earn points each time, which could lead to inflated scores. Addressing this would ensure the scoring system remains fair and encourages genuine progress.
+
+Lastly, the customer emphasized the importance of transparency in how proficiency levels (A1, A2, B1, etc.) are calculated in relation to ELO/points. Providing clear guidelines on how users progress between levels would enhance trust in the system and keep users motivated to reach higher levels of proficiency.
+
+By implementing these changes, we can improve the usability and integrity of the app while ensuring a more engaging and personalized experience for the learners.
 
 *** 
 
