@@ -339,9 +339,6 @@ I built the apk for our release.
 
 I periodically update my personal page for my contributions.
 
-The most challenging part was working with the API calls. The calls changed multiple times during the project, therefore I needed to update them.
-
-I also had a hard time deploying the backend on my own computer. I needed it to test my API calls before the cloud deployment. Somehow I couldn't make the localhost connection work.
 
 
 ## 5.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
