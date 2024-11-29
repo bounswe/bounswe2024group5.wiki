@@ -219,7 +219,70 @@ I created the quiz finish page where we show the number of correct, wrong and em
 Before our deployment, I fixed the following bugs:
 No splash image and icon, home screen not taking user elo from api, home screen not getting difficulty from api, bug in quizzes for you filtering, quiz not finishing properly, false answer not showing red when you return back to previous questions, answered questions not showing when you return to attempt, quiz elo showing decimal points in home page. [PR#446](https://github.com/bounswe/bounswe2024group5/pull/446)
 
+### API Contributions
 
+I integrated several endpoints to mobile in the quiz creation, quiz solve, and profile screens. I will mention 2 of such endpoints I used:
+
+* **`Get /profile/me` endpoint**: The home page needed the elo of the user in order to sort the quizzes shown properly. I implemented this endpoint in order to get the elo of the user.
+
+```py 
+const response = await fetch(`${hostUrl}/api/profile/me`, {
+        method: "GET",
+        headers: {
+          Authorization: `Bearer ${token}`,
+          "Content-Type": "application/json",
+        },
+      });
+if (response.ok) {
+    const data = await response.json();
+    setUserElo(data.score)
+}
+```
+
+The response of the endpoint is the profile data of the user. I only needed the elo here.
+```
+example:
+        username: johndoe
+        email: johndoe@example.com
+        name: John Doe
+        profilePicture: "https://example.com/images/profile.jpg"
+        score: 1500.0
+        englishProficiency: B1
+        noCreatedQuizzes: 5
+```
+
+
+* **`PUT /question-answers?quizAttemptId={id}`` endpoint**:  This call was needed for getting the previous answers on a quiz solving attempt. In our app, the user can continue their solving attempt later. I needed to get the questions they already answered and show those as done in the solving screen.
+```py
+const answersResponse = await fetch(
+        `${hostUrl}/api/question-answers?quizAttemptId=${attemptData.id}`,
+        {
+          method: "GET",
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        }
+      );
+
+ if (answersResponse.ok) {
+        const answersData = await answersResponse.json();
+
+        // Map all the previous answers to show already answered later on in the code.
+        const answersMap = {};
+        answersData.forEach((answer) => {
+          answersMap[answer.questionId] = answer.answer;
+        });
+```
+
+The response is a list of question answers:
+```
+	id: 3 	// quiz ID
+        quizAttemptId: 2
+        questionId: 5
+        answer: Elma
+        isCorrect: True
+        updatedAt: 26/04/2024
+```
 ## 5.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
 ### Responsibilities
