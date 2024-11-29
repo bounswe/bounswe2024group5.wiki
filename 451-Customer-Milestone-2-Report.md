@@ -279,7 +279,7 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 ## 6.7 API Documentation
 You can access the our [API Document](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
 
-6.7.1 Post /auth/login
+### 6.7.1 Post /auth/login
 
 - Example schema:  
 ![image](https://github.com/user-attachments/assets/01d62a30-6697-48f4-892d-c59b1a86584c)
@@ -293,7 +293,7 @@ You can access the our [API Document](https://editor.swagger.io/?url=https://raw
   - 401:
     - ![image](https://github.com/user-attachments/assets/d1e98b17-0bbe-4151-aa8d-1445487c664d)
   
-6.7.2 Get /autocomplete?prefix={prefix}&language={language}
+### 6.7.2 Get /autocomplete?prefix={prefix}&language={language}
 
 - Example schema:
 
@@ -304,7 +304,32 @@ You can access the our [API Document](https://editor.swagger.io/?url=https://raw
     - ![image](https://github.com/user-attachments/assets/6a69dc51-9867-48d1-a5cd-d8b0dd60fc43)
   
   - 400:
-    
+    - ![image](https://github.com/user-attachments/assets/cea09acb-0ba3-4e6d-9574-82ff1342050b)
+
+### 6.7.3 Get /quizzes
+
+- Example schema (with optional parameters):
+
+![image](https://github.com/user-attachments/assets/6363c470-0e98-4f20-8aa4-0ec610d826f0)
+
+- Response:
+  - 200:
+    - ![image](https://github.com/user-attachments/assets/1538c099-530a-4736-ba8c-1d5920f7eb4c)
+
+
+
+### 6.7.4 Delete /quiz-attempts/{id}
+
+- Example schema:
+
+![image](https://github.com/user-attachments/assets/ee4d37bb-4e1d-4eae-9627-6c46e86558f9)
+
+- Response:
+
+![image](https://github.com/user-attachments/assets/d09777e7-6bab-44d4-b227-b2e37a67d33d)
+
+Note that the delete request does not expect a response.
+
 
 # 7. Testing
 
