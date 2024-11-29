@@ -732,7 +732,7 @@ export const useFetchRelatedPosts = (postId: number | null) => {
     }
 ]
 ```
-2. Get posts that are related to a certain word.
+2. Get posts that are related to a certain word. We used this endpoint to fetch posts that are related to the words in the quiz solving page. This helps user read posts about words that confuses them without leaving the quiz solving page.
 
 - **GET `/api/posts?tag=<word>`**:
 ```typescript
