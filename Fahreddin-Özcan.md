@@ -116,6 +116,7 @@ I love outdoor sports, especially hiking and cycling.
  | Wrote General Testing Plan | Software Documentation | 1h | Testing Plan | [#460](https://github.com/bounswe/bounswe2024group5/issues/460) |
  | Wrote Plan For Completıng Project | Software Documentation | 1h | Project Plannıng | [#460](https://github.com/bounswe/bounswe2024group5/issues/460) |
  | Wrote Personal Contributions Section for MS Report | Documentation | 3h | Personal Content | [#460](https://github.com/bounswe/bounswe2024group5/issues/460) |
+ | Wrote UX Design Content | Documentation | 1h | Software Documentation | [#460](https://github.com/bounswe/bounswe2024group5/issues/460) |
  
 
 
