@@ -841,6 +841,9 @@ export const useFetchPosts = (params?: { username?: string; tag?: string }) => {
 * [454](https://github.com/bounswe/bounswe2024group5/pull/454): related posts
 * [457](https://github.com/bounswe/bounswe2024group5/pull/457): fix reply error
 
+#### Additional Information
+
+I documented ARIA standard [here](https://github.com/bounswe/bounswe2024group5/wiki/W3C-Standards).
 
 ## 5.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
