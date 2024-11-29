@@ -523,6 +523,32 @@ We haven't really faced any git conflicts, but while working asyncronously on th
 
 ## 5.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
+### Responsibilities
+
+Mobile Development
+
+### Main contributions
+
+I worked with Arınç and Ebrar on implementing the word validity check in the lab sessions.
+
+* Main contributions: The overall description of your contributions to the project until
+Customer Milestone 2.
+* API contributions: Your contributions to the API development. Document here at
+least 1 complex API endpoint you have developed if you worked as a back-end
+developer, or at least 1 complex API endpoint you have used if you worked as a
+front-end / mobile developer. Example call and response should be provided.
+Document here in what context / scenario the specific API endpoint is used in the
+project.
+* Code-related significant issues: Your issues (that you have resolved or reviewed
+significantly) that contribute to the code base demonstrated during the demo.
+* Management-related significant issues: Your issues (that you have resolved or
+reviewed significantly) that contribute to the management of the project.
+* Pull requests: You have created, merged, and reviewed. Please also briefly
+summarize what the conflict was (if you had any) and how it was resolved
+regarding the pull requests you have reviewed.
+* Additional information: Mention any additional task you have performed that is not
+listed above.
+
 ## 5.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 
 ## 5.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
