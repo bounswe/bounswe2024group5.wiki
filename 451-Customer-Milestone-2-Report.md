@@ -192,6 +192,111 @@ listed above.
 
 ## 5.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
+
+### Responsibilities
+
+Group Communicator, Mobile Development, Conceptual Research.
+
+### Main Contributions
+
+For our Mobile app, I implemented the API requests for creating new quizzes. I worked closely with [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) from the backend team to make the `file/upload` api work for the image upload functionality. After [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) implemented the profile page, I made use of the existing quiz view in profile page to display the user's own created quizzes. I also added edit and delete buttons to it. Delete button is integrated with backend, but edit button is not yet. I also fetched user profile data to display in profil page.
+
+I intrudoced a simple ip-address [variable](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/app/HostContext.tsx) to make use of api uri dynamically in the mobile client, instead of hardcoding it. I added the usage of the existing dropdown view in registration page to keep consistent UI, after [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) implemented the profeciency level selection in registration. 
+
+After [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) implemented the forum screens, I improved the UI of forum question detail view to keep consistent theme with the web, as well as keeping the date, upvote, and comment features look neat.
+
+I collaborated with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) and [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) to finalize the intermediate version of our Mobile app, get it ready for the customer presentation. I worked with [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) and [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) to create meanungful mockdata in our deployed app to use in the presentaion.
+
+For the management tasks, I often organize our agenda during tha labs and initiate the task distribution. Also, I keep track of our [Project Plan](https://github.com/orgs/bounswe/projects/67/views/4).
+
+### API Contributions
+
+I integrated several endpoints to mobile in the quiz creation, quiz solve, and profile screens. I will mention 2 of such endpoints I used:
+
+* **`POST /file/upload` endpoint**: I implementing the file upload backend integration in the quiz creation screen, [code](https://github.com/bounswe/bounswe2024group5/blob/3421cd7ca1cd5ebde665e49f415eb940ac9f3616/mobile/Quizzard/screens/QuizCreationScreen.tsx#L46-L55). An example call to this endpoint is as follows: 
+
+```py 
+const formData = new FormData();
+formData.append('file', {
+    uri: fileUri,
+    type: 'image/jpeg', // Adjust this based on your file type
+    name: 'upload.jpg', 
+});
+const response = await fetch(
+    `${hostUrl}/api/file/upload`,
+    {
+        method: 'POST',
+        body: formData,
+        headers: {
+            Authorization: `Bearer ${token}`,
+        },
+    }
+);
+if (response.ok) {
+    const result = await response.text();
+    return result;
+} ...
+```
+
+The response of the endpoint is the uri of the uploaded file, images in our case, in the string format. This functionality is used, when users create new quizzes, they can upload an image for their quiz. Later, this uploaded images are displayed in the home screen, along with other quiz data.
+
+Getting this endpoint work was a great challenge. I collaborated with [Fahderrin](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) from frontend and [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) from backend throughout this process. We encountered several issues in terms of cloud arrangement of files, and local deployment. At least, we managed to overcome difficulties and finished with great image functionality on both mobile and web.
+
+* **`PUT /quiz-attempts/{id}` endpoint**: I implementing the PUT request to this endpoint inside the `handleFinish` function in the quiz solving screen, [code](https://github.com/bounswe/bounswe2024group5/blob/3421cd7ca1cd5ebde665e49f415eb940ac9f3616/mobile/Quizzard/screens/QuizSolvingScreen.tsx#L229-L239). An example call to this endpoint is as follows: 
+```py
+const response = await fetch(
+    `${hostUrl}/api/quiz-attempts/${quizAttemptId}`,
+    {
+        method: "PUT",
+        headers: {
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ completed: true }),
+    }
+);
+```
+
+The response is confirms that this quiz attempt was completed. This endpoint is used whenever a user solves a quiz on our app, and clicks the `finish` button. With this `completed` field set to `true`, the user's answers to the quiz questions are saved and the user's score according to how well they did in the quiz is calculated and added to the user's elo / score.
+
+On the other hand, if the user started to solve a quiz (hence created a quiz attempt) but never clicked the finish button, the app reserves the user's answers to the questions, in case if they ever come back to solving this quiz. As long as user does not click finish, no quiz-score is calculated on user's score. 
+
+### Code-related significant issues
+
+- [#366](https://github.com/bounswe/bounswe2024group5/issues/366): Add Create Quiz API calls for Mobile. [PR #415](https://github.com/bounswe/bounswe2024group5/pull/415)
+- [#367](https://github.com/bounswe/bounswe2024group5/issues/367): Implement delete and edit buttons for user's own created quizzes. [PR #368](https://github.com/bounswe/bounswe2024group5/pull/368)
+- [#411](https://github.com/bounswe/bounswe2024group5/issues/411): API calls && Mobile debugging and fixes. [PR #415](https://github.com/bounswe/bounswe2024group5/pull/415)
+
+
+### Management-related significant issues
+
+- [#317](https://github.com/bounswe/bounswe2024group5/issues/317): Arrange the Project plan [Roadmap view](https://github.com/orgs/bounswe/projects/67/views/4).
+- [#459](https://github.com/bounswe/bounswe2024group5/issues/459): Initiated the documentation of the Milestone 2 report.
+
+### Pull Requests
+
+#### Created
+
+- [#368](https://github.com/bounswe/bounswe2024group5/pull/368): Use Quiz view in profile page, and delete&edit buttons, and backend integration.
+- [#415](https://github.com/bounswe/bounswe2024group5/pull/415): `file/upload` endpoint, dynamic IP address variable, fetch user data in profile page, home page fixes, API calls for Quiz Solve screen.
+- [#449](https://github.com/bounswe/bounswe2024group5/pull/449): Forum screen UI improvements, `autocomplete` endpoint hot-fix.
+
+#### Reviewed/Merged
+
+- [#362](https://github.com/bounswe/bounswe2024group5/pull/362): Initialize mobile profile pages and bugfixes.
+- [#370](https://github.com/bounswe/bounswe2024group5/pull/370): Home page touches and quiz filtering.
+- [#374](https://github.com/bounswe/bounswe2024group5/pull/374): Quiz welcome screen.
+- [#446](https://github.com/bounswe/bounswe2024group5/pull/446): Final touches and fixes for the milestone.
+
+#### Challenges
+
+I encountered great difficulty tryin to merge my branch `366-mobile-api-calls` to main in PR [#415](https://github.com/bounswe/bounswe2024group5/pull/415). [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) and I were modifying the same files, and I messed up with the VS code's resolve conflict view. The issues escalated very quickly combining with my weak internet connection and huge amount of file changes trying to be committed. I retried merging my branch 3 times, resolving the same conflicts in the register screen, more than 7 times. I sought help from my teammates in the mobile team. And with patience and some caffeine, I finally managed to made the PR to merge the branch successfully, without losing the changes we have made. ([click to witness my desperation](https://github.com/bounswe/bounswe2024group5/commit/e70029b24dc41e0dfe3d17017df91fc2d00633d6)).
+
+
+### Additional Information
+
+I value the quality of documentation. Thus, I frequently review our wiki pages, specifically the home page and sidebar. I add links to missing recent meeting notes and lab reports. I also add the group's issues to the Github [Project](https://github.com/orgs/bounswe/projects/67), and add missing labels to the issues whenever I locate them. 
+
 ## 5.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
 
 ### Responsibilities
