@@ -102,7 +102,7 @@ Milestone Report | Completed & Delivered | this report
 
 <!--- Evaluation of the status of deliverables and its impact on your project plan (reflection). -->
 
-* **Project plan**: We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. [See](#43-project-plan) for more details.
+* **Project plan**: We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. [See](#43-project-plan) for more details.
 
 * **Meeting notes**: Meeting notes are beneficial in terms of keeping track of what we discussed and function as a reference point for us to go back whenever we need to remind of the specific discussions from the team meetings. We follow the template we produced in the last semester to take the notes, and we try to keep these notes as detailed as possible for the purpose of decent documentation. 
 
@@ -141,11 +141,29 @@ We were already using WhatsApp for texting related to issues that needed to be r
 
 # 4. Planning
 
+
+
 ## 4.1 Change Of Plans
+
+<!---
+Describe any changes your team has made since Milestone 1 or planned for the future
+to improve the development process. Explain how these changes impacted or will
+impact your process.
+---> 
 
 ## 4.2 Plan for completing the Project
 
 ## 4.3 Project Plan
+
+<!---
+Link to a detailed project plan in your wiki or repository. If you're using Project Libre,
+either commit your plan file to your repository or document screenshots of the plan in
+your wiki, linking either way in this section. On the other hand, if you're using GitHub
+Projects, take screenshots of the board and document them in your wiki, linking in this
+section.
+---> 
+
+We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. You can view the screenshot of our project plan below: (make this a toggle)
 
 ***
 
