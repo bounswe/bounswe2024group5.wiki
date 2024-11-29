@@ -63,6 +63,15 @@ American Football and Flag Football.
 </details>
 
 <details>
+  <summary>Week 6 </summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+  | Implementing the word validity check in the lab | Enhancement | 1 hour | [#349](https://github.com/bounswe/bounswe2024group5/issues/349) |
+
+</details>
+
+<details>
   <summary>Week 7 </summary>
 
   | Task                     | Type      | Time taken | Related issue |
