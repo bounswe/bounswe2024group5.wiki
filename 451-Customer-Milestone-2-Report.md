@@ -851,7 +851,7 @@ I documented ARIA standard [here](https://github.com/bounswe/bounswe2024group5/w
 
 Mobile Development
 
-### Main contributions
+### Main Contributions
 
 I collaborated with Arınç and Ebrar during lab sessions to implement a word validity check. This feature ensures users enter valid words by verifying their input against a predefined dictionary, providing a smoother and more reliable interaction with the app.
 
@@ -861,25 +861,27 @@ In addition, I took charge of the development of mobile profile and profile sett
 
 Furthermore, I worked extensively on the forum page, implementing crucial API calls to manage features like post details, comments, and upvotes. This added interactivity to the forum, allowing users to engage meaningfully within the platform. These contributions were delivered through pull requests that also addressed bugs and improved the reliability of the home and forum screens.
 
-* API contributions: Your contributions to the API development. Document here at
+###API Contributions
+
 least 1 complex API endpoint you have developed if you worked as a back-end
 developer, or at least 1 complex API endpoint you have used if you worked as a
 front-end / mobile developer. Example call and response should be provided.
 Document here in what context / scenario the specific API endpoint is used in the
 project.
 ### Code-related Significant Issues 
-Add Domain-Specific Check to the Mobile, for Ensuring the Users Enter Valid Words [#349 (https://github.com/bounswe/bounswe2024group5/issues/349) 
-Increase Similarity between Mobile and Web UI[#355](https://github.com/bounswe/bounswe2024group5/issues/355) 
-Finalize Mobile Profile Pages for Milestone, add API Calls etc. [#360](https://github.com/bounswe/bounswe2024group5/issues/360) 
-Initialize Profile and Profile Settings Page for Mobile [#361](https://github.com/bounswe/bounswe2024group5/issues/361) 
-Add Mobile API Calls for Forum Page, Post Details, Comments and Upvotes [#423](https://github.com/bounswe/bounswe2024group5/issues/423)
+
+* Add Domain-Specific Check to the Mobile, for Ensuring the Users Enter Valid Words [#349](https://github.com/bounswe/bounswe2024group5/issues/349) 
+* Increase Similarity between Mobile and Web UI[#355](https://github.com/bounswe/bounswe2024group5/issues/355) 
+* Finalize Mobile Profile Pages for Milestone, add API Calls etc. [#360](https://github.com/bounswe/bounswe2024group5/issues/360) 
+* Initialize Profile and Profile Settings Page for Mobile [#361](https://github.com/bounswe/bounswe2024group5/issues/361) 
+* Add Mobile API Calls for Forum Page, Post Details, Comments and Upvotes [#423](https://github.com/bounswe/bounswe2024group5/issues/423)
 
 ### Management-related Significant Issues
 No Issue. 
 
 ### Pull Requests
--Created Adding mobile api calls for Profile and Forum Page, enhancing forum Page: [#426 (https://github.com/bounswe/bounswe2024group5/pull/426)
--Initialize mobile Profile and Profile Settings Pages, fixing bugs in Home and Forum Screen: [#362] (https://github.com/bounswe/bounswe2024group5/pull/362) I faced no conflicts in my Pull Requests.
+*Created Adding mobile api calls for Profile and Forum Page, enhancing forum Page: [#426 (https://github.com/bounswe/bounswe2024group5/pull/426)
+*Initialize mobile Profile and Profile Settings Pages, fixing bugs in Home and Forum Screen: [#362] (https://github.com/bounswe/bounswe2024group5/pull/362) I faced no conflicts in my Pull Requests.
 
 ### Challenges
 
