@@ -192,22 +192,21 @@ listed above.
 
 ## 5.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
-
 ### Responsibilities
 
-Group Communicator, Mobile Development, Conceptual Research.
+Group Communicator, Mobile Development.
 
 ### Main Contributions
 
 For our Mobile app, I implemented the API requests for creating new quizzes. I worked closely with [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) from the backend team to make the `file/upload` api work for the image upload functionality. After [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) implemented the profile page, I made use of the existing quiz view in profile page to display the user's own created quizzes. I also added edit and delete buttons to it. Delete button is integrated with backend, but edit button is not yet. I also fetched user profile data to display in profil page.
 
-I intrudoced a simple ip-address [variable](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/app/HostContext.tsx) to make use of api uri dynamically in the mobile client, instead of hardcoding it. I added the usage of the existing dropdown view in registration page to keep consistent UI, after [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) implemented the profeciency level selection in registration. 
+I introduced a simple IP-address [variable](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/app/HostContext.tsx) to make use of api uri dynamically in the mobile client, instead of hardcoding it. I added the usage of the existing dropdown view in registration page to keep consistent UI, after [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) implemented the proficiency level selection in registration. 
 
 After [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) implemented the forum screens, I improved the UI of forum question detail view to keep consistent theme with the web, as well as keeping the date, upvote, and comment features look neat.
 
-I collaborated with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) and [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) to finalize the intermediate version of our Mobile app, get it ready for the customer presentation. I worked with [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) and [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) to create meanungful mockdata in our deployed app to use in the presentaion.
+I collaborated with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) and [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) to finalize the intermediate version of our Mobile app, get it ready for the customer presentation. I worked with [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) and [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) to create meaningful mockdata in our deployed app to display in the presentation.
 
-For the management tasks, I often organize our agenda during tha labs and initiate the task distribution. Also, I keep track of our [Project Plan](https://github.com/orgs/bounswe/projects/67/views/4).
+For the management tasks, I often organize our agenda during the labs and initiate the task distribution. Also, I keep track of our [Project Plan](https://github.com/orgs/bounswe/projects/67/views/4).
 
 ### API Contributions
 
@@ -257,9 +256,9 @@ const response = await fetch(
 );
 ```
 
-The response is confirms that this quiz attempt was completed. This endpoint is used whenever a user solves a quiz on our app, and clicks the `finish` button. With this `completed` field set to `true`, the user's answers to the quiz questions are saved and the user's score according to how well they did in the quiz is calculated and added to the user's elo / score.
+The response confirms that this quiz attempt was completed. This endpoint is used whenever a user solves a quiz on our app, and clicks the "finish" button. With this `completed` field set to `true`, the user's answers to the quiz questions are saved and the user's score according to how well they did in the quiz is calculated and added to the user's elo / score.
 
-On the other hand, if the user started to solve a quiz (hence created a quiz attempt) but never clicked the finish button, the app reserves the user's answers to the questions, in case if they ever come back to solving this quiz. As long as user does not click finish, no quiz-score is calculated on user's score. 
+On the other hand, if the user starts to solve a quiz (hence created a quiz attempt) but never clicks the "finish" button, the app reserves the user's answers to the questions, in case if they ever come back to solving this quiz. As long as the user does not click "finish", no quiz-score is calculated on user's behalf.
 
 ### Code-related significant issues
 
@@ -290,8 +289,7 @@ On the other hand, if the user started to solve a quiz (hence created a quiz att
 
 #### Challenges
 
-I encountered great difficulty tryin to merge my branch `366-mobile-api-calls` to main in PR [#415](https://github.com/bounswe/bounswe2024group5/pull/415). [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) and I were modifying the same files, and I messed up with the VS code's resolve conflict view. The issues escalated very quickly combining with my weak internet connection and huge amount of file changes trying to be committed. I retried merging my branch 3 times, resolving the same conflicts in the register screen, more than 7 times. I sought help from my teammates in the mobile team. And with patience and some caffeine, I finally managed to made the PR to merge the branch successfully, without losing the changes we have made. ([click to witness my desperation](https://github.com/bounswe/bounswe2024group5/commit/e70029b24dc41e0dfe3d17017df91fc2d00633d6)).
-
+I encountered great difficulty trying to merge my branch `366-mobile-api-calls` to main in PR [#415](https://github.com/bounswe/bounswe2024group5/pull/415). [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) and I were modifying the same files, and I messed up with the VS Code's resolve conflict view. The issues escalated very quickly combining with my weak internet connection and huge amount of file changes trying to be committed. I retried merging the branch 4 times, resolving the same conflicts in the register screen, more than 8 times. I sought help from my teammates in the mobile team. And with patience and some caffeine, I finally managed to made the PR to merge the branch successfully, without losing the changes we have made. ([click to witness my desperation](https://github.com/bounswe/bounswe2024group5/commit/e70029b24dc41e0dfe3d17017df91fc2d00633d6)).
 
 ### Additional Information
 
