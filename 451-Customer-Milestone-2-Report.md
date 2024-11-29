@@ -148,15 +148,9 @@ We were already using WhatsApp for texting related to issues that needed to be r
 
 # 4. Planning
 
-
-
 ## 4.1 Change Of Plans
 
-<!---
-Describe any changes your team has made since Milestone 1 or planned for the future
-to improve the development process. Explain how these changes impacted or will
-impact your process.
----> 
+We haven't really changed any plans from the Milestone 1. After milestone 1, we had a meeting and set a target for the milestone 2, and for almost all we were able to implement them. The ones we haven't, will be implemented for the milestone 2.
 
 ## 4.2 Plan for completing the Project
 
