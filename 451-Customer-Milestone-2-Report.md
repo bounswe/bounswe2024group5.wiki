@@ -667,6 +667,74 @@ I also integrated those components with the necessary backend API endpoints to c
 
 As well as writing a stand-alone forum page, I embedded forum posts into the quiz solving page to enable the users to see related posts without leaaving the quiz solving page.
 
+I also implemented auto-complete feature for quiz creating page.
+
+#### API Contributions
+
+I integrated forum related API endpoints to the forum page. Two important one are as follows.
+
+1. Related Posts Endpoint: This endpoints returns posts that are related to the post currently displayed. It helps users discover similar posts on the same topic.
+
+- **GET `/api/posts/{postId}/relatedPosts`**:
+```typescript
+export const useFetchRelatedPosts = (postId: number | null) => {
+    const TOKEN = sessionStorage.getItem('token');
+    const hostUrl = useContext(HostContext);
+
+    return useQuery({
+        queryKey: ['related-posts', postId],
+        queryFn: async () => {
+            if (postId === null) return null;
+            const response = await fetch(`${hostUrl}/api/posts/${postId}/related`, {
+                headers: {
+					'Authorization': `Bearer ${TOKEN}`,
+					'Content-Type': 'application/json'
+				}
+            });
+            if (!response.ok) {
+                throw new Error('Failed to fetch replies!');
+            }
+            const body = await response.json();
+            return body as ForumPost[];
+        }
+    });
+}
+
+// Response
+[
+    {
+        "id": 15,
+        "username": "arinc",
+        "title": "Ambition and Hope",
+        "content": "Can someone explain the difference between 'ambition' and 'hope'? They both seem to involve wanting something in the future.",
+        "tags": [
+            "ambition",
+            "hope"
+        ],
+        "noUpvote": 1,
+        "noReplies": 1,
+        "createdAt": "2024-11-26T12:42:43.000+00:00",
+        "updatedAt": "2024-11-26T12:42:43.000+00:00"
+    },
+    {
+        "id": 8,
+        "username": "ebrar",
+        "title": "The usage of “fight” vs. “battle” etc.",
+        "content": "Hi everyone! 😊\nI'm curious about the word \"fight\" and its synonyms. For example, when should I use \"fight\" instead of words like \"battle,\" \"struggle,\" or \"quarrel\"? Are they interchangeable, or do they have specific contexts? I also wonder if \"fight\" always means something physical or if it can describe emotional or verbal conflicts too.\n\nCould you share examples of how these words are used in daily conversations or in writing? Thank you! 🙏",
+        "tags": [
+            "fight",
+            "battle"
+        ],
+        "noUpvote": 0,
+        "noReplies": 0,
+        "createdAt": "2024-11-26T11:11:51.000+00:00",
+        "updatedAt": "2024-11-26T11:11:51.000+00:00"
+    }
+]
+```
+
+
+
 ## 5.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
 ### Responsibilities
