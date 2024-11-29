@@ -1135,7 +1135,10 @@ The server responds with a JSON object confirming the updated profile informatio
 * Add Mobile API Calls for Forum Page, Post Details, Comments and Upvotes [#423](https://github.com/bounswe/bounswe2024group5/issues/423)
 
 ### Management-related Significant Issues
-No Issue. 
+* Add proficiency level selection to Registration [#364](https://github.com/bounswe/bounswe2024group5/issues/364)
+* Add Create Quiz API calls for Mobile [#366](https://github.com/bounswe/bounswe2024group5/issues/366)
+* Mobile App Fixes && Missing API calls  [#411](https://github.com/bounswe/bounswe2024group5/issues/411)
+
 
 ### Pull Requests
 * Created Adding mobile api calls for Profile and Forum Page, enhancing forum Page: [#426](https://github.com/bounswe/bounswe2024group5/pull/426)
