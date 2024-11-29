@@ -463,7 +463,7 @@ I developed core frontend features using our APIs, such as quiz progress managem
 1. Quiz Attempts API:
 We are keeping track of the user's progression in the quizzes. When a user clicks on a quiz, we create an attempt for that quiz. As the user keeps solving questions, we send the answer of user to backend to keep in the related attempt. 
 
-    - POST `/api/question-answers`: Records user's answers during quiz solving
+    - **POST `/api/question-answers`**: Records user's answers during quiz solving
   ```typescript
   const response = await fetch(`${hostUrl}/api/question-answers`, {
   method: 'POST',
@@ -481,7 +481,7 @@ We are keeping track of the user's progression in the quizzes. When a user click
 
 By using the API above, we're now aware of the users quiz progression. In order to utilize this data, we fetch the attempt details from the api, and then render the quiz on the frontend with the data from the backend. Once we got the response, we fill in the users answer to quiz, and then navigate them to the last question unsolved.
 
-  - GET `/api/quiz-attempts`: Fetches quiz progress and attempts
+  - **GET `/api/quiz-attempts`**: Fetches quiz progress and attempts
   ```typescript
   const params = new URLSearchParams();
   if (filters?.isCompleted) params.append('isCompleted', 'true');
@@ -499,7 +499,7 @@ By using the API above, we're now aware of the users quiz progression. In order 
 
 2. File Upload API
 As per the feedback we've received in the milestone 1, we've decided to add image upload feature to Quizzard. This feature exists both in the user profile, and in the quiz creation page. In the quiz creation form, we provide option to upload the image from local. Once the image is uploaded, we recieve the image url and pass to quiz data while creating the quiz. This enabled us to make the UI more colorful. 
-  - POST `/api/file/upload`: Uploads the file to the Google Cloud Bucket
+  - **POST `/api/file/upload`**: Uploads the file to the Google Cloud Bucket
   ```typescript
   mutationFn: async (file: File) => {
 			const TOKEN = sessionStorage.getItem('token');
@@ -525,7 +525,7 @@ As per the feedback we've received in the milestone 1, we've decided to add imag
 
 3. Word Autocomplete API
 Since we're building an language learning application, our target audience might lack the word knowledge, so while providing word inputs for the questions they can sometimes have typos. Also, in order to keep track of the word data, the pool of the words should be a bit limited. For that, we've built a autocomplete feature, where both on the forum tags and question words, when user types in a prefix, we come up with some suggestions for that prefix. User can select the word from the dropdown displayed.
-- GET `/api/autocomplete`
+- **GET `/api/autocomplete`**:
 ```typescript
 const queryParams = new URLSearchParams({
   prefix,
@@ -538,9 +538,6 @@ const response = await fetch(`${hostUrl}/api/autocomplete?${queryParams}`, {
   }
 });
 ```
-
-
-
 
 ### Code-related significant issues
 
