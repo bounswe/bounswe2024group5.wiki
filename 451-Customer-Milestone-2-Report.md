@@ -291,12 +291,13 @@ You can access the customer-milestone-2 [release](https://github.com/bounswe/bou
 ## 6.5 Utilized Standard
 
 ## 6.6 API Documentation
-You can access the our [API Document](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
+API documentation provides detailed information on how to interact with our system's endpoints. We have included a few examples below, and you can access the full API documentation [here](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
+ 
 
 ### 6.6.1 Post /auth/login
 
 - Example schema:  
-![image](https://github.com/user-attachments/assets/01d62a30-6697-48f4-892d-c59b1a86584c)
+  - ![image](https://github.com/user-attachments/assets/01d62a30-6697-48f4-892d-c59b1a86584c)
 
 
 - Responses:
@@ -311,7 +312,7 @@ You can access the our [API Document](https://editor.swagger.io/?url=https://raw
 
 - Example schema:
 
-![image](https://github.com/user-attachments/assets/c8349a7a-5b62-438a-8163-d5a12d8c0c90)
+  - ![image](https://github.com/user-attachments/assets/c8349a7a-5b62-438a-8163-d5a12d8c0c90)
 
 - Responses:
   - 200:
@@ -324,7 +325,7 @@ You can access the our [API Document](https://editor.swagger.io/?url=https://raw
 
 - Example schema (with optional parameters):
 
-![image](https://github.com/user-attachments/assets/6363c470-0e98-4f20-8aa4-0ec610d826f0)
+  - ![image](https://github.com/user-attachments/assets/6363c470-0e98-4f20-8aa4-0ec610d826f0)
 
 - Response:
   - 200:
@@ -336,11 +337,11 @@ You can access the our [API Document](https://editor.swagger.io/?url=https://raw
 
 - Example schema:
 
-![image](https://github.com/user-attachments/assets/ee4d37bb-4e1d-4eae-9627-6c46e86558f9)
+  - ![image](https://github.com/user-attachments/assets/ee4d37bb-4e1d-4eae-9627-6c46e86558f9)
 
 - Response:
 
-![image](https://github.com/user-attachments/assets/d09777e7-6bab-44d4-b227-b2e37a67d33d)
+  - ![image](https://github.com/user-attachments/assets/d09777e7-6bab-44d4-b227-b2e37a67d33d)
 
 Note that the delete request does not expect a response.
 
