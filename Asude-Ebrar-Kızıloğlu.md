@@ -69,6 +69,54 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 
 </details>
 
+
+<details>
+  <summary>Week 5</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    | 
+ | Implement domain-specific limitation in entering words in Quiz. | Mobile Implementation   | 120 mins |  |  [#347](https://github.com/bounswe/bounswe2024group5/pull/347) 
+  | Adding domain-specific check to the mobile, ensuring the users enter valid words. | Mobile Implementation   | 120 min  | | [#349](https://github.com/bounswe/bounswe2024group5/issues/349)
+
+</details>
+
+<details>
+  <summary>Week 6</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    | 
+  | UX implementation for the partial submission of quizzes. | Mobile Implementation | 50 mins. | | [#352](https://github.com/bounswe/bounswe2024group5/pull/352)
+  | Add Create Quiz API integration for Mobile. | Mobile Implementation  | 180 min  | | [#366](https://github.com/bounswe/bounswe2024group5/issues/366)
+
+</details>
+
+
+<details>
+  <summary>Week 7</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Plan for the demo next week, including data population strategy, scenario. | Planning & Organization | 45 mins. | [wiki](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan#customer-presentation-2-planning). | [#379](https://github.com/bounswe/bounswe2024group5/pull/379)
+  | Implement delete and edit buttons for user's created quizzes |  Mobile Implementation  | 180 min  | | [#367](https://github.com/bounswe/bounswe2024group5/issues/367)
+ | Implement quiz View in profile page |  Mobile Implementation  | 180 min  | | [#367](https://github.com/bounswe/bounswe2024group5/issues/367)
+
+</details>
+
+<details>
+  <summary>Week 8</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Implement file/upload endpoint in Mobile. |  Mobile Implementation  | 180 min  | | [#411](https://github.com/bounswe/bounswe2024group5/issues/411)
+  | Improve the English proficiency setting in registration by using the same dropdown component. |  Mobile Implementation  | 180 min  | | [#411](https://github.com/bounswe/bounswe2024group5/issues/411)
+  | Fetch user data from backend to display in profile page |  Mobile Implementation  | 180 min  | | [#411](https://github.com/bounswe/bounswe2024group5/issues/411)
+ | API calls for the QuizSolvingScreen (Quiz Attempt)|  Mobile Implementation  | 180 min  | | [#411](https://github.com/bounswe/bounswe2024group5/issues/411)
+
+
+</details>
+
+
+
 </details>
 
 </details>
