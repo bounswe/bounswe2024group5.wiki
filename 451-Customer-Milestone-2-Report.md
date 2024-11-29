@@ -853,10 +853,14 @@ Mobile Development
 
 ### Main contributions
 
-I worked with Arınç and Ebrar on implementing the word validity check in the lab sessions.
+I collaborated with Arınç and Ebrar during lab sessions to implement a word validity check. This feature ensures users enter valid words by verifying their input against a predefined dictionary, providing a smoother and more reliable interaction with the app.
 
-* Main contributions: The overall description of your contributions to the project until
-Customer Milestone 2.
+A significant part of my work focused on improving the mobile user interface to align more closely with the web application. I addressed discrepancies to enhance consistency and usability, creating a unified look and feel. 
+
+In addition, I took charge of the development of mobile profile and profile settings pages. This involved not only designing and implementing the pages but also integrating API calls that enabled full functionality, such as user data retrieval and updates.
+
+Furthermore, I worked extensively on the forum page, implementing crucial API calls to manage features like post details, comments, and upvotes. This added interactivity to the forum, allowing users to engage meaningfully within the platform. These contributions were delivered through pull requests that also addressed bugs and improved the reliability of the home and forum screens.
+
 * API contributions: Your contributions to the API development. Document here at
 least 1 complex API endpoint you have developed if you worked as a back-end
 developer, or at least 1 complex API endpoint you have used if you worked as a
@@ -873,9 +877,13 @@ Add Mobile API Calls for Forum Page, Post Details, Comments and Upvotes [#423](h
 ### Management-related Significant Issues
 No Issue. 
 
-### Pull Requests: 
+### Pull Requests
 -Created Adding mobile api calls for Profile and Forum Page, enhancing forum Page: [#426 (https://github.com/bounswe/bounswe2024group5/pull/426)
 -Initialize mobile Profile and Profile Settings Pages, fixing bugs in Home and Forum Screen: [#362] (https://github.com/bounswe/bounswe2024group5/pull/362) I faced no conflicts in my Pull Requests.
+
+### Challenges
+
+The main challenge I faced was some endpoints I already implemented was not working after the latests deployment in our backend, Ebrar helped and solved that issue by configuring the endpoint accordingly to changed version.
 
 ### Additional information
 
