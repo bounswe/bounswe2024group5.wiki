@@ -732,7 +732,73 @@ export const useFetchRelatedPosts = (postId: number | null) => {
     }
 ]
 ```
+2. Get posts that are related to a certain word.
 
+- **GET `/api/posts?tag=<word>`**:
+```typescript
+
+export const useFetchPosts = (params?: { username?: string; tag?: string }) => {
+    const TOKEN = sessionStorage.getItem('token');
+    const hostUrl = useContext(HostContext);
+
+    return useQuery({
+        queryKey: ['posts', params],
+        queryFn: async () => {
+            const queryParams = new URLSearchParams();
+            if (params?.username) queryParams.append('username', params.username);
+            if (params?.tag) queryParams.append('tag', params.tag);
+
+            const url = `${hostUrl}/api/posts${queryParams.toString() ? `?${queryParams.toString()}` : ''}`;
+
+            const response = await fetch(url, {
+                headers: {
+                    'Authorization': `Bearer ${TOKEN}`,
+                    'Content-Type': 'application/json'
+                }
+            });
+
+            if (!response.ok) {
+                throw new Error('Failed to fetch posts');
+            }
+
+            const body = await response.json();
+            return body as ForumPost[];
+        }
+    });
+};
+
+// Response
+
+
+    {
+        "id": 11,
+        "username": "semir12",
+        "title": "How Do I Use \"Ineffable\" Correctly?",
+        "content": "I've recently come across the word ineffable and understand it means something too great or extreme to be expressed in words. Could someone provide examples of how this word might be used in sentences? Also, how does it compare to words like indescribable or unspeakable?",
+        "tags": [
+            "ineffable"
+        ],
+        "noUpvote": 0,
+        "noReplies": 3,
+        "createdAt": "2024-11-26T12:13:22.000+00:00",
+        "updatedAt": "2024-11-26T12:13:22.000+00:00"
+    },
+    {
+        "id": 14,
+        "username": "semir12",
+        "title": "\"Ineffable\" in Everyday Conversations",
+        "content": "I’ve noticed that ineffable is often used in poetic or formal contexts, but can it also be applied in everyday conversations? For instance, could I use it to describe a delicious meal or a fun day with friends? I’d love examples or opinions on when it feels appropriate to use this word casually.",
+        "tags": [
+            "ineffable"
+        ],
+        "noUpvote": 0,
+        "noReplies": 3,
+        "createdAt": "2024-11-26T12:24:23.000+00:00",
+        "updatedAt": "2024-11-26T12:24:23.000+00:00"
+    }
+]
+
+```
 
 
 ## 5.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
