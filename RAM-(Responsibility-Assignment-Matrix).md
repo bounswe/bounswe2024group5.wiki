@@ -129,4 +129,11 @@ It will be continued accordingly to weekly assignments and milestones
 | Correct Answer Suggestion Endpoint | N | N | N | N | N | N | 🟩 C | 🟦 R |
 | Add Unit Tests for Backend | N | N | N | 🟦 R | N | N | 🟩 C | N |
 | Optimize Related Posts Query and Implement Feed Endpoint | N | N | N | 🟩 C | N | N | 🟦 R| N |
+| Integrate Forum to Quiz Solving Page | N | N | 🟦 R | N | 🟩 C | N | N | N |
+| Implement Forum Search | N | N | 🟦 R | N | 🟩 C | N | N | N |
+| Add Frontend Tests | N | N | 🟩 C | N | 🟦 R | N | N | N |
+| Display Related Posts in the Post Page | N | N | 🟦 R | N | 🟩 C | N | N | N |
+| Create mock quiz and post |🟩 C| N | N | N | N | N | N | N |
+| Update The RAM |N| 🟦 R | N | N | N | N | 🟩 C | N |
+| Milestone Report | N | 🟨 L  | 🟩 C | N | 🟩 C | 🟩 C | N | 🟩 C |
 | Individual Contribution Table | 🟩 C | 🟩 C | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
