@@ -62,6 +62,52 @@ I love traveling, especially to historical cities and buildings. I love reading 
   | Quiz Endpoints | Implementation | +6 hours      | [#328](https://github.com/bounswe/bounswe2024group5/pull/328)      |     [#340](https://github.com/bounswe/bounswe2024group5/issues/340)      | 
   | Create backend meeting notes | Documentation   | 30 min      | [Backend Notes](https://github.com/bounswe/bounswe2024group5/wiki/Back%E2%80%90End-Meeting-Notes-for-451)      |     [#341](https://github.com/bounswe/bounswe2024group5/issues/341)     | 
 </details>
+
+
+<details>
+  <summary>Week 5</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab to discuss feedbacks from presentation and future plans | Organization   | 120 min      | ----      |     ----      | 
+  | Favorite Quiz - Question Endpoints | Implementation | +6 hours      |   [#391](https://github.com/bounswe/bounswe2024group5/issues/391)    | 
+</details>
+
+<details>
+  <summary>Week 6</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab | Organization   | 120 min      | ----      |     ----      | 
+  | Favorite Quiz - Question Endpoints (continued) | Implementation | +3 hours      |   [#391](https://github.com/bounswe/bounswe2024group5/issues/391)    | 
+| File upload | Implementation | +2 hours      |   [#387](https://github.com/bounswe/bounswe2024group5/issues/387)    | 
+</details>
+
+
+<details>
+  <summary>Week 7</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab | Organization   | 120 min      | ----      |     ----      | 
+  | Difficulty algorithm for words and quizzes | Conseptual Design & Implementation | +11 hours      |   [#372](https://github.com/bounswe/bounswe2024group5/issues/391)    | 
+| Score system for application | Conseptual Design & Implementation | +8 hours      |   [#372](https://github.com/bounswe/bounswe2024group5/issues/387)    | 
+</details>
+
+
+
+<details>
+  <summary>Week 8</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab | Organization   | 120 min      | ----      |     ----      | 
+  | Revise auto-complete | Implementation | 1 hour      |   [#424](https://github.com/bounswe/bounswe2024group5/issues/424)    | 
+| Finalize favorite quiz-question endpoints | Conseptual Design & Implementation | +8 hours      |   [#391](https://github.com/bounswe/bounswe2024group5/issues/391)    | 
+| Implement some unit tests for backend | Implementation | 75 mins | [Related PR](https://github.com/bounswe/bounswe2024group5/pull/440) | [#440](https://github.com/bounswe/bounswe2024group5/pull/440) |
+</details>
+
+
 </details>
 
 
