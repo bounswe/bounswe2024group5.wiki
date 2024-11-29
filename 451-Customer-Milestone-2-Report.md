@@ -639,9 +639,14 @@ const response = await fetch(`${hostUrl}/api/autocomplete?${queryParams}`, {
 - [#418](https://github.com/bounswe/bounswe2024group5/pull/418): Save Username to Session on Registration
 - [Issue #341](https://github.com/bounswe/bounswe2024group5/issues/341): Create Backend Meeting Notes
 
-#### Conflicts
+#### Challenges
 
-We haven't really faced any git conflicts, but while working asyncronously on the frontend project, each of us created our own Quiz/Question types considering different requirements. In one of the next PR's, we merged the types into one and solved the conflict.
+I had real difficulty implementing the quiz progression feature, because I had already implemented the state on the client side, but converting the response from backend and mapping it to the required client state and rendering it was a huge pain point. While implementing, I broke the general flow and spent so much time coming up with a proper workflow.
+
+Time to time, we had problems while having sync with backend team, since both teams were working hard to have their focus points finalized, we sometimes broke the parts needed by other teams.
+
+#### Additional Information
+I did the best I could trying to apply best frontend practices everywhere I could, also including the tests. At some points, using brand new/popular tools made it easy to achieve some features, like data fetching, or testing libraries for react. We were able to mock the hooks, functions at some parts, enabling us to write UI tests as well.
 
 
 ## 5.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
