@@ -1008,13 +1008,65 @@ In addition, I took charge of the development of mobile profile and profile sett
 
 Furthermore, I worked extensively on the forum page, implementing crucial API calls to manage features like post details, comments, and upvotes. This added interactivity to the forum, allowing users to engage meaningfully within the platform. These contributions were delivered through pull requests that also addressed bugs and improved the reliability of the home and forum screens.
 
-###API Contributions
+### API Contributions
 
-least 1 complex API endpoint you have developed if you worked as a back-end
-developer, or at least 1 complex API endpoint you have used if you worked as a
-front-end / mobile developer. Example call and response should be provided.
-Document here in what context / scenario the specific API endpoint is used in the
-project.
+One of my API contribution is implementing the `GET /autocomplete` endpoint for the mobile application. This endpoint is integral to the word validity check functionality, enabling users to receive real-time word suggestions as they type. This feature provides a list of up to five valid words that start with the prefix entered by the user, improving input accuracy and the overall user experience.
+
+#### **`GET /autocomplete` endpoint**  
+The backend integration for this endpoint was implemented in the word validity check feature. Below is an example call to this endpoint:
+
+```javascript
+const fetchSuggestions = async () => {
+  setIsFetchingSuggestions(true);
+  try {
+    const response = await fetch(
+      `${hostUrl}/api/autocomplete?prefix=${encodeURIComponent(currentTerm)}&language=english`,
+      {
+        method: "GET",
+        headers: {
+          Accept: "application/json",
+          Authorization: `Bearer ${token}`, // Include the token
+        },
+      }
+    );
+
+    const contentType = response.headers.get("content-type");
+
+    if (response.ok && contentType && contentType.includes("application/json")) {
+      const data = await response.json();
+      setSuggestions(data);
+    } else if (response.status === 401) {
+      console.log(`Unauthorized: ${response.status}.`);
+      Alert.alert("Unauthorized", "Your session has expired. Please log in again.");
+      setSuggestions([]);
+      setShowSuggestions(false);
+    } else {
+      const text = await response.text();
+      console.warn(`Unexpected response format: ${text}`);
+      setSuggestions([]);
+    }
+  } catch (error) {
+    console.error("Error fetching autocomplete suggestions:", error);
+    setSuggestions([]);
+  } finally {
+    setIsFetchingSuggestions(false);
+  }
+};
+
+```
+
+The endpoint responds with a JSON array of up to five words matching the prefix provided in the query parameters. For instance, if the prefix is "ca" and the language is "english," the response would be:
+
+```json
+[
+  "car",
+  "care",
+  "carry",
+  "carrier",
+  "cat"
+]
+```
+
 ### Code-related Significant Issues 
 
 * Add Domain-Specific Check to the Mobile, for Ensuring the Users Enter Valid Words [#349](https://github.com/bounswe/bounswe2024group5/issues/349) 
