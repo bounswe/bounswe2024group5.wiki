@@ -558,7 +558,7 @@ const response = await fetch(`${hostUrl}/api/autocomplete?${queryParams}`, {
 - [#350](https://github.com/bounswe/bounswe2024group5/issues/350): Implement and Document WAI-ARIA standard [PR #347](https://github.com/bounswe/bounswe2024group5/pull/347)
 
 
-### Non-code-related significant issues
+### Management-related significant issues
 
 - [#347](https://github.com/bounswe/bounswe2024group5/issues/347): Lab 5 Content documentation and research
 - [#463](https://github.com/bounswe/bounswe2024group5/issues/463): Individual Contribution Table documentation
