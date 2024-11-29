@@ -63,6 +63,40 @@ American Football and Flag Football.
 </details>
 
 <details>
+  <summary>Week 7 </summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+  | Increase similarity between mobile and web ui  | Enhancement | 1 hour | [#355](https://github.com/bounswe/bounswe2024group5/issues/355) |
+   
+
+</details>
+
+<details>
+  <summary>Week 8 </summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+  | Create Profile and Profile Settings Page  | Mobile Implementation | 6 hours | [#360](https://github.com/bounswe/bounswe2024group5/issues/360) & [#361](https://github.com/bounswe/bounswe2024group5/issues/361)|
+   
+
+</details>
+
+<details>
+  <summary>Week 9 </summary>
+
+  | Task                     | Type      | Time taken | Related issue |
+  | ------------------------ | --------- | -------    | ----------    |
+  | Add Mobile API calls for Forum Page and post details | Enhancement | 6 hours | [#423](https://github.com/bounswe/bounswe2024group5/issues/360) & [#361](https://github.com/bounswe/bounswe2024group5/issues/423)|
+  | Add additional API calls for profile screen and search page | Enhancement | 2 hours | ---- |
+   
+
+</details>
+
+
+
+
+<details>
 <summary>Cmpe 352 Contributions</summary>
 <details>
   <summary>Week 1</summary>
