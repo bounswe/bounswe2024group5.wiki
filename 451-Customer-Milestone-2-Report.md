@@ -546,8 +546,9 @@ reviewed significantly) that contribute to the management of the project.
 * Pull requests: You have created, merged, and reviewed. Please also briefly
 summarize what the conflict was (if you had any) and how it was resolved
 regarding the pull requests you have reviewed.
-* Additional information: Mention any additional task you have performed that is not
-listed above.
+### Additional information
+
+Generally I take the apk builds. For this milestone's final apk build, I led the process of using expo and taking apk builds.
 
 ## 5.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 
