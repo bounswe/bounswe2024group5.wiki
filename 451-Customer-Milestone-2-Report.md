@@ -378,6 +378,8 @@ After [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-A
 
 I collaborated with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) and [Arınç](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) to finalize the intermediate version of our Mobile app, get it ready for the customer presentation. I worked with [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) and [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) to create meaningful mockdata in our deployed app to display in the presentation.
 
+Moreover, I collaborated with Arınç and Ramazan during lab sessions to implement a word validity check. This feature ensures users enter valid words by verifying their input against a predefined dictionary, providing a smoother and more reliable interaction with the app.
+
 For the management tasks, I often organize our agenda during the labs and initiate the task distribution. Also, I keep track of our [Project Plan](https://github.com/orgs/bounswe/projects/67/views/4).
 
 ### API Contributions
