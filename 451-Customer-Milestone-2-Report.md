@@ -1128,7 +1128,58 @@ You can access the customer-milestone-2 [release](https://github.com/bounswe/bou
 
 ## 6.4 UX Design
 
-## 6.5 Utilized Standard
+## 6.5 Utilized Standards
+
+### ARIA
+
+The ARIA (Accessible Rich Internet Applications) standard enhances web accessibility by adding roles, states, and properties to HTML elements. It helps assistive technologies (like screen readers) interpret complex UI components and make them accessible to users with disabilities.
+
+Examples
+
+- **role="main"**: Describes the main content area of the page for screen readers.
+
+```html
+<main role="main" aria-label="Quiz listing page">
+```
+
+- **aria-label** for buttons and links
+
+```html
+<Link to="/add-quiz" aria-label="Create a new quiz">
+```
+
+- **aria-labelledby** for section headings
+```html
+<section aria-labelledby="all-quizzes-section">
+  <h2 id="all-quizzes-section">All Quizzes</h2>
+```
+
+- **aria-label** for interactive components
+```html
+<select
+  aria-label="Filter quizzes by difficulty level"
+  aria-description="Filter quizzes by learning difficulty: beginner, intermediate, or advanced">
+```
+
+- **aria-label** for dynamic quiz listings
+```html
+<div role="listitem" aria-label="Educational quiz: Advanced Math - Advanced level quiz">
+```
+
+- **aria-label** for search input
+```html
+<input
+  aria-label="Search quizzes"
+  role="searchbox"
+/>
+```
+
+- **aria-label** for pagination
+```html
+<div aria-label="Quiz pagination">
+  <Pagination aria-label="Page 1 of 10" />
+</div>
+```
 
 ## 6.6 API Documentation
 API documentation provides detailed information on how to interact with our system's endpoints. We have included a few examples below, and you can access the full API documentation [here](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
@@ -1185,58 +1236,7 @@ API documentation provides detailed information on how to interact with our syst
 
 Note that the delete request does not expect a response.
 
-## 6.7 Web Standards
 
-### ARIA
-
-The ARIA (Accessible Rich Internet Applications) standard enhances web accessibility by adding roles, states, and properties to HTML elements. It helps assistive technologies (like screen readers) interpret complex UI components and make them accessible to users with disabilities.
-
-Examples
-
-- **role="main"**: Describes the main content area of the page for screen readers.
-
-```html
-<main role="main" aria-label="Quiz listing page">
-```
-
-- **aria-label** for buttons and links
-
-```html
-<Link to="/add-quiz" aria-label="Create a new quiz">
-```
-
-- **aria-labelledby** for section headings
-```html
-<section aria-labelledby="all-quizzes-section">
-  <h2 id="all-quizzes-section">All Quizzes</h2>
-```
-
-- **aria-label** for interactive components
-```html
-<select
-  aria-label="Filter quizzes by difficulty level"
-  aria-description="Filter quizzes by learning difficulty: beginner, intermediate, or advanced">
-```
-
-- **aria-label** for dynamic quiz listings
-```html
-<div role="listitem" aria-label="Educational quiz: Advanced Math - Advanced level quiz">
-```
-
-- **aria-label** for search input
-```html
-<input
-  aria-label="Search quizzes"
-  role="searchbox"
-/>
-```
-
-- **aria-label** for pagination
-```html
-<div aria-label="Quiz pagination">
-  <Pagination aria-label="Page 1 of 10" />
-</div>
-```
 
 # 7. Testing
 
