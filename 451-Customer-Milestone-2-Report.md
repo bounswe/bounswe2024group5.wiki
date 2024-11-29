@@ -655,6 +655,18 @@ I did the best I could trying to apply best frontend practices everywhere I coul
 
 ## 5.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
 
+#### Responsibilities
+
+Frontend Development, Algorithmic Research and Development, API Integration with Backend, Documentation
+
+#### Main Contributions
+
+For the second milestone, my main focus was on implementing the forum page for our application. I developed and refined the core components and pages of the forum page, such as post component, reply component, search bar etc...
+
+I also integrated those components with the necessary backend API endpoints to create fully functional pages.
+
+As well as writing a stand-alone forum page, I embedded forum posts into the quiz solving page to enable the users to see related posts without leaaving the quiz solving page.
+
 ## 5.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
 ### Responsibilities
