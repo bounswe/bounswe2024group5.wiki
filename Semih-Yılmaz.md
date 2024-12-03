@@ -81,7 +81,7 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-
+</details>
 
 <details>
 
@@ -89,7 +89,7 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
-
+</details>
 
 <details>
 
