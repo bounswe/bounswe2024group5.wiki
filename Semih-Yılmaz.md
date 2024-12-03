@@ -75,6 +75,59 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
   | Write Customer Milestone Report 1 | Documentation | 3 hours |  [the report](https://github.com/bounswe/bounswe2024group5/blob/main/reports/m1_group5.md) |  [#320](https://github.com/bounswe/bounswe2024group5/issues/320)   |
 </details>
 
+<details>
+
+  <summary>Week 6 29-</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+
+
+<details>
+
+  <summary>Week 7 5-</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+
+
+<details>
+
+  <summary>Week 8 12-</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- |   ----   |
+  | Implement Quiz Attempts Backend | Development | 4h  |  [PR #357](https://github.com/bounswe/bounswe2024group5/pull/357)      |   [#356](https://github.com/bounswe/bounswe2024group5/issues/356)     | 
+  | Implement Question Answers Backend | Development | 5h  |  [PR #363](https://github.com/bounswe/bounswe2024group5/pull/363)      |   [#358](https://github.com/bounswe/bounswe2024group5/issues/358)     | 
+</details>
+
+<details>
+
+  <summary>Week 9 19-</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Implement Forum Post Backend | Development | 4h  |  [PR #381](https://github.com/bounswe/bounswe2024group5/pull/381)  |   [#369](https://github.com/bounswe/bounswe2024group5/issues/369)     | 
+  | Implement Forum Post Upvotes and Replies | Development | 4h  |  [PR #381](https://github.com/bounswe/bounswe2024group5/pull/381)      |   [#380](https://github.com/bounswe/bounswe2024group5/issues/380)     | 
+  | Implement Backend for User Profile | Development | 2h  |  [PR #386](https://github.com/bounswe/bounswe2024group5/pull/386)      |   [#384](https://github.com/bounswe/bounswe2024group5/issues/384)     | 
+  | Enhance Backend for Quizzes and Questions | Development | 6h  |  [PR #399](https://github.com/bounswe/bounswe2024group5/pull/399)      |   [#385](https://github.com/bounswe/bounswe2024group5/issues/385)     | 
+  | Update Forum Post Endpoints | Development | 30min  |  [PR #394](https://github.com/bounswe/bounswe2024group5/pull/394)      |   [#393](https://github.com/bounswe/bounswe2024group5/issues/393)     | 
+  | Resolve Registration Problem | Development | 3h  |  [PR #398](https://github.com/bounswe/bounswe2024group5/pull/398)      |   [#397](https://github.com/bounswe/bounswe2024group5/issues/397)     | 
+  | Implement Correct Answer Suggestion Endpoint | Development | 3h  |  [PR #428](https://github.com/bounswe/bounswe2024group5/pull/428)      |   [#427](https://github.com/bounswe/bounswe2024group5/issues/427)     | 
+  | Add Unit Tests for Backend | Development | 2h  |  [PR #444](https://github.com/bounswe/bounswe2024group5/pull/444)      |   [#430](https://github.com/bounswe/bounswe2024group5/issues/430)     | 
+</details>
+
+<details>
+
+  <summary>Week 9 26-</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending the demo session | Meeting | 1h  |  ----      |     ----      | 
+  | Updated the RAM | Documentation | 4h | [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) | [#461](https://github.com/bounswe/bounswe2024group5/issues/461)  | 
+  | Write contributions | Documentation | 1h |  [the report](https://github.com/bounswe/bounswe2024group5/blob/main/reports/m2_group5.md) |  ---  |
+</details>
+
 
 <details>
   <summary>352 Contributions</summary>
