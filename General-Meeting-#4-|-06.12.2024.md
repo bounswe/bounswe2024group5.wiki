@@ -1,6 +1,6 @@
 # **Meeting Notes #4**
 
-📆 **Date**: 06/12/2024 22:00
+📆 **Date**: 06/12/2024 21:00
 
 📍 **Location**: Online
 
