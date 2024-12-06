@@ -1,6 +1,6 @@
-# **Meeting Notes #[NUMBER]**
+# **Meeting Notes #4**
 
-📆 **Date**: dd/mm/2024 hh:mm
+📆 **Date**: 06/12/2024 22:00
 
 📍 **Location**: Online
 
@@ -12,13 +12,13 @@
 
 ### 🧑🏼‍💻 Participants
 * -[ ] Arınç Demir
-* -[ ] A. Ebrar Kızıloğlu
-* -[ ] Fahreddin Özcan
+* -[x] A. Ebrar Kızıloğlu
+* -[x] Fahreddin Özcan
 * -[ ] Özgür Deniz Demir
-* -[ ] Ramazan Onur Acar
-* -[ ] Süleyman Emir Taşan
-* -[ ] Utku Çelik
-* -[ ] Semih Yılmaz
+* -[x] Ramazan Onur Acar
+* -[x] Süleyman Emir Taşan
+* -[x] Utku Çelik
+* -[x] Semih Yılmaz
 
 ***
 ### 💬 Agenda
