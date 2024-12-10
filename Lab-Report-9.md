@@ -27,29 +27,17 @@ Try to have a scenario where you intertwine the web and mobile interfaces, not d
    * Who is presenting and when?
    * User journey
    * Features to show
-   * 
 
-Teacher - Student scenario:
-Teacher quiz creation: 
-3 farkli tiple soru hazirlasin
-1. wrong answer suggestion
-Student finds this quiz. Follows Teacher. Teacherin profiline gir. 
-2. baskasinin profilini gorme
-3. useri follow et
-Quzilerden birine cozmeye giriyor
-4. Question favorileme
-5. question hint 
-6. related post 
-7. Bazi sorulari yanlis cozucez -> bu kelimeyi bilmiyorum.
-Student feede gidecek
-8. feedde yanlis cozdugumuz ve favoriledigi sorunun postu olacak
-postu upvote
-reply eklesin
-Student kendi profiline gidecek
-9. quiz olusturma favorilerden
-Teacher leaderboard i kontrol etsin:
-5. leaderboard
-4. conversion table
+Our presentation scenario will be as follows.
+
+There are going to be at least three devices actively involved in the presentation. One device representing the teacher and at least two devices representing students. The progression of events will be as follows:
+
+1. Teacher creates a quiz for her students to solve. When she is creating the quiz, she creates different types of questions and uses the wrong answer suggestion feature to save time.
+2. Teacher instructs the student to find this quiz. Students searches the name of the quiz and finds it. Then he visits his teacher's profile page and follows her to be able to solve more of her quizzes.
+3. Then the student starts solving the quiz his teacher just created. When he is solving the quiz, he gets a little confused and uses the hint feature to see some pictures that helps him figure out the meaning of the word. He also finds some of the words quite interesting and likes those questions to be able to revisit them. He eventually finishes the quiz, answering some of the questions correctly and some incorrectly. 
+4. Upon finishing the quiz, he proceeds to check his feed page and sees posts related to questions he liked and/or answered incorrectly. He engages with those posts by upvoting, replying, editing...
+5. Student then goes to his profile page and sees a button that says 'Create quizzes from liked questions.' and uses it.
+6. Then we return back to the teacher. Teacher check the leader board and sees at least two students in the leaderboard. (For this to work someone else has to solve the quiz as well in the background.) While assessing the points her students got, she gets a little confused about the ELO scoring system. So she inspects the ELO-CEFR conversion table and gets a better idea of how her students performed.
 
 ***
 ### 💬 Discussion
