@@ -18,8 +18,6 @@
 ### Introduction
 We are the Group 5 taking the Cmpe 451 course this semester. Our project is on an English learning platform for Turkish speakers. This is the report on what we have completed during the Lab 9.
 
-Try to have a scenario where you intertwine the web and mobile interfaces, not doing the same thing on both interfaces but showing how they complement each other.
-
 ***
 ### 🎯 Lab Objectives
 
@@ -27,6 +25,10 @@ Try to have a scenario where you intertwine the web and mobile interfaces, not d
    * Who is presenting and when?
    * User journey
    * Features to show
+
+***
+
+### 💬 Discussion
 
 Our presentation scenario will be as follows.
 
@@ -40,10 +42,6 @@ There are going to be at least three devices actively involved in the presentati
 6. Then we return back to the teacher. Teacher check the leader board and sees at least two students in the leaderboard. (For this to work someone else has to solve the quiz as well in the background.) While assessing the points her students got, she gets a little confused about the ELO scoring system. So she inspects the ELO-CEFR conversion table and gets a better idea of how her students performed.
 
 ***
-### 💬 Discussion
-
-* bullet points
-   * sub-bullet points
 
 ### ⚙️ Works Done and to be Completed
 
