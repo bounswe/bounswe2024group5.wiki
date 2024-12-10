@@ -57,15 +57,16 @@
 | - | ---------------------------------------------------- | ----------------- | ------------ |
 | 1 | Update forum feed endpoint for tagged posts          | Backend Team      | #issue-number |
 | 2 | Modify `/answer-suggestions` for wrong answer hints  | Backend Team      | #issue-number |
-| 3 | Adjust difficulty scores/ranges                      | Backend Team      | #issue-number |
+| 3 | Adjust difficulty scores/ranges                      | Süleyman          | [#483](https://github.com/bounswe/bounswe2024group5/issues/483) |
 | 4 | Implement unit tests                                 | All teams         | #issue-number |
-| 5 | Integrate Wikidata for hints and cover photo suggestions | Backend Team  | #issue-number |
-| 6 | Restrict quiz scoring to first attempt               | Backend Team      | #issue-number |
-| 7 | Prevent scoring on self-created quizzes              | Backend Team      | #issue-number |
-| 8 | Add like counts to quiz responses                    | Backend Team      | #issue-number |
+| 5 | Integrate Wikidata for hints and cover photo suggestions | Süleyman | [#491](https://github.com/bounswe/bounswe2024group5/issues/491) |
+| 6 | Restrict quiz scoring to first attempt               | Semih      | [#466](https://github.com/bounswe/bounswe2024group5/issues/466) |
+| 7 | Prevent scoring on self-created quizzes              | Semih      | [#467](https://github.com/bounswe/bounswe2024group5/issues/467) |
+| 8 | Add like counts to quiz responses                    | Semih     | [#468](https://github.com/bounswe/bounswe2024group5/issues/468) |
 | 9 | Create tooltips for difficulty/score explanation     | Web/Mobile Team   | #issue-number |
 | 10| Group multiple attempts of the same quiz visually    | Web/Mobile Team   | #issue-number |
 | 11| Add quiz sharing and link copying functionality      | Web/Mobile Team   | #issue-number |
-| 12| Implement follower functionality                     | All teams         | #issue-number |
+| 12| Implement follower functionality                     | Web/Mobile Team   | #issue-number |
 | 13| Allow conversion of favorited questions into quizzes | All teams         | #issue-number |
 | 14| Develop leaderboard system                           | All teams         | #issue-number |
+| 15| Implement follower functionality  - backend          | Semih         | [#471](https://github.com/bounswe/bounswe2024group5/issues/471) |
