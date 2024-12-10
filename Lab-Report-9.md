@@ -2,7 +2,7 @@
 
 |     | 📆 Date    | 🕗 Time | 📝 Report writer(s)   |
 | --- | ---------- | ------- | --------------------- |
-| --- | 10/12/2024 | 15.00   | [author name](https://github.com/bounswe/bounswe2024group5/wiki/link-to-personal-page) |
+| --- | 10/12/2024 | 15.00   | Deniz & Ebrar |
 
 ### 🧑🏼‍💻 Participants
 * -[X] Arınç Demir
