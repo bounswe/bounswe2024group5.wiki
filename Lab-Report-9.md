@@ -56,7 +56,7 @@ There are going to be at least three devices actively involved in the presentati
 | 2   | Adding quiz status & Profile page fixes in Mobile | Ramazan & Ebrar | [#476](https://github.com/bounswe/bounswe2024group5/issues/476) & [488](https://github.com/bounswe/bounswe2024group5/issues/488) |  [PR 507](https://github.com/bounswe/bounswe2024group5/pull/507) |
 | 3   | Revision for points of words | Semih & Süleyman | [#508](https://github.com/bounswe/bounswe2024group5/issues/508) |  [#484](https://github.com/bounswe/bounswe2024group5/pull/484) |
 | 4   | Conversion favorite questions to quiz | Süleyman | [#498](https://github.com/bounswe/bounswe2024group5/issues/498) |   |
-| 5   | Add autocomplete to quiz creation mobile | Arınç | [#501](https://github.com/bounswe/bounswe2024group5/issues/501) | [commit](https://github.com/bounswe/bounswe2024group5/commit/e8e4d5dddd6949a6f7a3561cf9144bff98002447)  |
+| 5   | Add autocomplete to quiz creation mobile | Arınç | [#501](https://github.com/bounswe/bounswe2024group5/issues/501) | [commit1](https://github.com/bounswe/bounswe2024group5/commit/e8e4d5dddd6949a6f7a3561cf9144bff98002447), [commit2](https://github.com/bounswe/bounswe2024group5/commit/6585cf9249f47026287e4faf9cccfea38aa9cae0)  |
 | 6   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 | 7   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 
