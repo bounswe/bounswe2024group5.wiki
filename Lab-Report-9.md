@@ -52,8 +52,8 @@ There are going to be at least three devices actively involved in the presentati
 | --- | ------------| ------------------ | ------- | ------------- |
 | 1   | Planning the customer presentation outline | Deniz & Ebrar | -- |   |
 | 2   | Adding quiz status & Profile page fixes in Mobile | Ramazan & Ebrar | [#476](https://github.com/bounswe/bounswe2024group5/issues/476) & [488](https://github.com/bounswe/bounswe2024group5/issues/488) |  [PR 507](https://github.com/bounswe/bounswe2024group5/pull/507) |
-| 3   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
-| 4   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
+| 3   | Revision for points of words | Semih & Süleyman | [#508](https://github.com/bounswe/bounswe2024group5/issues/508) |  [#484](https://github.com/bounswe/bounswe2024group5/pull/484) |
+| 4   | Conversion favorite questions to quiz | Süleyman | [#498](https://github.com/bounswe/bounswe2024group5/issues/498) |   |
 | 5   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 | 6   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 | 7   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
