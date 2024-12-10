@@ -29,6 +29,7 @@ We are the Group 5 taking the Cmpe 451 course this semester. Our project is on a
 * Determining the CEFR - ELO relations in Backend.
 * Creating quiz from favorited questions in Backend. 
 * Adding quiz status in Mobile.
+* Adding autocomplete to quiz creation in Mobile.
 
 ***
 
@@ -55,7 +56,7 @@ There are going to be at least three devices actively involved in the presentati
 | 2   | Adding quiz status & Profile page fixes in Mobile | Ramazan & Ebrar | [#476](https://github.com/bounswe/bounswe2024group5/issues/476) & [488](https://github.com/bounswe/bounswe2024group5/issues/488) |  [PR 507](https://github.com/bounswe/bounswe2024group5/pull/507) |
 | 3   | Revision for points of words | Semih & Süleyman | [#508](https://github.com/bounswe/bounswe2024group5/issues/508) |  [#484](https://github.com/bounswe/bounswe2024group5/pull/484) |
 | 4   | Conversion favorite questions to quiz | Süleyman | [#498](https://github.com/bounswe/bounswe2024group5/issues/498) |   |
-| 5   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
+| 5   | Add autocomplete to quiz creation mobile | Arınç | [#501](https://github.com/bounswe/bounswe2024group5/issues/501) | [commit](https://github.com/bounswe/bounswe2024group5/commit/e8e4d5dddd6949a6f7a3561cf9144bff98002447)  |
 | 6   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 | 7   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 
