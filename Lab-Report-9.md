@@ -26,6 +26,9 @@ We are the Group 5 taking the Cmpe 451 course this semester. Our project is on a
    * User journey
    * Features to show
 
+* Determining the CEFR - ELO relations in backend.
+* Adding quiz status in Mobile.
+
 ***
 
 ### 💬 Discussion
@@ -47,7 +50,7 @@ There are going to be at least three devices actively involved in the presentati
 
 |     | Task        | Responsible        | Issues  | Related Links |
 | --- | ------------| ------------------ | ------- | ------------- |
-| 1   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
+| 1   | Adding quiz status & Profile page fixes in Mobile | Ramazan & Ebrar | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 | 2   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 | 3   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 | 4   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
