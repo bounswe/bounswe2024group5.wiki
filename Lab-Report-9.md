@@ -26,7 +26,8 @@ We are the Group 5 taking the Cmpe 451 course this semester. Our project is on a
    * User journey
    * Features to show
 
-* Determining the CEFR - ELO relations in backend.
+* Determining the CEFR - ELO relations in Backend.
+* Creating quiz from favorited questions in Backend. 
 * Adding quiz status in Mobile.
 
 ***
