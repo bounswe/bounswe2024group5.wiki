@@ -50,8 +50,8 @@ There are going to be at least three devices actively involved in the presentati
 
 |     | Task        | Responsible        | Issues  | Related Links |
 | --- | ------------| ------------------ | ------- | ------------- |
-| 1   | Adding quiz status & Profile page fixes in Mobile | Ramazan & Ebrar | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
-| 2   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
+| 1   | Planning the customer presentation outline | Deniz & Ebrar | -- |   |
+| 2   | Adding quiz status & Profile page fixes in Mobile | Ramazan & Ebrar | [#476](https://github.com/bounswe/bounswe2024group5/issues/476) & [488](https://github.com/bounswe/bounswe2024group5/issues/488) |  [PR 507](https://github.com/bounswe/bounswe2024group5/pull/507) |
 | 3   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 | 4   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
 | 5   | ... | ... | [#...](https://github.com/bounswe/bounswe2024group5/issues/...) |   |
