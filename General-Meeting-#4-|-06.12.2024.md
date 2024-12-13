@@ -67,6 +67,6 @@
 | 10| Group multiple attempts of the same quiz visually    | Web/Mobile Team   | #issue-number |
 | 11| Add quiz sharing and link copying functionality      | Web/Mobile Team   | #issue-number |
 | 12| Implement follower functionality                     | Web/Mobile Team   | #issue-number |
-| 13| Allow conversion of favorited questions into quizzes | All teams         | #issue-number |
+| 13| Allow conversion of favorited questions into quizzes | All teams         | [#498](https://github.com/bounswe/bounswe2024group5/issues/498) |
 | 14| Develop leaderboard system                           | All teams         | #issue-number |
 | 15| Implement follower functionality  - backend          | Semih         | [#471](https://github.com/bounswe/bounswe2024group5/issues/471) |
