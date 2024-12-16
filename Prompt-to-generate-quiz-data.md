@@ -6,9 +6,11 @@ Help me create some mock data for my mobile app. I need to create 3 quizzes, wit
 
 Each question will belong to one of 3 types: 'english_to_turkish' | 'english_to_sense' | 'turkish_to_english'. And the fields "word", "correctAnswer", and "wrongAnswers": an array of 3 wrong answers.
 
-For the questions type of 'english_to_turkish', the "word" will be an English word, "correctAnswer" will be its Turkish translation, and "wrongAnswers" will consists of 2 wrong Turkish translations.
+For the questions type of 'english_to_turkish', the "word" will be an English word, "correctAnswer" will be its Turkish translation, and "wrongAnswers" will consists of 3 wrong Turkish translations.
 
-For the questions type of 'english_to_turkish', the "word" will be an English word, "correctAnswer" will be its Turkish translation, and "wrongAnswers" will consists of 2 wrong Turkish translations.
+For the questions type of 'english_to_sense', the "word" will be an English word, "correctAnswer" will be its meaning / sense, and "wrongAnswers" will consists of 3 wrong meanings.
+
+For the questions type of 'turkish_to_english', the "word" will be an Turkish word, "correctAnswer" will be its English translation, and "wrongAnswers" will consists of 3 wrong English translations.
 
 ```
 {
