@@ -23,6 +23,7 @@ Our team members that have contributed to the project:
   * [1.4 Changes Made Since Last Milestone](#14-changes-made-since-last-milestone)
   * [1.5 Reflections on our Final Milestone Demo](#15-reflections-on-our-final-milestone-demo)
   * [1.6 Reflections on our Development Process](#16-reflections-on-our-development-process)
+  * [1.7 Known Issues](#17-known-issues)
 - [2. Addressed Requirements](#2-addressed-requirements)
 - [3. Progress Based on Teamwork](#3-progress-based-on-teamwork)
 - [4. Individual Contributions](#4-individual-contributions)
@@ -115,6 +116,17 @@ In terms of UI/UX, ..... We also worked to make the UI for both clients similar 
 <!-- Describe what could have been done differently at the start of the project to finalize it, with reasons. -->
 
 ???
+
+## 1.7 Known Issues
+
+Hoca, bir eksik varsa mutlaka yazin customer'in kendi basina fark etmesi daha kotu olur demisti. 
+benim aklima gelenler:
+* Like a question and then create a quiz from it then if you like the same question you will be liked it twice.
+* Mobil image upload only with very small images
+* Mobil reply date format different
+* Web tab change resets everything
+* Web profile sections are not clickable
+* Mobile app occasionally gives some errors due to poor network (but still displays the needed pages).
 
 
 *** 
