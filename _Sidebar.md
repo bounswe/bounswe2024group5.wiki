@@ -5,6 +5,7 @@
 * 🗂️ [Project Plan](https://github.com/bounswe/bounswe2024group5/wiki/Project-Plan)
 * 📊 [Customer Milestone 1 Report](https://github.com/bounswe/bounswe2024group5/wiki/451-Customer-Milestone-1-Report)
 * 📊 [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2024group5/wiki/451-Customer-Milestone-2-Report)
+* 📊 [Customer Milestone 3 Report](https://github.com/bounswe/bounswe2024group5/wiki/451-Customer-Milestone-3-Report)
 
 ### 🗃️ All Project Files
 
