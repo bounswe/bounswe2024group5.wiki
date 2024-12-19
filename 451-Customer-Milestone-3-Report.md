@@ -317,10 +317,37 @@ The status of our Software Requirements are also updated at their [wiki page](ht
 
 ## 2.6 Scenarios
 
-Provide a scenario encompassing all core functionalities of your project. Describe in detail the features and work completed to realize this scenario.
-We crafted an elaborate scenario 
+We crafted an elaborate scenario encompassing all core functionalities of our project. We followed this scenario during our final presentation as well (but we had to keep it short to fit into the time we were given in the presentation). You can view our Teacher-Student scenario outline from the [wiki](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D).
 
-* [The Teacher-Student scenario we outlined for the Customer Milestone 3](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D)
+The following core features were included in the scenario:
+* Logging in to the app.
+* Creating a quiz by choosing a question type and entering a valid word (e.g. a valid English word for Eng->Tr and Meaning question types and a valid Turkish word for the Tr->Eng question type).
+* Benefiting from autocomplete functionality, when entering the question word. 
+* Choosing a correct answer among the suggested answers for the provided word and question type.
+* Using the suggested 3 wrong answer choices, or alternatively, inputing your own wrong choices. 
+* Creating a forum post to ask questions about some words.
+* Checking your current ELO - CEFR level from profile page.
+* Searching for the quiz title in the home page to find a specific quiz. (only on web) 
+* Navigating to the quiz creator user's profile.
+* Following other users.
+* Solving quizzes.
+* Benefitting from the hint images (coming from Wikidata) while solving the quiz.
+* If left the quiz unfinished, coming back to the same quiz later to find your previous answers retrieved.
+* Liking certain quiz questions.
+* Creating quizzes from liked questions. 
+* Checking related posts to the quiz questions, while solving the quiz.
+* Viewing how many points you gained in the Quiz Finish screen.
+* Viewing recommended quizzes (based on quiz difficulty) in the Quiz Finish screen.
+* Searching for forum posts in the Forum feed (semantic search is available. E.g. when "furious" is searched, posts on the word "angry" are also displayed).
+* Viewing a forum post detail.
+* Replying to a forum post.
+* Liking forum posts.
+* Viewing related posts under the forum post (based on semantic relation).
+* Viewing your own quizzes, forum posts, and previous quiz attempts on your profile page.
+* Changing the profile details such as profile picture, name and email.
+* Viewing the accounts you follow and your followers. (only on mobile)
+* Viewing the leaderboard and weekly and monthly top users under the categories "most points earned", "most quizzes solved", and "most quizzes created".
+* Viewing the ELO-CEFR conversion table from the top of the app (the question mark "?"), to remember the correspondence between the ELO scores and CEFR language levels.
 
 ***
 
