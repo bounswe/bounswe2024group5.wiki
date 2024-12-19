@@ -659,8 +659,9 @@ I, along with Ebrar, came up with the presentation scenario.
 
 <!--- User Manual: Instructions for using the system. -->
 
-Cladue says User Manual should include:
+You can view our detailed user manual in [wiki](https://github.com/bounswe/bounswe2024group5/wiki/User-Manual).
 
+The manual contains the following information:
 * Getting started guide
 * Account creation and management
 * Navigation through the app
