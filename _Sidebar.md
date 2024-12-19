@@ -21,6 +21,7 @@
 * [User Scenario 3 ‐ Ask Question in the Forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-3-%E2%80%90-Ask-Question-in-the-Forum)
 * [User Scenario 4 - Solve a Quiz Sent by Another User](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
 * [User Experience Enhancement Plans and Actions](https://github.com/bounswe/bounswe2024group5/wiki/User-Experience-Plans-and-Actions)
+* [Final Presentation scenario](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D)
 
 ### 💻 Lab Reports
 
