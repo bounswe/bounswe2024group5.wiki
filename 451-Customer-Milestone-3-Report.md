@@ -321,7 +321,7 @@ We crafted an elaborate scenario encompassing all core functionalities of our pr
 
 The following core features were included in the scenario:
 * Logging in to the app.
-* Creating a quiz by choosing a question type and entering a valid word (e.g. a valid English word for Eng->Tr and Meaning question types and a valid Turkish word for the Tr->Eng question type).
+* Creating a quiz by entering a title and a description, uploading an image, choosing a question type and creating several questions by entering a valid word (e.g. a valid English word for Eng->Tr and Meaning question types and a valid Turkish word for the Tr->Eng question type).
 * Benefiting from autocomplete functionality, when entering the question word. 
 * Choosing a correct answer among the suggested answers for the provided word and question type.
 * Using the suggested 3 wrong answer choices, or alternatively, inputing your own wrong choices. 
