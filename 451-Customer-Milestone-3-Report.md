@@ -240,6 +240,8 @@ The status of our Software Requirements are also updated at their [wiki page](ht
 1.1.3.1.8 | ✅ completed |  
 1.1.3.1.9 | ✅ completed |  
 1.1.3.1.10 | ✅ completed |  
+1.1.3.1.11 | ⚠️ in progress|  
+1.1.3.1.12 | ✅ completed |  
 1.1.3.2.1 | ✅ completed | 
 1.1.3.2.2 | ✅ completed |  
 1.1.3.2.3 | ✅ completed |  
@@ -247,12 +249,15 @@ The status of our Software Requirements are also updated at their [wiki page](ht
 1.1.3.2.5 | ✅ completed |  
 1.1.3.2.6 | ✅ completed |  
 1.1.3.2.7 | ✅ completed |  
+1.1.3.2.8 | ✅ completed |  
 1.1.4.1 | ✅ completed |  
 1.1.4.2  | ⚠️ in progress|  
 1.1.4.3 | ✅ completed |  
 1.1.5.1 | ✅ completed |  
 1.1.5.2 | ✅ completed |  
-1.1.5.3  | ❌ not started|  
+1.1.5.3  | ❌ not started| 
+1.1.5.4  | ❌ not started| 
+1.1.5.5  | ❌ not started| 
 1.2.1.1  | ⚠️ in progress|  
 1.2.1.2.1 | ✅ completed |  
 1.2.1.2.2 | ✅ completed |  
@@ -272,6 +277,8 @@ The status of our Software Requirements are also updated at their [wiki page](ht
 1.2.3.2  | ❌ not started|  
 1.2.3.3 | ✅ completed |  
 1.2.3.4 | ✅ completed |  
+1.2.3.5 | ✅ completed | 
+1.2.3.6 | ✅ completed | 
 2.1.1 | ✅ completed | 
 2.1.2 | ✅ completed | 
 2.1.3 | ✅ completed | 
@@ -283,6 +290,7 @@ The status of our Software Requirements are also updated at their [wiki page](ht
 2.3.1  | ❌ not started| 
 2.3.2 | ✅ completed | 
 2.3.3  | ❌ not started| 
+2.3.4 | ✅ completed |  
 2.4.1  | ❌ not started| 
 2.4.2  | ❌ not started| 
 2.4.3 | ✅ completed | 
