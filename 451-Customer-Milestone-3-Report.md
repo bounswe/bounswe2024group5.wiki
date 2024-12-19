@@ -317,7 +317,10 @@ The status of our Software Requirements are also updated at their [wiki page](ht
 
 ## 2.6 Scenarios
 
- Provide a scenario encompassing all core functionalities of your project. Describe in detail the features and work completed to realize this scenario.
+Provide a scenario encompassing all core functionalities of your project. Describe in detail the features and work completed to realize this scenario.
+We crafted an elaborate scenario 
+
+* [The Teacher-Student scenario we outlined for the Customer Milestone 3](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D)
 
 ***
 
@@ -557,10 +560,12 @@ Cladue says System Manual should include:
 
 ## 4.4 User scenarios and mockups
 
-* [User Scenario 1](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
-* [User Scenario 2](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
-* [User Scenario 3](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-3-%E2%80%90-Ask-Question-in-the-Forum)
-* [User Scenario 4](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
+* [User Scenario 1 - Quiz generation](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
+* [User Scenario 2 ‐ Find forum from the Quiz](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Forum-from-the-Quiz)
+* [User Scenario 3 ‐ Ask Question in the Forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-3-%E2%80%90-Ask-Question-in-the-Forum)
+* [User Scenario 4 - Solve a Quiz Sent by Another User](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
+
+Note that we improved our user scenarios after receiving feedback about them, after Milestone 1.
 
 * [The Scenarios we planned for the Customer Milestone 2](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan#customer-presentation-2-planning)
 
