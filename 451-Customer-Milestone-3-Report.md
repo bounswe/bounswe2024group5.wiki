@@ -244,6 +244,21 @@ I update my [personal page](https://github.com/bounswe/bounswe2024group5/wiki/Ar
 
 ## 4.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
 
+Role: Frontend Web Application
+
+### Responsibilities
+I implemented several of the features that we added to our application in this milestone. I was responsible for creating the user interfaces that enable our users to take advantage of those new features.
+
+### Main Contributions
+I implemented the following features:
+
+* Question favorite
+* Quiz favorite
+* Follow
+* Quiz update
+* Create quiz from favorites
+
+#### Code Related Significant Issues
 
 ## 4.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
