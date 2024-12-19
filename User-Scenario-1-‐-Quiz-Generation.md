@@ -18,13 +18,13 @@ Shizuka Hiratsuka is a dedicated high school English teacher who believes in the
 
 ## Actions
 - The user creates a quiz.
-- The user changes the name of the quiz.
+- The user adds the title of the quiz.
 - The user adds a question with the question type.
 - The user selects the question word.
-- The user selects the correct answer from the dropdown.
-- The user saves the question and adds more questions.
+- The user selects the correct answer from the provided correct answer choices in dropdown.
+- The user receives the incorrect answer suggestions. The user changes the incorrect answers if they want to.
+- The user adds more questions.
 - The user saves the quiz and shares it with her students.
 
 ## Acceptance Criteria
-- The quiz should be created with correct questions and correct quiz name.
-
+- The quiz should be created with correct questions and correct quiz title.
