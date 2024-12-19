@@ -209,6 +209,8 @@ Here is what I implemented in my own time:
 - Create quiz from favorite questions. [#505](https://github.com/bounswe/bounswe2024group5/issues/505), [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572)
 - Reviewed bunch of pull requests.
 
+Also, I navigated the web and mobile apps in the presentation on my computer.
+
 ### Pull Requests
 #### Own PR's
 - Fix quiz creation endpoints. [PR#534](https://github.com/bounswe/bounswe2024group5/pull/534)
@@ -224,6 +226,10 @@ Here is what I implemented in my own time:
 - [PR#565](https://github.com/bounswe/bounswe2024group5/pull/565)
 - [PR#579](https://github.com/bounswe/bounswe2024group5/pull/579)
 - [PR#585](https://github.com/bounswe/bounswe2024group5/pull/585)
+#### Unit Tests
+Unfortunately, my unit tests have not made it into the milestone 3 release. I started it but because they were not functional, I didn't publish them.
+#### Additional Information
+I update my [personal page](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) regularly. You can see there when I made my contributions and how long they took.
 
 ## 4.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
