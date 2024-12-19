@@ -25,21 +25,21 @@
 
 - 1.1.1.1 ✅ The user shall be able to create an account with a unique username.
 
-- 1.1.1.2 ❌ The user shall be able to change their publicly available profile name.
+- 1.1.1.2 ✅ The user shall be able to change their publicly available profile name.
 
-- 1.1.1.3 ❌ The user shall be able to change their publicly available profile picture.
+- 1.1.1.3 ✅ The user shall be able to change their publicly available profile picture.
 
 - 1.1.1.4 ✅ The user shall be able to set their supposed English proficiency level (e.g., beginner, intermediate, advanced).
 
 - 1.1.1.5 ✅ The user shall be able to track the accumulated points of their account.
 
-- 1.1.1.6 ⚠️ The user shall be able to see their quiz history of their account.
+- 1.1.1.6 ✅ The user shall be able to see their quiz history of their account.
  
 - 1.1.1.7 ✅ The user shall be able to see the created quizzes of their account.
 
 - 1.1.1.8 ⚠️ The user shall be able to change their account's changeable details from the profile details page.
 
-- 1.1.1.9 ❌ The user shall be able to see their favorite questions in their profile page.
+- 1.1.1.9 ⚠️ The user shall be able to see their favorite questions in their profile page.
 
 - 1.1.1.10 ❌ The user shall be able to see their favorite quizzes in their profile page.
 
@@ -51,7 +51,7 @@
 
 - 1.1.2.1 ✅ The user shall be able to register to the system with the following pieces of information: username, name, e-mail, password, and English proficiency level.
 
-- 1.1.2.2 ⚠️ The user shall be able to change their passwords through the old password.
+- 1.1.2.2 ❌ The user shall be able to change their passwords through the old password.
 
 - 1.1.2.3 ✅ The user shall be able to log in with their username/e-mail and password.
 
@@ -64,7 +64,7 @@
 
 - 1.1.3.1.1 ✅ Users shall be able to create their own quizzes and share them with others.
 
-- 1.1.3.1.2 ❌ Users shall be able to add their favorited questions to their quizzes.
+- 1.1.3.1.2 ✅ Users shall be able to add their favorited questions to their quizzes.
 
 - 1.1.3.1.3 ✅ Users shall be able to create a quiz by clicking the create quiz button.
 
@@ -76,11 +76,11 @@
 
 - 1.1.3.1.7 ✅ Users shall be able to type a question "word" to the appeared text space.
 
-- 1.1.3.1.8 ⚠️ Users shall be able to select the answer to the question using the dropdown menu that appears.
+- 1.1.3.1.8 ✅ Users shall be able to select the answer to the question using the dropdown menu that appears.
 
-- 1.1.3.1.9 ❌ Users shall be able to leave the wrong answers for the system to figure out.
+- 1.1.3.1.9 ✅ Users shall be able to leave the wrong answers for the system to figure out.
 
-- 1.1.3.1.10 ⚠️ Users shall be able to manually type the wrong answers by ticking the "custom answers" button.
+- 1.1.3.1.10 ✅ Users shall be able to manually type the wrong answers by ticking the "custom answers" button.
 
 </blockquote>
 </details>
@@ -114,11 +114,11 @@
 
 <details><summary>1.1.4. User Interaction Requirements</summary><blockquote>
 
-- 1.1.4.1 ❌ Users shall be able to see other users' profiles, including their created quizzes and points.
+- 1.1.4.1 ✅ Users shall be able to see other users' profiles, including their created quizzes and points.
 
 - 1.1.4.2 ⚠️ Users shall be able to share their created quizzes with other users.
 
-- 1.1.4.3 ❌ Users shall be able to view leaderboards or rankings based on accumulated points within their proficiency group.
+- 1.1.4.3 ✅ Users shall be able to view leaderboards or rankings based on accumulated points within their proficiency group.
 
 </blockquote>
 </details>
@@ -144,12 +144,12 @@
 
 - 1.2.1.1 ⚠️ The creation of quizzes shall utilize linked data sources to get senses and translations.
 - 1.2.1.2 ✅ The quiz questions shall be in one of the multiple formats:
-    - 1.2.1.2.1 ⚠️ matching an English word with its Turkish counterpart.
-    - 1.2.1.2.2 ⚠️ matching a Turkish word with its English counterpart.
-    - 1.2.1.2.3 ⚠️ matching an English word with a sense out of choices.
-- 1.2.1.3 ⚠️ The system shall have a mechanism to determine the difficulty level of any word.
-- 1.2.1.4 ⚠️ The system shall calculate the difficulty level of quizzes by averaging the difficulty of each word.
-- 1.2.1.5 ⚠️ The quizzes shall be created by giving a list of words.
+    - 1.2.1.2.1 ✅ matching an English word with its Turkish counterpart.
+    - 1.2.1.2.2 ✅ matching a Turkish word with its English counterpart.
+    - 1.2.1.2.3 ✅ matching an English word with a sense out of choices.
+- 1.2.1.3 ✅ The system shall have a mechanism to determine the difficulty level of any word.
+- 1.2.1.4 ✅ The system shall calculate the difficulty level of quizzes by averaging the difficulty of each word.
+- 1.2.1.5 ❌ The quizzes shall be created by giving a list of words.
 - 1.2.1.6 ✅ The system shall keep the difficulty levels, definitions, translations, synonyms, antonyms, words with similar meanings, categories of words.
 
 
@@ -161,11 +161,11 @@
 - 1.2.2.1 ⚠️ The system shall implement both semantic search and basic text search.
 
 - 1.2.2.2 ✅ The system shall allow users to search for words.
-    - 1.2.2.2.1 ⚠️ The system shall show users definitions, translations, synonyms, antonyms, categories of the word, and example usages of the word as a result of the search. 
+    - 1.2.2.2.1 ❌ The system shall show users definitions, translations, synonyms, antonyms, categories of the word, and example usages of the word as a result of the search. 
 
 - 1.2.2.3 ❌ The system should allow users to search with the Turkish translation to find forum posts related to an English word.
 
-- 1.2.2.4 ❌ The system shall allow users to search for other quizzes.
+- 1.2.2.4 ⚠️ The system shall allow users to search for other quizzes.
    
     - 1.2.2.4.1 ❌ The system shall show users the most popular quizzes according to search parameters.
 
@@ -176,13 +176,13 @@
 
 <details><summary>1.2.3 Home Page Requirements</summary><blockquote>
 
-- 1.2.3.1 ❌ The system shall suggest previously created quizzes to users based on the results of quizzes they have previously solved.
+- 1.2.3.1 ✅ The system shall suggest previously created quizzes to users based on the results of quizzes they have previously solved.
 
-- 1.2.3.2 ⚠️ The feed page shall refresh automatically to show the other quizzes.
+- 1.2.3.2 ❌ The feed page shall refresh automatically to show the other quizzes.
 
 - 1.2.3.3 ✅ The system shall suggest quizzes according to user's English level.
 
-- 1.2.3.4 ⚠️ The system shall allow users to see the other recommended quizzes.
+- 1.2.3.4 ✅ The system shall allow users to see the other recommended quizzes.
 
 
 </blockquote>
@@ -206,8 +206,8 @@
 
 <details><summary>2.2 Performance and Reliability</summary><blockquote>
 
-- 2.2.1 ⚠️ The app shall load within 3 seconds when it is first opened.
-- 2.2.2 ⚠️ The server shall be up and responsive for the 99% of a month.
+- 2.2.1 ✅ The app shall load within 3 seconds when it is first opened.
+- 2.2.2 ✅ The server shall be up and responsive for the 99% of a month.
 - 2.2.3 ⚠️ The app shall support up to 1000 concurrent users during peak usage periods.
 - 2.2.4 ⚠️ The backend shall be horizontally scalable so that if the number of users go up, it is easy to add more servers.
 
@@ -216,7 +216,7 @@
 <details><summary>2.3 User Friendliness</summary><blockquote>
 
 - 2.3.1 ❌ The app shall provide user support channels such as FAQ.
-- 2.3.2 ⚠️ The app shall have an intuitive and user-friendly interface.
+- 2.3.2 ✅ The app shall have an intuitive and user-friendly interface.
 - 2.3.3 ❌ The app shall enforce community guidelines to enforce positive interactions.
 
 </blockquote></details>
@@ -225,7 +225,7 @@
 
 - 2.4.1 ❌ The app shall provide users with privacy controls so that they can choose what information can be seen to whom.
 - 2.4.2 ❌ The app shall comply with the data protection laws GDPR and KVKK.
-- 2.4.3 ❌ User data shall be encrypted when transferring in order to protect it from unauthorized access.
+- 2.4.3 ✅ User data shall be encrypted when transferring in order to protect it from unauthorized access.
 - 2.4.4 ❌ The backend shall regularly back up user data to prevent data loss in case of system failures.
 
 </blockquote>
