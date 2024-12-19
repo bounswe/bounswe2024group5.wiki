@@ -200,7 +200,7 @@
 
 - 1.2.3.5 ✅ The system shall allow users to customize their feed by filtering quiz recommendations based on specific criteria (e.g., difficulty level).
 
-
+- 1.2.3.6 ✅ The system shall show users the quiz status (completed or in progress) according to their progress on solving the quizzes.
 
 
 </blockquote>
@@ -236,6 +236,7 @@
 - 2.3.1 ❌ The app shall provide user support channels such as FAQ.
 - 2.3.2 ✅ The app shall have an intuitive and user-friendly interface.
 - 2.3.3 ❌ The app shall enforce community guidelines to enforce positive interactions.
+- 2.3.4 ✅ The app shall allow users to confirm their actions when performing irreversible operations, such as deleting quizzes.
 
 </blockquote></details>
 
