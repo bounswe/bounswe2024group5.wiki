@@ -304,13 +304,7 @@ The status of our Software Requirements are also updated at their [wiki page](ht
 
 ## 2.4 UI - UX
 
-    * Links to the code in the project repository for each user interface design.
-    * Screenshots of all implemented web and mobile interfaces.
-    * Previously submitted interfaces can be reused with new additions appended.
-
-# UI/UX Implementation
-
-## Code Repository Links
+### Code Repository Links
 - Mobile UI Implementation for Pages: [repo](https://github.com/bounswe/bounswe2024group5/tree/main/mobile/Quizzard/screens)
 - Web UI Implementation for Pages: [repo](https://github.com/bounswe/bounswe2024group5/tree/main/frontend/src/pages)
 - Color theme for Mobile and Web: [Violet palette](https://tailwindcss.com/docs/customizing-colors#color-object-syntax)
@@ -319,9 +313,9 @@ The following sections include links to the screenshots and the implementation p
 
 We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces) for the screenshots of each UI interface pages and we linked them here as well.
 
-## Mobile Interface
+### Mobile Interface
       
-### Authentication
+#### Authentication
 - [Login Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#1-login-screen)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/LoginScreen.tsx)
@@ -329,7 +323,7 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/RegisterScreen.tsx)
 
-### General 
+#### General 
 - [Home Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#3-home-screen)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/HomeScreen.tsx)
@@ -346,8 +340,7 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/FollowListScreen.tsx )
 
-
-### Quiz Pages
+#### Quiz Pages
 - [Quiz Creation Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#8-quiz-creation-screen)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/QuizCreationScreen.tsx)
@@ -361,7 +354,7 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/QuizFinishScreen.tsx)
 
-### Forum Pages
+#### Forum Pages
 - [Forum Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#12-forum-screen)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/ForumScreen.tsx)
@@ -379,9 +372,9 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/QuestionDetailScreen.tsx)
 
 
-## Web Interface
+### Web Interface
 
-### Authentication
+#### Authentication
 - [Login Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#1-login-screen-1)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/login-page.tsx)
@@ -389,8 +382,7 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/sign-up.tsx)
 
-
-### General 
+#### General 
 - [Home Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#3-home-screen-1)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/main-page.tsx), [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/list-quiz-page.tsx)
@@ -404,8 +396,7 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/leaderboard.tsx)
 
-
-### Quiz Pages
+#### Quiz Pages
 - [Quiz Creation Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#7-quiz-creation-screen)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/add-quiz-page.tsx)
@@ -416,7 +407,7 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/components/solve-quiz/quiz-result.tsx)
 
-### Forum Pages
+#### Forum Pages
 - [Forum Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#10-forum-screen)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/forum-page.tsx)
@@ -429,8 +420,6 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
 - [Question Detail Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#13-question-detail-screen)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/post-details-page.tsx)
-
-
 
 ## 2.5 Standards
  Explain the work completed towards applying W3C standards.
