@@ -116,21 +116,21 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Add hint image to quiz solving | Development | 120 min | [PR#538](https://github.com/bounswe/bounswe2024group5/pull/538)
   | Review Ebrar's PR | Review | 15 min | [PR#546](https://github.com/bounswe/bounswe2024group5/pull/546)
   | Review Ebrar's PR | Review | 10 min | [PR#561](https://github.com/bounswe/bounswe2024group5/pull/561)
-  | Add favoriting questions to mobile | 60 min | [PR#563](https://github.com/bounswe/bounswe2024group5/pull/563)
-  | Modifications on show hint | 60 min | [PR#564](https://github.com/bounswe/bounswe2024group5/pull/564)
-  | Review Ebrar's PR | 10 min | [PR#565](https://github.com/bounswe/bounswe2024group5/pull/565)
-  | Fix quiz creation flatlist issue | 80 min | [PR#566](https://github.com/bounswe/bounswe2024group5/pull/566)
-  | Add quiz from favorites | 100 min | [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572)
-  | Review Ebrar's PR | 10 min | [PR#579](https://github.com/bounswe/bounswe2024group5/pull/579)
-  | Review Ebrar's PR | 10 min | [PR#585](https://github.com/bounswe/bounswe2024group5/pull/585)
-  | Quiz creation fixes | 60 min | [PR#590](https://github.com/bounswe/bounswe2024group5/pull/590)
+  | Add favoriting questions to mobile | Development | 60 min | [PR#563](https://github.com/bounswe/bounswe2024group5/pull/563)
+  | Modifications on show hint | 60 min | Development | [PR#564](https://github.com/bounswe/bounswe2024group5/pull/564)
+  | Review Ebrar's PR | 10 min | Review | [PR#565](https://github.com/bounswe/bounswe2024group5/pull/565)
+  | Fix quiz creation flatlist issue | Development | 80 min | [PR#566](https://github.com/bounswe/bounswe2024group5/pull/566)
+  | Add quiz from favorites | 100 min | Development | [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572)
+  | Review Ebrar's PR | 10 min | Review | [PR#579](https://github.com/bounswe/bounswe2024group5/pull/579)
+  | Review Ebrar's PR | 10 min | Review | [PR#585](https://github.com/bounswe/bounswe2024group5/pull/585)
+  | Quiz creation fixes | 60 min | Development | [PR#590](https://github.com/bounswe/bounswe2024group5/pull/590)
   
   ## Week 12
 
   | Task                     | Type      | Time taken | Related Link |
   | ------------------------ | --------- | -------    | ---- |
   | Customer Presentation | Presentation | 30 min | |
-  | Extra presentation for Suzan Hoca | 30 min | |
+  | Extra presentation for Suzan Hoca | Presentation | 30 min | |
   
 
 
