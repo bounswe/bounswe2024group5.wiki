@@ -1,16 +1,24 @@
 ## 1. Create Quiz
 ```mermaid
 sequenceDiagram
-    actor R as Registered User
-        R->>+ Quiz: createQuiz(quiz)
-        Quiz->>+ Database: create_quiz(registered_user, quiz)
-        alt insertion is successful
-            Database-->>Quiz: success
-            Quiz-->>R: success
-        else 
-            Database-->>-Quiz: failure
-            Quiz-->>-R: failure
-        end
+    actor AU as AuthenticatedUser
+    participant QP as QuizPage
+    participant QC as QuizController
+    participant DB as Database
+
+    AU->>+QP: createQuiz(quizData)
+    QP->>+QC: createQuiz(quizDTO)
+    QC->>+DB: save(quiz)
+    
+    alt Success
+        DB-->>-QC: quizId
+        QC-->>-QP: success
+        QP-->>-AU: displaySuccess()
+    else Error
+        DB-->>QC: error
+        QC-->>QP: error
+        QP-->>AU: displayError(ERR_CODE, ERR_MESSAGE)
+    end
 ```
 
 ## 2. Solve Quiz
@@ -48,31 +56,54 @@ sequenceDiagram
 ## 3. Edit Quiz
 ```mermaid
 sequenceDiagram
-    actor R as Registered User
-        R->>+ Quiz: editQuiz(quiz)
-        Quiz->>+ Database: edit_quiz(registered_user, quiz)
-        alt insertion is successful
-            Database-->>Quiz: success
-            Quiz-->>R: success
-        else 
-            Database-->>-Quiz: failure
-            Quiz-->>-R: failure
-        end
+    actor AU as AuthenticatedUser
+    participant QP as QuizPage
+    participant QC as QuizController
+    participant DB as Database
+
+    AU->>+QP: editQuiz(quizId)
+    QP->>+QC: getQuiz(quizId)
+    QC->>+DB: fetchQuiz(quizId)
+    DB-->>-QC: quizData
+    QC-->>-QP: quiz
+    QP-->>-AU: showEditForm()
+
+    AU->>+QP: saveChanges(updatedQuiz)
+    QP->>+QC: updateQuiz(updatedQuiz)
+    QC->>+DB: update(quiz)
+    
+    alt Success
+        DB-->>-QC: success
+        QC-->>-QP: success
+        QP-->>-AU: displaySuccess()
+    else Error
+        DB-->>QC: error
+        QC-->>QP: error
+        QP-->>AU: displayError(ERR_CODE, ERR_MESSAGE)
+    end
 ```
 
 ## 4. Create a Forum Post 
 ```mermaid
 sequenceDiagram
-    actor R as Registered User
-        R->>+ Post: add(post)
-        Post->>+ Database: create_post(registered_user, post_title, content, tag)
-        alt insertion is successful
-            Database-->>Post: <Post added to forum>
-            Post-->>R: success: "post is added."
-        else 
-            Database-->>-Post: <ERR_CODE>
-            Post-->>-R: displayError(ERR_CODE, 'Try again adding the post to the forum')
-        end
+    actor AU as AuthenticatedUser
+    participant FP as ForumPage
+    participant FC as ForumController
+    participant DB as Database
+
+    AU->>+FP: createPost(postData)
+    FP->>+FC: createPost(postDTO)
+    FC->>+DB: save(post)
+    
+    alt Success
+        DB-->>-FC: postId
+        FC-->>-FP: success
+        FP-->>-AU: displaySuccess()
+    else Error
+        DB-->>FC: error
+        FC-->>FP: error
+        FP-->>AU: displayError(ERR_CODE, ERR_MESSAGE)
+    end
 ```
 
 ## 5. Reply to a Forum Post 
@@ -93,7 +124,7 @@ sequenceDiagram
         Post-->>R: Reply is added.
     else Failure
         Database-->>-Post: <ERR_CODE>
-        Post-->>-R: displayError(ERR_CODE, 'Reply could not be added')
+        Post-->>-R: displayError(ERR_CODE, ERR_MESSAGE)
     end
 ```
 
@@ -125,34 +156,48 @@ sequenceDiagram
 ## 7. Login
 ```mermaid
 sequenceDiagram
-    actor User
-    participant UserController
-    participant Database
-    User->>+UserController: login(username: String, password: String)
-    UserController->>+Database: check_credentials(username: String, password: String)
-    alt credentials are valid
-        Database-->>UserController: success
-        UserController-->>User: Logged in successfully
-    else
-        Database-->>-UserController: failure (Invalid credentials)
-        UserController-->>-User: Login failed: Invalid username or password
+    actor GU as GuestUser
+    participant LP as LoginPage
+    participant AC as AuthController
+    participant DB as Database
+
+    GU->>+LP: login(credentials)
+    LP->>+AC: authenticate(loginDTO)
+    AC->>+DB: checkCredentials()
+    
+    alt Valid Credentials
+        DB-->>-AC: success
+        AC-->>-LP: success
+        LP-->>-GU: redirectToHome()
+    else Invalid Credentials
+        DB-->>AC: error
+        AC-->>LP: error
+        LP-->>GU: displayError(ERR_CODE, ERR_MESSAGE)
     end
 ```
 
 ## 8. Register
 ```mermaid
 sequenceDiagram
-    actor GuestUser
-    participant UserController
-    participant Database
-    GuestUser->>+UserController: register(Map<K, V>)
-    UserController->>+Database: add_user(Map<K, V>)
-    alt No existing user with same username
-        Database-->>UserController: success
-        UserController-->>GuestUser: Registered successfully
-    else
-        Database-->>-UserController: failure (User exists)
-        UserController-->>-GuestUser: Registration failed: Username already exists
+    actor GU as GuestUser
+    participant RP as RegisterPage
+    participant AC as AuthController
+    participant DB as Database
+
+    GU->>+RP: register(userData)
+    RP->>+AC: register(userDTO)
+    AC->>+DB: checkUserExists()
+    
+    alt User Does Not Exist
+        DB-->>AC: false
+        AC->>DB: createUser(userDTO)
+        DB-->>-AC: success
+        AC-->>-RP: success
+        RP-->>-GU: redirectToLogin()
+    else User Exists
+        DB-->>AC: true
+        AC-->>RP: error
+        RP-->>GU: displayError(ERR_CODE, ERR_MESSAGE)
     end
 ```
 
