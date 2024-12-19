@@ -141,9 +141,9 @@
 
 - 1.1.5.3 ❌ Users shall be required to link their questions to relevant entries in Lexvo.
 
-- 1.1.5.5 ❌ Users shall be able to delete their forum posts.
+- 1.1.5.4 ❌ Users shall be able to delete their forum posts.
 
-- 1.1.5.7 ❌ Users shall be able to delete their replies to forum posts.
+- 1.1.5.5 ❌ Users shall be able to delete their replies to forum posts.
 
 
 </blockquote>
