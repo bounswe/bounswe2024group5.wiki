@@ -319,6 +319,8 @@ The status of our Software Requirements are also updated at their [wiki page](ht
 
 The following sections include links to the screenshots and the implementation per interface for mobile and web.
 
+We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces) for the screenshots of each UI interface pages and we linked them here as well.
+
 ## Mobile Interface
       
 ### Authentication
