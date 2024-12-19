@@ -21,6 +21,11 @@ classDiagram
         +favoriteQuestion(question :Question)
         +createForumPost(content :String)
         +replyForumPost(postToReply :ForumPost, content :String)
+        +getRecommendedQuizzes(userElo: Integer) List~Quiz~
+        +followUser(User user)
+        +unfollowUser(User user)
+        +getFollowers() List~User~
+        +getFollowing() List~User~
 
         +getId() int
         +getUsername() String
@@ -56,6 +61,9 @@ classDiagram
         +Quiz(title : String, description : String, image: String, creator: User)
         +addQuestion(question: Question)
         +calculateDifficulty() int
+        +getAverageScore() double
+        +getSuccessRateByQuestion() Map~Question, Double~
+        +getMostMissedQuestions() List~Question~
 
         +getId() int
         +getTitle() String
@@ -81,6 +89,7 @@ classDiagram
         -Timestamp completed_at
 
         +QuizAttempt(quiz : Quiz, user : User)
+        +submitAnswer(Question question, String answer)
 
         +getId() int
         +getQuiz() Quiz
@@ -104,6 +113,7 @@ classDiagram
 
         +Question(questionType : String, questionText: String, correctAnswer: String, wrongAnswers: List~String~)
         +getDifficulty() int
+        +getAllHints(word: String) List~String~
 
         +getId() int
         +getQuestionType() String
@@ -138,9 +148,15 @@ classDiagram
         -User author
         -String content
         -List~Reply~ replies
+        -int voteCount
 
         +ForumPost(author :User, content :String)
         +addReply(reply : Reply)
+        +editPost(String newContent)
+        +deletePost()
+        +upvote()
+        +downvote()
+
 
         +getID() int
         +getAuthor() String
@@ -148,6 +164,7 @@ classDiagram
         +getContent() String
         +setContent(content : String)
         +getReplies() List~Reply~
+        +getVoteCount() int
     }
 
     class Reply {
@@ -164,6 +181,15 @@ classDiagram
         +setAuthor(author : String)
     }
 
+    class WikiDataInfo {
+        -List~String~ entityIds
+        -String word
+
+        +WikiDataInfo(word: String)
+        +findEntities(word: String) List~String~
+        +generateHint(entityIds: String) List~String~
+    }
+
     User "1" o-- "*" Quiz : creates
     User "*" --> "*" Question : favorites
     User "*" --> "*" Quiz : favorites
@@ -175,5 +201,7 @@ classDiagram
     QuizAttempt "*" *-- "*" QuestionAnswer
     Question "1" --o "*" QuestionAnswer
     User <--> Reply
+    Question "1" --> "*" WikiDataInfo
+
 
  ```
