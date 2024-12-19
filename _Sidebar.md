@@ -17,7 +17,7 @@
 * [Use-Case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 * [User Scenario 1 - Quiz generation](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
-* [User Scenario 2 ‐ Find quiz from the forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Forum-from-the-Quiz)
+* [User Scenario 2 ‐ Find forum from the Quiz](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Forum-from-the-Quiz)
 * [User Scenario 3 ‐ Ask Question in the Forum](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-3-%E2%80%90-Ask-Question-in-the-Forum)
 * [User Scenario 4 - Solve a Quiz Sent by Another User](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
 * [User Experience Enhancement Plans and Actions](https://github.com/bounswe/bounswe2024group5/wiki/User-Experience-Plans-and-Actions)
