@@ -71,15 +71,65 @@ A notable achievement has been the completion of profile pages across both mobil
 
 <!-- Provide final release notes. -->
 
-Cladue says consider including:
-* Version number and release date
-* Major features implemented in this final release
-* Key improvements and enhancements
-* Bug fixes from previous versions
-* System requirements
-* Installation instructions
-* Known limitations
-* Acknowledgments and credits
+We are pleased to announce the release of Quizzard version 0.9.0, released on December 16, 2024. This final release represents the culmination of our development efforts, introducing several major features and improvements.
+
+### Major Features added:
+* Enhanced Quiz Creation: Implemented intelligent suggestion system for correct and wrong answers
+* Interactive Quiz Solving: Added Wikidata-powered hint images and integration with related forum posts
+* Advanced Forum Features:
+    * Implemented semantic search functionality
+    * Added related posts display
+    * Improved post categorization and linking with quizzes
+* User Engagement Features:
+    * Comprehensive profile pages
+    * User following system
+    * Interactive leaderboard
+* Quality Assurance: Implemented unit testing across all major components.
+
+### Key Improvements
+
+* Quiz Difficulty Assessment: Refined our algorithm for accurately determining quiz difficulty levels, and ELO-CEFR levels match.
+* User Interface:
+    * Enhanced overall UI design and user experience
+    * Achieved consistency between mobile and web interfaces
+    * Improved responsiveness and navigation
+
+### System Requirements
+
+* Mobile App:
+    * Android 8.0 (API level 26) or higher
+    * 100MB available storage space
+    * Active internet connection
+
+* Web Application:
+    * Modern web browsers (Chrome 88+, Firefox 87+, Safari 14+)
+    * JavaScript enabled
+    * Minimum screen resolution: 320px width
+
+### Installation Guide
+
+* Mobile App:
+    * Download the APK from our releases page
+    * Enable installation from unknown sources if required
+    * Install the application
+
+* Web Application:
+    * Access directly through: [url](http://34.121.241.21/)
+    * No installation required
+
+Register an account or log in to start using.
+
+### Known Limitations
+
+Please refer to the Known Issues section [1.7](#17-known-issues) for a detailed list of current limitations and their workarounds.
+
+### Acknowledgments
+Special thanks to:
+* Our course instructors for their guidance
+* The open-source community, particularly the contributors of the libraries we used
+* Wikidata for providing image resources
+
+Our development team members for their dedication throughout the project.
 
 ## 1.4 Changes Made Since Last Milestone
 
