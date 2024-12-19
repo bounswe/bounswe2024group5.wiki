@@ -132,7 +132,7 @@ Please refer to the Known Issues section [1.7](#17-known-issues) for a detailed 
 ### Acknowledgments
 Special thanks to:
 * Our course instructors for their guidance
-* The open-source community, particularly the contributors of the libraries we used
+* The open-source community, particularly the contributors of the datasets we utilized: [tranlations], (https://github.com/firatkaya1/dictionary), [Wordnet data](), [frequency data]().
 * Wikidata for providing image resources
 
 Our development team members for their dedication throughout the project.
@@ -172,9 +172,6 @@ Finally, we're pretty proud of how we handled customer feedback. Whenever our cu
 
 ## 1.7 Known Issues
 
-Hoca, bir eksik varsa mutlaka yazin customer'in kendi basina fark etmesi daha kotu olur demisti. 
-benim aklima gelenler:
-
 Currently identified issues in the system include:
 
 * Question Like Synchronization Issue: When users like a question and subsequently create a quiz containing that question, attempting to like the same question again results in a duplicate like being recorded in the system.
@@ -182,6 +179,7 @@ Currently identified issues in the system include:
 * Web Tab State Persistence: The web application currently doesn't maintain state across tab changes, resulting in reset of user quiz creation.
 * Web Profile Navigation Limitation: Profile sections in the web interface lack clickable functionality, limiting user navigation options.
 * Mobile Network Resilience: The mobile application occasionally experiences errors under poor network conditions (when connected to eduroam), though it maintains basic page display functionality.
+* Login and Registration warning messages were missing in the Web application. 
 
 *** 
 
