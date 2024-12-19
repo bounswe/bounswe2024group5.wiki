@@ -213,6 +213,8 @@ The status of our Software Requirements are also updated at their [wiki page](ht
 *  ⚠️ is for requirements that we have started working on but not finished.
 * ❌ is for requirements that we have not started.
 
+Note that we added the missing requirements according to the feedback we received from the TA.
+
 | Requirement Number |	Progress |
 |----|----|
 1.1.1.1 | ✅ completed |  
@@ -691,6 +693,8 @@ Cladue says System Manual should include:
 
 ## 4.3 Software design documents
 
+Note that we improved our UML diagrams based on the feedback we received from the TA.
+
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 * [Use-case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
@@ -719,4 +723,4 @@ We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/
 
 
 # Main Authors
-[Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu), [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz), [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+[Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
