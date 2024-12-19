@@ -103,16 +103,16 @@ The interactive nature of our demo proved particularly valuable when Pofessor Us
 
 <!-- Describe what could have been done differently at the start of the project to finalize it, with reasons. -->
 
-Cladue says consider discussing:
-* Initial planning and requirement gathering effectiveness
-* Team communication and collaboration methods
-* Sprint planning and management
-* Testing strategies and quality assurance
-* Documentation practices
-* Technology stack choices and their impact
-* Challenge handling and problem-solving approaches
-* Time management and deadline adherence
-* Customer feedback integration process
+Looking back at our development journey, we identified several key areas of success and potential improvement. Our time management between milestones stands out as an important learning point. While we consistently took week-long breaks after each milestone, we realized that shorter breaks of 3-5 days would have been more effective. This adjustment would have helped us maintain momentum while still getting adequate rest between development phases.
+
+When it comes to the technical side of things, we learned a lot about timing, especially with backend development. The mobile and web teams did a great job with the UI, but sometimes they had to wait around for backend endpoints to be ready before they could hook everything up. While we still hit all our deadlines, having those endpoints ready earlier would have given us more breathing room to polish the UI and run more thorough tests.
+
+Testing proved to be an area where we could have improved our approach. Most of our testing efforts were concentrated toward the end of development, which wasn't optimal. If we had distributed our testing throughout the development cycle, we could have identified and addressed issues earlier, reducing pressure in the final stages of implementation.
+
+One of our project's strongest aspects was team communication and collaboration. We maintained exceptional levels of interaction through our group chat, ensuring constant alignment and quick problem resolution. This robust communication framework proved invaluable in maintaining project momentum and addressing challenges promptly.
+
+Finally, we're pretty proud of how we handled customer feedback. Whenever our customers suggested changes or new features, we found ways to work them into the project, even mid-development. This showed we could be flexible while still keeping the project on track and meeting our main goals.
+
 
 ## 1.7 Known Issues
 
