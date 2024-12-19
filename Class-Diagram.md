@@ -17,6 +17,7 @@ classDiagram
         +createAccount(username :String, email :String, password :String)
         +login(username :String, password:String)
         +createQuiz(title :String, description: String, questions :List~Question~)
+        +createQuizFromFavorites(title :String, description: String, count: int)
         +favoriteQuiz(quiz :Quiz)
         +favoriteQuestion(question :Question)
         +createForumPost(content :String)
