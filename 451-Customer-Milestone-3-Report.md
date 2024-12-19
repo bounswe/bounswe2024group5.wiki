@@ -326,6 +326,8 @@ I implemented the following features:
 
 ### Unit Tests
 
+I wrote one unit test to see if the follow button that I implemented earlier was working correctly. You can see the source code [here](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/follow-button.test.tsx).
+
 ### Additional Information
 
 ## 4.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
