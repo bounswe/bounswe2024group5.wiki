@@ -255,7 +255,22 @@ Cladue says System Manual should include:
 
 ## 5.3 Software design documents
 
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
+* [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
+* [Use-case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
+
 ## 5.4 User scenarios and mockups
+
+* [User Scenario 1](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
+* [User Scenario 2](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
+* [User Scenario 3](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-3-%E2%80%90-Ask-Question-in-the-Forum)
+* [User Scenario 4](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-4-%E2%80%90-Solve-a-quiz-sent-by-another-user)
+
+* [The Scenarios we planned for the Customer Milestone 2](https://github.com/bounswe/bounswe2024group5/wiki/General-Plan#customer-presentation-2-planning)
+
+* [The Teacher-Student scenario we outlined for the Customer Milestone 3](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D)
+
+* [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 
 ## 5.5 Project plan
 
