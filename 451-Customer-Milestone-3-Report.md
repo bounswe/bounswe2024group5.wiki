@@ -38,10 +38,9 @@ Our team members that have contributed to the project:
 - [5. Deliverables](#5-deliverables)
   * [5.1 User Manual](#51-user-manual)
   * [5.2 System Manual](#52-system-manual)
-  * [5.3 Software Requirements Specification](#53-Software-requirements-specification)
-  * [5.4 Software design documents](#54-software-design-documents)
-  * [5.5 User scenarios and mockups](#55-user-scenarios-and-mockups)
-  * [5.6 Project plan](#56-Project-plan)
+  * [5.3 Software design documents](#53-software-design-documents)
+  * [5.4 User scenarios and mockups](#54-user-scenarios-and-mockups)
+  * [5.5 Project plan](#55-Project-plan)
 - [6. Unit Tests](#6-unit-tests)
 </details>
 
@@ -254,13 +253,11 @@ Cladue says System Manual should include:
 * Maintenance procedures
 * Troubleshooting guide for system administrators
 
-## 5.3 Software Requirements Specification
+## 5.3 Software design documents
 
-## 5.4 Software design documents
+## 5.4 User scenarios and mockups
 
-## 5.5 User scenarios and mockups
-
-## 5.6 Project plan
+## 5.5 Project plan
 
 # 6. Unit Tests
 
