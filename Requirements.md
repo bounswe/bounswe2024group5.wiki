@@ -82,6 +82,12 @@
 
 - 1.1.3.1.10 ✅ Users shall be able to manually type the wrong answers by ticking the "custom answers" button.
 
+- 1.1.3.1.11 ⚠️ Users shall be able to edit the title or description of a quiz after creating it.
+
+- 1.1.3.1.12 ✅ Users shall be able to delete a quiz they have created.
+
+
+
 </blockquote>
 </details>
 
@@ -100,6 +106,9 @@
 - 1.1.3.2.6 ✅ Users shall be able to see the solution after they answer their question.
 
 - 1.1.3.2.7 ✅ Users shall be able to see the statistics(number of right and wrong answers) and outcomes(point increase) of the quiz after they are finished.
+
+- 1.1.3.2.8 ✅ Users shall be able to mark a quiz as "Completed" after solving it.
+
 </blockquote>
 </details>
 
@@ -131,6 +140,11 @@
 - 1.1.5.2 ✅ Users shall be able to reply to forum posts and engage in discussions.
 
 - 1.1.5.3 ❌ Users shall be required to link their questions to relevant entries in Lexvo.
+
+- 1.1.5.5 ❌ Users shall be able to delete their forum posts.
+
+- 1.1.5.7 ❌ Users shall be able to delete their replies to forum posts.
+
 
 </blockquote>
 </details>
@@ -183,6 +197,10 @@
 - 1.2.3.3 ✅ The system shall suggest quizzes according to user's English level.
 
 - 1.2.3.4 ✅ The system shall allow users to see the other recommended quizzes.
+
+- 1.2.3.5 ✅ The system shall allow users to customize their feed by filtering quiz recommendations based on specific criteria (e.g., difficulty level).
+
+
 
 
 </blockquote>
