@@ -312,6 +312,18 @@ I implemented the following features:
 
 ### Pull Requests
 
+* [Implement favorite Question](https://github.com/bounswe/bounswe2024group5/pull/511)
+* [Implement Favorite Quiz](https://github.com/bounswe/bounswe2024group5/pull/512)
+* [Fix Profile Routing](https://github.com/bounswe/bounswe2024group5/pull/513)
+* [Implement Follow](https://github.com/bounswe/bounswe2024group5/pull/531)
+* [Implement Quiz Update](https://github.com/bounswe/bounswe2024group5/pull/537)
+* [Small Fix](https://github.com/bounswe/bounswe2024group5/pull/560)
+* [Implement Create Quiz From Favorites](https://github.com/bounswe/bounswe2024group5/pull/577)
+* [Small Fix](https://github.com/bounswe/bounswe2024group5/pull/578)
+* [Unit Test](https://github.com/bounswe/bounswe2024group5/pull/589)
+* [Small Fix](https://github.com/bounswe/bounswe2024group5/pull/597)
+* [Instructions for Running App](https://github.com/bounswe/bounswe2024group5/pull/600)
+
 ### Unit Tests
 
 ### Additional Information
