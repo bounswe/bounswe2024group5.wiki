@@ -24,24 +24,30 @@ Our team members that have contributed to the project:
   * [1.5 Reflections on our Final Milestone Demo](#15-reflections-on-our-final-milestone-demo)
   * [1.6 Reflections on our Development Process](#16-reflections-on-our-development-process)
   * [1.7 Known Issues](#17-known-issues)
-- [2. Addressed Requirements](#2-addressed-requirements)
-- [3. Progress Based on Teamwork](#3-progress-based-on-teamwork)
-- [4. Individual Contributions](#4-individual-contributions)
-  * [4.1 ARINÇ DEMİR](#41-ARINÇ-DEMİR)
-  * [4.2 ASUDE EBRAR KIZILOĞLU](#42-ASUDE-EBRAR-KIZILOĞLU)
-  * [4.3 FAHREDDİN ÖZCAN](#43-FAHREDDİN-ÖZCAN)
-  * [4.4 HALİL UTKU ÇELİK](#44-HALİL-UTKU-ÇELİK)
-  * [4.4 ÖZGÜR DENİZ DEMİR](#44-ÖZGÜR-DENİZ-DEMİR)
-  * [4.6 RAMAZAN ONUR ACAR](#46-Ramazan-Onur-Acar)
-  * [4.7 SEMİH YILMAZ](#47-SEMİH-YILMAZ)
-  * [4.8 SÜLEYMAN EMİR TAŞAN](#48-SÜLEYMAN-EMİR-TAŞAN)
-- [5. Deliverables](#5-deliverables)
-  * [5.1 User Manual](#51-user-manual)
-  * [5.2 System Manual](#52-system-manual)
-  * [5.3 Software design documents](#53-software-design-documents)
-  * [5.4 User scenarios and mockups](#54-user-scenarios-and-mockups)
-  * [5.5 Project plan](#55-Project-plan)
-- [6. Unit Tests](#6-unit-tests)
+- [2. Progress Based on Teamwork](#2-progress-based-on-teamwork)
+  * [2.1 Individual Work Table](#21-Individual-Work-Table)
+  * [2.2 Status of Requirements](#22-Status-of-Requirements)
+  * [2.3 API Endpoints](#23-API-Endpoints)
+  * [2.4 UI - UX](#24-UI---UX)
+  * [2.5 Standards](#25-Standards)
+  * [2.6 Scenarios](#26-Scenarios)
+- [3. Individual Contributions](#3-individual-contributions)
+  * [3.1 ARINÇ DEMİR](#41-ARINÇ-DEMİR)
+  * [3.2 ASUDE EBRAR KIZILOĞLU](#42-ASUDE-EBRAR-KIZILOĞLU)
+  * [3.3 FAHREDDİN ÖZCAN](#43-FAHREDDİN-ÖZCAN)
+  * [3.4 HALİL UTKU ÇELİK](#44-HALİL-UTKU-ÇELİK)
+  * [3.4 ÖZGÜR DENİZ DEMİR](#44-ÖZGÜR-DENİZ-DEMİR)
+  * [3.6 RAMAZAN ONUR ACAR](#46-Ramazan-Onur-Acar)
+  * [3.7 SEMİH YILMAZ](#47-SEMİH-YILMAZ)
+  * [3.8 SÜLEYMAN EMİR TAŞAN](#48-SÜLEYMAN-EMİR-TAŞAN)
+- [4. Deliverables](#4-deliverables)
+  * [4.1 User Manual](#41-user-manual)
+  * [4.2 System Manual](#42-system-manual)
+  * [4.3 Software design documents](#43-software-design-documents)
+  * [4.4 User scenarios and mockups](#44-user-scenarios-and-mockups)
+  * [4.5 Project plan](#45-Project-plan)
+- [5. Unit Tests](#5-unit-tests)
+
 </details>
 
 # 1. Executive Summary 
@@ -179,51 +185,135 @@ Currently identified issues in the system include:
 
 *** 
 
-# 2 Addressed Requirements
+# 2. Progress Based on Teamwork
 
-The status of requirements is updated at their [page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements). The emojis symbolize three different state:
-
-* ✅ is for requirements that we finished implementing it.
-* ⚠️ is for requirements that we have started working on but not finished.
-* ❌ is for requirements that we have not started.
-
-***
-
-# 3. Progress Based on Teamwork
+## 2.1 Individual Work Table
 
 <!-- A summary of work performed by each team member (in tabular format). The reported work must be consistent with the individual reports.
-* Status of Requirements: Progress according to requirements (not started, in progress, or completed). Completed means implemented, tested, documented, and deployed.
+-->
 
-* API Endpoints: 
+
+| Team Member | Features worked on |  |
+|----|----|----|
+| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | | |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | | |
+| [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | | | 
+| [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) | | | 
+| [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) | | | 
+| [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) | | | 
+| [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) | | | 
+| [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | | | 
+
+
+## 2.2 Status of Requirements
+
+<!--- Progress according to requirements (not started, in progress, or completed). Completed means implemented, tested, documented, and deployed. -->
+
+The status of our Software Requirements are also updated at their [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Requirements). The emojis symbolize three different state:
+
+* ✅ is for requirements that we finished implementing it.
+*  ⚠️ is for requirements that we have started working on but not finished.
+* ❌ is for requirements that we have not started.
+
+| Requirement Number |	Progress |
+|----|----|
+1.1.1.1 | ✅ completed |  
+1.1.1.2 | ✅ completed |  
+1.1.1.3 | ✅ completed |  
+1.1.1.4 | ✅ completed |  
+1.1.1.5 | ✅ completed |  
+1.1.1.6 | ✅ completed | 
+1.1.1.7 | ✅ completed | 
+1.1.1.8  | ⚠️ in progress|  
+1.1.1.9  | ⚠️ in progress|  
+1.1.1.10  | ❌ not started|  
+1.1.2.1 | ✅ completed |  
+1.1.2.2  | ❌ not started|  
+1.1.2.3 | ✅ completed |  
+1.1.3.1.1 | ✅ completed |  
+1.1.3.1.2 | ✅ completed |  
+1.1.3.1.3 | ✅ completed |  
+1.1.3.1.4 | ✅ completed |  
+1.1.3.1.5  | ❌ not started|  
+1.1.3.1.6 | ✅ completed |  
+1.1.3.1.7 | ✅ completed |  
+1.1.3.1.8 | ✅ completed |  
+1.1.3.1.9 | ✅ completed |  
+1.1.3.1.10 | ✅ completed |  
+1.1.3.2.1 | ✅ completed | 
+1.1.3.2.2 | ✅ completed |  
+1.1.3.2.3 | ✅ completed |  
+1.1.3.2.4 | ✅ completed |  
+1.1.3.2.5 | ✅ completed |  
+1.1.3.2.6 | ✅ completed |  
+1.1.3.2.7 | ✅ completed |  
+1.1.4.1 | ✅ completed |  
+1.1.4.2  | ⚠️ in progress|  
+1.1.4.3 | ✅ completed |  
+1.1.5.1 | ✅ completed |  
+1.1.5.2 | ✅ completed |  
+1.1.5.3  | ❌ not started|  
+1.2.1.1  | ⚠️ in progress|  
+1.2.1.2.1 | ✅ completed |  
+1.2.1.2.2 | ✅ completed |  
+1.2.1.2.3 | ✅ completed |  
+1.2.1.3 | ✅ completed |  
+1.2.1.4 | ✅ completed |  
+1.2.1.5  | ❌ not started|  
+1.2.1.6 | ✅ completed |  
+1.2.2.1  | ⚠️ in progress|  
+1.2.2.2 | ✅ completed |  
+1.2.2.2.1  | ❌ not started|  
+1.2.2.3  | ❌ not started|  
+1.2.2.4  | ⚠️ in progress|  
+1.2.2.4.1  | ❌ not started|  
+1.2.2.5  | ❌ not started|  
+1.2.3.1 | ✅ completed |  
+1.2.3.2  | ❌ not started|  
+1.2.3.3 | ✅ completed |  
+1.2.3.4 | ✅ completed |  
+2.1.1 | ✅ completed | 
+2.1.2 | ✅ completed | 
+2.1.3 | ✅ completed | 
+2.1.4 | ✅ completed | 
+2.2.1 | ✅ completed | 
+2.2.2 | ✅ completed | 
+2.2.3  | ⚠️ in progress| 
+2.2.4  | ⚠️ in progress| 
+2.3.1  | ❌ not started| 
+2.3.2 | ✅ completed | 
+2.3.3  | ❌ not started| 
+2.4.1  | ❌ not started| 
+2.4.2  | ❌ not started| 
+2.4.3 | ✅ completed | 
+2.4.4  | ❌ not started| 
+
+
+
+## 2.3 API Endpoints
+
     * The API documentation.   
     * Link to the API.
     * Three examples of API calls corresponding to core functionality, with instructions to access them. All information needed to replicate the calls must be provided (e.g., required parameter values). Postman collections may be shared.)
 
-* UI / UX:
+
+## 2.4 UI - UX
+
     * Links to the code in the project repository for each user interface design.
     * Screenshots of all implemented web and mobile interfaces.
     * Previously submitted interfaces can be reused with new additions appended.
 
-* Standards: Explain the work completed towards applying W3C standards.
-* Scenarios: Provide a scenario encompassing all core functionalities of your project. Describe in detail the features and work completed to realize this scenario.
 
--->
+## 2.5 Standards
+ Explain the work completed towards applying W3C standards.
 
-| Team Member | Status of Requirements | API Endpoints | UI / UX | Standards | Scenarios |
-|----|----|----|----|----|----|
-| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | | | | | |
-| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | | | | | |
-| [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | | | | | |
-| [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) | | | | | |
-| [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) | | | | | |
-| [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) | | | | | |
-| [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) | | | | | |
-| [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | | | | | |
+## 2.6 Scenarios
 
+ Provide a scenario encompassing all core functionalities of your project. Describe in detail the features and work completed to realize this scenario.
 
 ***
 
-# 4. Individual Contributions
+# 3. Individual Contributions
 
 <!---
 Each member must add a section to the group report, including hyperlinks and references to
@@ -242,7 +332,7 @@ demonstrated during the demo.
 * Additional Information: Further relevant information about contributions (optional).
 -->
 
-## 4.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+## 3.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
 ### Arınç Demir - Group 5 (Quizzard) - Android
 ### Main Contributions
 Here is what I did in the labs:
@@ -281,11 +371,11 @@ Unfortunately, my unit tests have not made it into the milestone 3 release. I st
 #### Additional Information
 I update my [personal page](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) regularly. You can see there when I made my contributions and how long they took.
 
-## 4.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
+## 3.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
 
 
-## 4.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
+## 3.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
 
 ### Responsibilities
 Frontend Development, Testing Implementation, Feature Development, UI/UX Improvements, Documentation
@@ -363,11 +453,11 @@ During this milestone, I focused on making our app more reliable and easier to u
 Working with the backend team was sometimes tricky when we were building new features, but we managed to sort out any issues through regular communication. I'm particularly proud of how the leaderboard and quiz recommendation systems turned out - they make the app more engaging for users.
 
 
-## 4.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
+## 3.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
 
 
 
-## 4.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
+## 3.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
 
 Role: Frontend Web Application
 
@@ -407,18 +497,18 @@ I wrote one unit test to see if the follow button that I implemented earlier was
 
 I, along with Ebrar, came up with the presentation scenario.
 
-## 4.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
+## 3.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
 
 
-## 4.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
+## 3.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 
 
-## 4.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+## 3.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
-# 5. Deliverables
+# 4. Deliverables
 
-## 5.1 User Manual
+## 4.1 User Manual
 
 <!--- User Manual: Instructions for using the system. -->
 
@@ -434,7 +524,7 @@ Cladue says User Manual should include:
 * FAQ section
 * Troubleshooting guide
 
-## 5.2 System Manual
+## 4.2 System Manual
 
 <!--- System Manual: System requirements and installation instructions for the web and mobile applications, including Docker installation. For mobile applications, include instructions for emulator usage. -->
 
@@ -451,13 +541,13 @@ Cladue says System Manual should include:
 * Maintenance procedures
 * Troubleshooting guide for system administrators
 
-## 5.3 Software design documents
+## 4.3 Software design documents
 
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group5/wiki/451-Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 * [Use-case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
 
-## 5.4 User scenarios and mockups
+## 4.4 User scenarios and mockups
 
 * [User Scenario 1](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
 * [User Scenario 2](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Quiz-from-the-Forum)
@@ -470,12 +560,12 @@ Cladue says System Manual should include:
 
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 
-## 5.5 Project plan
+## 4.5 Project plan
 
 We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. You can view the screenshot of our project plan from the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Project-Plan).
 
 
-# 6. Unit Tests
+# 5. Unit Tests
 
 
 # Main Authors
