@@ -195,7 +195,7 @@ demonstrated during the demo.
 ## 4.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
 ### Arınç Demir - Group 5 (Quizzard) - Android
 ### Main Contributions
-Here are what I did in the labs:
+Here is what I did in the labs:
 - I Wrote the acceptance criteria about domain-spesific features. [Lab Report #8](https://github.com/bounswe/bounswe2024group5/pull/465)
 - I added the autocomplete feature to quiz creation in mobile. [Lab Report #9](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-9)
 
@@ -203,10 +203,27 @@ In addition to that, I discussed features and progress with my group mates in th
 
 Here is what I implemented in my own time:
 
-- Fix quiz creation endpoints. [#501](https://github.com/bounswe/bounswe2024group5/issues/501) [PR#534](https://github.com/bounswe/bounswe2024group5/pull/534)
-- Add hint image to quiz solving. [#502](https://github.com/bounswe/bounswe2024group5/issues/502) [PR#538](https://github.com/bounswe/bounswe2024group5/pull/538)
-- Add favoriting questions. [#504](https://github.com/bounswe/bounswe2024group5/issues/504) [PR#563](https://github.com/bounswe/bounswe2024group5/pull/563)
-- Create quiz from favorite questions. [#505](https://github.com/bounswe/bounswe2024group5/issues/505) [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572)
+- Fix quiz creation endpoints. [#501](https://github.com/bounswe/bounswe2024group5/issues/501), [PR#534](https://github.com/bounswe/bounswe2024group5/pull/534)
+- Add hint image to quiz solving. [#502](https://github.com/bounswe/bounswe2024group5/issues/502), [PR#538](https://github.com/bounswe/bounswe2024group5/pull/538)
+- Add favoriting questions. [#504](https://github.com/bounswe/bounswe2024group5/issues/504), [PR#563](https://github.com/bounswe/bounswe2024group5/pull/563)
+- Create quiz from favorite questions. [#505](https://github.com/bounswe/bounswe2024group5/issues/505), [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572)
+- Reviewed bunch of pull requests.
+
+### Pull Requests
+#### Own PR's
+- Fix quiz creation endpoints. [PR#534](https://github.com/bounswe/bounswe2024group5/pull/534)
+- Add hint image to quiz solving. [PR#538](https://github.com/bounswe/bounswe2024group5/pull/538)
+- Add favoriting questions to mobile. [PR#563](https://github.com/bounswe/bounswe2024group5/pull/563)
+- Modifications on show hint. [PR#564](https://github.com/bounswe/bounswe2024group5/pull/564)
+- Fix quiz creation flatlist issue. [PR#566](https://github.com/bounswe/bounswe2024group5/pull/566)
+- Create quiz from favorites. [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572)
+- Quiz creation fixes. [PR#590](https://github.com/bounswe/bounswe2024group5/pull/590)
+#### Reviews
+- [PR#546](https://github.com/bounswe/bounswe2024group5/pull/546)
+- [PR#561](https://github.com/bounswe/bounswe2024group5/pull/561)
+- [PR#565](https://github.com/bounswe/bounswe2024group5/pull/565)
+- [PR#579](https://github.com/bounswe/bounswe2024group5/pull/579)
+- [PR#585](https://github.com/bounswe/bounswe2024group5/pull/585)
 
 ## 4.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
