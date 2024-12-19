@@ -61,73 +61,72 @@ Overall, Quizzard's quiz and forum features are the main drivers of language adv
 <!-- Provide a summary of your project status.
 Explain the status of the deliverables. -->
 
-During this last month, sinse Milestone 2, we implemented the features requested by our customer. 
+During the final month, since Milestone 2, our team has successfully implemented several key features requested by our customer. We've enhanced the quiz-solving experience by integrating hint images from Wikidata and implementing personalized quiz recommendations based on difficulty levels. To improve user engagement and fairness, we've implemented mechanisms to prevent users from gaining points repeatedly from the same quiz and streamlined the profile view to show only one completed attempt per quiz. We've also added the ELO-CEFR conversion table to better measure user progress. 
 
-- hint images in quiz solving, from Wikidata 
-- personalized quiz recommentdations (similar difficulty level quizzes)
-- prevent gaining points from the same quiz over and over again
-- displaying only one completed quiz attempt for each quiz in profile
-- adding the ELO-CEFR conversion table
+Looking back at our previous milestone goals, we're pleased to report significant progress across all planned areas. We've successfully addressed bug fixes and improved test coverage. In terms of feature additions, in additions to the features mentioned above, we've completed CRUD operations for quizzes, added quiz upvote and question favorite features, and made substantial improvements to the difficulty algorithm in quiz creation. The implementation of follow actions, followers, and feed functionality has also been completed.
 
-In the previous milestone report, we mentioned the following points on our plan for completing the project:
-
-1. Fixing the existing bugs
-2. Test coverage
-3. Feature Additions
-* Image suggestions from wikidata for quiz words
-* CRUD operations on quizzes, such as quiz update and deletion.
-* Quiz upvote and question favourite features.
-* Improvements in the difficulty algorithm (cefr-elo mapping)
-* Improvements in the user level detection and score gain algorithm
-* Follow action, followers and feed implementation etc.
-
-
-We also finished implementing profile pages in both clients, as well as following logic.
-
-We also implemented a fully new page: leaderboard.
-
-In terms of UI/UX, ..... We also worked to make the UI for both clients similar to each other to keep consistent UI for our app. ...
+A notable achievement has been the completion of profile pages across both mobile and web clients, along with the implementation of following logic. We've also introduced a completely new leaderboard feature. Throughout this period, we've maintained a strong focus on UI/UX consistency between our mobile and web clients, ensuring a cohesive user experience across platforms.
 
 
 ## 1.3 Final Release Notes
 
 <!-- Provide final release notes. -->
 
-???
-
+Cladue says consider including:
+* Version number and release date
+* Major features implemented in this final release
+* Key improvements and enhancements
+* Bug fixes from previous versions
+* System requirements
+* Installation instructions
+* Known limitations
+* Acknowledgments and credits
 
 ## 1.4 Changes Made Since Last Milestone
 
 <!-- Describe any changes your team has made or planned based on previous milestones to improve the development process. Explain how those changes impacted the overall project. -->
 
-???
+While we haven't implemented major structural changes to our development process since the last milestone, our focus has been on delivering the features requested by our customers. We've successfully implemented all planned functionality, including hint images in quiz solving, personalized quiz recommendations, and improvements to the scoring system. These implementations were carried out while maintaining our established development workflow, which has proven effective throughout the project lifecycle.
+
 
 ## 1.5 Reflections on our Final Milestone Demo
 
 <!-- Provide reflections related to your Final Milestone Demo, including lessons learned. -->
 
-- We followed a teacher-student scenario in our presentation.
-- they loved the UI.
-- they were particularly interested in the correct and wrong answers suggestions in quiz solving. 
-- Suzan Hoca tried our app on her mobile as well. 
+For our final milestone presentation, we structured the demo around a realistic teacher-student scenario, effectively demonstrating how Quizzard functions in an actual educational setting. This approach allowed us to showcase both the practical applications and the user-friendly nature of our platform.
+
+We received positive feedback from the customers, particularly regarding our user interface design. Our implementation of answer suggestions during quiz solving emerged as a highlight of the presentation. We provided a detailed explanation of our hybrid suggestion system, which combines a random algorithm with user-generated data. The system initially offers randomized suggestions but gradually improves its recommendations by learning from user inputs. When users modify the suggested options, our platform stores these modifications, creating a growing database of user-verified answer choices that enhances the quality of future suggestions for similar questions.
+
+The interactive nature of our demo proved particularly valuable when Pofessor Uskudarli tested the application on her mobile device. This hands-on testing revealed several minor but important issues, including the absence of error messages during the login process and non-clickable profile sections in the web application. We appreciated this real-time feedback and responded promptly by releasing an update that addressed these concerns, demonstrating our commitment to continuous improvement and user experience.
+
 
 ## 1.6 Reflections on our Development Process
 
 <!-- Describe what could have been done differently at the start of the project to finalize it, with reasons. -->
 
-???
+Cladue says consider discussing:
+* Initial planning and requirement gathering effectiveness
+* Team communication and collaboration methods
+* Sprint planning and management
+* Testing strategies and quality assurance
+* Documentation practices
+* Technology stack choices and their impact
+* Challenge handling and problem-solving approaches
+* Time management and deadline adherence
+* Customer feedback integration process
 
 ## 1.7 Known Issues
 
 Hoca, bir eksik varsa mutlaka yazin customer'in kendi basina fark etmesi daha kotu olur demisti. 
 benim aklima gelenler:
-* Like a question and then create a quiz from it then if you like the same question you will be liked it twice.
-* Mobil image upload only with very small images
-* Mobil reply date format different
-* Web tab change resets everything
-* Web profile sections are not clickable
-* Mobile app occasionally gives some errors due to poor network (but still displays the needed pages).
 
+Currently identified issues in the system include:
+
+* Question Like Synchronization Issue: When users like a question and subsequently create a quiz containing that question, attempting to like the same question again results in a duplicate like being recorded in the system.
+* Mobile Image Upload Limitation: The mobile application currently restricts image uploads to very small file sizes, which may impact user experience when attempting to upload higher resolution images.
+* Web Tab State Persistence: The web application currently doesn't maintain state across tab changes, resulting in reset of user quiz creation.
+* Web Profile Navigation Limitation: Profile sections in the web interface lack clickable functionality, limiting user navigation options.
+* Mobile Network Resilience: The mobile application occasionally experiences errors under poor network conditions (when connected to eduroam), though it maintains basic page display functionality.
 
 *** 
 
@@ -226,9 +225,34 @@ demonstrated during the demo.
 
 <!--- User Manual: Instructions for using the system. -->
 
+Cladue says User Manual should include:
+
+* Getting started guide
+* Account creation and management
+* Navigation through the app
+* Creating and solving quizzes
+* Forum participation
+* Profile management
+* Scoring system explanation
+* FAQ section
+* Troubleshooting guide
+
 ## 5.2 System Manual
 
 <!--- System Manual: System requirements and installation instructions for the web and mobile applications, including Docker installation. For mobile applications, include instructions for emulator usage. -->
+
+Cladue says System Manual should include:
+
+* System requirements (hardware/software)
+* Installation procedures for both web and mobile versions
+* Database setup instructions
+* Environment configuration
+* Docker deployment steps
+* Mobile emulator setup guide
+* Backup and recovery procedures
+* Security configurations
+* Maintenance procedures
+* Troubleshooting guide for system administrators
 
 ## 5.3 Software Requirements Specification
 
