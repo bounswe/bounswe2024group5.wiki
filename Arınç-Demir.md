@@ -120,7 +120,7 @@ I’m Arınç, a computer engineering student at Boğaziçi University.
   | Modifications on show hint | Development | 60 min  | [PR#564](https://github.com/bounswe/bounswe2024group5/pull/564)
   | Review Ebrar's PR |  Review | 10 min |[PR#565](https://github.com/bounswe/bounswe2024group5/pull/565)
   | Fix quiz creation flatlist issue | Development | 80 min | [PR#566](https://github.com/bounswe/bounswe2024group5/pull/566)
-  | Add quiz from favorites | Development |  100 min | [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572)
+  | Create quiz from favorites | Development |  100 min | [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572)
   | Review Ebrar's PR | Review | 10 min | [PR#579](https://github.com/bounswe/bounswe2024group5/pull/579)
   | Review Ebrar's PR | Review | 10 min |  [PR#585](https://github.com/bounswe/bounswe2024group5/pull/585)
   | Quiz creation fixes | Development | 60 min | [PR#590](https://github.com/bounswe/bounswe2024group5/pull/590)
