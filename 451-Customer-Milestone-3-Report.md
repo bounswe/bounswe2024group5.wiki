@@ -260,6 +260,12 @@ I implemented the following features:
 * Quiz update: [#533](https://github.com/bounswe/bounswe2024group5/issues/533)
 * Create quiz from favorites: [#535](https://github.com/bounswe/bounswe2024group5/issues/535)
 
+### Pull Requests
+
+### Unit Tests
+
+### Additional Information
+
 ## 4.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
 
