@@ -255,10 +255,10 @@ I implemented several of the features that we added to our application in this m
 I implemented the following features:
 
 * Question favorite: [#494](https://github.com/bounswe/bounswe2024group5/issues/494)
-* Quiz favorite
-* Follow
-* Quiz update
-* Create quiz from favorites
+* Quiz favorite: [#494](https://github.com/bounswe/bounswe2024group5/issues/494)
+* Follow: [#500](https://github.com/bounswe/bounswe2024group5/issues/500)
+* Quiz update: [#533](https://github.com/bounswe/bounswe2024group5/issues/533)
+* Create quiz from favorites: [#535](https://github.com/bounswe/bounswe2024group5/issues/535)
 
 ## 4.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
