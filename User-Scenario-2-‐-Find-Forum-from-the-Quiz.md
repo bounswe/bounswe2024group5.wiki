@@ -13,8 +13,8 @@ This Fall was his 5th semester, he was taking a course for advanced english cour
 
 ## Goals
 - Yazhu wants to open register page and register.
-- Yazhu wants to search for translations of some English words.
-- Yazhu wants to use a quiz he saw in the forum page.
+- Yazhu wants to explores the quizzes in the home page and decides to solve one of the quizzes.
+- Yazhu wants to displays the forum posts that are related to the quiz questions while solving the quiz. 
 
 ## Preconditions
 
@@ -23,12 +23,12 @@ This Fall was his 5th semester, he was taking a course for advanced english cour
 ## Actions
 - Yazhu opens the application.
 - Yazhu registers to the app and then navigates to the Home Page.
-- Yazhu types in some simple words for translation.
-- Yazhu goes to forum page.
-- Yazhu sees a quiz and solve it.
+- Yazhu searches through the quizzes in the home page.
+- Yazhu solves a quiz.
+- Yazhu views the related posts in the quiz solving page.
 
 ## Acceptance Criteria
-- A seamless process of direct translation of a word and quiz generation from the forum.
+- A seamless process of solving quiz questions and forum navigation from the quizzes.
 
 ### Author
 [Ramazan Onur Acar](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
