@@ -330,6 +330,8 @@ I wrote one unit test to see if the follow button that I implemented earlier was
 
 ### Additional Information
 
+I, along with Ebrar, came up with the presentation scenario.
+
 ## 4.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
 
