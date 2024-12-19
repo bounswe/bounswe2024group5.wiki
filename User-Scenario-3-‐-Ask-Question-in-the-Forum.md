@@ -24,7 +24,7 @@ Tsukasa went to his school yesterday. His English teacher asked him some fill-in
 ## Actions
 - Tsukasa opens the application.
 - Tsukasa registers to the app and then navigates to the Forum Page.
-- Tsukasa types in his question clearly.
+- Tsukasa posts a question in forum.
 - Tsukasa waits for a reply from another user.
 
 ## Acceptance Criteria
