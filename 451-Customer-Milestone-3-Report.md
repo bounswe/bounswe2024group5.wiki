@@ -287,6 +287,81 @@ I update my [personal page](https://github.com/bounswe/bounswe2024group5/wiki/Ar
 
 ## 4.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
 
+### Responsibilities
+Frontend Development, Testing Implementation, Feature Development, UI/UX Improvements, Documentation
+
+### Main Contributions
+
+In this milestone, I worked on making our platform more user-friendly and stable. I built several new features and fixed important bugs to improve how users interact with our quizzes.
+
+I built the leaderboard feature, which lets users see top performers in different categories. I also added quiz recommendations that show up after users finish a quiz, helping them find new content to practice with. To make quizzes more engaging, I added features like favoriting quizzes and questions, and made it easy to share quiz links with others.
+
+For user alerts and feedback, I added warning messages that tell users when they've already completed a quiz, and hints that help during quiz-taking. I also built the follow/follower system so users can connect with each other.
+
+I spent a lot of time fixing problems with our quiz system. I fixed how difficulty levels are calculated, made sure questions appear in the right order, and fixed issues with the try-again button. I also added loading spinners so users know when the page is working, and made the profile pages work better.
+
+To keep our code quality high, I added more tests to catch bugs early. I also worked closely with our backend team to make sure all our features worked smoothly with their APIs.
+
+### Code-related significant issues
+
+- [#586 [Frontend] Increase Test Coverage](https://github.com/bounswe/bounswe2024group5/issues/586)
+- [#580 Fix Difficulty Intervals](https://github.com/bounswe/bounswe2024group5/issues/580)
+- [#554 [Frontend] Show Spinner on Profile Load](https://github.com/bounswe/bounswe2024group5/issues/554)
+- [#553 [Frontend] Fix Answer Randomization Issue](https://github.com/bounswe/bounswe2024group5/issues/553)
+- [#552 [Frontend] Fix Try Again Button on Results Page](https://github.com/bounswe/bounswe2024group5/issues/552)
+- [#532 [Frontend] Get Correct/Wrong Answer Suggestions From Backend](https://github.com/bounswe/bounswe2024group5/issues/532)
+- [#528 [Frontend] Delete Quiz Feature](https://github.com/bounswe/bounswe2024group5/issues/528)
+- [#522 [Frontend] Retrieve Question Hint Based On Question Type](https://github.com/bounswe/bounswe2024group5/issues/522)
+- [#521 [Frontend] Show Quiz Recommendations after solving quiz](https://github.com/bounswe/bounswe2024group5/issues/521)
+- [#517 [Frontend] Add Warning for Already Completed Quiz](https://github.com/bounswe/bounswe2024group5/issues/517)
+- [#503 [Frontend] Implement Leaderboard](https://github.com/bounswe/bounswe2024group5/issues/503)
+- [#500 [Frontend] Follow Event/Follower Features](https://github.com/bounswe/bounswe2024group5/issues/500)
+- [#499 [Frontend] Quiz Link Copy and Share Feature](https://github.com/bounswe/bounswe2024group5/issues/499)
+- [#497 [Frontend] Create tooltip for difficulty explanation](https://github.com/bounswe/bounswe2024group5/issues/497)
+- [#495 [Frontend] Add Quiz Hints to Quiz Solving Page](https://github.com/bounswe/bounswe2024group5/issues/495)
+- [#494 Implement Quiz and Question Favourite feature](https://github.com/bounswe/bounswe2024group5/issues/494)
+- [#493 Fix Profile Page Routing](https://github.com/bounswe/bounswe2024group5/issues/493)
+- [#602 Update IP](https://github.com/bounswe/bounswe2024group5/pull/602)
+
+### Management-related significant issues
+
+- [#502 [MILESTONE 2] Individual Contribution Table (everyone writes for their own)](https://github.com/bounswe/bounswe2024group5/issues/502)
+
+### Pull Requests
+
+#### Created
+
+- [Update IP](https://github.com/bounswe/bounswe2024group5/pull/602)
+- [Increase Test Coverage](https://github.com/bounswe/bounswe2024group5/pull/587)
+- [Fix CEFR Level Intervals](https://github.com/bounswe/bounswe2024group5/pull/581)
+- [Fix: Remove Option Randomization](https://github.com/bounswe/bounswe2024group5/pull/559)
+- [Feat: Spinner on Profile Page](https://github.com/bounswe/bounswe2024group5/pull/558)
+- [Fix: Enable Try Again Button Function](https://github.com/bounswe/bounswe2024group5/pull/557)
+- [Feat: Autofill Button on Quiz Creation Page](https://github.com/bounswe/bounswe2024group5/pull/536)
+- [Feat: Leaderboard with Different Categories and Intervals](https://github.com/bounswe/bounswe2024group5/pull/530)
+- [Delete Quiz Feature](https://github.com/bounswe/bounswe2024group5/pull/529)
+- [Quiz Recommendations on Result Page](https://github.com/bounswe/bounswe2024group5/pull/524)
+- [Consider Question Type When Fetching Question Hint](https://github.com/bounswe/bounswe2024group5/pull/523)
+- [Feat: "You have already solved this quiz" warning](https://github.com/bounswe/bounswe2024group5/pull/518)
+- [Feat: Copy and Share Quiz Link](https://github.com/bounswe/bounswe2024group5/pull/516)
+- [Feat: Difficulty Levels Explanation Tooltip](https://github.com/bounswe/bounswe2024group5/pull/515)
+- [Feat: Add Question Tip Modal](https://github.com/bounswe/bounswe2024group5/pull/514)
+- [Add Milestone Report 2](https://github.com/bounswe/bounswe2024group5/pull/462)
+- [Update Results Page](https://github.com/bounswe/bounswe2024group5/pull/455)
+
+#### Reviewed
+
+- [Review PR #512](https://github.com/bounswe/bounswe2024group5/pull/512)
+- [Review PR #511](https://github.com/bounswe/bounswe2024group5/pull/511)
+- [Review PR #531](https://github.com/bounswe/bounswe2024group5/pull/531)
+- [Review PR #537](https://github.com/bounswe/bounswe2024group5/pull/537)
+
+### Additional Information
+
+During this milestone, I focused on making our app more reliable and easier to use. I spent time testing features thoroughly and fixing bugs that users reported. The hardest part was getting all the quiz features to work together smoothly, especially when users are taking quizzes or checking their results. I also made sure that the pages load faster and show helpful information while users wait.
+
+Working with the backend team was sometimes tricky when we were building new features, but we managed to sort out any issues through regular communication. I'm particularly proud of how the leaderboard and quiz recommendation systems turned out - they make the app more engaging for users.
+
 
 ## 4.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
 
