@@ -193,7 +193,20 @@ demonstrated during the demo.
 -->
 
 ## 4.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
+### Arınç Demir - Group 5 (Quizzard) - Android
+### Main Contributions
+Here are what I did in the labs:
+- I Wrote the acceptance criteria about domain-spesific features. [Lab Report #8](https://github.com/bounswe/bounswe2024group5/pull/465)
+- I added the autocomplete feature to quiz creation in mobile. [Lab Report #9](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-9)
 
+In addition to that, I discussed features and progress with my group mates in the labs.
+
+Here is what I implemented in my own time:
+
+- Fix quiz creation endpoints. [#501](https://github.com/bounswe/bounswe2024group5/issues/501) [PR#534](https://github.com/bounswe/bounswe2024group5/pull/534)
+- Add hint image to quiz solving. [#502](https://github.com/bounswe/bounswe2024group5/issues/502) [PR#538](https://github.com/bounswe/bounswe2024group5/pull/538)
+- Add favoriting questions. [#504](https://github.com/bounswe/bounswe2024group5/issues/504) [PR#563](https://github.com/bounswe/bounswe2024group5/pull/563)
+- Create quiz from favorite questions. [#505](https://github.com/bounswe/bounswe2024group5/issues/505) [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572)
 
 ## 4.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
