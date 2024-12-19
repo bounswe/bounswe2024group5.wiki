@@ -182,12 +182,16 @@ classDiagram
     }
 
     class WikiDataInfo {
+        -int id
         -List~String~ entityIds
         -String word
 
         +WikiDataInfo(word: String)
         +findEntities(word: String) List~String~
         +generateHint(entityIds: String) List~String~
+        
+        +getWord() String
+        +setWord(word: String)
     }
 
     User "1" o-- "*" Quiz : creates
