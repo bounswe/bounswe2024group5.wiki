@@ -172,14 +172,18 @@ classDiagram
         -int id
         -String content
         -User author
+        -int voteCount
 
         +Reply(author :User, content: String)
+        +upvote()
+        +downvote()
 
         +getId() int
         +getContent() String
         +setContent(content : String)
         +getAuthor() String
         +setAuthor(author : String)
+        +getVoteCount() int
     }
 
     class WikiDataInfo {
