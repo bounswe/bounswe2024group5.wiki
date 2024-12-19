@@ -75,3 +75,72 @@
 <img width="500" alt="forum question detail 1" src="https://github.com/user-attachments/assets/dcef4697-4707-4b23-87e7-868e2245d55f" />
 
 <img width="500" alt="forum question detail 2" src="https://github.com/user-attachments/assets/4b9fe385-d614-43c6-b22d-0f9fc6fb3dbf" />
+
+*** 
+
+# Web
+
+## Authentication
+
+### 1 Login Screen
+
+<img width="1512" alt="1 login" src="https://github.com/user-attachments/assets/c4e55a63-0abc-432d-9875-2efa041b8314" />
+
+### 2 Registration Screen
+
+<img width="1512" alt="2 register" src="https://github.com/user-attachments/assets/f4df9c35-e745-488d-b839-0cf68bebc338" />
+
+## General 
+ 
+## 3 Home Screen
+
+<img width="1512" alt="3 home" src="https://github.com/user-attachments/assets/f8a818d8-266f-42b5-a971-67fe8f520069" />
+
+## 4 Profile Screen
+
+<img width="1512" alt="4 profile" src="https://github.com/user-attachments/assets/a0b7af81-d41d-4821-8464-07a0ae1ecd46" />
+
+## 5 Profile Settings Screen
+
+<img width="1512" alt="5 settings" src="https://github.com/user-attachments/assets/19d738e7-b0ef-4b06-baa5-9811d3641221" />
+
+## 6 Leaderboard Screen
+
+<img width="1512" alt="6 leaderboard 1" src="https://github.com/user-attachments/assets/f6969cd8-fe11-4c77-af31-6dacf4b57f3a" />
+
+<img width="691" alt="6 leaderboard 2" src="https://github.com/user-attachments/assets/54fa9326-ebfb-448a-8bcf-60cd694049d5" />
+
+
+## Quiz Pages
+
+### 7 Quiz Creation Screen
+
+<img width="1512" alt="7 create quiz" src="https://github.com/user-attachments/assets/70ec21eb-777b-470b-ae40-319289920743" />
+
+### 8 Quiz Solving Screen
+
+<img width="1512" alt="8 quiz solve" src="https://github.com/user-attachments/assets/a5403387-08de-4f1c-a58c-33bdaac74e16" />
+
+### 9 Quiz Finish Screen
+
+<img width="1512" alt="9 quiz finish" src="https://github.com/user-attachments/assets/9834cf04-d542-4d77-bc78-7b5118d241be" />
+
+## Forum Pages
+
+### 10 Forum Screen
+
+<img width="1512" alt="10 forum" src="https://github.com/user-attachments/assets/c882d1d9-46e3-4092-b0fa-f81e99299844" />
+
+### 11 Search Words Screen
+
+<img width="1512" alt="11 forum search" src="https://github.com/user-attachments/assets/3717568e-db71-4105-918f-7d54c358c5ce" />
+
+### 12 Create Question Screen
+
+<img width="1512" alt="12 forum post" src="https://github.com/user-attachments/assets/3b308aba-5e69-403d-8bb1-b3da8e03014e" />
+
+### 13 Question Detail Screen
+
+<img width="1512" alt="13 forum detail" src="https://github.com/user-attachments/assets/c95459d3-f878-4c38-8fcc-5f6d797fd19d" />
+
+
