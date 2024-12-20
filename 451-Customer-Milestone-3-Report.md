@@ -330,6 +330,9 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
 - [Home Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#3-home-screen)
   * Description of key features: Displays Quizzes for different levels
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/HomeScreen.tsx)
+- [Elo-CEFR Conversion Table](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#31-elo---cefr-conversion-table)
+  * Description of key features: Displays the ELO to CEFR levels conversion logic.
+  * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/components/EloCefrInfoTable.tsx)
 - [Profile Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#4-profile-screen)
   * Description of key features: Displays personal information as well as personal stats.
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/ProfileScreen.tsx)
@@ -392,6 +395,9 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
 - [Home Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#3-home-screen-1)
   * Description of key features: Displays Quizzes for different levels
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/main-page.tsx), [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/list-quiz-page.tsx)
+- [Elo-CEFR Conversion Table](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#31-elo---cefr-conversion-table-1)
+  * Description of key features: Displays the ELO to CEFR levels conversion logic.
+  * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/layouts/root-layout.tsx)
 - [Profile Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#4-profile-screen-1)
   * Description of key features: Displays personal information as well as personal stats.
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/profile-page.tsx)
