@@ -525,7 +525,10 @@ demonstrated during the demo.
 -->
 
 ## 3.1 [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir)
-### Arınç Demir - Group 5 (Quizzard) - Android
+### Member
+Arınç Demir - Group 5 (Quizzard) - Android
+### Responsibilities
+Android Development
 ### Main Contributions
 Here is what I did in the labs:
 - I Wrote the acceptance criteria about domain-spesific features. [Lab Report #8](https://github.com/bounswe/bounswe2024group5/pull/465)
