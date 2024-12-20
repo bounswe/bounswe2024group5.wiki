@@ -826,6 +826,7 @@ Group Communicator, Mobile (Android) Developer, Documenter.
 * Wrote the [Executive Summary](#1-executive-summary), [4. Deliverables](#4-deliverables) sections, and specific subsections ([2.2](#22-Status-of-Requirements), [2.4](#24-UI---UX), and [2.6](#26-Scenarios)) of the report.
 * Created [user](https://github.com/bounswe/bounswe2024group5/wiki/User-Manual) and [system](https://github.com/bounswe/bounswe2024group5/wiki/System-Manual) manuals.
 * Updated software requirements by adding the missing ones and updating the requirement status based on TA feedback.
+* Participated in all team gatherings, in the lab and outside. Kept constant communication with the team. Was grateful for our united hard work!
 
 The following sections include the issues I worked on:
 
