@@ -929,6 +929,16 @@ To keep our code quality high, I added more tests to catch bugs early. I also wo
 - [Review PR #531](https://github.com/bounswe/bounswe2024group5/pull/531)
 - [Review PR #537](https://github.com/bounswe/bounswe2024group5/pull/537)
 
+
+### Unit tests
+
+I've introduced some tests in [PR #587](https://github.com/bounswe/bounswe2024group5/pull/587), which covers the features below:
+
+- Copy quiz link to clip board -> [related test](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/components/copy-quiz-link-button.test.tsx)
+- Quiz hints -> [related tests](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/components/solve-quiz/quiz-action-buttons.test.tsx)
+- Quiz recommendations -> [related tests](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/components/solve-quiz/quiz-recommendations.test.tsx)
+- Leaderboard -> [related tests](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/leaderboard.test.tsx)
+
 ### Additional Information
 
 During this milestone, I focused on making our app more reliable and easier to use. I spent time testing features thoroughly and fixing bugs that users reported. The hardest part was getting all the quiz features to work together smoothly, especially when users are taking quizzes or checking their results. I also made sure that the pages load faster and show helpful information while users wait.
