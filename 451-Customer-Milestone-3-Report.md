@@ -930,9 +930,15 @@ Except some core components and the question type dropdown, most critical featur
 
 Current test coverage and reliability vary greatly. Basic UI components and question type selection are partially validated, but essential user paths—authentication, profile management, quizzes, forum features, and search lack sufficient tests. The provided code for each test file shows both simple successes and complex failures, reflecting a need for more targeted, robust testing strategies.
 
-Below, screenshots from the test results could be seen for further insight.
+
+
+<details>
+  <summary>Below, screenshots from the test results could be seen for further insight.</summary>
+
 ![WhatsApp Image 2024-12-20 at 10 30 50](https://github.com/user-attachments/assets/b812e21c-f901-4762-ac1a-d2b386e277ec)
 ![WhatsApp Image 2024-12-20 at 10 30 22](https://github.com/user-attachments/assets/9b9c856c-0208-4f30-b53c-b714903c7d8c)
+
+</details>
 
 
 # Main Authors
