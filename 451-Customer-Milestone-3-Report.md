@@ -668,7 +668,8 @@ Also refer to our User Experience [plan](https://github.com/bounswe/bounswe2024g
 
 
 ## 2.5 Standards
- Explain the work completed towards applying W3C standards.
+
+We chose ARIA as our web standard. To achieve it we used various ARIA attributes in our HTML to offer more accesibility. You can see examples of those attributes in our quiz listing page. There, we labeled element with regards to their roles so that screen readers can easily identify which element serves what purpose. We also gave ARIA labels and decriptions to certain elements so that they can be read out loud by screen readers.
 
 ## 2.6 Scenarios
 
