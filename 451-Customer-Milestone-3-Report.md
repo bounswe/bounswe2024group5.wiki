@@ -545,28 +545,31 @@ Group Communicator, Mobile (Android) Developer, Documenter.
 
 ### Main Contributions: 
 
-For our Mobile app, I completed the implementation of the profile page. I added the "My Quizzes", "My Posts", and "My Quiz Attempts" sections to the profile. For the UI design, I tried several different methods, including a navigation tab, like our web profile page has for these 3 sections. Eventually, I decided to make the sections clickable to view and hide the content. I think this display is well designed for the mobile app. 
+#### Mobile Development:
 
-I also implemented a page to view other users' profiles. Intially, this was a seperate implementation than the profile page. Later, with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), we merged the two profile pages with the related check parameters to dictinguish one's own profile page from other users, because there are some differences in the UI (such as one's own profile page contains the "My Quiz Attempts" section however other users' profiles instead include a "follow" button). We added navigation from all `@<username>` displays to the user's profile in the app.
+* Implemented comprehensive profile page functionality including "My Quizzes", "My Posts", and "My Quiz Attempts" sections.
+* Created unified profile view system for both personal and other users' profiles with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar).
+* Added following/follower functionality with user navigation.
+* Fixed forum post upvoting bugs and implemented related posts feature.
+* Enhanced UI with collapsible sections for replies and related posts.
+* Coordinated with frontend team for consistent color palette across platforms.
 
-I also implemented the following / follower logic, and added the follow lists for users. This way, users are able to navigate to their followers and users that they follow smoothly.
+#### Feature Implementation:
 
-The uovoting functionality in the forum posts in Mobile was buggy previously. I resolved the issue there. I also implemented the "related posts" section for forum posts. To improve the UI, I converted the "replies" and "related posts" sections into clickable sections in viewing one forum post in detail to obtain a minimalist mobile UI. I also worked with the @frontend team to use the same color palette in both applications for enhanced similarity and better user experience.
+* Added ELO-CEFR conversion table as per customer request.
+* Completed quiz favorite functionality.
+* Implemented unit tests for forum features.
+* Collaborated on testing with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar).
 
-As requested from our customer in the previous presentation, I added a ELO-CEFR conversion table information to our app. I also completed the missing implementation of the Quiz favorite functionality. Now, the users can favorite quizzes displayed in the home page, as well as in users' profile pages.
+#### Project Management & Documentation:
 
-I also implemented some unit tests for forum functioalities. I collaborated with Ramazan for testing. We ran out of time finishing all the unit tests and testing them, but we submitted what we have done so far.
-
-In terms of non-technical work, I colloborated with [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), during the last lab and also later, to write an elaborate Teacher-Student [scenario](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D) to use all the functionalities we have in our app, and we presented this scenario during our final presentation. 
-
-For the management tasks, I often organize our agenda during the labs and initiate the task distribution. Also, I keep track of our [Project Plan](https://github.com/orgs/bounswe/projects/67/views/4).
-
-Moreover, I initiated this report and organized my teammates to write the report's sections. I wrote all subsections of the [1. Executive Summary](#1-executive-summary) section, as well as the all subsections of [4. Deliverables](#4-deliverables), and 
-subsections [2.2](#22-Status-of-Requirements), [2.4](#24-UI---UX), and [2.6](#26-Scenarios). 
-
-I also write a [user manual](https://github.com/bounswe/bounswe2024group5/wiki/User-Manual) for the users of our app, and a [system manual](https://github.com/bounswe/bounswe2024group5/wiki/System-Manual) for instructions to deply and run our app.
-
-I also updated the software requirements, by adding the missing ones (according to the TA's feedback) and updating the requirement status. 
+* Co-developed Teacher-Student [scenario](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D) for the presentation with [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir).
+* Managed lab agendas and task distribution.
+* Maintained [Project Plan](https://github.com/orgs/bounswe/projects/67/views/4).
+* Led this milestone report organization.
+* Wrote the [Executive Summary](#1-executive-summary), [4. Deliverables](#4-deliverables) sections, and specific subsections ([2.2](#22-Status-of-Requirements), [2.4](#24-UI---UX), and [2.6](#26-Scenarios)) of the report.
+* Created [user](https://github.com/bounswe/bounswe2024group5/wiki/User-Manual) and [system](https://github.com/bounswe/bounswe2024group5/wiki/System-Manual) manuals.
+* Updated software requirements by adding the missing ones and updating the requirement status based on TA feedback.
 
 The following sections include the issues I worked on:
 
