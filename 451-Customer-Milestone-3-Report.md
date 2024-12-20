@@ -1158,7 +1158,9 @@ My main responsibility was to develop backend endpoints.
 
 ### Unit Tests
 
-I added unit tests with [this PR](https://github.com/bounswe/bounswe2024group5/pull/444).
+I wrote tests for the following classes: `AnswerSuggestionService`, `PostService`, `QuestionService`, `QuizAttemptService`, `AnswerSuggestionService`, `QuestionAnswerService`, `QuizService`, `ReplyService`, `UpvoteService`, and `UserService`  
+
+The unit tests are located [here](https://github.com/bounswe/bounswe2024group5/tree/main/backend/src/test/java/com/quizzard/quizzard/service). 
 
 ## 3.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 ### Member: 
