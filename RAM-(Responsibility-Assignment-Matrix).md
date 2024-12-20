@@ -16,9 +16,12 @@ It will be continued accordingly to weekly assignments and milestones
 | 2nd Lab Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
 | 3rd Lab Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
 | 4th Lab Meeting | 🟧 A | 🟧 A | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A | 🟧 A |
+| 5th Lab Meeting | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟥 M | 🟧 A | 🟧 A | 🟧 A |
 | 1st General Meeting | N | 🟥 M | 🟧 A | N | 🟧 A | N | 🟧 A | 🟧 A |
 | 2nd General Meeting | N | 🟧 A | 🟧 A |🟧 A | N | 🟥 M | N | 🟧 A |
 | 3rd General Meeting | 🟧 A | N | N | 🟧 A | 🟧 A | 🟧 A | N | 🟥 M |
+| 4th General Meeting | N | 🟧 A | 🟧 A | 🟧 A | N | 🟧 A | 🟥 M | 🟧 A |
+
 | **TASKS** |  |  |  |  |  |  |  |  |
 | title | N | N | N  | N  | N | N | N  | N |
 | Archieve the old project | N | 🟦 R | N  | N | 🟩 C | N | N  | N |
@@ -137,3 +140,35 @@ It will be continued accordingly to weekly assignments and milestones
 | Update The RAM |N| 🟦 R | N | N | N | N | 🟩 C | N |
 | Milestone Report | N | 🟨 L  | 🟩 C | N | 🟩 C | 🟩 C | N | 🟩 C |
 | Individual Contribution Table | 🟩 C | 🟩 C | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
+| Update The RAM | N | N | N | 🟦 R | N | N | 🟩 C | N |
+| Restrict quiz scoring for first attempt | N | N | N | 🟦 R | N | N | 🟩 C | N |
+| Prevent scoring on self-created quizzes | N | N | N | 🟦 R | N | N | 🟩 C | N |
+| Add like counts to quiz response | N | N | N | N | N | N | 🟩 C | 🟦 R |
+| Prepare General Meeting Notes #4 | N | N | 🟦 R | N | N | N | 🟩 C | N |
+| Increase unit test coverage for backend | N | N | N | 🟩 C | N | N | 🟨 L | 🟩 C |
+| Follow functionality for backend | N | N | N | N | N | N | 🟩 C | 🟦 R |
+| Tests for mobile | 🟩 C | 🟩 C | N | N | N | 🟨 L | N | N |
+| Leaderboard | N | N | N | 🟩 C | N | 🟩 C | N | N |
+| Quiz solving status to mobile | N | N | N | 🟦 R | N | 🟩 C | N | N |
+| Adjust quiz screen | N | N | 🟦 R | N | N | 🟩 C | N | N |
+| Adjust score system | N | N | N | N | N | N | 🟦 R | 🟩 C |
+| Forum pages and profile pages | N | 🟩 C | N | N | N | 🟦 R | N | N |
+| Hint for questions | 🟩 C | N | 🟩 C | N | N | N | N | 🟩 C |
+| Wrong Answer Suggestions Endpoint | N | N | N | 🟩 C | N | N | 🟦 R | N |
+| Favorite Quiz and Question in Frontend| N | N | 🟦 R | N | 🟩 C | N | N | N |
+| Quiz creation from favorite questions | N | N | N | N | N | N | 🟦 R | 🟩 C |
+| Quiz Share Feature | N | N | 🟩 C | N | 🟦 R | N | N | N |
+| Other's user profile | N | 🟩 C | N | N | N | 🟩 C | N | N |
+| Related quizzes endpoint | N | N | N | 🟦 R | N | N | 🟩 C | N |
+| Quiz recommendation/wrong answer suggestion in frontend | N | N | 🟩 C | N | 🟦 R | N | N | N |
+| Delete/Update Quiz | N | N | 🟩 C | N | 🟩 C | N | N | N |
+| Fix Endpoint connections in frontned | N | N | 🟩 C | N | 🟩 C | N | N | N |
+| Revision for hint in backend | N | N | N | N | N | N | 🟦 R | 🟩 C |
+| Forum feed | N | N | N | 🟦 R | N | N | 🟩 C | N |
+| Unit tests in frontend  | N | N | 🟩 C | N | 🟩 C | N | N | N |
+| Favorite Quizzes in mobile | 🟦 R | 🟩 C | N | N | N | 🟦 R | N | N |
+| User Scenarios for Final Presentation | 🟦 R | 🟩 C | 🟦 R | 🟦 R | 🟩 C | 🟦 R | 🟦 R | 🟦 R |
+| Write Milestone 3 Report | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
+| Update RAM | N | N | N | N | N | N | 🟦 R | 🟩 C |
+
+
