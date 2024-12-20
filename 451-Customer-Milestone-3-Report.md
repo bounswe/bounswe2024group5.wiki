@@ -190,11 +190,21 @@ Currently identified issues in the system include:
 <!-- A summary of work performed by each team member (in tabular format). The reported work must be consistent with the individual reports.
 -->
 
-
-| Team Member | Features worked on |  |
+| Team Member | Tasks | Links  |
 |----|----|----|
 | [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | | |
-| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | | |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Developed profile page | [PR #492](https://github.com/bounswe/bounswe2024group5/pull/492) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Completed other user profile screen and Created unified profile view with Ramazan | [#509](https://github.com/bounswe/bounswe2024group5/issues/509) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Added follow logic and follow list views | [PR #570](https://github.com/bounswe/bounswe2024group5/pull/570) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Fixed forum post upvoting bugs | [PR #545](https://github.com/bounswe/bounswe2024group5/pull/545) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Implemented related posts in forum | [PR #561](https://github.com/bounswe/bounswe2024group5/pull/561) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Added ELO-CEFR conversion table | [PR #546](https://github.com/bounswe/bounswe2024group5/pull/546) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Completed quiz favorite functionality | [PR #569](https://github.com/bounswe/bounswe2024group5/pull/569) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Integrated the `DELETE /favorite-question` endpoint | [PR #579](https://github.com/bounswe/bounswe2024group5/pull/579) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Wrote unit tests for forum features | [PR #604](https://github.com/bounswe/bounswe2024group5/pull/604) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Co-developed Teacher-Student scenario with Deniz and planned the final presentation | [Scenario](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D) |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Created user manual and system manual | [User](https://github.com/bounswe/bounswe2024group5/wiki/User-Manual) and [System](https://github.com/bounswe/bounswe2024group5/wiki/System-Manual) manuals |
+| [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Organized milestone report preparation | [#605](https://github.com/bounswe/bounswe2024group5/issues/605) |
 | [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | | | 
 | [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) | | | 
 | [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar) | | | 
