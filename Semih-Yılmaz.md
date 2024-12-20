@@ -119,13 +119,39 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 
 <details>
 
-  <summary>Week 9 26-</summary>
+  <summary>Week 10 26-</summary>
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
   | Attending the demo session | Meeting | 1h  |  ----      |     ----      | 
   | Updated the RAM | Documentation | 4h | [RAM](https://github.com/bounswe/bounswe2024group5/wiki/RAM-(Responsibility-Assignment-Matrix)) | [#461](https://github.com/bounswe/bounswe2024group5/issues/461)  | 
   | Write contributions | Documentation | 1h |  [the report](https://github.com/bounswe/bounswe2024group5/blob/main/reports/m2_group5.md) |  ---  |
+</details>
+
+<details>
+
+  <summary>Week 11 (3/12/2024 - 9/12/2024)</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+| Restrict quiz scoring to first attempt           | Development  | 3h         | [PR #479](https://github.com/bounswe/bounswe2024group5/pull/479)                                   | [#466](https://github.com/bounswe/bounswe2024group5/issues/466)                                  |
+| Prevent scoring on self-created quizzes          | Development  | 3h         | [PR #480](https://github.com/bounswe/bounswe2024group5/pull/480)                                   | [#467](https://github.com/bounswe/bounswe2024group5/issues/467)                                  |
+| Add like counts to quiz responses                | Development  | 2h         | [PR #481](https://github.com/bounswe/bounswe2024group5/pull/481)                                   | [#468](https://github.com/bounswe/bounswe2024group5/issues/468)                                  |
+| Implement follower functionality                 | Development  | 4h         | [PR #482](https://github.com/bounswe/bounswe2024group5/pull/482)                                   | [#471](https://github.com/bounswe/bounswe2024group5/issues/471)                                  |
+  
+</details>
+
+<details>
+
+  <summary>Week 12 10/12/2024 - 17/12/2024</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+| Implement related quizzes endpoint               | Development  | 5h         | [PR #520](https://github.com/bounswe/bounswe2024group5/pull/520)                                   | [#519](https://github.com/bounswe/bounswe2024group5/issues/519)                                  |
+| Fix GET response of favorite quiz endpoint       | Development  | 1h         | [PR #582](https://github.com/bounswe/bounswe2024group5/pull/582)                                   | [#541](https://github.com/bounswe/bounswe2024group5/issues/541)                                  |
+| Fix the bug related to quiz creation with favorites | Development  | 2h         | [PR #582](https://github.com/bounswe/bounswe2024group5/pull/582)                                   | [#617](https://github.com/bounswe/bounswe2024group5/issues/617)                                  |
+| Enhance forum feed endpoint                      | Development  | 3h         | [PR #598](https://github.com/bounswe/bounswe2024group5/pull/598)                                   | [#618](https://github.com/bounswe/bounswe2024group5/issues/618)                                  |
+| Improve posts endpoint                           | Development  | 3h         | [PR #603](https://github.com/bounswe/bounswe2024group5/pull/603)                                   | None                                                                                             |
 </details>
 
 
