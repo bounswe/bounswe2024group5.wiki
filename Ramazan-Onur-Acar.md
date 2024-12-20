@@ -102,6 +102,47 @@ American Football and Flag Football.
 
 </details>
 
+<details>
+  <summary>Week 10</summary>
+
+  | Task                                                | Type                  | Time taken | Related issue                                                                                                      |
+  | --------------------------------------------------- | --------------------- | ---------- | ------------------------------------------------------------------------------------------------------------------ |
+  | Add related posts for the quiz solving screen on Mobile | Enhancement           | 1 hour     | [#477](https://github.com/bounswe/bounswe2024group5/issues/477)                                                |
+  | Add profile page and quiz creation tests for mobile | Enhancement           | 3 hours    | [#473](https://github.com/bounswe/bounswe2024group5/issues/473)                                                |
+
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+  | Task                                                           | Type           | Time taken | Related issue                                                                                                     |
+  | -------------------------------------------------------------- | -------------- | ---------- | ----------------------------------------------------------------------------------------------------------------- |
+  | Add Leaderboard page for mobile                                | Enhancement    | 90 minutes | [#474](https://github.com/bounswe/bounswe2024group5/issues/474)                                               |
+  | Add quiz solving status to mobile                              | Enhancement    | 90 minutes | [#476](https://github.com/bounswe/bounswe2024group5/issues/476)                                               |
+  | Fix Quiz attempt API call and add missing API calls            | Enhancement    | 2 hours    | [#475](https://github.com/bounswe/bounswe2024group5/issues/475)                                               |
+  | Lab 8 content API and docs - testing strategies               | Documentation  | 1 hour     | -                                                                                                                 |
+
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+  | Task                                                                                      | Type           | Time taken | Related issue                                                                                                     |
+  | ----------------------------------------------------------------------------------------- | -------------- | ---------- | ----------------------------------------------------------------------------------------------------------------- |
+  | Fix mobile bottom tab, duplicate delete quiz modal, home fetch                            | Enhancement    | 2 hours     | -                                                                                                                 |
+  | Fix unit tests & quiz answer submitting, related posts, dummy lb                           | Enhancement    | 2 hours     | -                                                                                                                 |
+  | Forum Testing - Fix Jest and existing tests                                              | Enhancement    | 90 min     | -                                                                                                                 |
+  | Other User's Profile Screen in Mobile - Navigation from Leaderboard                        | Enhancement    | 30 min     | [#509](https://github.com/bounswe/bounswe2024group5/issues/509)                                               |
+  | Add quiz suggestions after quiz finishes                                                 | Enhancement    | 90 min     | [#478](https://github.com/bounswe/bounswe2024group5/issues/478)                                               |
+  | Mobile minor enhancements - Custom Modals, Bottom Tabs and so on...                      | Enhancement    | 2 hours    | -                                                                                                                 |
+  | Individual Contributions                                                                  | Documentation  | 30 min     | [#607](https://github.com/bounswe/bounswe2024group5/issues/607)                                               |
+  | 2.1 Individual Work Table                                                                 | Documentation  | 10 min     | [#606](https://github.com/bounswe/bounswe2024group5/issues/606)                                               |
+  | Prepare the Final Milestone Report - Mobile Unit tests                                   | Documentation  | 40 min     | [#605](https://github.com/bounswe/bounswe2024group5/issues/605)                                               |
+
+</details>
+
+
+
 
 
 
