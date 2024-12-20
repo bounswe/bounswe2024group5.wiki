@@ -530,6 +530,91 @@ I update my [personal page](https://github.com/bounswe/bounswe2024group5/wiki/Ar
 
 ## 3.2 [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
 
+### Member: 
+Asude Ebrar Kiziloglu, Group 5, Android.
+
+### Responsibilities: 
+
+Group Communicator, Mobile (Android) Developer, Documenter.
+
+### Main Contributions: 
+
+For our Mobile app, I completed the implementation of the profile page. I added the "My Quizzes", "My Posts", and "My Quiz Attempts" sections to the profile. For the UI design, I tried several different methods, including a navigation tab, like our web profile page has for these 3 sections. Eventually, I decided to make the sections clickable to view and hide the content. I think this display is well designed for the mobile app. 
+
+I also implemented a page to view other users' profiles. Intially, this was a seperate implementation than the profile page. Later, with [Ramazan](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar), we merged the two profile pages with the related check parameters to dictinguish one's own profile page from other users, because there are some differences in the UI (such as one's own profile page contains the "My Quiz Attempts" section however other users' profiles instead include a "follow" button). We added navigation from all `@<username>` displays to the user's profile in the app.
+
+I also implemented the following / follower logic, and added the follow lists for users. This way, users are able to navigate to their followers and users that they follow smoothly.
+
+The uovoting functionality in the forum posts in Mobile was buggy previously. I resolved the issue there. I also implemented the "related posts" section for forum posts. To improve the UI, I converted the "replies" and "related posts" sections into clickable sections in viewing one forum post in detail to obtain a minimalist mobile UI. I also worked with the @frontend team to use the same color palette in both applications for enhanced similarity and better user experience.
+
+As requested from our customer in the previous presentation, I added a ELO-CEFR conversion table information to our app. I also completed the missing implementation of the Quiz favorite functionality. Now, the users can favorite quizzes displayed in the home page, as well as in users' profile pages.
+
+I also implemented some unit tests for forum functioalities. I collaborated with Ramazan for testing. We ran out of time finishing all the unit tests and testing them, but we submitted what we have done so far.
+
+In terms of non-technical work, I colloborated with [Deniz](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir), during the last lab and also later, to write an elaborate Teacher-Student [scenario](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D) to use all the functionalities we have in our app, and we presented this scenario during our final presentation. 
+
+For the management tasks, I often organize our agenda during the labs and initiate the task distribution. Also, I keep track of our [Project Plan](https://github.com/orgs/bounswe/projects/67/views/4).
+
+Moreover, I initiated this report and organized my teammates to write the report's sections. I wrote all subsections of the [1. Executive Summary](#1-executive-summary) section, as well as the all subsections of [4. Deliverables](#4-deliverables), and 
+subsections [2.2](#22-Status-of-Requirements), [2.4](#24-UI---UX), and [2.6](#26-Scenarios). 
+
+I also write a [user manual](https://github.com/bounswe/bounswe2024group5/wiki/User-Manual) for the users of our app, and a [system manual](https://github.com/bounswe/bounswe2024group5/wiki/System-Manual) for instructions to deply and run our app.
+
+I also updated the software requirements, by adding the missing ones (according to the TA's feedback) and updating the requirement status. 
+
+The following sectios include the issues I worked on:
+
+#### Code-Related Significant Issues: 
+
+- [#485](https://github.com/bounswe/bounswe2024group5/issues/485): "Related posts" feature in viewing a forum post. [PR #561](https://github.com/bounswe/bounswe2024group5/pull/561)
+- [#486](https://github.com/bounswe/bounswe2024group5/issues/486): Bugfix: Forum posts upvote/downvote. [PR #545](https://github.com/bounswe/bounswe2024group5/pull/545)
+- [#487](https://github.com/bounswe/bounswe2024group5/issues/487): ELO/CEFR conversion table in Mobile app. [PR #546](https://github.com/bounswe/bounswe2024group5/pull/546)
+- [#488](https://github.com/bounswe/bounswe2024group5/issues/488): Complete Profile Page. [PR #492](https://github.com/bounswe/bounswe2024group5/pull/492)
+- [#489](https://github.com/bounswe/bounswe2024group5/issues/489): Forum Testing in Mobile. [PR #545](https://github.com/bounswe/bounswe2024group5/pull/545), [PR #604](https://github.com/bounswe/bounswe2024group5/pull/604).
+- [#509](https://github.com/bounswe/bounswe2024group5/issues/509): Other User's Profile Screen in Mobile. [PR #550](https://github.com/bounswe/bounswe2024group5/pull/550), [PR #565](https://github.com/bounswe/bounswe2024group5/pull/565). Follow logic && Follow lists. [PR #570](https://github.com/bounswe/bounswe2024group5/pull/570), [PR #573](https://github.com/bounswe/bounswe2024group5/pull/573).
+- [#568](https://github.com/bounswe/bounswe2024group5/issues/568): Favorite Quizzes in Mobile. [PR #569](https://github.com/bounswe/bounswe2024group5/pull/569)
+
+#### Management-Related Significant Issues: 
+
+- [#612](https://github.com/bounswe/bounswe2024group5/issues/612): Plan for the final presentation scenario.
+- [#605](https://github.com/bounswe/bounswe2024group5/issues/604): Organizing to preparing this report.
+- [#614](https://github.com/bounswe/bounswe2024group5/issues/614): Preparing the User Manual.
+- [#615](https://github.com/bounswe/bounswe2024group5/issues/615): Preparing the System Manual.
+- [#317](https://github.com/bounswe/bounswe2024group5/issues/317): Arrange the Project plan [Roadmap view](https://github.com/orgs/bounswe/projects/67/views/4).
+
+### Pull Requests: 
+Personal pull requests.
+
+#### Created
+
+- [PR #492](https://github.com/bounswe/bounswe2024group5/pull/492): Profile Page.
+- [PR #545](https://github.com/bounswe/bounswe2024group5/pull/545): Forum upvoting bugfix.
+- [PR #546](https://github.com/bounswe/bounswe2024group5/pull/546): Elo-Cefr conversion table.
+- [PR #561](https://github.com/bounswe/bounswe2024group5/pull/561): Related posts in forum
+- [PR #565](https://github.com/bounswe/bounswe2024group5/pull/565): Navigation to others profile
+- [PR #569](https://github.com/bounswe/bounswe2024group5/pull/569): Favorite quizzes mobile
+- [PR #570](https://github.com/bounswe/bounswe2024group5/pull/570): Following follower pages
+- [PR #579](https://github.com/bounswe/bounswe2024group5/pull/579): Integrate the `(DELETE /favorite-question)`endpoint to remove questions from favorites.
+- [PR #604](https://github.com/bounswe/bounswe2024group5/pull/604): Forum Testing.
+- [PR #550](https://github.com/bounswe/bounswe2024group5/pull/550), [PR #573](https://github.com/bounswe/bounswe2024group5/pull/573), [PR #585](https://github.com/bounswe/bounswe2024group5/pull/585), [PR #593](https://github.com/bounswe/bounswe2024group5/pull/593): Minor Hotfixes
+
+
+#### Reviewed/Merged
+
+- [PR #472](https://github.com/bounswe/bounswe2024group5/pull/472).
+- [PR #507](https://github.com/bounswe/bounswe2024group5/pull/507).
+- [PR #513](https://github.com/bounswe/bounswe2024group5/pull/513).
+- [PR #525](https://github.com/bounswe/bounswe2024group5/pull/525).
+- [PR #564](https://github.com/bounswe/bounswe2024group5/pull/564).
+- [PR #567](https://github.com/bounswe/bounswe2024group5/pull/567).
+- [PR #571](https://github.com/bounswe/bounswe2024group5/pull/571).
+- [PR #590](https://github.com/bounswe/bounswe2024group5/pull/590).
+- [PR #597](https://github.com/bounswe/bounswe2024group5/pull/597).
+
+
+### Unit Tests: 
+I wrote some unit tests for the forum functionalities. See `ForumScreen.test.js`, `QuestionDetailScreen.test.tsx` and  `QuizCreationScreen.test.js` in the [test directory](https://github.com/bounswe/bounswe2024group5/tree/main/mobile/Quizzard/__tests__). [PR #604](https://github.com/bounswe/bounswe2024group5/pull/604)
+
 
 
 ## 3.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
