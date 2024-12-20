@@ -16,6 +16,9 @@
 
 <img width="500" alt="home" src="https://github.com/user-attachments/assets/7c81e0fd-5751-47e0-9cbf-0b4c599e6bb5" />
 
+### 3.1 ELO - CEFR Conversion Table
+
+<img width="500" alt="3 1 elo-cefr table" src="https://github.com/user-attachments/assets/47477f9a-2c05-46fa-b2a4-237b6fdb5c2c" />
 
 ## 4 Profile Screen
 
@@ -28,7 +31,6 @@
 ## 5 Profile Settings Screen
 
 <img width="500" alt="settings" src="https://github.com/user-attachments/assets/db344825-90bc-4873-a163-f40b42b26c47" />
-
 
 ## 6 Leaderboard Screen
 
@@ -98,6 +100,10 @@
 ## 3 Home Screen
 
 <img width="1512" alt="3 home" src="https://github.com/user-attachments/assets/f8a818d8-266f-42b5-a971-67fe8f520069" />
+
+### 3.1 ELO - CEFR Conversion Table
+
+<img width="1512" alt="3 1 elo-cefr table" src="https://github.com/user-attachments/assets/d8999075-d026-4073-9ea9-f882101e9cb6" />
 
 ## 4 Profile Screen
 
