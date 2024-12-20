@@ -1283,7 +1283,7 @@ The following test files were executed:
 Except some core components and the question type dropdown, most critical features remain at very low coverage.
 
 
-## Conclusion
+#### Conclusion
 
 Current test coverage and reliability vary greatly. Basic UI components and question type selection are partially validated, but essential user paths—authentication, profile management, quizzes, forum features, and search lack sufficient tests. The provided code for each test file shows both simple successes and complex failures, reflecting a need for more targeted, robust testing strategies.
 
@@ -1295,6 +1295,15 @@ Current test coverage and reliability vary greatly. Basic UI components and ques
   ![Test Result 2](https://github.com/user-attachments/assets/9b9c856c-0208-4f30-b53c-b714903c7d8c)
 
 </details>
+
+### 4.7.2 Frontend Unit Tests
+
+
+### 4.7.3 Backend Unit Tests
+
+Backend Unit Tests are located at [the tests directory](https://github.com/bounswe/bounswe2024group5/tree/main/backend/src/test/java/com/quizzard/quizzard) at the repo.
+
+
 
 # Main Authors
 [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
