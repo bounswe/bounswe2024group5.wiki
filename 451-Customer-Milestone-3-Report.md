@@ -458,6 +458,75 @@ Note that we added the missing requirements according to the feedback we receive
 
     ```
 
+    ### 3. Get Correct Answer Suggestions
+
+    **Endpoint:** `GET /get-correct-answers`  
+    **Base URL:** `http://34.121.241.21:80/api`  
+    **Description:** Returns correct answer suggestions for a word and question type.  
+
+    #### Required Query Parameters:
+    - `word` (string): The word for which suggestions are needed.  
+    - `questionType` (string): The type of question. Must be one of:
+    - `english_to_sense`
+    - `english_to_turkish`
+    - `turkish_to_english`
+
+    #### Request Example:
+    ```http
+    GET http://34.121.241.21:80/api/get-correct-answers?fast=house&questionType=english_to_turkish
+    ```
+
+    #### Response Example:
+    ```json
+    [
+        "süratli",
+        "çabuk",
+        "hızlı",
+        "yapışmak",
+        "oruç tutmak",
+        "dayanmak",
+        "perhiz yapmak",
+        "tez canlı",
+        "çıkmaz",
+        "sımsıkı"
+    ]
+    ```
+
+    ### 4. Reply a Post
+
+    **Endpoint:** `POST /posts/{postId}/replies`  
+    **Base URL:** `http://34.121.241.21:80/api`  
+    **Description:** Creates a new reply to a specific forum post.  
+
+    #### Path Parameters:
+    - `postId` (integer): The ID of the post to which the reply belongs.  
+
+    #### Required Body Content:
+    - `content` (string): The content of the reply.  
+
+    #### Request Example:
+    ```http
+    POST http://34.121.241.21:80/api/posts/12/replies
+    Content-Type: application/json
+    Authorization: Bearer <your_jwt_token>
+
+    {
+        "content": "This is my reply to the post."
+    }
+    ```
+
+    #### Response Example:
+    ```json
+    {
+        "id": 456,
+        "postId": 12,
+        "username": "johndoe",
+        "content": "This is my reply to the post.",
+        "createdAt": "2024-12-20T14:30:00Z",
+        "updatedAt": "2024-12-20T14:30:00Z"
+    }
+    ```
+
 
 ## 2.4 UI - UX
 
