@@ -586,7 +586,7 @@ The following sections include the issues I worked on:
 #### Management-Related Significant Issues: 
 
 - [#612](https://github.com/bounswe/bounswe2024group5/issues/612): Plan for the final presentation scenario.
-- [#605](https://github.com/bounswe/bounswe2024group5/issues/604): Organizing to preparing this report.
+- [#605](https://github.com/bounswe/bounswe2024group5/issues/605): Organizing to preparing this report.
 - [#614](https://github.com/bounswe/bounswe2024group5/issues/614): Preparing the User Manual.
 - [#615](https://github.com/bounswe/bounswe2024group5/issues/615): Preparing the System Manual.
 - [#317](https://github.com/bounswe/bounswe2024group5/issues/317): Arrange the Project plan [Roadmap view](https://github.com/orgs/bounswe/projects/67/views/4).
