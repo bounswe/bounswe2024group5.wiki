@@ -860,6 +860,9 @@ I wrote some unit tests for the forum functionalities. See `ForumScreen.test.js`
 
 ## 3.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
 
+### Member
+Fahreddin Özcan, Grup 5, Frontend
+
 ### Responsibilities
 Frontend Development, Testing Implementation, Feature Development, UI/UX Improvements, Documentation
 
