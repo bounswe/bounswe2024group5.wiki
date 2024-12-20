@@ -120,7 +120,7 @@ American Football and Flag Football.
   | Add Leaderboard page for mobile                                | Enhancement    | 90 minutes | [#474](https://github.com/bounswe/bounswe2024group5/issues/474)                                               |
   | Add quiz solving status to mobile                              | Enhancement    | 90 minutes | [#476](https://github.com/bounswe/bounswe2024group5/issues/476)                                               |
   | Fix Quiz attempt API call and add missing API calls            | Enhancement    | 2 hours    | [#475](https://github.com/bounswe/bounswe2024group5/issues/475)                                               |
-  | Lab 8 content API and docs - testing strategies               | Documentation  | 1 hour     | -                                                                                                                 |
+  | Lab 8 content API and docs - testing strategies               | Documentation  | 1 hour     | [PR #465](https://github.com/bounswe/bounswe2024group5/pull/465)                                                                                                                       |
 
 </details>
 
