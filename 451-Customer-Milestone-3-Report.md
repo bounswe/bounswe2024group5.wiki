@@ -229,7 +229,7 @@ Currently identified issues in the system include:
 | [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)   | Fix unit tests & quiz answer submitting, related posts, dummy leaderboard (addtl.)  | [PR #472](https://github.com/bounswe/bounswe2024group5/pull/472)                                                                                                                        |
 | [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)   | Lab 8 content API and docs - testing strategies                                     | [PR #465](https://github.com/bounswe/bounswe2024group5/pull/465)                                                                                                                        |
 | [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)   | Added Mobile Unit Test Report to Final Report                                                 | [Issue #605](https://github.com/bounswe/bounswe2024group5/issues/605)                                                                                                                   |
-| [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) | | | 
+| [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) | I developed backend endpoints and kept the API documentation up to date.  | | 
 | [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) | Unit tests for backend | [PR #595](https://github.com/bounswe/bounswe2024group5/pull/595) | 
 | [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) | Conversion favorite questions to quiz endpoint | [PR #575](https://github.com/bounswe/bounswe2024group5/pull/575) & [PR #527](https://github.com/bounswe/bounswe2024group5/pull/527) | 
 | [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) | /hint endpoint | [PR #490](https://github.com/bounswe/bounswe2024group5/pull/490) & [PR #555](https://github.com/bounswe/bounswe2024group5/pull/555) | 
@@ -1164,6 +1164,10 @@ My main responsibility was to develop backend endpoints.
 I wrote tests for the following classes: `AnswerSuggestionService`, `PostService`, `QuestionService`, `QuizAttemptService`, `AnswerSuggestionService`, `QuestionAnswerService`, `QuizService`, `ReplyService`, `UpvoteService`, and `UserService`  
 
 The unit tests are located [here](https://github.com/bounswe/bounswe2024group5/tree/main/backend/src/test/java/com/quizzard/quizzard/service). 
+
+### Additional Information
+
+I moderated the meeting which we plan what to do for this milestone. I tested backend, web and mobile app and then reported/fixed the bugs. Also I wrote API endpoints part of this report.
 
 ## 3.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 ### Member: 
