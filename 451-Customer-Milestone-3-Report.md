@@ -1352,6 +1352,8 @@ We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/
 
 ### 4.7.1 Mobile Unit Test Report
 
+Mobil unit tests are located [here](https://github.com/bounswe/bounswe2024group5/tree/main/mobile/Quizzard/__tests__).
+
 #### Scope and Coverage
 
 **Achieved:**
