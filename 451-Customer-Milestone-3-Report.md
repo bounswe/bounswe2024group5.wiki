@@ -48,6 +48,7 @@ Our team members that have contributed to the project:
   * [4.5 User scenarios and mockups](#45-user-scenarios-and-mockups)
   * [4.6 Project plan](#46-Project-plan)
   * [4.7 Unit Tests](#47-unit-tests)
+  * [4.8 Database Content](#48-database-content)
 
 </details>
 
@@ -1518,6 +1519,9 @@ Backend Unit Tests are located at [the tests directory](https://github.com/bouns
 
 The coverage seems low when we look at all classes. However, when we exclude classes which does not have any business logic the coverage is good enough.
 
+## 4.8 Database Content
+
+Mock Database Content can be reached from [here](https://github.com/bounswe/bounswe2024group5/blob/main/database/backup.sql).
 
 # Main Authors
 [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
