@@ -115,13 +115,58 @@ I love traveling, reading and writing about life and everything within. I enjoy 
 
 </details>
 
+<details>
+  <summary>Week 9</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Prepare for the milestone presentation and present the demo. |  General  | 90 min  | |
+  | Write the milestone report. |  Documentation  | 240 min  | | [#459](https://github.com/bounswe/bounswe2024group5/issues/459), [#460](https://github.com/bounswe/bounswe2024group5/issues/460)
+  | Implement ELO - CEFR conversion table in mobile | Mobile development | 100 mins | | [#487](https://github.com/bounswe/bounswe2024group5/issues/487)
+
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Complete Profile Page. |   Mobile development   | 600 min  | | [#488](https://github.com/bounswe/bounswe2024group5/issues/488)
+  | Implement other users's profiles |   Mobile development   | 240 min  | | [#509](https://github.com/bounswe/bounswe2024group5/issues/509)
+  | "Related posts" feature in viewing a forum post |   Mobile development   | 240 min  | | [#485](https://github.com/bounswe/bounswe2024group5/issues/485)
+
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Implement Follow logic and Follow lists. |  Mobile development   | 250 min  | | [PR #570](https://github.com/bounswe/bounswe2024group5/pull/570), [PR #573](https://github.com/bounswe/bounswe2024group5/pull/573)
+  | Implement Favorite Quizzes. |  Mobile development   | 120 min  | | [#568](https://github.com/bounswe/bounswe2024group5/issues/568)
+  | Bugfix: Forum posts upvote/downvote. |  Mobile development   | 120 min  | | [#486](https://github.com/bounswe/bounswe2024group5/issues/486)
+
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Prepare for the milestone presentation, write the user scenario and present the demo. |  General  | 200 min  | | [#612](https://github.com/bounswe/bounswe2024group5/issues/612)
+  | Write the final milestone report. |  Documentation  | 600 min  | | [#605](https://github.com/bounswe/bounswe2024group5/issues/605)
+  | Write the user manual. |  Documentation  | 60 min  | | [#614](https://github.com/bounswe/bounswe2024group5/issues/614)
+  | Write the system manual. |  Documentation  | 60 min  | | [#615](https://github.com/bounswe/bounswe2024group5/issues/615)
+
+</details>
+
 
 
 </details>
 
 </details>
 
-## My contribution that worth mentioning in detail
+
 
 # Weekly Contributions during the Cmpe 352
 
