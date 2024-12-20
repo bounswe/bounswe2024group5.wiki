@@ -761,13 +761,21 @@ I, along with Ebrar, came up with the presentation scenario.
 
 ## 3.6 [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)
 
-### Member: Ramazan Onur Acar, Group 5, Android.
+### Member: 
+Ramazan Onur Acar, Group 5, Android.
 
 ### Responsibilities: 
 
 -  Mobile (Android) Developer
 
 ### Main Contributions: 
+
+In this milestone, I focused on enhancing the mobile platform's usability and stability by building new features, fixing critical bugs, and improving the overall user experience.
+
+I added a quiz-solving status feature, allowing users to track their progress more easily. The leaderboard page was also implemented, letting users view top performers in real-time with different metrics. To improve quiz engagement, I added quiz suggestion feature that recommends new content after users finish a quiz, and added related posts on the quiz-solving screen to provide deeper insights, allowing users to see all related posts and their replies.
+
+I worked on improving the mobile quiz system by fixing the quiz attempt API calls and adding missing APIs. I also fixed mobile unit tests and added new tests for profile pages and quiz creation, ensuring robust functionality. Additionally, I enhanced the UI with custom confirmation and information modals, pagination for the forum post screen, better navigation for completed quizzes, and updated fetching logic for the Home Screen to improve performance.
+
 
 #### Code-Related Significant Issues: 
 
@@ -821,8 +829,7 @@ I, along with Ebrar, came up with the presentation scenario.
 
 ### Additional Information:
 
-- **UI Enhancements**: Improved the mobile user interface for a better user experience by adding custom modals for confirmation and logout, custom information modals for the already solved quizzes, first and last questions, hide/show buttons for completed quizzes, improving the bottom tab navigator, and adding pagination to the forum post screen to disable  infinite scrolling. Also, changed some fetching logics for Home Screen for better user experience.
-
+- In this milestone, other than the issues on functionality and performance of the app, I tried to fix any ill-looking component and page, and provide a modernistic look in the mobile. Therefore, I added some modals, changed some styles etc. Most of them are not mentioned in the issues and PR's, but mentioned in the commits inside them.
 
 
 ## 3.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
