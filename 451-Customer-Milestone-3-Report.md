@@ -821,6 +821,109 @@ We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/
 
 # 5. Unit Tests
 
+# Mobile Unit Test Report
+
+## Scope and Coverage
+
+**Achieved:**
+- **Core UI Components:**  
+  - **Example:** `CustomButton.tsx`  
+    - Coverage: ~100% lines covered.
+    - Explanation: Straightforward rendering and press event tests ensure stable and fully covered code.
+
+- **Question Type Dropdown:**
+  - **File:** `BaseDropdown.tsx`  
+    - Coverage: ~66.66% lines covered.
+    - Explanation: Testing basic dropdown functionality and state changes confirms that selecting different question types works as intended, partially validating quiz creation workflows.
+
+- **Basic Utility Hooks:**
+  - **Example:** `useColorScheme.ts`  
+    - Coverage: ~25% lines covered.
+    - Explanation: Limited scenarios tested, but demonstrates at least partial verification of UI theming logic.
+
+**Aimed but Not Fully Achieved:**
+- **Registration & Login (`LoginScreen.tsx`, `RegisterScreen.tsx`):**  
+  - Coverage: 0%  
+  - Explanation: No tests verify credential handling or form validation, leaving these critical paths unchecked.
+
+- **Profile Updates & Image Upload (`ProfileSettingsScreen.tsx`):**  
+  - Coverage: ~0%-5% 
+  - Explanation: Tests needed to ensure updating user info and images works correctly. Without them, errors in this feature could go unnoticed.
+
+- **Quiz Creation & Scoring (`QuizCreationScreen.tsx`, `QuizSolvingScreen.tsx`):**  
+  - Coverage: ~0%-10%  
+  - Explanation: Complex quiz logic (e.g., scoring, validating question inputs) remains under-tested, risking undetected issues in the user experience.
+
+- **Forum Interaction (`ForumScreen.tsx`, `CreateQuestionScreen.tsx`):**  
+  - Coverage: ~0%-5%  
+  - Explanation: Interactive features (posts, replies, upvotes) are minimally tested, leaving these functionalities prone to hidden bugs.
+
+- **Search Functionality:**  
+  - Coverage: 0%  
+  - Explanation: -
+
+## Test Files and Outcomes
+
+The following test files were executed:
+
+1. `CreateQuestionScreen.test.tsx`
+2. `ForumScreen.test.tsx`
+3. `ProfileScreen.test.js`
+4. `ProfileSettingsScreen.test.js`
+5. `QuestionDetailScreen.test.tsx`
+6. `QuizCreationScreen.test.js`
+
+**Assigned Outcomes:**
+- **Passed:**
+  - `CreateQuestionScreen.test.tsx`  
+    - Explanation: The provided code checks basic UI elements (placeholders, submit button) and does not rely on complex data fetching or user input scenarios. The simplicity leads to consistent passing tests.
+  
+  - `ProfileScreen.test.js`  
+    - Explanation: The "can be rendered" test ensures the component mounts without errors. Since more complex tests are skipped, the remaining simple checks pass reliably.
+  
+  - `QuestionDetailScreen.test.tsx`  
+    - Explanation: Fetch mocks return expected data, and the test verifies basic text rendering. Straightforward network responses and UI checks result in passing tests.
+
+- **Failed:**
+  - `ForumScreen.test.tsx`  
+    - Explanation: While the code attempts to fetch forum posts and verify their presence, the low coverage and complexity (e.g., multiple await/waitFor calls, mock data) lead to unstable results. Tests that rely on asynchronous data handling fail if responses or UI updates do not align perfectly with expectations.
+  
+  - `ProfileSettingsScreen.test.js`  
+    - Explanation: Although this file includes a success scenario for updating the profile, the complexity of handling profile data, PUT requests, and error states might lead to failures. When a test expects certain outcomes (like a successful alert and navigation) but the underlying logic or API calls don’t match perfectly, the test fails.
+  
+  - `QuizCreationScreen.test.js`  
+    - Explanation: The test triggers a submit event and expects API responses. Complexities in quiz creation, such as handling multiple questions and image uploads, may not be fully accounted for. If responses or mock implementations differ from expected behavior, tests fail.
+
+**Test Statistics:**
+- **Test Suites:**  
+  - Total: 6  
+  - Passed: 3  
+  - Failed: 3  
+  - Pass Rate: 50%
+
+- **Individual Tests:**  
+  - Total: 12  
+  - Passed: 5 (~41.6% pass rate)  
+  - Failed: 6  
+  - Skipped: 1
+
+**Coverage Overview (All Files):**
+- Statements: ~4.67% covered
+- Branches: ~5.31% covered
+- Functions: ~5.31% covered
+- Lines: ~5.31% covered
+
+Except some core components and the question type dropdown, most critical features remain at very low coverage.
+
+
+## Conclusion
+
+Current test coverage and reliability vary greatly. Basic UI components and question type selection are partially validated, but essential user paths—authentication, profile management, quizzes, forum features, and search lack sufficient tests. The provided code for each test file shows both simple successes and complex failures, reflecting a need for more targeted, robust testing strategies.
+
+Below, screenshots from the test results could be seen for further insight.
+![WhatsApp Image 2024-12-20 at 10 30 50](https://github.com/user-attachments/assets/b812e21c-f901-4762-ac1a-d2b386e277ec)
+![WhatsApp Image 2024-12-20 at 10 30 22](https://github.com/user-attachments/assets/9b9c856c-0208-4f30-b53c-b714903c7d8c)
+
 
 # Main Authors
 [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu)
