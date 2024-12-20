@@ -103,7 +103,7 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 
 <details>
 
-  <summary>Week 9 19-</summary>
+  <summary>Week 9 - (19/12/2024-25/12/2024)</summary>
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
@@ -119,7 +119,7 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 
 <details>
 
-  <summary>Week 10 26-</summary>
+  <summary>Week 10 - (26/11/2024 - 2/12/2024)</summary>
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
@@ -130,7 +130,7 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 
 <details>
 
-  <summary>Week 11 (3/12/2024 - 9/12/2024)</summary>
+  <summary>Week 11 - (3/12/2024 - 9/12/2024)</summary>
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
@@ -143,7 +143,7 @@ Hi, I am Semih. I am intterested in robotics, autonomus driving and artificial i
 
 <details>
 
-  <summary>Week 12 10/12/2024 - 17/12/2024</summary>
+  <summary> Week 12 - (10/12/2024 - 17/12/2024)</summary>
 
   | Task                     | Type      | Time taken | Outcome   | Related issue |
   | ------------------------ | --------- | -------    | --------- | ----------    |
