@@ -126,6 +126,7 @@ I love outdoor sports, especially hiking and cycling.
  | Task                     | Type      | Time taken | Outcome   | Related issue |
  | ------------------------ | --------- | -------    | --------- | ----------    |
  | Lab Meeting - Participation | Meeting | 2h | --- | --- |
+ | Team Meeting Participation | Meeting | 2h | --- | --- |
 
 </details>
 
@@ -135,6 +136,42 @@ I love outdoor sports, especially hiking and cycling.
  | Task                     | Type      | Time taken | Outcome   | Related issue |
  | ------------------------ | --------- | -------    | --------- | ----------    |
  | Lab Meeting - Participation | Meeting | 2h | --- | --- |
- | Team Meeting Participation | Meeting | 2h | --- | --- |
+ | Review PR: fix search endpoint | Review | 25m | Code review and approval | [#578](https://github.com/bounswe/bounswe2024group5/pull/578) |
+ | Review PR: implement create quiz from favorites | Review | 30m | Code review and approval | [#577](https://github.com/bounswe/bounswe2024group5/pull/577) |
+ | Review PR: 549 fix favorite | Review | 20m | Code review and approval | [#560](https://github.com/bounswe/bounswe2024group5/pull/560) |
+ | Review PR: implement quiz update | Review | 30m | Code review and approval | [#537](https://github.com/bounswe/bounswe2024group5/pull/537) |
+ | Review PR: 500 implement follow | Review | 25m | Code review and approval | [#531](https://github.com/bounswe/bounswe2024group5/pull/531) |
+ | Review PR: change profile route parameter | Review | 20m | Code review and approval | [#513](https://github.com/bounswe/bounswe2024group5/pull/513) |
+ | Review PR: 494 implement quiz favorite | Review | 25m | Code review and approval | [#512](https://github.com/bounswe/bounswe2024group5/pull/512) |
+ | Review PR: 494 implement favorite question | Review | 25m | Code review and approval | [#511](https://github.com/bounswe/bounswe2024group5/pull/511) |
+ | Create PR: Feat: Autofill Button on Quiz Creation | Implementation | 2h | Added autofill functionality | [#536](https://github.com/bounswe/bounswe2024group5/pull/536) |
+ | Create PR: Leaderboard Categories | Implementation | 3h | Added leaderboard features | [#530](https://github.com/bounswe/bounswe2024group5/pull/530) |
+ | Create PR: Delete Quiz Feature | Implementation | 2h | Added quiz deletion | [#529](https://github.com/bounswe/bounswe2024group5/pull/529) |
+ | Create PR: Quiz Recommendations | Implementation | 2.5h | Added recommendation system | [#524](https://github.com/bounswe/bounswe2024group5/pull/524) |
+ | Create PR: Question Hint by Type | Implementation | 2h | Enhanced hint system | [#523](https://github.com/bounswe/bounswe2024group5/pull/523) |
+ | Create PR: Quiz Completion Warning | Implementation | 1.5h | Added warning feature | [#518](https://github.com/bounswe/bounswe2024group5/pull/518) |
+ | Create PR: Quiz Link Sharing | Implementation | 2h | Added share functionality | [#516](https://github.com/bounswe/bounswe2024group5/pull/516) |
+ | Create PR: Difficulty Tooltip | Implementation | 1h | Added explanation tooltip | [#515](https://github.com/bounswe/bounswe2024group5/pull/515) |
+ | Create PR: Question Tip Modal | Implementation | 2h | Added tip functionality | [#514](https://github.com/bounswe/bounswe2024group5/pull/514) |
+ | Create PR: Update Results Page | Implementation | 2h | Enhanced results display | [#455](https://github.com/bounswe/bounswe2024group5/pull/455) |
 
+</details>
+
+<details>
+ <summary>Week 11</summary>
+
+ | Task                     | Type      | Time taken | Outcome   | Related issue |
+ | ------------------------ | --------- | -------    | --------- | ----------    |
+ | Release Application | Software Development | 30m | [0.9.0 release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-presentation-3) | --- |
+ | Lab Meeting - Participation | Meeting | 2h | --- | --- |
+ | Increase Test Coverage | Frontend Implementation | 4h | Added tests for copy link, quiz hints, recommendations, and leaderboard | [#586](https://github.com/bounswe/bounswe2024group5/issues/586) |
+ | Fix CEFR Level Intervals | Frontend Implementation | 2h | Fixed difficulty intervals | [#580](https://github.com/bounswe/bounswe2024group5/issues/580) |
+ | Update IP Configuration | DevOps | 30m | Updated deployment IP | [#602](https://github.com/bounswe/bounswe2024group5/pull/602) |
+ | Release Application | Software Development | 30m | [0.9.0 release](https://github.com/bounswe/bounswe2024group5/releases/tag/customer-presentation-3) | --- |
+ | Create PR: Update instructions.md | Review | 20m | Code review and approval | [#600](https://github.com/bounswe/bounswe2024group5/pull/600) |
+ | Review PR: fix plus sign | Review | 20m | Code review and approval | [#597](https://github.com/bounswe/bounswe2024group5/pull/597) |
+ | Review PR: 562 follow unit test | Review | 30m | Code review and approval | [#589](https://github.com/bounswe/bounswe2024group5/pull/589) |
+| Fix Answer Randomization | Frontend Implementation | 1h | Removed problematic option randomization | [#553](https://github.com/bounswe/bounswe2024group5/issues/553) |
+ | Add Profile Page Spinner | Frontend Implementation | 1h | Added loading state indicator | [#554](https://github.com/bounswe/bounswe2024group5/issues/554) |
+ | Fix Try Again Button | Frontend Implementation | 1h | Restored button functionality | [#552](https://github.com/bounswe/bounswe2024group5/issues/552) |
 </details>
