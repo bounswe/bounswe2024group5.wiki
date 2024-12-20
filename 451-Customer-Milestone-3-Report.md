@@ -334,6 +334,8 @@ Note that we added the missing requirements according to the feedback we receive
 * Link to the API: http://34.121.241.21/api
 * Example API calls:
 
+    * Please note that you need to include bearer token to your header for API requests other than `POST /auth/register` and `POST /auth/login`
+
     ### 1. User Registration
     **Endpoint:** `POST /auth/register`  
     **Base URL:** `http://34.121.241.21:80/api`  
@@ -467,13 +469,14 @@ Note that we added the missing requirements according to the feedback we receive
     #### Required Query Parameters:
     - `word` (string): The word for which suggestions are needed.  
     - `questionType` (string): The type of question. Must be one of:
-    - `english_to_sense`
-    - `english_to_turkish`
-    - `turkish_to_english`
+       * `english_to_sense`
+       * `english_to_turkish`
+       * `turkish_to_english`
 
     #### Request Example:
     ```http
     GET http://34.121.241.21:80/api/get-correct-answers?fast=house&questionType=english_to_turkish
+    Authorization: Bearer <your_jwt_token>
     ```
 
     #### Response Example:
