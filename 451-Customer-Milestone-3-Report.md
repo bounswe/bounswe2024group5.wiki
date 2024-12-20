@@ -777,53 +777,54 @@ I added a quiz-solving status feature, allowing users to track their progress mo
 I worked on improving the mobile quiz system by fixing the quiz attempt API calls and adding missing APIs. I also fixed mobile unit tests and added new tests for profile pages and quiz creation, ensuring robust functionality. Additionally, I enhanced the UI with custom confirmation and information modals, pagination for the forum post screen, better navigation for completed quizzes, and updated fetching logic for the Home Screen to improve performance.
 
 
-#### Code-Related Significant Issues: 
+### Code-Related Significant Issues:  
 
-- [#476: Add quiz solving status to mobile](https://github.com/bounswe/bounswe2024group5/issues/476)
-- [#475: Fix Quiz attempt API call and add missing API calls for this screen](https://github.com/bounswe/bounswe2024group5/issues/475)
-- [#474: Add Leaderboard page for mobile](https://github.com/bounswe/bounswe2024group5/issues/474)
-- [#509: Other User's Profile Screen in Mobile](https://github.com/bounswe/bounswe2024group5/issues/509)
-- [#478: Add quiz suggestions after quiz finishes](https://github.com/bounswe/bounswe2024group5/issues/478)
-- [#477: Add related posts for the quiz solving screen on Mobile](https://github.com/bounswe/bounswe2024group5/issues/477)
-- [#473: Add profile page and quiz creation tests for mobile](https://github.com/bounswe/bounswe2024group5/issues/473)
+- [#476:](https://github.com/bounswe/bounswe2024group5/issues/476) Add quiz solving status to mobile  
+- [#475:](https://github.com/bounswe/bounswe2024group5/issues/475) Fix Quiz attempt API call and add missing API calls for this screen  
+- [#474:](https://github.com/bounswe/bounswe2024group5/issues/474) Add Leaderboard page for mobile  
+- [#509:](https://github.com/bounswe/bounswe2024group5/issues/509) Other User's Profile Screen in Mobile  
+- [#478:](https://github.com/bounswe/bounswe2024group5/issues/478) Add quiz suggestions after quiz finishes  
+- [#477:](https://github.com/bounswe/bounswe2024group5/issues/477) Add related posts for the quiz solving screen on Mobile  
+- [#473:](https://github.com/bounswe/bounswe2024group5/issues/473) Add profile page and quiz creation tests for mobile  
 
-#### Management-Related Significant Issues: 
+### Management-Related Significant Issues:  
 
-- [#607: Individual Contributions (everyone)](https://github.com/bounswe/bounswe2024group5/issues/607)
-- [#606: 2.1 Individual Work Table (everyone)](https://github.com/bounswe/bounswe2024group5/issues/606)
-- [#605: Prepare the Final Milestone Report](https://github.com/bounswe/bounswe2024group5/issues/605)
+- [#607:](https://github.com/bounswe/bounswe2024group5/issues/607) Individual Contributions (everyone)  
+- [#606:](https://github.com/bounswe/bounswe2024group5/issues/606) 2.1 Individual Work Table (everyone)  
+- [#605:](https://github.com/bounswe/bounswe2024group5/issues/605) Prepare the Final Milestone Report  
 
-### Pull Requests: 
+### Pull Requests:  
 
-#### Created
+#### Created  
 
-- [PR #604: Forum Testing](https://github.com/bounswe/bounswe2024group5/pull/604)
-- [PR #574: Mobile minor enhancements](https://github.com/bounswe/bounswe2024group5/pull/574)
-- [PR #571: Fix mobile bottom tab, duplicate delete quiz modal, home screen fetch logic](https://github.com/bounswe/bounswe2024group5/pull/571)
-- [PR #567: Mobile/profile tests and forum](https://github.com/bounswe/bounswe2024group5/pull/567)
-- [PR #525: Add/mobile quiz recommendations, enhance UI, add leaderboard](https://github.com/bounswe/bounswe2024group5/pull/525)
-- [PR #507: Fix status and last activity time and enhance UI for quiz attempts of mobile](https://github.com/bounswe/bounswe2024group5/pull/507)
-- [PR #472: Fix unit tests & quiz answer submitting and add related post functionality and dummy leaderboard](https://github.com/bounswe/bounswe2024group5/pull/472)
-- [PR #465: Lab 8 content API and its documentation - testing strategies](https://github.com/bounswe/bounswe2024group5/pull/465)
+- [PR #604:](https://github.com/bounswe/bounswe2024group5/pull/604) Forum Testing  
+- [PR #574:](https://github.com/bounswe/bounswe2024group5/pull/574) Mobile minor enhancements  
+- [PR #571:](https://github.com/bounswe/bounswe2024group5/pull/571) Fix mobile bottom tab, duplicate delete quiz modal, home screen fetch logic  
+- [PR #567:](https://github.com/bounswe/bounswe2024group5/pull/567) Mobile/profile tests and forum  
+- [PR #525:](https://github.com/bounswe/bounswe2024group5/pull/525) Add/mobile quiz recommendations, enhance UI, add leaderboard  
+- [PR #507:](https://github.com/bounswe/bounswe2024group5/pull/507) Fix status and last activity time and enhance UI for quiz attempts of mobile  
+- [PR #472:](https://github.com/bounswe/bounswe2024group5/pull/472) Fix unit tests & quiz answer submitting and add related post functionality and dummy leaderboard  
+- [PR #465:](https://github.com/bounswe/bounswe2024group5/pull/465) Lab 8 content API and its documentation - testing strategies  
 
-#### Reviewed/Merged
+#### Reviewed/Merged  
 
-- [PR #492: Implement Profile Page Sections in Mobile](https://github.com/bounswe/bounswe2024group5/pull/492)
-- [PR #534: Fix quiz creation endpoints](https://github.com/bounswe/bounswe2024group5/pull/534)
-- [PR #538: Add hint image to quiz solving](https://github.com/bounswe/bounswe2024group5/pull/538)
-- [PR #545: Forum upvoting bugfix and UI modifications for mobile](https://github.com/bounswe/bounswe2024group5/pull/545)
-- [PR #550: Hotfix delete quiz functionality](https://github.com/bounswe/bounswe2024group5/pull/550)
-- [PR #563: Favorite questions mobile](https://github.com/bounswe/bounswe2024group5/pull/563)
-- [PR #566: Fix quiz creation flatlist](https://github.com/bounswe/bounswe2024group5/pull/566)
-- [PR #569: Favorite quizzes mobile](https://github.com/bounswe/bounswe2024group5/pull/569)
-- [PR #570: Following follower pages in Mobile](https://github.com/bounswe/bounswe2024group5/pull/570)
-- [PR #572: Quiz from favorites mobile](https://github.com/bounswe/bounswe2024group5/pull/572)
-- [PR #573: Hotfix: Handle 0 following & 0 follower cases](https://github.com/bounswe/bounswe2024group5/pull/573)
-- [PR #593: Hotfix quiz solve & forum reply](https://github.com/bounswe/bounswe2024group5/pull/593)
-- [PR #601: Change IP](https://github.com/bounswe/bounswe2024group5/pull/601)
+- [PR #492:](https://github.com/bounswe/bounswe2024group5/pull/492) Implement Profile Page Sections in Mobile  
+- [PR #534:](https://github.com/bounswe/bounswe2024group5/pull/534) Fix quiz creation endpoints  
+- [PR #538:](https://github.com/bounswe/bounswe2024group5/pull/538) Add hint image to quiz solving  
+- [PR #545:](https://github.com/bounswe/bounswe2024group5/pull/545) Forum upvoting bugfix and UI modifications for mobile  
+- [PR #550:](https://github.com/bounswe/bounswe2024group5/pull/550) Hotfix delete quiz functionality  
+- [PR #563:](https://github.com/bounswe/bounswe2024group5/pull/563) Favorite questions mobile  
+- [PR #566:](https://github.com/bounswe/bounswe2024group5/pull/566) Fix quiz creation flatlist  
+- [PR #569:](https://github.com/bounswe/bounswe2024group5/pull/569) Favorite quizzes mobile  
+- [PR #570:](https://github.com/bounswe/bounswe2024group5/pull/570) Following follower pages in Mobile  
+- [PR #572:](https://github.com/bounswe/bounswe2024group5/pull/572) Quiz from favorites mobile  
+- [PR #573:](https://github.com/bounswe/bounswe2024group5/pull/573) Hotfix: Handle 0 following & 0 follower cases  
+- [PR #593:](https://github.com/bounswe/bounswe2024group5/pull/593) Hotfix quiz solve & forum reply  
+- [PR #601:](https://github.com/bounswe/bounswe2024group5/pull/601) Change IP  
+
 
 ### Unit Tests: 
-
+- **Testing Stratagies**: I worked on testing stratagies with [Semih](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) and [Süleyman](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) in LAB 8.
 - **Forum Testing**: I collaborated with [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) to fix and refine some of her unit tests for forum functionalities. [PR #604](https://github.com/bounswe/bounswe2024group5/pull/604)
 - **Profile Page and Quiz Creation Tests**: Implemented unit tests to ensure the reliability of profile pages and quiz creation features. [Issue #473](https://github.com/bounswe/bounswe2024group5/issues/473)
 
