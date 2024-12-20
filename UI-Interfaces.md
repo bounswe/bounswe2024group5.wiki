@@ -21,6 +21,9 @@
 
 <img width="500" alt="profile" src="https://github.com/user-attachments/assets/a0b29686-ef98-4dbb-b9bd-9c3b28525718" />
 
+### 4.1 Other Users' Profile
+
+<img width="500" alt="4 other user profile]" src="https://github.com/user-attachments/assets/3f668d11-633d-49c7-bedd-6478185f2712" />
 
 ## 5 Profile Settings Screen
 
@@ -99,6 +102,10 @@
 ## 4 Profile Screen
 
 <img width="1512" alt="4 profile" src="https://github.com/user-attachments/assets/a0b7af81-d41d-4821-8464-07a0ae1ecd46" />
+
+### 4.1 Other Users' Profile
+
+<img width="1493" alt="4 other user profile" src="https://github.com/user-attachments/assets/60903d90-4d8b-46b9-8d50-3bb7cf18eea2" />
 
 ## 5 Profile Settings Screen
 
