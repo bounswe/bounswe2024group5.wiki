@@ -568,7 +568,7 @@ I also write a [user manual](https://github.com/bounswe/bounswe2024group5/wiki/U
 
 I also updated the software requirements, by adding the missing ones (according to the TA's feedback) and updating the requirement status. 
 
-The following sectios include the issues I worked on:
+The following sections include the issues I worked on:
 
 #### Code-Related Significant Issues: 
 
