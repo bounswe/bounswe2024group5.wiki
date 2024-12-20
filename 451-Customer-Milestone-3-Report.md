@@ -132,7 +132,7 @@ Please refer to the Known Issues section [1.7](#17-known-issues) for a detailed 
 ### Acknowledgments
 Special thanks to:
 * Our course instructors for their guidance
-* The open-source community, particularly the contributors of the datasets we utilized: [tranlations dataset], (https://github.com/firatkaya1/dictionary), [Wordnet dataset for english senses](https://wordnet.princeton.edu/download/current-version), [frequency dataset]().
+* The open-source community, particularly the contributors of the datasets we utilized: [tranlations dataset](https://github.com/firatkaya1/dictionary), [Wordnet dataset for english senses](https://wordnet.princeton.edu/download/current-version), [frequency dataset]().
 * Wikidata for providing image resources
 
 Our development team members for their dedication throughout the project.
