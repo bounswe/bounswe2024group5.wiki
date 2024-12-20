@@ -8,6 +8,36 @@ This manual provides instructions for deploying and running the **Quizzard** app
 
 ---
 
+## System Requirements
+
+### Server Requirements
+- CPU: 2+ cores
+- RAM: Minimum 4GB
+- Storage: 20GB+ available space
+- Operating System: Ubuntu 20.04+ or similar Linux distribution
+
+### Development Environment Requirements
+- Node.js 16.x or higher
+- npm 8.x or higher
+- pnpm 8.x or higher
+- Docker 20.x or higher
+- Docker Compose 2.x or higher
+
+### Mobile Development Requirements
+- Android Studio (for Android development)
+- Xcode 13+ (for iOS development, Mac only)
+- Android SDK 26 or higher
+- iOS 14.0 or higher
+- Expo CLI tools
+
+### Supported Browsers (Web Application)
+- Chrome 88+
+- Firefox 87+
+- Safari 14+
+- Edge 88+
+
+---
+
 ## Build and Deploy Instructions
 
 ### Local Deployment
@@ -83,15 +113,107 @@ Open a web browser and navigate to: `http://localhost/`
 3. Access the Application
    * Open your browser and navigate to the provided local development URL.
 
+---
+
+## Database Setup
+
+1. **PostgreSQL Configuration**
+   ```bash
+   # Database initialization commands
+   docker-compose up -d postgres
+   ```
+2. **Environment Variables**
+   * Create a `.env` file with the following variables:
+   ```
+   DB_HOST=localhost
+   DB_PORT=5432
+   DB_NAME=quizzard
+   DB_USER=your_username
+   DB_PASSWORD=your_password
+   ```
 --- 
+
+## API Configuration
+1. Backend Environment Setup
+   ```bash
+   cd backend
+   cp .env.example .env
+   # Configure the following in .env:
+   API_PORT=8080
+   JWT_SECRET=your_secret_key
+   ```
+
+2. API Documentation
+   * Access Swagger documentation at: `http://localhost:8080/api-docs`
+
+--- 
+
+## Security Configurations
+1. SSL/TLS Setup
+   * For production, configure HTTPS using Let's Encrypt or similar
+   * Update nginx configuration accordingly
+2. Authentication
+   * Configure JWT token expiration times
+   * Set up rate limiting
+
+---
+
+## Monitoring and Maintenance
+1. Logging
+   * Application logs: `/var/log/quizzard/`
+   * Access logs: `/var/log/nginx/`
+   * Monitor logs using:
+   ```bash
+   docker-compose logs -f
+   ```
+
+2. Backup Procedures
+   ```bash
+   # Database backup 
+   docker exec -t postgres pg_dump -U postgres quizzard > backup.sql
+   ```
+
+3. Health Checks
+   * Backend health: `http://localhost:8080/health`
+   * Database health: `http://localhost:5432/health`
+
+--- 
+
+## Common Issues and Troubleshooting
+
+1. Connection Issues
+   * Check network connectivity
+   * Verify port configurations
+   * Ensure firewall rules are properly set
+2. Database Issues
+   * Verify PostgreSQL service is running
+   * Check database credentials
+   * Ensure sufficient disk space
+3. Mobile Build Issues
+   * Clear npm cache: `npm cache clean --force`
+   * Reset Expo cache: `expo r -c`
+   * Verify Android/iOS development tools are properly installed
+
+---
+
+## Disaster Recovery
+
+1. Backup Restoration
+   ```bash
+   # Restore database
+   cat backup.sql | docker exec -i postgres psql -U postgres quizzard
+   ```
+
+2. System Recovery
+   * Document steps to restore from catastrophic failure
+   * Include data recovery procedures
+   * List emergency contacts
+
+---
 
 ## Additional Notes
 
 * Error Handling:
    * If any errors occur during deployment, ensure all dependencies are correctly installed and the environment variables are properly configured.
-* Environment Configuration:
-   * For production, ensure sensitive data like API keys are set in a secure `.env` file.
 * Scaling:
    * Use orchestration tools like Kubernetes for scaling the application in a production environment.
-* Troubleshooting:
-   * Check Docker logs with `docker-compose logs` for debugging runtime errors.
