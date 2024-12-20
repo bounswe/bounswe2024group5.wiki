@@ -53,7 +53,7 @@ This manual provides instructions for deploying and running the **Quizzard** app
 
 3. **Build and Run the Application**
    ```bash
-   docker-compose up --build
+   docker compose up --build -d
    ```
 
 4. Access the Application
@@ -76,7 +76,7 @@ Open a web browser and navigate to: `http://localhost/`
    * Update the IP address in frontend/src/App.tsx to the public IP address of your VM.
 5. Build and Deploy the Application
    ```bash
-   docker-compose up --build
+   docker compose up --build -d
    ```
 6. Access the Application
    * Open a web browser and navigate to: `http://<VM-IP>/`
@@ -117,35 +117,11 @@ Open a web browser and navigate to: `http://localhost/`
 
 ## Database Setup
 
-1. **PostgreSQL Configuration**
+1. **Database Configuration**
    ```bash
    # Database initialization commands
-   docker-compose up -d postgres
+   docker compose up -d database
    ```
-2. **Environment Variables**
-   * Create a `.env` file with the following variables:
-   ```
-   DB_HOST=localhost
-   DB_PORT=5432
-   DB_NAME=quizzard
-   DB_USER=your_username
-   DB_PASSWORD=your_password
-   ```
---- 
-
-## API Configuration
-1. Backend Environment Setup
-   ```bash
-   cd backend
-   cp .env.example .env
-   # Configure the following in .env:
-   API_PORT=8080
-   JWT_SECRET=your_secret_key
-   ```
-
-2. API Documentation
-   * Access Swagger documentation at: `http://localhost:8080/api-docs`
-
 --- 
 
 ## Security Configurations
@@ -153,15 +129,12 @@ Open a web browser and navigate to: `http://localhost/`
    * For production, configure HTTPS using Let's Encrypt or similar
    * Update nginx configuration accordingly
 2. Authentication
-   * Configure JWT token expiration times
-   * Set up rate limiting
+   * Configure JWT token expiration times 
 
 ---
 
 ## Monitoring and Maintenance
 1. Logging
-   * Application logs: `/var/log/quizzard/`
-   * Access logs: `/var/log/nginx/`
    * Monitor logs using:
    ```bash
    docker-compose logs -f
@@ -170,12 +143,8 @@ Open a web browser and navigate to: `http://localhost/`
 2. Backup Procedures
    ```bash
    # Database backup 
-   docker exec -t postgres pg_dump -U postgres quizzard > backup.sql
+   docker exec -it <mysql-container-id>  mysqldump -u root -p quizzard > backup.sql
    ```
-
-3. Health Checks
-   * Backend health: `http://localhost:8080/health`
-   * Database health: `http://localhost:5432/health`
 
 --- 
 
@@ -186,7 +155,7 @@ Open a web browser and navigate to: `http://localhost/`
    * Verify port configurations
    * Ensure firewall rules are properly set
 2. Database Issues
-   * Verify PostgreSQL service is running
+   * Verify that the MySQL container is running
    * Check database credentials
    * Ensure sufficient disk space
 3. Mobile Build Issues
@@ -201,7 +170,7 @@ Open a web browser and navigate to: `http://localhost/`
 1. Backup Restoration
    ```bash
    # Restore database
-   cat backup.sql | docker exec -i postgres psql -U postgres quizzard
+   cat backup.sql | docker exec -it <mysql-container-id> mysql -u root -p quizzard
    ```
 
 2. System Recovery
