@@ -333,8 +333,9 @@ Note that we added the missing requirements according to the feedback we receive
 * The API documentation can be directly accessed from [our repo](https://github.com/bounswe/bounswe2024group5/blob/main/doc/api-design.yml) or can be rendered from [swagger editor](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
 * Link to the API: http://34.121.241.21/api
 * Example API calls:
-
-    * Please note that you need to include bearer token to your header for API requests other than `POST /auth/register` and `POST /auth/login`
+    * Postman collection export can be reach [here](https://github.com/bounswe/bounswe2024group5/blob/main/doc/quizzard.postman_collection.json). 
+    * Please note that you need to include bearer token to your header for API requests other than `POST /auth/register` and `POST /auth/login`.
+    * You can add the token to Authorization tab under the collection. The requests inherit from there.
 
     ### 1. User Registration
     **Endpoint:** `POST /auth/register`  
