@@ -330,13 +330,133 @@ Note that we added the missing requirements according to the feedback we receive
 
 ## 2.3 API Endpoints
 
-    * The API documentation can be directly accessed from [our repo](https://github.com/bounswe/bounswe2024group5/blob/main/doc/api-design.yml) or can be rendered from [swagger editor](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
-    * Link to the API: http://34.121.241.21/api
-    * Example API calls:
-       - Login
-         ```
+* The API documentation can be directly accessed from [our repo](https://github.com/bounswe/bounswe2024group5/blob/main/doc/api-design.yml) or can be rendered from [swagger editor](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
+* Link to the API: http://34.121.241.21/api
+* Example API calls:
 
-         ```
+    ### 1. User Registration
+    **Endpoint:** `POST /auth/register`  
+    **Base URL:** `http://34.121.241.21:80/api`  
+    **Description:** Registers a new user with the system.  
+
+    #### Required Body Content:
+    - `username` (string): The unique username for the user.  
+    - `name` (string): The full name of the user.  
+    - `email` (string): Email address of the user.  
+    - `password` (string): Password for the user account.  
+    - `englishProficiency` (string): English proficiency level (e.g., `a1`, `b2`).  
+
+    #### Request Example:
+    ```http
+    POST http://34.121.241.21:80/api/auth/register
+    Content-Type: application/json
+
+    {
+    "username": "johndoe",
+    "name": "John Doe",
+    "email": "johndoe@example.com",
+    "password": "securePassword123",
+    "englishProficiency": "b1"
+    }
+    ```
+
+    #### Response Example
+
+    ``` json
+    {
+        "id": 1,
+        "username": "johndoe",
+        "name": "John Doe",
+        "email": "johndoe@example.com",
+        "profile_picture": null,
+        "englishProficiency": "b1",
+        "points": 750,
+        "created_quizzes": 0,
+        "created_at": "2024-12-20T10:00:00Z",
+        "updated_at": "2024-12-20T10:00:00Z"
+    }
+    ```
+
+    ### 2. Create a Quiz
+    **Endpoint:** `POST /quizzes`  
+    **Base URL:** `http://34.121.241.21:80/api`  
+    **Description:** Creates a new quiz.
+
+    #### Required Body Content:
+    - `title` (string): Title of the quiz.
+    - `description` (string): A short description of the quiz.  
+    - `questions` (array): List of questions, each with details.
+    
+    #### Request Example:
+    ``` http
+    POST http://34.121.241.21:80/api/quizzes
+    Authorization: Bearer <your_jwt_token>
+    Content-Type: application/json
+
+    {
+    "title": "English Vocabulary Quiz",
+    "description": "A quiz to test your English vocabulary skills.",
+    "image": "https://storage.googleapis.com/quizzard-bucket/19042e06-bfff-49c0-adce-49901b6dc726-upload.jpg",
+    "questions": [
+        {
+        "questionType": "english_to_turkish",
+        "word": "apple",
+        "correctAnswer": "elma",
+        "wrongAnswers": ["armut", "muz", "kiraz"]
+        },
+        {
+        "questionType": "turkish_to_english",
+        "word": "kedi",
+        "correctAnswer": "cat",
+        "wrongAnswers": ["dog", "bird", "fish"]
+        }
+    ]
+    }
+    ```
+
+    #### Response Example
+    ```json
+    {
+        "id": 89,
+        "title": "English Vocabulary Quiz",
+        "description": "A quiz to test your English vocabulary skills.",
+        "image": "https://storage.googleapis.com/quizzard-bucket/19042e06-bfff-49c0-adce-49901b6dc726-upload.jpg",
+        "difficulty": 800.0,
+        "username": "johndoe",
+        "createdAt": "Fri Dec 20 14:22:29 UTC 2024",
+        "updatedAt": "Fri Dec 20 14:22:29 UTC 2024",
+        "noFavorites": 0,
+        "questions": [
+            {
+                "id": 245,
+                "quizId": 89,
+                "questionType": "english_to_turkish",
+                "word": "apple",
+                "correctAnswer": "elma",
+                "wrongAnswers": [
+                    "armut",
+                    "muz",
+                    "kiraz"
+                ],
+                "difficulty": 811.0
+            },
+            {
+                "id": 246,
+                "quizId": 89,
+                "questionType": "turkish_to_english",
+                "word": "kedi",
+                "correctAnswer": "cat",
+                "wrongAnswers": [
+                    "dog",
+                    "bird",
+                    "fish"
+                ],
+                "difficulty": 789.0
+            }
+        ]
+    }
+
+    ```
 
 
 ## 2.4 UI - UX
