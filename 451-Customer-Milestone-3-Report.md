@@ -1303,6 +1303,14 @@ Current test coverage and reliability vary greatly. Basic UI components and ques
 
 Backend Unit Tests are located at [the tests directory](https://github.com/bounswe/bounswe2024group5/tree/main/backend/src/test/java/com/quizzard/quizzard) at the repo.
 
+#### Coverage Report
+
+| element | class, %| method, %| line, %|
+| --- | --- | --- | --- |
+| all classes | 49% | 36% | 39% |
+| service layer | 100% | 77% | 58% | 43% |
+
+The coverage seems low when we look at all classes. However, when we exclude classes which does not have any business logic the coverage is good enough.
 
 
 # Main Authors
