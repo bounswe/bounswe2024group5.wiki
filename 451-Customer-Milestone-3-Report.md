@@ -764,6 +764,66 @@ I, along with Ebrar, came up with the presentation scenario.
 
 ## 3.7 [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz)
 
+### Member: 
+Semih Yılmaz, Group 5, Backend
+
+### Responsibilities
+
+Backend Development, API Documentor, Database Designer
+
+### Main Contributions
+
+My main responsibility was to develop backend endpoints.
+
+#### Code-related significant issues
+
+- [#466: Restrict quiz scoring to first attempt](https://github.com/bounswe/bounswe2024group5/issues/466)
+- [#467: Prevent scoring on self-created quizzes](https://github.com/bounswe/bounswe2024group5/issues/467)
+- [#468: Add like counts to quiz responses](https://github.com/bounswe/bounswe2024group5/issues/468)
+- [#470: Increase Test Coverage For Backend](https://github.com/bounswe/bounswe2024group5/issues/470)
+- [#471: Implement follower functionality](https://github.com/bounswe/bounswe2024group5/issues/471)
+- [#519: Implement related quizzes endpoint](https://github.com/bounswe/bounswe2024group5/issues/519)
+- [#541: Fix GET Response of Favorite Quiz Endpoint](https://github.com/bounswe/bounswe2024group5/issues/541)
+- [#617: Fix the bug related to Quiz Creation with Favorite Questions](https://github.com/bounswe/bounswe2024group5/issues/617)
+- [#618: Enhance forum feed endpoint](https://github.com/bounswe/bounswe2024group5/issues/618)
+
+
+#### Management-related significant issues
+
+- [#469: Prepare General Meeting Notes #4](https://github.com/bounswe/bounswe2024group5/issues/469): Prepared [meeting notes](https://github.com/bounswe/bounswe2024group5/wiki/General-Meeting-%234-%7C-06.12.2024)
+
+
+### Pull Requests
+
+#### Created
+
+- [#479: Restrict quiz scoring to only first attempt](https://github.com/bounswe/bounswe2024group5/pull/479)
+- [#480: Prevent scoring on self created quizzes](https://github.com/bounswe/bounswe2024group5/pull/480)
+- [#481: Add like counts to quiz responses](https://github.com/bounswe/bounswe2024group5/pull/481)
+- [#482: Endpoints for following functionality](https://github.com/bounswe/bounswe2024group5/pull/482)
+- [#520: Endpoints for related quizzes](https://github.com/bounswe/bounswe2024group5/pull/520)
+- [#582: Fixed a bug in create quiz from favorites endpoint](https://github.com/bounswe/bounswe2024group5/pull/582)
+- [#598: Feed improvement](https://github.com/bounswe/bounswe2024group5/pull/598)
+- [#603: Improved posts endpoint](https://github.com/bounswe/bounswe2024group5/pull/603)
+
+#### Collaborated
+
+- [#484: Difficulty algorithm adjustment ](https://github.com/bounswe/bounswe2024group5/pull/484) I worked with Süleyman to optimize difficulty level intervals and fixed its dependencies in the code.
+- [#490: Wikidata usage for hint](https://github.com/bounswe/bounswe2024group5/pull/490) I optimized the results of the endpoint developed by Süleyman. 
+- [#526: Implement leaderboard functionality](https://github.com/bounswe/bounswe2024group5/pull/526) I documented the API for the endpoint developed by Utku.
+
+#### Reviewed/Merged
+
+- [#527: Conversion favorite questions into a quiz](https://github.com/bounswe/bounswe2024group5/pull/527)
+- [#543: Fixed wrong response of /auth/login ](https://github.com/bounswe/bounswe2024group5/pull/543)
+- [#544: Fixed the response of GET favorite quiz](https://github.com/bounswe/bounswe2024group5/pull/544)
+- [#555: Getting 4 images from wikidata](https://github.com/bounswe/bounswe2024group5/pull/555)
+- [#576: Update from favorites endpoint](https://github.com/bounswe/bounswe2024group5/pull/576)
+- [#583: Answer suggestion endpoints](https://github.com/bounswe/bounswe2024group5/pull/583)
+
+### Unit Tests
+
+I added unit tests with [this PR](https://github.com/bounswe/bounswe2024group5/pull/444).
 
 ## 3.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
 
