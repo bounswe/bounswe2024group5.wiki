@@ -43,10 +43,11 @@ Our team members that have contributed to the project:
 - [4. Deliverables](#4-deliverables)
   * [4.1 User Manual](#41-user-manual)
   * [4.2 System Manual](#42-system-manual)
-  * [4.3 Software design documents](#43-software-design-documents)
-  * [4.4 User scenarios and mockups](#44-user-scenarios-and-mockups)
-  * [4.5 Project plan](#45-Project-plan)
-- [5. Unit Tests](#5-unit-tests)
+  * [4.3 Software Requirements Specifitaion](#43-software-requirements-specification)
+  * [4.4 Software design documents](#44-software-design-documents)
+  * [4.5 User scenarios and mockups](#45-user-scenarios-and-mockups)
+  * [4.6 Project plan](#46-Project-plan)
+  * [4.7 Unit Tests](#47-unit-tests)
 
 </details>
 
@@ -863,7 +864,11 @@ The manual contains the following information:
 * Maintenance procedures
 * Troubleshooting
 
-## 4.3 Software design documents
+## 4.3 Software Requirements Specification
+
+Software Requirements Specification can be reached from [here](https://github.com/bounswe/bounswe2024group5/wiki/Requirements).
+
+## 4.4 Software design documents
 
 Note that we improved our UML diagrams based on the feedback we received from the TA.
 
@@ -871,7 +876,7 @@ Note that we improved our UML diagrams based on the feedback we received from th
 * [Class Diagram](https://github.com/bounswe/bounswe2024group5/wiki/Class-Diagram)
 * [Use-case Diagram](https://github.com/bounswe/bounswe2024group5/wiki/UML-Use%E2%80%90Case-Diagram-451)
 
-## 4.4 User scenarios and mockups
+## 4.5 User scenarios and mockups
 
 * [User Scenario 1 - Quiz generation](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-1-%E2%80%90-Quiz-Generation)
 * [User Scenario 2 ‐ Find forum from the Quiz](https://github.com/bounswe/bounswe2024group5/wiki/User-Scenario-2-%E2%80%90-Find-Forum-from-the-Quiz)
@@ -886,16 +891,16 @@ Note that we improved our user scenarios after receiving feedback about them, af
 
 * [Mockups](https://github.com/bounswe/bounswe2024group5/wiki/451-Mock%E2%80%90ups)
 
-## 4.5 Project plan
+## 4.6 Project plan
 
 We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/67/views/4) feature to manage our project plan effectively. This visual representation allows us to monitor our progress according to the upcoming deadlines, such as the milestones. Additionally, it facilitates communication between sub-teams (backend, frontend, and mobile), ensuring that everyone is informed of each other's progress. [Ebrar](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) is responsible to update the Project plan frequently, and other team members also review and revise it often. You can view the screenshot of our project plan from the [wiki page](https://github.com/bounswe/bounswe2024group5/wiki/Project-Plan).
 
 
-# 5. Unit Tests
+## 4.7 Unit Tests
 
-# Mobile Unit Test Report
+### 4.7.1 Mobile Unit Test Report
 
-## Scope and Coverage
+#### Scope and Coverage
 
 **Achieved:**
 - **Core UI Components:**  
@@ -934,7 +939,7 @@ We utilize Github's Projects [Roadmap](https://github.com/orgs/bounswe/projects/
   - Coverage: 0%  
   - Explanation: -
 
-## Test Files and Outcomes
+#### Test Files and Outcomes
 
 The following test files were executed:
 
