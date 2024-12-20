@@ -174,4 +174,5 @@ I love outdoor sports, especially hiking and cycling.
 | Fix Answer Randomization | Frontend Implementation | 1h | Removed problematic option randomization | [#553](https://github.com/bounswe/bounswe2024group5/issues/553) |
  | Add Profile Page Spinner | Frontend Implementation | 1h | Added loading state indicator | [#554](https://github.com/bounswe/bounswe2024group5/issues/554) |
  | Fix Try Again Button | Frontend Implementation | 1h | Restored button functionality | [#552](https://github.com/bounswe/bounswe2024group5/issues/552) |
+ | Wrote test coverage reports | Project Documentation | 1h | coverage reports on report | [#605](https://github.com/bounswe/bounswe2024group5/issues/605)|
 </details>
