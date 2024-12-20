@@ -332,6 +332,9 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
 - [Profile Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#4-profile-screen)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/ProfileScreen.tsx)
+- [Other Users' Profile Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#41-other-users-profile)
+  * Description of key features
+  * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/ProfileScreen.tsx)
 - [Profile Settings Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#5-profile-settings-screen)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/mobile/Quizzard/screens/ProfileSettingsScreen.tsx)
@@ -389,6 +392,9 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/main-page.tsx), [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/list-quiz-page.tsx)
 - [Profile Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#4-profile-screen-1)
+  * Description of key features
+  * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/profile-page.tsx)
+- [Other Users' Profile Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#41-other-users-profile-1)
   * Description of key features
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/profile-page.tsx)
 - [Profile Settings Screen](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces#5-profile-settings-screen-1)
