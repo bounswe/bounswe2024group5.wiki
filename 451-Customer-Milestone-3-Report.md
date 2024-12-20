@@ -214,7 +214,11 @@ Currently identified issues in the system include:
 | [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Co-developed Teacher-Student scenario with Deniz and planned the final presentation | [Scenario](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D) |
 | [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Created user manual and system manual | [User](https://github.com/bounswe/bounswe2024group5/wiki/User-Manual) and [System](https://github.com/bounswe/bounswe2024group5/wiki/System-Manual) manuals |
 | [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Organized milestone report preparation | [#605](https://github.com/bounswe/bounswe2024group5/issues/605) |
-| [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | | | 
+| [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | Enhance wrong answer suggestions with other questions. | [PR #584](https://github.com/bounswe/bounswe2024group5/issues/584) | 
+| [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | Implement leaderboard endpoint. | [PR #547](https://github.com/bounswe/bounswe2024group5/issues/547) | 
+| [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | Implement wrong answer suggestion endpoint. | [PR #496](https://github.com/bounswe/bounswe2024group5/issues/496) | 
+| [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | Increase Test Coverage For Backend. | [PR #570](https://github.com/bounswe/bounswe2024group5/issues/570) | 
+| [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik) | Deployment. | | 
 | [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir) | | | 
 | [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)   | Add quiz solving status to mobile                                                   | [Issue #476](https://github.com/bounswe/bounswe2024group5/issues/476) & [PR #507](https://github.com/bounswe/bounswe2024group5/pull/507)                            |
 | [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)   | Fix Quiz attempt API call and add missing API calls                                 | [Issue #475](https://github.com/bounswe/bounswe2024group5/issues/475) & [PR #472](https://github.com/bounswe/bounswe2024group5/pull/472)                                               |
@@ -984,6 +988,58 @@ Working with the backend team was sometimes tricky when we were building new fea
 
 ## 3.4 [HALİL UTKU ÇELİK](https://github.com/bounswe/bounswe2024group5/wiki/Halil-Utku-%C3%87elik)
 
+
+### Responsibilities: 
+
+- Backend development
+- Deployment
+
+### Main Contributions: 
+
+In this milestone, I focused on enhancing the backend functionality of our platform. I worked on improving the quiz creation system, and fixing bugs.
+
+I implemented wrong answer suggestion endpoint. This feature suggests wrong answers to the user while creating a quiz for given question. The wrong answer suggestion algorithm is based on the semantic links between the words. The endpoint suggests the most relevant wrong answers to the user.
+
+I also implemented the leaderboard endpoint which returns the top users in different categories. The leaderboard endpoint is used to display the top users in the frontend.
+
+### Code-Related Significant Issues:  
+
+- [#584:](https://github.com/bounswe/bounswe2024group5/issues/584) Enhance wrong answer suggestions with other questions.  
+- [#547:](https://github.com/bounswe/bounswe2024group5/issues/547) Implement leaderboard endpoint   
+- [#496:](https://github.com/bounswe/bounswe2024group5/issues/496) Implement wrong answer suggestion endpoint  
+- [#470:](https://github.com/bounswe/bounswe2024group5/issues/470) Increase Test Coverage For Backend  
+
+### Management-Related Significant Issues:  
+
+- [#607:](https://github.com/bounswe/bounswe2024group5/issues/607) Individual Contributions (everyone)  
+- [#606:](https://github.com/bounswe/bounswe2024group5/issues/606) 2.1 Individual Work Table (everyone)  
+
+### Pull Requests:  
+
+#### Created  
+
+- [PR #596:](https://github.com/bounswe/bounswe2024group5/pull/596) Fix answer suggestion tests  
+- [PR #594:](https://github.com/bounswe/bounswe2024group5/pull/594) Limit leaderboard with 10 users  
+- [PR #591:](https://github.com/bounswe/bounswe2024group5/pull/591) Fix duplicate wrong answer suggestions  
+- [PR #588:](https://github.com/bounswe/bounswe2024group5/pull/588) Enhance wrong answer suggestions and write unit tests  
+- [PR #583:](https://github.com/bounswe/bounswe2024group5/pull/583) Implement answer suggestion endpoints
+- [PR #526:](https://github.com/bounswe/bounswe2024group5/pull/526) Implement leaderboard functionality with service and controller 
+
+#### Reviewed/Merged  
+
+- [PR #492:](https://github.com/bounswe/bounswe2024group5/pull/603) improved posts endpoint   
+- [PR #534:](https://github.com/bounswe/bounswe2024group5/pull/598) feed improvement
+- [PR #538:](https://github.com/bounswe/bounswe2024group5/pull/595) test(back): added some unit tests  
+- [PR #545:](https://github.com/bounswe/bounswe2024group5/pull/520) implement related quizzes endpoint  
+
+
+### Tests: 
+- I wrote unit tests for answer suggestion endpoints.
+- I also tested the integration of backend and frontend after each deployment and reported the issues to the team.
+
+### Additional Information:
+
+- While the latest deployment was being done, I encountered an issue with the storage of the VPS and I had to fix it. I increased the disk space of the VPS and rebooted the server. After that, the deployment was successful, but since the IP address of the server was not static, we needed to update the IP address in the frontend and mobile.
 
 
 ## 3.5 [ÖZGÜR DENİZ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/%C3%96zg%C3%BCr-Deniz-Demir)
