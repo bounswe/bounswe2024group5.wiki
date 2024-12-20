@@ -766,7 +766,7 @@ Ramazan Onur Acar, Group 5, Android.
 
 ### Responsibilities: 
 
--  Mobile (Android) Developer
+-  Mobile Developer
 
 ### Main Contributions: 
 
