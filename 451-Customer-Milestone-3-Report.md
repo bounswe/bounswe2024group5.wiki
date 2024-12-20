@@ -926,11 +926,21 @@ To keep our code quality high, I added more tests to catch bugs early. I also wo
 - [Update Results Page](https://github.com/bounswe/bounswe2024group5/pull/455)
 
 #### Reviewed
-
-- [Review PR #512](https://github.com/bounswe/bounswe2024group5/pull/512)
-- [Review PR #511](https://github.com/bounswe/bounswe2024group5/pull/511)
+- [Review PR #512](https://github.com/bounswe/bounswe2024group5/pull/512) - 494 implement quiz favorite
+- [Review PR #511](https://github.com/bounswe/bounswe2024group5/pull/511) - 494 implement favorite question
 - [Review PR #531](https://github.com/bounswe/bounswe2024group5/pull/531)
 - [Review PR #537](https://github.com/bounswe/bounswe2024group5/pull/537)
+- [PR #600](https://github.com/bounswe/bounswe2024group5/pull/600) - Update instructions.md
+- [PR #597](https://github.com/bounswe/bounswe2024group5/pull/597) - fix plus sign
+- [PR #589](https://github.com/bounswe/bounswe2024group5/pull/589) - 562 follow unit test
+- [PR #578](https://github.com/bounswe/bounswe2024group5/pull/578) - fix search endpoint
+- [PR #577](https://github.com/bounswe/bounswe2024group5/pull/577) - implement create quiz from favorites
+- [PR #560](https://github.com/bounswe/bounswe2024group5/pull/560) - 549 fix favorite
+- [PR #537](https://github.com/bounswe/bounswe2024group5/pull/537) - implement quiz update
+- [PR #531](https://github.com/bounswe/bounswe2024group5/pull/531) - 500 implement follow
+- [PR #513](https://github.com/bounswe/bounswe2024group5/pull/513) - change profile route parameter name to fix the bug
+- [PR #512](https://github.com/bounswe/bounswe2024group5/pull/512) - 494 implement quiz favorite
+- [PR #511](https://github.com/bounswe/bounswe2024group5/pull/511) - 494 implement favorite question
 
 
 ### Unit tests
