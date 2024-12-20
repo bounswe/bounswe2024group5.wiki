@@ -1157,6 +1157,59 @@ My main responsibility was to develop backend endpoints.
 I added unit tests with [this PR](https://github.com/bounswe/bounswe2024group5/pull/444).
 
 ## 3.8 [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan)
+### Member: 
+Süleyman Emir Taşan, Group 5, Backend.
+
+### Responsibilities: 
+
+Backend Developer, Database, API-DOC.
+
+### Main Contributions: 
+
+My priority in this Milestone was to fix the score system and score calculation algorithm that we did not like from the 2nd milestone. I also received significant help from Semih here. Currently, we have a much better score calculation system in our application than the previous ones. In the next stage, I wrote the /hint endpoint to be able to add the wikidata we received as feedback from the 2nd milestone and to add hints to the questions. First of all, there are wikidata entries by word here and I select the most relevant (correct) entries and create 2 image URLs from there (if any) and send them to the web and mobile teams. Then Semih did some optimizations in this endpoint, after that I changed number of URLs to 4 (previously 3).
+
+In the next stage, I wrote the endpoint to create an automatic quiz from favorited questions. In this way, I ensured a very positive experience for the user.
+
+Later, I realized that the responses of the "GET /favorite-questions" and "GET /favorite-quizzes" endpoints were wrong and I corrected this.
+
+After completing the code part, I worked to complete the unit tests of the service layer. I wrote unit tests for FavoriteQuestionService, FeedServiceTest, FileUploadService, FollowingService, LeaderboardService and WikidataService.
+
+I edited the diagrams based on feedback from MS1. Then I updated the RAM. 
+I participated in all labs and had open communication with the team. This allowed the problems to be solved very quickly with my team and the backend group. This is how I completed my last milestone with my team. I was very happy to be with this team.
+
+The following sections include the issues I worked on:
+
+#### Code-Related Significant Issues: 
+
+- [#470](https://github.com/bounswe/bounswe2024group5/issues/470): Unit tests for backend
+- [#483](https://github.com/bounswe/bounswe2024group5/issues/483): Adjust score system
+- [#491](https://github.com/bounswe/bounswe2024group5/issues/491): Hint for Questions
+- [#498](https://github.com/bounswe/bounswe2024group5/issues/498): Conversion favorite questions to quizzes
+- [#508](https://github.com/bounswe/bounswe2024group5/issues/508): Revision for point calculation
+- [#541](https://github.com/bounswe/bounswe2024group5/issues/541): Fix GET Response of Favorite Quiz and Question Endpoint
+- [#542](https://github.com/bounswe/bounswe2024group5/issues/542): Fix response of "POST /auth/login" details in api-doc
+- [#556](https://github.com/bounswe/bounswe2024group5/issues/556): Prevent irrelevant images in response of /hint 
+- [#575](https://github.com/bounswe/bounswe2024group5/issues/575): Add Description and Image Fields to Favorite Questions Endpoint
+
+#### Management-Related Significant Issues: 
+
+- [#620](https://github.com/bounswe/bounswe2024group5/issues/620): Update RAM
+- [#613](https://github.com/bounswe/bounswe2024group5/issues/613): Edit diagrams based on feedback
+
+### Pull Requests: 
+
+#### Created
+
+- [PR #595](https://github.com/bounswe/bounswe2024group5/pull/595): Unit tests
+- [PR #575](https://github.com/bounswe/bounswe2024group5/pull/576): Update from favorites endpoint 
+- [PR #555](https://github.com/bounswe/bounswe2024group5/pull/555): Getting 4 images from wikidata (previously we get 3)
+- [PR #551](https://github.com/bounswe/bounswe2024group5/pull/551): Fix bug in FavoriteQuestionResponse
+- [PR #544](https://github.com/bounswe/bounswe2024group5/pull/544): Fix bug in GET favorite quiz and question endpoints
+- [PR #543](https://github.com/bounswe/bounswe2024group5/pull/543): Fixed wrong response of /auth/login
+- [PR #527](https://github.com/bounswe/bounswe2024group5/pull/527): Conversion favorite questions into a quiz
+- [PR #490](https://github.com/bounswe/bounswe2024group5/pull/490): Wikidata usage for hint
+- [PR #484](https://github.com/bounswe/bounswe2024group5/pull/484): Difficulty algorithm adjustment
+
 
 # 4. Deliverables
 
