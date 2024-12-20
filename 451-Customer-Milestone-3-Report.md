@@ -322,9 +322,13 @@ Note that we added the missing requirements according to the feedback we receive
 
 ## 2.3 API Endpoints
 
-    * The API documentation.   
-    * Link to the API.
-    * Three examples of API calls corresponding to core functionality, with instructions to access them. All information needed to replicate the calls must be provided (e.g., required parameter values). Postman collections may be shared.)
+    * The API documentation can be directly accessed from [our repo](https://github.com/bounswe/bounswe2024group5/blob/main/doc/api-design.yml) or can be rendered from [swagger editor](https://editor.swagger.io/?url=https://raw.githubusercontent.com/bounswe/bounswe2024group5/refs/heads/main/doc/api-design.yml).
+    * Link to the API: http://34.121.241.21/api
+    * Example API calls:
+       - Login
+         ```
+
+         ```
 
 
 ## 2.4 UI - UX
