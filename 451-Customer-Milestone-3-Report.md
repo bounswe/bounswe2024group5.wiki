@@ -778,18 +778,18 @@ The manual contains the following information:
 
 <!--- System Manual: System requirements and installation instructions for the web and mobile applications, including Docker installation. For mobile applications, include instructions for emulator usage. -->
 
-Cladue says System Manual should include:
+You can view our detailed system manual in [wiki](https://github.com/bounswe/bounswe2024group5/wiki/System-Manual).
 
+The manual contains the following information:
 * System requirements (hardware/software)
-* Installation procedures for both web and mobile versions
+* Build and Deploy instructions
 * Database setup instructions
+* API configuration
 * Environment configuration
-* Docker deployment steps
-* Mobile emulator setup guide
 * Backup and recovery procedures
 * Security configurations
 * Maintenance procedures
-* Troubleshooting guide for system administrators
+* Troubleshooting
 
 ## 4.3 Software design documents
 
