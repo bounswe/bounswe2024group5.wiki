@@ -583,7 +583,6 @@ The following sectios include the issues I worked on:
 - [#317](https://github.com/bounswe/bounswe2024group5/issues/317): Arrange the Project plan [Roadmap view](https://github.com/orgs/bounswe/projects/67/views/4).
 
 ### Pull Requests: 
-Personal pull requests.
 
 #### Created
 
@@ -614,7 +613,6 @@ Personal pull requests.
 
 ### Unit Tests: 
 I wrote some unit tests for the forum functionalities. See `ForumScreen.test.js`, `QuestionDetailScreen.test.tsx` and  `QuizCreationScreen.test.js` in the [test directory](https://github.com/bounswe/bounswe2024group5/tree/main/mobile/Quizzard/__tests__). [PR #604](https://github.com/bounswe/bounswe2024group5/pull/604)
-
 
 
 ## 3.3 [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan)
