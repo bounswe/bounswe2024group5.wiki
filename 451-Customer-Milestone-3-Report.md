@@ -195,12 +195,12 @@ Currently identified issues in the system include:
 |----|----|----|
 | [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Wrote acceptance criteria about domain specific features |[PR#465](https://github.com/bounswe/bounswe2024group5/pull/465) |
 | [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Add autocomplete to quiz creation mobile| [Lab Report#9](https://github.com/bounswe/bounswe2024group5/wiki/Lab-Report-9) |
-| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Fix quiz creation endpoints | [PR#534](https://github.com/bounswe/bounswe2024group5/pull/534)|
-| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Add hint image to quiz solving | [PR#538](https://github.com/bounswe/bounswe2024group5/pull/538) |
-| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Add favoriting questions to mobile | [PR#563](https://github.com/bounswe/bounswe2024group5/pull/563) |
+| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Fix quiz creation endpoints | [Issue#501](https://github.com/bounswe/bounswe2024group5/issues/501), [PR#534](https://github.com/bounswe/bounswe2024group5/pull/534)|
+| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Add hint image to quiz solving | [Issue#502](https://github.com/bounswe/bounswe2024group5/issues/502), [PR#538](https://github.com/bounswe/bounswe2024group5/pull/538) |
+| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Add favoriting questions to mobile | [Issue#504](https://github.com/bounswe/bounswe2024group5/issues/504), [PR#563](https://github.com/bounswe/bounswe2024group5/pull/563) |
 | [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Modifications on show hint UI | [PR#564](https://github.com/bounswe/bounswe2024group5/pull/564) |
 | [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) |  Fix quiz creation flatlist issue | [PR#566](https://github.com/bounswe/bounswe2024group5/pull/566) |
-| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Create quiz from favorites | [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572) |
+| [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Create quiz from favorites | [Issue#505](https://github.com/bounswe/bounswe2024group5/issues/505), [PR#572](https://github.com/bounswe/bounswe2024group5/pull/572) |
 | [ARINÇ DEMİR](https://github.com/bounswe/bounswe2024group5/wiki/Ar%C4%B1n%C3%A7-Demir) | Quiz creation fixes | [PR#590](https://github.com/bounswe/bounswe2024group5/pull/590) |
 | [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Developed profile page | [PR #492](https://github.com/bounswe/bounswe2024group5/pull/492) |
 | [ASUDE EBRAR KIZILOĞLU](https://github.com/bounswe/bounswe2024group5/wiki/Asude-Ebrar-K%C4%B1z%C4%B1lo%C4%9Flu) | Completed other user profile screen and Created unified profile view with Ramazan | [#509](https://github.com/bounswe/bounswe2024group5/issues/509) |
