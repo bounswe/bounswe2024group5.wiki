@@ -21,7 +21,6 @@ It will be continued accordingly to weekly assignments and milestones
 | 2nd General Meeting | N | 🟧 A | 🟧 A |🟧 A | N | 🟥 M | N | 🟧 A |
 | 3rd General Meeting | 🟧 A | N | N | 🟧 A | 🟧 A | 🟧 A | N | 🟥 M |
 | 4th General Meeting | N | 🟧 A | 🟧 A | 🟧 A | N | 🟧 A | 🟥 M | 🟧 A |
-
 | **TASKS** |  |  |  |  |  |  |  |  |
 | title | N | N | N  | N  | N | N | N  | N |
 | Archieve the old project | N | 🟦 R | N  | N | 🟩 C | N | N  | N |
@@ -170,5 +169,6 @@ It will be continued accordingly to weekly assignments and milestones
 | User Scenarios for Final Presentation | 🟦 R | 🟩 C | 🟦 R | 🟦 R | 🟩 C | 🟦 R | 🟦 R | 🟦 R |
 | Write Milestone 3 Report | 🟩 C | 🟨 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
 | Update RAM | N | N | N | N | N | N | 🟦 R | 🟩 C |
+| Individual Contribution Table | 🟩 C | 🟩 C | 🟩 C | 🟩 C| 🟩 C | 🟩 C | 🟩 C | 🟩 C |
 
 
