@@ -108,6 +108,40 @@ I love traveling, especially to historical cities and buildings. I love reading 
 </details>
 
 
+<details>
+  <summary>Week 9</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab | Organization   | 120 min      | ----      |     ----      | 
+  | Adjusting difficulty algorithm | Implementation & Design | 2 hours      |   | [#484](https://github.com/bounswe/bounswe2024group5/pull/484)    | 
+| Wikidata usage for hint | Implementation | 3 hours      |    | [#490](https://github.com/bounswe/bounswe2024group5/pull/490)    |
+| Unit tests | Implementation | 1 hour      |    | [#595](https://github.com/bounswe/bounswe2024group5/pull/595)    | 
+ 
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab | Organization   | 120 min      | ----      |     ----      | 
+  | Continue to wikidata API | Implementation & Design | 4 hours      |   | [#484](https://github.com/bounswe/bounswe2024group5/pull/484)    | 
+| Conversion favorite questions to a quiz | Implementation | 3 hours      |    | [#527](https://github.com/bounswe/bounswe2024group5/pull/527)    |
+| Unit tests | Implementation | 2 hours      |    | [#595](https://github.com/bounswe/bounswe2024group5/pull/595)    | 
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+  | Task                     | Type      | Time taken | Outcome   | Related issue |
+  | ------------------------ | --------- | -------    | --------- | ----------    |
+  | Attending lab | Organization   | 120 min      | ----      |     ----      | 
+  | Fix in /hint, /from-favorites endpoints | Implementation | 1 hour      |   | [#555](https://github.com/bounswe/bounswe2024group5/pull/555), [#575](https://github.com/bounswe/bounswe2024group5/pull/575)     | 
+| Fix bug in "GET /favorite-questions(quizzes)" and FavoriteQuestionResponse  | Implementation | 1 hour      |    | [#551](https://github.com/bounswe/bounswe2024group5/pull/551) and [#544](https://github.com/bounswe/bounswe2024group5/pull/544)     |
+| Unit tests | Implementation | 4 hours      |    | [#595](https://github.com/bounswe/bounswe2024group5/pull/595)    | 
+</details>
+
 </details>
 
 
