@@ -175,4 +175,7 @@ I love outdoor sports, especially hiking and cycling.
  | Add Profile Page Spinner | Frontend Implementation | 1h | Added loading state indicator | [#554](https://github.com/bounswe/bounswe2024group5/issues/554) |
  | Fix Try Again Button | Frontend Implementation | 1h | Restored button functionality | [#552](https://github.com/bounswe/bounswe2024group5/issues/552) |
  | Wrote test coverage reports | Project Documentation | 1h | coverage reports on report | [#605](https://github.com/bounswe/bounswe2024group5/issues/605)|
+ | Review Interface Screenshot Collection | Documentation | 15m | Reviewed UI screenshots on wiki | [#616](https://github.com/bounswe/bounswe2024group5/issues/616) |
+ | Review Leaderboard and Component Updates | Code Review | 30m | Reviewed leaderboard implementation | [#474](https://github.com/bounswe/bounswe2024group5/issues/474) |
+ | Review Meeting Notes Template | Documentation Review | 20m | Reviewed meeting documentation | [#469](https://github.com/bounswe/bounswe2024group5/issues/469) |
 </details>
