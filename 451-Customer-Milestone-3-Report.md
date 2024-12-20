@@ -446,6 +446,8 @@ We created a wiki [page](https://github.com/bounswe/bounswe2024group5/wiki/UI-In
   * Description of key features: Displays one forum post, as well as its replies and related posts. Also allows users to add a reply to the post.
   * Link to implementation: [code](https://github.com/bounswe/bounswe2024group5/blob/main/frontend/src/pages/post-details-page.tsx)
 
+Also refer to our User Experience [plan](https://github.com/bounswe/bounswe2024group5/wiki/User-Experience-Plans-and-Actions).
+
 
 ## 2.5 Standards
  Explain the work completed towards applying W3C standards.
