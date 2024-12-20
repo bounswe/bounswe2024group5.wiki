@@ -231,7 +231,23 @@ Currently identified issues in the system include:
 | [RAMAZAN ONUR ACAR](https://github.com/bounswe/bounswe2024group5/wiki/Ramazan-Onur-Acar)   | Added Mobile Unit Test Report to Final Report                                                 | [Issue #605](https://github.com/bounswe/bounswe2024group5/issues/605)                                                                                                                   |
 | [SEMİH YILMAZ](https://github.com/bounswe/bounswe2024group5/wiki/Semih-Y%C4%B1lmaz) | | | 
 | [SÜLEYMAN EMİR TAŞAN](https://github.com/bounswe/bounswe2024group5/wiki/S%C3%BCleyman-Emir-Ta%C5%9Fan) | | | 
-| [FAHREDDİN ÖZCAN](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | | | 
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Added autofill functionality to quiz creation | [PR #536](https://github.com/bounswe/bounswe2024group5/pull/536) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Implemented leaderboard categories | [PR #530](https://github.com/bounswe/bounswe2024group5/pull/530) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Added quiz deletion feature | [PR #529](https://github.com/bounswe/bounswe2024group5/pull/529) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Implemented quiz recommendations | [PR #524](https://github.com/bounswe/bounswe2024group5/pull/524) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Enhanced question hint system by type | [PR #523](https://github.com/bounswe/bounswe2024group5/pull/523) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Added quiz completion warning | [PR #518](https://github.com/bounswe/bounswe2024group5/pull/518) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Implemented quiz link sharing | [PR #516](https://github.com/bounswe/bounswe2024group5/pull/516) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Added difficulty tooltip | [PR #515](https://github.com/bounswe/bounswe2024group5/pull/515) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Implemented question tip modal | [PR #514](https://github.com/bounswe/bounswe2024group5/pull/514) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Enhanced quiz results page | [PR #455](https://github.com/bounswe/bounswe2024group5/pull/455) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Increased test coverage for frontend features | [Issue #586](https://github.com/bounswe/bounswe2024group5/issues/586) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Fixed CEFR level intervals | [Issue #580](https://github.com/bounswe/bounswe2024group5/issues/580) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Updated IP configuration for deployment | [PR #602](https://github.com/bounswe/bounswe2024group5/pull/602) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Fixed answer randomization issues | [Issue #553](https://github.com/bounswe/bounswe2024group5/issues/553) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Added loading state indicator to profile page | [Issue #554](https://github.com/bounswe/bounswe2024group5/issues/554) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Fixed try again button functionality | [Issue #552](https://github.com/bounswe/bounswe2024group5/issues/552) |
+| [Fahreddin Özcan](https://github.com/bounswe/bounswe2024group5/wiki/Fahreddin-%C3%96zcan) | Wrote frontend test coverage reports | [Issue #605](https://github.com/bounswe/bounswe2024group5/issues/605) |
 
 
 ## 2.2 Status of Requirements
