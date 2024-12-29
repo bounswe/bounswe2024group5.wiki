@@ -25,6 +25,7 @@
 * [User Experience Enhancement Plans and Actions](https://github.com/bounswe/bounswe2024group5/wiki/User-Experience-Plans-and-Actions)
 * [Final Presentation scenario](https://github.com/bounswe/bounswe2024group5/wiki/Teacher-%E2%80%90-Student-Scenario-%5BCustomer-Milestone-3%5D)
 * [UI Interfaces](https://github.com/bounswe/bounswe2024group5/wiki/UI-Interfaces)
+* [User Stories](https://github.com/bounswe/bounswe2024group5/wiki/User-Stories)
 
 ### 💻 Lab Reports
 
